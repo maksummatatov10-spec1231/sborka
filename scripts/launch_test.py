@@ -36,6 +36,9 @@ UA = {"User-Agent": "sborka-port/1.0"}
 
 MENU_MARKERS = [
     "Sound engine started",
+    "Game took",
+    "Backend library:",
+    "screenshots",
     "OpenAL initialized",
     "Narrator library",
     "Backend library: LWJGL",
@@ -190,18 +193,103 @@ def find_fabric_version(mc_dir: str) -> str:
     return sorted(fabric)[-1]
 
 
-def screenshot(display: str, path: str) -> bool:
+def _xwd_to_png(xwd_path: str, png_path: str, min_colors: int = 12) -> bool:
+    """Convert an XWD dump to PNG and reject blank (single-colour) frames."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from xwd2png import read_xwd, write_png  # local helper, no ImageMagick needed
+    width, height, rows = read_xwd(xwd_path)
+    colours = {row[i:i + 3] for row in rows[::7] for i in range(0, len(row), 36)}
+    if len(colours) < min_colors:
+        log(f"  xwd frame looks blank ({len(colours)} distinct colours)")
+        return False
+    write_png(png_path, width, height, rows)
+    return True
+
+
+def _window_ids(display: str) -> list[str]:
+    """Hex ids of the Minecraft window(s), newest first."""
+    env = {**os.environ, "DISPLAY": display}
+    ids: list[str] = []
+    try:
+        out = subprocess.run(["xdotool", "search", "--name", "Minecraft"], env=env,
+                             capture_output=True, timeout=30).stdout.decode()
+        ids += [i for i in out.split() if i]
+    except Exception:
+        pass
+    try:
+        out = subprocess.run(["xwininfo", "-root", "-tree", "-display", display], env=env,
+                             capture_output=True, timeout=30).stdout.decode()
+        for line in out.splitlines():
+            if "Minecraft" in line or "LWJGL" in line:
+                token = line.strip().split()[0]
+                if token.startswith("0x"):
+                    ids.append(str(int(token, 16)))
+    except Exception:
+        pass
+    return list(dict.fromkeys(ids))
+
+
+def screenshot(display: str, path: str, mc_dir: str | None = None) -> bool:
+    """Grab the real game frame.
+
+    Order matters: a bare `xwd -root` on Xvfb returns an all-black root window even
+    when the client draws fine, so we first try the client's own window, then the
+    in-game F2 screenshot, and only then the root window.
+    """
     os.makedirs(os.path.dirname(path), exist_ok=True)
     env = {**os.environ, "DISPLAY": display}
+    xwd_path = path + ".xwd"
+
+    for wid in _window_ids(display)[:3]:
+        try:
+            r = subprocess.run(["xwd", "-display", display, "-id", wid, "-silent", "-out", xwd_path],
+                               env=env, capture_output=True, timeout=60)
+            if r.returncode == 0 and os.path.exists(xwd_path):
+                log(f"  grabbed window 0x{int(wid):x}")
+                if _xwd_to_png(xwd_path, path):
+                    return True
+                try:
+                    os.remove(xwd_path)
+                except OSError:
+                    pass
+            else:
+                log(f"  xwd window {wid} failed: {r.stderr.decode()[:160]}")
+        except Exception as exc:
+            log(f"  xwd window {wid} error: {exc!r}")
+
+    # F2 inside the client: it writes a PNG itself, no X involvement at all
+    if mc_dir:
+        shot_dir = os.path.join(mc_dir, "screenshots")
+        before = set(glob.glob(os.path.join(shot_dir, "*.png")))
+        ids = _window_ids(display)
+        try:
+            for wid in ids[:1]:
+                subprocess.run(["xdotool", "windowfocus", "--sync", wid], env=env,
+                               capture_output=True, timeout=20)
+            subprocess.run(["xdotool", "key", "--clearmodifiers", "F2"], env=env,
+                           capture_output=True, timeout=20)
+            for _ in range(10):
+                time.sleep(1)
+                new = set(glob.glob(os.path.join(shot_dir, "*.png"))) - before
+                if new:
+                    shutil.copy(sorted(new)[-1], path)
+                    log(f"  in-game F2 screenshot: {os.path.basename(sorted(new)[-1])}")
+                    return True
+        except Exception as exc:
+            log(f"  F2 screenshot failed: {exc!r}")
+
     for cmd in (["import", "-display", display, "-window", "root", path],
-                ["xwd", "-display", display, "-root", "-out", path + ".xwd"]):
+                ["xwd", "-display", display, "-root", "-silent", "-out", xwd_path]):
         try:
             r = subprocess.run(cmd, env=env, capture_output=True, timeout=60)
-            if r.returncode == 0 and os.path.exists(path) and os.path.getsize(path) > 1000:
-                return True
-            log(f"screenshot failed ({cmd[0]}): {r.stderr.decode()[:200]}")
+            if r.returncode != 0:
+                log(f"  {cmd[0]} failed: {r.stderr.decode()[:160]}")
+                continue
+            if cmd[0] == "xwd":
+                if _xwd_to_png(xwd_path, path):
+                    return True
         except Exception as exc:
-            log(f"screenshot error ({cmd[0]}): {exc!r}")
+            log(f"  {cmd[0]} error: {exc!r}")
     return False
 
 
@@ -211,7 +299,7 @@ def main() -> int:
     ap.add_argument("--workdir", default=".launch-test")
     ap.add_argument("--out", default="test")
     ap.add_argument("--display", default=os.environ.get("DISPLAY", ":99"))
-    ap.add_argument("--timeout", type=int, default=600, help="seconds to wait for the main menu")
+    ap.add_argument("--timeout", type=int, default=420, help="seconds to wait for the main menu")
     ap.add_argument("--ram", default="4G")
     ap.add_argument("--width", default="1280")
     ap.add_argument("--height", default="720")
@@ -280,7 +368,10 @@ def main() -> int:
             result["crashed"] = True
             log("crash marker found in log")
             break
-        if menu_at is None and sum(1 for m in MENU_MARKERS if m in tail) >= 2:
+        menu_now = (sum(1 for m in MENU_MARKERS if m in tail) >= 2
+                    or re.search(r"Game took [\d.]+ seconds to start", tail) is not None
+                    or "VulkanMod Device Manager" in tail and "Game took" in tail)
+        if menu_at is None and menu_now:
             menu_at = time.time() - start
             result["menu_wait_s"] = round(menu_at, 1)
             log(f"main menu markers seen after {menu_at:.0f}s, letting it settle")
@@ -292,7 +383,7 @@ def main() -> int:
 
     shot = os.path.join(args.out, "screenshots", "main-menu.png")
     if menu_at is not None or proc.poll() is None:
-        if screenshot(args.display, shot):
+        if screenshot(args.display, shot, mc_dir):
             result["screenshot"] = shot
             result["reached_menu"] = menu_at is not None
             log(f"screenshot saved: {shot} ({os.path.getsize(shot)} bytes)")
