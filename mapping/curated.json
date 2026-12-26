@@ -234,7 +234,9 @@
     {
       "slug": "aaa-particles",
       "kind": "analogue",
-      "from": "Particlesv.1.0.0for1.12.2-compot-edition.jar"
+      "from": "Particlesv.1.0.0for1.12.2-compot-edition.jar",
+      "skip": true,
+      "skip_reason": "AAA Particles 2.2.3 @Overwrite'ит Identifier.isValidNamespace, из-за чего Moonlight (4.1+) отказывается стартовать: sanity-check на '#invalid:ResourceLocation'. Фикса под 26.1.2 нет."
     },
     {
       "slug": "particle-rain",
