@@ -166,7 +166,9 @@
     {
       "slug": "cactus",
       "kind": "port",
-      "from": "y-The Cactus Mod-1.2.1-compot-edition.jar"
+      "from": "y-The Cactus Mod-1.2.1-compot-edition.jar",
+      "skip": true,
+      "skip_reason": "The Cactus Mod открывает своё AWT-окно и оборачивает Minecraft.runTick; под VulkanMod 0.6.8 это даёт IndexOutOfBoundsException в SwapChain.getColorAttachment через 30-90 с после старта (воспроизведено 3 раза)."
     },
     {
       "slug": "modern-portal-gun",
