@@ -381,21 +381,6 @@
       "fileSize": 367957
     },
     {
-      "path": "mods/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
-      "hashes": {
-        "sha1": "440893935f545859ced65294d503fff5053f6264",
-        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar"
-      ],
-      "fileSize": 18267073
-    },
-    {
       "path": "mods/drones-fabric-26.1.2-1.3.2.jar",
       "hashes": {
         "sha1": "45782cc4e2cdaec212f2efd79176f89661bd72ac",

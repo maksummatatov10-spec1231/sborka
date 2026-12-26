@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **119** (перенесено из Компота: 67, зависимостей: 19, с CurseForge: 5)
-- суммарный вес: 333.6 MB
+- всего модов: **118** (перенесено из Компота: 66, зависимостей: 19, с CurseForge: 5)
+- суммарный вес: 315.3 MB
 
 ## Перенесённые моды
 
@@ -24,7 +24,6 @@
 | [Comforts](https://modrinth.com/mod/comforts) | `15.0.0+26.1.2` | аналог | exact | `TheCampingMod_2.4.2-compot-edition.jar` |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | `2.14.16` | порт | exact | `CreativeCore_v1.10.71_mc1.12.2.jar` |
 | [Debugify](https://modrinth.com/mod/debugify) | `26.1.2.3` | аналог | exact | `VanillaFix-1.0.10-150.jar` |
-| [Decocraft](https://modrinth.com/mod/decocraft) | `decocraft-4.0.5-26.1.x-fabric` | порт | exact | `!Decocraft-2.6.3_1.12.2-compot-edition.jar` |
 | [Exordium](https://modrinth.com/mod/exordium) | `2.1.1` | аналог | exact | `BetterFPS-1.4.8.jar` |
 | [Fairy Lights](https://modrinth.com/mod/fairy-lights-fabric) | `1.2.5+26.1.2_fabric` | порт | exact | `fairylights-2.1.10-1.12.2.jar` |
 | [FancyMenu](https://modrinth.com/mod/fancymenu) | `3.11.2-26.1.2-fabric` | аналог | exact | `fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar` |
@@ -148,6 +147,7 @@
 
 | проект | причина |
 |---|---|
+| `decocraft` | Decocraft зовёт сырой OpenGL (glGenTextures в DecoPages.upload): под VulkanMod это FATAL ERROR/abort при загрузке атласов. Несовместим с Vulkan, порта нет. |
 | `dynamic-flashlight` | сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2 |
 | `aaa-particles` | AAA Particles 2.2.3 @Overwrite'ит Identifier.isValidNamespace, из-за чего Moonlight (4.1+) отказывается стартовать: sanity-check на '#invalid:ResourceLocation'. Фикса под 26.1.2 нет. |
 | `vanilla-plus-armor` | зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается |
