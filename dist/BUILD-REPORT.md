@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **122** (перенесено из Компота: 70, зависимостей: 19, с CurseForge: 4)
-- суммарный вес: 352.2 MB
+- всего модов: **122** (перенесено из Компота: 69, зависимостей: 19, с CurseForge: 5)
+- суммарный вес: 353.0 MB
 
 ## Перенесённые моды
 
@@ -75,7 +75,6 @@
 | [Tasty Vanilla | Food Mod](https://modrinth.com/mod/tasty-vanilla) | `2.2-26.1.2` | аналог | exact | `]-XL_Food_Mod_1.12.2_1.9.2.jar` |
 | [The Roads More Travelled [TRMT]](https://modrinth.com/mod/the-roads-more-travelled) | `0.6-26.1.x-fabric` | аналог | exact | `y-Fureniku's Roads-1.0-compot-edition.jar` |
 | [Utility Golems](https://modrinth.com/mod/utility-golems) | `1.4.3-fix` | аналог | exact | `ExtraGolems-1.12-7.1.9.jar` |
-| [Vanilla+ Armor](https://modrinth.com/mod/vanilla-plus-armor) | `0.1.0` | аналог | exact | `g-armorplus-1.12.2-11.27.0.68-compot-edition.jar` |
 | [Waystones](https://modrinth.com/mod/waystones) | `26.1.2.19+fabric-26.1.2` | аналог | exact | `xpteleporters-1.12.2-2.0.2.jar` |
 | [WorldEdit](https://modrinth.com/mod/worldedit) | `7.4.3` | порт | exact | `worldedit-forge-mc1.12-6.1.8-dist.jar` |
 | [Yori3o's Grappling Hooks](https://modrinth.com/mod/yori3os-grappling-hooks) | `5.5.0` | аналог | exact | `grapplemod-1.12.2-v12.3-compot-edition.jar` |
@@ -110,6 +109,7 @@
 |---|---|---|
 | [[UNOFFICIAL]TaCZ Refabricated](https://www.curseforge.com/minecraft/mc-mods/unofficial-tacz-refabricated) | `TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar` | TACZ-Refabricated-26.1.2-1.2.0+fabric.26.1.2.R1.jar |
 | [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) | `croptopia-fabric-26.1.2-4.4.0.jar` | croptopia-fabric-26.1.2-4.4.0.jar |
+| [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib) | `epherolib-fabric-26.1-1.3.0.jar` | epherolib-fabric-26.1-1.3.0.jar |
 | [MCA Reborn [Fabric/Forge]](https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn) | `mca-fabric-8.2.3-26.1.2.jar` | [Fabric 26.1.2] MCAR - 8.2.3 |
 | [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest-fabric-26.1.2-4.9.855.jar` | Twilight Forest - Fabric - MC 26.1.2 - 4.9.855 |
 
@@ -152,6 +152,7 @@
 | проект | причина |
 |---|---|
 | `dynamic-flashlight` | сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2 |
+| `vanilla-plus-armor` | зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается |
 
 ## Лог
 
@@ -162,4 +163,4 @@
 - ⚠️ extra-dependency `pckr-engine` недоступна под 26.1.2
 - ➕ extra-dependency `puzzles-lib` (exact)
 - 🔗 обязательных зависимостей добавлено: 19
-- 🟠 добавлено с CurseForge: 4
+- 🟠 добавлено с CurseForge: 5

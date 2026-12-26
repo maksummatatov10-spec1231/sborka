@@ -486,6 +486,21 @@
       "path": "mods/entityculling-fabric-1.11.3-mc26.1.jar"
     },
     {
+      "path": "mods/epherolib-fabric-26.1-1.3.0.jar",
+      "hashes": {
+        "sha1": "63683cf493f035213b04f06e0cf47a3971e591d4",
+        "sha512": "61bb4f960b8dfcf3225f408a42665deda6d3684357f69920e76bdba389ca4093875b068d6d44a4485fcbbf6f3e2ab81c12f33c99f26324cb2f91a2b6e6afcdb7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar"
+      ],
+      "fileSize": 744094
+    },
+    {
       "path": "mods/exordium-fabric-2.1.1-mc26.1.jar",
       "hashes": {
         "sha1": "d2b6e6e1ed180836780feb7481cf38160f872da6",
@@ -1324,21 +1339,6 @@
         "https://cdn.modrinth.com/data/nU0bVIaL/versions/AveV4Tjn/patchouli-fabric-26.1-94.jar"
       ],
       "fileSize": 885013
-    },
-    {
-      "path": "mods/pckr-vanilla-plus-armor-0.1.0.jar",
-      "hashes": {
-        "sha1": "8453f9c36607db07997305c8f449d310776496a9",
-        "sha512": "862bbffeda544501cc35753a191b5465a1096b4059a3d1484bb80217a2d827cbdbaa04f0aa0cf00a781210210c31ff09fa78d9521e304c0d8ed4b428e7ce733f"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/AfEwg9m4/versions/liKg9FZ9/pckr-vanilla-plus-armor-0.1.0.jar"
-      ],
-      "fileSize": 12536
     },
     {
       "downloads": [
