@@ -629,7 +629,11 @@ def main() -> int:
 
     if result.get("crashed"):
         try:
-            culprit = find_culprit(mc_dir, open(log_path, "r", errors="replace").read())
+            text = open(log_path, "r", errors="replace").read()
+            crash_files = sorted(glob.glob(os.path.join(mc_dir, "crash-reports", "*.txt")))
+            if crash_files:
+                text += "\n" + open(crash_files[-1], "r", errors="replace").read()[:20000]
+            culprit = find_culprit(mc_dir, text)
             if culprit:
                 result["culprit"] = culprit
                 log(f"culprit: {culprit['jar']} — {culprit['reason']}")

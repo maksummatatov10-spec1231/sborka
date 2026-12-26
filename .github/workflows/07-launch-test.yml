@@ -94,11 +94,11 @@ jobs:
           export MESA_NO_ERROR=1
           export ALSOFT_DRIVERS=null
           export LIBGL_ALWAYS_SOFTWARE=1
-          # xvfb-run keeps the X server alive for the whole game process; openbox is
-          # what makes the client window focused/mapped, otherwise dynamic-fps clamps
-          # the frame rate to 0 and every screenshot comes out black
+          # xvfb-run keeps the X server alive for the whole game process. No window
+          # manager on purpose: openbox re-maps/re-sizes the client window and VulkanMod
+          # 0.6.8 then throws IndexOutOfBounds in SwapChain.getColorAttachment.
           xvfb-run -a -s "-screen 0 1280x720x24 -ac +extension GLX +extension RANDR +render" \
-            bash -c 'openbox --sm-disable >/dev/null 2>&1 & sleep 2; bash scripts/auto_launch.sh "$@"' -- \
+            bash -c 'bash scripts/auto_launch.sh "$@"' -- \
             "$MYPACK" "${{ inputs.rounds || 6 }}" 2>&1 | tee test-launch.log
 
       - name: Show result
