@@ -1,0 +1,3559 @@
+{
+ "total_size": 789622682,
+ "top_dirs": {
+  "config/": 601,
+  "mods/": 281,
+  "Flan/": 4,
+  "(root)": 1
+ },
+ "files": [
+  {
+   "path": "config/adchimneys/adchimneys.cfg",
+   "size": 2489
+  },
+  {
+   "path": "config/adchimneys/Containers/bedrock.cfg",
+   "size": 8556
+  },
+  {
+   "path": "config/adchimneys/Containers/blastbrick.cfg",
+   "size": 8426
+  },
+  {
+   "path": "config/adchimneys/Containers/bone_block_side.cfg",
+   "size": 8650
+  },
+  {
+   "path": "config/adchimneys/Containers/brick.cfg",
+   "size": 8544
+  },
+  {
+   "path": "config/adchimneys/Containers/brownstone_brick.cfg",
+   "size": 8427
+  },
+  {
+   "path": "config/adchimneys/Containers/brownstone_brick_small.cfg",
+   "size": 8496
+  },
+  {
+   "path": "config/adchimneys/Containers/charred_nether_brick.cfg",
+   "size": 8486
+  },
+  {
+   "path": "config/adchimneys/Containers/clay.cfg",
+   "size": 8505
+  },
+  {
+   "path": "config/adchimneys/Containers/coal_block.cfg",
+   "size": 8594
+  },
+  {
+   "path": "config/adchimneys/Containers/coarse_dirt.cfg",
+   "size": 8587
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone.cfg",
+   "size": 8618
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_andesite.cfg",
+   "size": 8543
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_basalt.cfg",
+   "size": 8537
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_diorite.cfg",
+   "size": 8528
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_fire.cfg",
+   "size": 8435
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_granite.cfg",
+   "size": 8528
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_icy.cfg",
+   "size": 8424
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_limestone.cfg",
+   "size": 8582
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_marble.cfg",
+   "size": 8537
+  },
+  {
+   "path": "config/adchimneys/Containers/cobblestone_mossy.cfg",
+   "size": 8699
+  },
+  {
+   "path": "config/adchimneys/Containers/cokebrick.cfg",
+   "size": 8407
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_black.cfg",
+   "size": 8642
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_blue.cfg",
+   "size": 8631
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_brown.cfg",
+   "size": 8642
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_cyan.cfg",
+   "size": 8627
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_gray.cfg",
+   "size": 8627
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_green.cfg",
+   "size": 8642
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_light_blue.cfg",
+   "size": 8692
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_lime.cfg",
+   "size": 8627
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_magenta.cfg",
+   "size": 8660
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_orange.cfg",
+   "size": 8649
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_pink.cfg",
+   "size": 8627
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_purple.cfg",
+   "size": 8653
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_red.cfg",
+   "size": 8620
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_silver.cfg",
+   "size": 8649
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_white.cfg",
+   "size": 8638
+  },
+  {
+   "path": "config/adchimneys/Containers/concrete_yellow.cfg",
+   "size": 8649
+  },
+  {
+   "path": "config/adchimneys/Containers/dark_brick.cfg",
+   "size": 8349
+  },
+  {
+   "path": "config/adchimneys/Containers/diamond_block.cfg",
+   "size": 8641
+  },
+  {
+   "path": "config/adchimneys/Containers/dirt.cfg",
+   "size": 8503
+  },
+  {
+   "path": "config/adchimneys/Containers/dragon_brick.cfg",
+   "size": 8371
+  },
+  {
+   "path": "config/adchimneys/Containers/dried_clay_brick.cfg",
+   "size": 8426
+  },
+  {
+   "path": "config/adchimneys/Containers/elder_prismarine_brick.cfg",
+   "size": 8496
+  },
+  {
+   "path": "config/adchimneys/Containers/emerald_block.cfg",
+   "size": 8641
+  },
+  {
+   "path": "config/adchimneys/Containers/end_bricks.cfg",
+   "size": 8592
+  },
+  {
+   "path": "config/adchimneys/Containers/end_stone.cfg",
+   "size": 8579
+  },
+  {
+   "path": "config/adchimneys/Containers/glass.cfg",
+   "size": 8520
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_black.cfg",
+   "size": 8629
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_blue.cfg",
+   "size": 8618
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_brown.cfg",
+   "size": 8629
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_cyan.cfg",
+   "size": 8614
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_gray.cfg",
+   "size": 8614
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_green.cfg",
+   "size": 8629
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_light_blue.cfg",
+   "size": 8679
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_lime.cfg",
+   "size": 8614
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_magenta.cfg",
+   "size": 8647
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_orange.cfg",
+   "size": 8636
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_pink.cfg",
+   "size": 8614
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_purple.cfg",
+   "size": 8640
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_red.cfg",
+   "size": 8607
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_silver.cfg",
+   "size": 8636
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_white.cfg",
+   "size": 8625
+  },
+  {
+   "path": "config/adchimneys/Containers/glass_yellow.cfg",
+   "size": 8636
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_black.cfg",
+   "size": 8788
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_blue.cfg",
+   "size": 8773
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_brown.cfg",
+   "size": 8788
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_cyan.cfg",
+   "size": 8773
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_gray.cfg",
+   "size": 8773
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_green.cfg",
+   "size": 8788
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_light_blue.cfg",
+   "size": 8862
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_lime.cfg",
+   "size": 8773
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_magenta.cfg",
+   "size": 8818
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_orange.cfg",
+   "size": 8803
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_pink.cfg",
+   "size": 8773
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_purple.cfg",
+   "size": 8803
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_red.cfg",
+   "size": 8758
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_silver.cfg",
+   "size": 8803
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_white.cfg",
+   "size": 8788
+  },
+  {
+   "path": "config/adchimneys/Containers/glazed_terracotta_yellow.cfg",
+   "size": 8803
+  },
+  {
+   "path": "config/adchimneys/Containers/glowstone.cfg",
+   "size": 8578
+  },
+  {
+   "path": "config/adchimneys/Containers/golden_brick.cfg",
+   "size": 8371
+  },
+  {
+   "path": "config/adchimneys/Containers/gold_block.cfg",
+   "size": 8596
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay.cfg",
+   "size": 8643
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_black.cfg",
+   "size": 8839
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_blue.cfg",
+   "size": 8828
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_brown.cfg",
+   "size": 8839
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_cyan.cfg",
+   "size": 8824
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_gray.cfg",
+   "size": 8824
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_green.cfg",
+   "size": 8839
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_light_blue.cfg",
+   "size": 8889
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_lime.cfg",
+   "size": 8824
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_magenta.cfg",
+   "size": 8857
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_orange.cfg",
+   "size": 8846
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_pink.cfg",
+   "size": 8824
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_purple.cfg",
+   "size": 8850
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_red.cfg",
+   "size": 8817
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_silver.cfg",
+   "size": 8846
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_white.cfg",
+   "size": 8835
+  },
+  {
+   "path": "config/adchimneys/Containers/hardened_clay_stained_yellow.cfg",
+   "size": 8846
+  },
+  {
+   "path": "config/adchimneys/Containers/iron_block.cfg",
+   "size": 8596
+  },
+  {
+   "path": "config/adchimneys/Containers/iron_plate.cfg",
+   "size": 8341
+  },
+  {
+   "path": "config/adchimneys/Containers/iron_plate_rusted.cfg",
+   "size": 8417
+  },
+  {
+   "path": "config/adchimneys/Containers/lapis_block.cfg",
+   "size": 8609
+  },
+  {
+   "path": "config/adchimneys/Containers/lava_brick.cfg",
+   "size": 8349
+  },
+  {
+   "path": "config/adchimneys/Containers/limestone_brick_large.cfg",
+   "size": 8497
+  },
+  {
+   "path": "config/adchimneys/Containers/limestone_brick_small.cfg",
+   "size": 8497
+  },
+  {
+   "path": "config/adchimneys/Containers/magma.cfg",
+   "size": 8518
+  },
+  {
+   "path": "config/adchimneys/Containers/magma_brick.cfg",
+   "size": 8352
+  },
+  {
+   "path": "config/adchimneys/Containers/marine_brick.cfg",
+   "size": 8371
+  },
+  {
+   "path": "config/adchimneys/Containers/monochrome_brick.cfg",
+   "size": 8415
+  },
+  {
+   "path": "config/adchimneys/Containers/mud_brick.cfg",
+   "size": 8346
+  },
+  {
+   "path": "config/adchimneys/Containers/mud_brick_block.cfg",
+   "size": 8439
+  },
+  {
+   "path": "config/adchimneys/Containers/netherrack.cfg",
+   "size": 8593
+  },
+  {
+   "path": "config/adchimneys/Containers/nether_brick.cfg",
+   "size": 8624
+  },
+  {
+   "path": "config/adchimneys/Containers/nether_wart_block.cfg",
+   "size": 8696
+  },
+  {
+   "path": "config/adchimneys/Containers/obsidian.cfg",
+   "size": 8573
+  },
+  {
+   "path": "config/adchimneys/Containers/polished_netherrack_brick.cfg",
+   "size": 8541
+  },
+  {
+   "path": "config/adchimneys/Containers/porcelain_brick.cfg",
+   "size": 8396
+  },
+  {
+   "path": "config/adchimneys/Containers/prismarine_bricks.cfg",
+   "size": 8679
+  },
+  {
+   "path": "config/adchimneys/Containers/prismarine_dark.cfg",
+   "size": 8657
+  },
+  {
+   "path": "config/adchimneys/Containers/prismarine_rough.cfg",
+   "size": 8660
+  },
+  {
+   "path": "config/adchimneys/Containers/purpur_block.cfg",
+   "size": 8624
+  },
+  {
+   "path": "config/adchimneys/Containers/quartz_block_chiseled.cfg",
+   "size": 8730
+  },
+  {
+   "path": "config/adchimneys/Containers/quartz_block_lines.cfg",
+   "size": 8697
+  },
+  {
+   "path": "config/adchimneys/Containers/quartz_block_side.cfg",
+   "size": 8678
+  },
+  {
+   "path": "config/adchimneys/Containers/rainbow_brick.cfg",
+   "size": 8382
+  },
+  {
+   "path": "config/adchimneys/Containers/red_nether_brick.cfg",
+   "size": 8683
+  },
+  {
+   "path": "config/adchimneys/Containers/red_sandstone_brick.cfg",
+   "size": 8451
+  },
+  {
+   "path": "config/adchimneys/Containers/red_sandstone_carved.cfg",
+   "size": 8721
+  },
+  {
+   "path": "config/adchimneys/Containers/red_sandstone_normal.cfg",
+   "size": 8713
+  },
+  {
+   "path": "config/adchimneys/Containers/red_sandstone_smooth.cfg",
+   "size": 8721
+  },
+  {
+   "path": "config/adchimneys/Containers/sandstone_brick.cfg",
+   "size": 8408
+  },
+  {
+   "path": "config/adchimneys/Containers/sandstone_carved.cfg",
+   "size": 8662
+  },
+  {
+   "path": "config/adchimneys/Containers/sandstone_normal.cfg",
+   "size": 8654
+  },
+  {
+   "path": "config/adchimneys/Containers/sandstone_smooth.cfg",
+   "size": 8662
+  },
+  {
+   "path": "config/adchimneys/Containers/sandy_brick.cfg",
+   "size": 8352
+  },
+  {
+   "path": "config/adchimneys/Containers/seared_brick.cfg",
+   "size": 8367
+  },
+  {
+   "path": "config/adchimneys/Containers/seared_brick_fancy.cfg",
+   "size": 8432
+  },
+  {
+   "path": "config/adchimneys/Containers/seared_brick_small.cfg",
+   "size": 8436
+  },
+  {
+   "path": "config/adchimneys/Containers/seared_brick_triangle.cfg",
+   "size": 8465
+  },
+  {
+   "path": "config/adchimneys/Containers/sea_lantern.cfg",
+   "size": 8609
+  },
+  {
+   "path": "config/adchimneys/Containers/snow_brick.cfg",
+   "size": 8337
+  },
+  {
+   "path": "config/adchimneys/Containers/soul_sand.cfg",
+   "size": 8577
+  },
+  {
+   "path": "config/adchimneys/Containers/soul_sandstone_brick.cfg",
+   "size": 8462
+  },
+  {
+   "path": "config/adchimneys/Containers/stone.cfg",
+   "size": 8520
+  },
+  {
+   "path": "config/adchimneys/Containers/stonebrick.cfg",
+   "size": 8595
+  },
+  {
+   "path": "config/adchimneys/Containers/stonebrick_cracked.cfg",
+   "size": 8690
+  },
+  {
+   "path": "config/adchimneys/Containers/stonebrick_mossy.cfg",
+   "size": 8668
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_andesite.cfg",
+   "size": 8626
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_andesite_brick.cfg",
+   "size": 8482
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_andesite_smooth.cfg",
+   "size": 8702
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_basalt_brick.cfg",
+   "size": 8460
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_diorite.cfg",
+   "size": 8615
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_diorite_brick.cfg",
+   "size": 8471
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_diorite_smooth.cfg",
+   "size": 8691
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_granite.cfg",
+   "size": 8615
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_granite_brick.cfg",
+   "size": 8471
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_granite_smooth.cfg",
+   "size": 8691
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_limestone_brick.cfg",
+   "size": 8493
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_marble.cfg",
+   "size": 8339
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_marble_brick.cfg",
+   "size": 8460
+  },
+  {
+   "path": "config/adchimneys/Containers/stone_marble_smooth.cfg",
+   "size": 8423
+  },
+  {
+   "path": "config/adchimneys/Emitters/actuallyadditions$block_coal_generator.cfg",
+   "size": 2778
+  },
+  {
+   "path": "config/adchimneys/Emitters/actuallyadditions$block_oil_generator.cfg",
+   "size": 2776
+  },
+  {
+   "path": "config/adchimneys/Emitters/actuallyadditions$powered_furnace.cfg",
+   "size": 2778
+  },
+  {
+   "path": "config/adchimneys/Emitters/advancedrocketry$arcfurnace.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/advancedrocketry$crystallizer.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/advancedrocketry$cuttingmachine.cfg",
+   "size": 2764
+  },
+  {
+   "path": "config/adchimneys/Emitters/advancedrocketry$rocketbuilder.cfg",
+   "size": 2764
+  },
+  {
+   "path": "config/adchimneys/Emitters/advancedrocketry$rollingmachine.cfg",
+   "size": 2764
+  },
+  {
+   "path": "config/adchimneys/Emitters/advgenerators$syngas_controller.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/atum$kiln.cfg",
+   "size": 2780
+  },
+  {
+   "path": "config/adchimneys/Emitters/atum$limestone_furnace_lit.cfg",
+   "size": 2738
+  },
+  {
+   "path": "config/adchimneys/Emitters/betterboilers$controller.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/betterwithmods$stoked_flame.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/buildcraft$engine_combustion.cfg",
+   "size": 2744
+  },
+  {
+   "path": "config/adchimneys/Emitters/buildcraft$engine_stirling.cfg",
+   "size": 2744
+  },
+  {
+   "path": "config/adchimneys/Emitters/cfm$fire_pit_on.cfg",
+   "size": 2720
+  },
+  {
+   "path": "config/adchimneys/Emitters/cfm$oven.cfg",
+   "size": 2726
+  },
+  {
+   "path": "config/adchimneys/Emitters/cookingforblockheads$oven.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/dawnoftime$limestone_fireplace.cfg",
+   "size": 2876
+  },
+  {
+   "path": "config/adchimneys/Emitters/dawnoftime$open_fireplace.cfg",
+   "size": 2836
+  },
+  {
+   "path": "config/adchimneys/Emitters/draconicevolution$generator.cfg",
+   "size": 2780
+  },
+  {
+   "path": "config/adchimneys/Emitters/dumpsterdiving$regrinder.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/dumpsterdiving$reingotor.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/dumpsterdiving$reprocessor.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/embers$ember_bore.cfg",
+   "size": 2826
+  },
+  {
+   "path": "config/adchimneys/Emitters/embers$melter.cfg",
+   "size": 2800
+  },
+  {
+   "path": "config/adchimneys/Emitters/enderio$block_combustion_generator.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/enderio$block_stirling_generator.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/engineersdecor$small_electrical_furnace.cfg",
+   "size": 2780
+  },
+  {
+   "path": "config/adchimneys/Emitters/engineersdecor$small_lab_furnace.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/engineersdecor$small_mineral_smelter.cfg",
+   "size": 2774
+  },
+  {
+   "path": "config/adchimneys/Emitters/foundry$alloyfurnace.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/foundry$burnerheater.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/foundry$moldstation.cfg",
+   "size": 2740
+  },
+  {
+   "path": "config/adchimneys/Emitters/funores$alloysmelter.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/funores$metalfurnace.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnace3d$lit_furnace.cfg",
+   "size": 2728
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnaceoverhaul$diamond_furnace.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnaceoverhaul$emerald_furnace.cfg",
+   "size": 2768
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnaceoverhaul$end_furnace.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnaceoverhaul$gold_furnace.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnaceoverhaul$iron_furnace.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnaceoverhaul$zenith_furnace.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnus$furnus.cfg",
+   "size": 2720
+  },
+  {
+   "path": "config/adchimneys/Emitters/furnus$pulvus.cfg",
+   "size": 2720
+  },
+  {
+   "path": "config/adchimneys/Emitters/futuremc$blast_furnace.cfg",
+   "size": 2746
+  },
+  {
+   "path": "config/adchimneys/Emitters/futuremc$smoker.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/gadgetrycore$alloy_furnace.cfg",
+   "size": 2748
+  },
+  {
+   "path": "config/adchimneys/Emitters/gadgetrymachines$furnace_gen.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/galacticraft$coal_generator.cfg",
+   "size": 2798
+  },
+  {
+   "path": "config/adchimneys/Emitters/galacticraft$ingot_comressor.cfg",
+   "size": 2804
+  },
+  {
+   "path": "config/adchimneys/Emitters/giacomosfoundry$foundry_lit.cfg",
+   "size": 2740
+  },
+  {
+   "path": "config/adchimneys/Emitters/gregtech_ce$machines.cfg",
+   "size": 2780
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$generator.cfg",
+   "size": 2710
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$geothermal_generator.cfg",
+   "size": 2710
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$iron_furnace.cfg",
+   "size": 2712
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$semifluid_generator.cfg",
+   "size": 2710
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$solid_heat_generator.cfg",
+   "size": 2712
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$_common_0.cfg",
+   "size": 2700
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2$_common_1.cfg",
+   "size": 2700
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$fuel_boiler.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$generator.cfg",
+   "size": 2730
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$iron_furnace.cfg",
+   "size": 2730
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$liquid_fuel.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$slag.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$stone_macerator.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/ic2classic$wood_gasificator.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/immcraft$furnace.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/immersiveengineering$alloy_kiln.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/immersiveengineering$blast_furnace.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/immersiveengineering$coke_oven.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/immersiveengineering$diesel_generator.cfg",
+   "size": 2776
+  },
+  {
+   "path": "config/adchimneys/Emitters/immersiveengineering$improved_blast_furnace.cfg",
+   "size": 2768
+  },
+  {
+   "path": "config/adchimneys/Emitters/immersivetech$coke_oven_advanced.cfg",
+   "size": 2836
+  },
+  {
+   "path": "config/adchimneys/Emitters/ironfurnaces$diamond_furnace_active.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/ironfurnaces$glass_furnace_active.cfg",
+   "size": 2754
+  },
+  {
+   "path": "config/adchimneys/Emitters/ironfurnaces$gold_furnace_active.cfg",
+   "size": 2750
+  },
+  {
+   "path": "config/adchimneys/Emitters/ironfurnaces$iron_furnace_active.cfg",
+   "size": 2750
+  },
+  {
+   "path": "config/adchimneys/Emitters/ironfurnaces$obsidian_furnace_active.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/libvulpes$coal_generator.cfg",
+   "size": 2754
+  },
+  {
+   "path": "config/adchimneys/Emitters/lucraftcore$furnace_generator.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/machines$mythril_furnace_lit.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/machines$onyx_furnace_lit.cfg",
+   "size": 2736
+  },
+  {
+   "path": "config/adchimneys/Emitters/magneticraft$big_combustion_chamber.cfg",
+   "size": 2844
+  },
+  {
+   "path": "config/adchimneys/Emitters/magneticraft$combustion_chamber.cfg",
+   "size": 2768
+  },
+  {
+   "path": "config/adchimneys/Emitters/mekanism$fuelwood_heater.cfg",
+   "size": 2746
+  },
+  {
+   "path": "config/adchimneys/Emitters/metallurgy$alloyer.cfg",
+   "size": 2748
+  },
+  {
+   "path": "config/adchimneys/Emitters/metallurgy$crusher.cfg",
+   "size": 2748
+  },
+  {
+   "path": "config/adchimneys/Emitters/minecraft$lit_furnace.cfg",
+   "size": 2708
+  },
+  {
+   "path": "config/adchimneys/Emitters/minecraftfuture$blast_furnace.cfg",
+   "size": 2762
+  },
+  {
+   "path": "config/adchimneys/Emitters/minecraftfuture$smoker.cfg",
+   "size": 2748
+  },
+  {
+   "path": "config/adchimneys/Emitters/morefurnaces$diamond_furnace.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/morefurnaces$golden_furnace.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/morefurnaces$iron_furnace.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/morefurnaces$netherrack_furnace.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/morefurnaces$obsidian_furnace.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$inferium_furnace_active.cfg",
+   "size": 2772
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$intermedium_furnace_active.cfg",
+   "size": 2778
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$prudentium_furnace_active.cfg",
+   "size": 2776
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$seed_reprocessor.cfg",
+   "size": 2774
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$superium_furnace_active.cfg",
+   "size": 2772
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$supremium_furnace_active.cfg",
+   "size": 2776
+  },
+  {
+   "path": "config/adchimneys/Emitters/mysticalagriculture$ultimate_furnace_active.cfg",
+   "size": 2774
+  },
+  {
+   "path": "config/adchimneys/Emitters/natura$lit_netherrack_furnace.cfg",
+   "size": 2744
+  },
+  {
+   "path": "config/adchimneys/Emitters/omegacraft$combustion_generator.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/omegacraft$hungry_generator.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/omegacraft$lava_generator.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/pneumaticcraft$advanced_air_compressor.cfg",
+   "size": 2778
+  },
+  {
+   "path": "config/adchimneys/Emitters/pneumaticcraft$air_compressor.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/primal$hibachi.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/primal$kiln_adobe.cfg",
+   "size": 2738
+  },
+  {
+   "path": "config/adchimneys/Emitters/primal$smelter.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/projecte$dm_furnace_lit.cfg",
+   "size": 2732
+  },
+  {
+   "path": "config/adchimneys/Emitters/projecte$rm_furnace_lit.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$bloomery.cfg",
+   "size": 2752
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$brick_crucible.cfg",
+   "size": 2764
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$brick_kiln.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$brick_oven.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$brick_sawmill.cfg",
+   "size": 2762
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$campfire.cfg",
+   "size": 2734
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$stone_crucible.cfg",
+   "size": 2764
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$stone_kiln.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$stone_oven.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$stone_sawmill.cfg",
+   "size": 2762
+  },
+  {
+   "path": "config/adchimneys/Emitters/pyrotech$wither_forge.cfg",
+   "size": 2760
+  },
+  {
+   "path": "config/adchimneys/Emitters/railcraft$blast_furnace.cfg",
+   "size": 2768
+  },
+  {
+   "path": "config/adchimneys/Emitters/railcraft$boiler_firebox_fluid.cfg",
+   "size": 2782
+  },
+  {
+   "path": "config/adchimneys/Emitters/railcraft$boiler_firebox_solid.cfg",
+   "size": 2782
+  },
+  {
+   "path": "config/adchimneys/Emitters/railcraft$coke_oven.cfg",
+   "size": 2758
+  },
+  {
+   "path": "config/adchimneys/Emitters/railcraft$coke_oven_red.cfg",
+   "size": 2766
+  },
+  {
+   "path": "config/adchimneys/Emitters/rftools$coalgenerator.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/rockhounding_oretiers$bloomery.cfg",
+   "size": 2764
+  },
+  {
+   "path": "config/adchimneys/Emitters/tcomplement$high_oven_controller.cfg",
+   "size": 2904
+  },
+  {
+   "path": "config/adchimneys/Emitters/tcomplement$melter.cfg",
+   "size": 2856
+  },
+  {
+   "path": "config/adchimneys/Emitters/tcomplement$porcelain_melter.cfg",
+   "size": 2876
+  },
+  {
+   "path": "config/adchimneys/Emitters/tconstruct$seared_furnace_controller.cfg",
+   "size": 2954
+  },
+  {
+   "path": "config/adchimneys/Emitters/tconstruct$smeltery_controller.cfg",
+   "size": 3004
+  },
+  {
+   "path": "config/adchimneys/Emitters/teastory$lit_tea_stove.cfg",
+   "size": 2730
+  },
+  {
+   "path": "config/adchimneys/Emitters/techreborn$industrial_blast_furnace.cfg",
+   "size": 2782
+  },
+  {
+   "path": "config/adchimneys/Emitters/techreborn$iron_alloy_furnace.cfg",
+   "size": 2768
+  },
+  {
+   "path": "config/adchimneys/Emitters/techreborn$iron_furnace.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/techreborn$solid_fuel_generator.cfg",
+   "size": 2772
+  },
+  {
+   "path": "config/adchimneys/Emitters/teckle$alloy_furnace.cfg",
+   "size": 2742
+  },
+  {
+   "path": "config/adchimneys/Emitters/thaumcraft$infernal_furnace.cfg",
+   "size": 2900
+  },
+  {
+   "path": "config/adchimneys/Emitters/thaumcraft$smelter_basic.cfg",
+   "size": 2750
+  },
+  {
+   "path": "config/adchimneys/Emitters/thaumcraft$smelter_thaumium.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/thaumcraft$smelter_void.cfg",
+   "size": 2748
+  },
+  {
+   "path": "config/adchimneys/Emitters/thermalexpansion$induction_smelter.cfg",
+   "size": 2746
+  },
+  {
+   "path": "config/adchimneys/Emitters/thermalexpansion$redstone_furnace.cfg",
+   "size": 2746
+  },
+  {
+   "path": "config/adchimneys/Emitters/toughasnails$campfire.cfg",
+   "size": 2756
+  },
+  {
+   "path": "config/adchimneys/Emitters/vimmersion$lit_furnace.cfg",
+   "size": 2730
+  },
+  {
+   "path": "config/adchimneys/Emitters/zenfoundry$burner_heater.cfg",
+   "size": 2746
+  },
+  {
+   "path": "config/adchimneys/Emitters/zenfoundry$mold_station.cfg",
+   "size": 2744
+  },
+  {
+   "path": "config/adchimneys/groups.cfg",
+   "size": 826
+  },
+  {
+   "path": "config/adchimneys/smoker.cfg",
+   "size": 5620
+  },
+  {
+   "path": "config/alet-client.json",
+   "size": 289
+  },
+  {
+   "path": "config/alet.json",
+   "size": 101
+  },
+  {
+   "path": "config/aperture/config.json",
+   "size": 1633
+  },
+  {
+   "path": "config/aquaculture.cfg",
+   "size": 3205
+  },
+  {
+   "path": "config/arcademod.cfg",
+   "size": 374
+  },
+  {
+   "path": "config/armorplus/config.cfg",
+   "size": 2017
+  },
+  {
+   "path": "config/armorplus/debug.cfg",
+   "size": 378
+  },
+  {
+   "path": "config/armorplus/dimensions.cfg",
+   "size": 403
+  },
+  {
+   "path": "config/armorplus/entities.cfg",
+   "size": 2359
+  },
+  {
+   "path": "config/armorplus/experimental.cfg",
+   "size": 207
+  },
+  {
+   "path": "config/armorplus/integrations.cfg",
+   "size": 1045
+  },
+  {
+   "path": "config/armorplus/misc.cfg",
+   "size": 110
+  },
+  {
+   "path": "config/armorplus/registry.cfg",
+   "size": 68854
+  },
+  {
+   "path": "config/armorplus/worldgen.cfg",
+   "size": 3138
+  },
+  {
+   "path": "config/astikorcarts.cfg",
+   "size": 620
+  },
+  {
+   "path": "config/baubles.cfg",
+   "size": 162
+  },
+  {
+   "path": "config/Bedrock Miner.cfg",
+   "size": 1032
+  },
+  {
+   "path": "config/betterbiomeblend.cfg",
+   "size": 96
+  },
+  {
+   "path": "config/bibliocraft.cfg",
+   "size": 5418
+  },
+  {
+   "path": "config/blackholestorage/at_recipes/default.json",
+   "size": 2363
+  },
+  {
+   "path": "config/blackholestorage/main.cfg",
+   "size": 2692
+  },
+  {
+   "path": "config/blockarmor.cfg",
+   "size": 170310
+  },
+  {
+   "path": "config/blockbuster/config.json",
+   "size": 2369
+  },
+  {
+   "path": "config/blockbuster/models/image/skins/default.png",
+   "size": 64606
+  },
+  {
+   "path": "config/blockcraftery.cfg",
+   "size": 320
+  },
+  {
+   "path": "config/bookshelf.cfg",
+   "size": 1590
+  },
+  {
+   "path": "config/buildcraft/detailed.properties",
+   "size": 439
+  },
+  {
+   "path": "config/buildcraft/main.cfg",
+   "size": 5762
+  },
+  {
+   "path": "config/buildcraft/objects.cfg",
+   "size": 1596
+  },
+  {
+   "path": "config/cactusmod.cfg",
+   "size": 2295
+  },
+  {
+   "path": "config/camera.cfg",
+   "size": 298
+  },
+  {
+   "path": "config/camping.cfg",
+   "size": 2019
+  },
+  {
+   "path": "config/carryon.cfg",
+   "size": 15449
+  },
+  {
+   "path": "config/casinocraft.cfg",
+   "size": 212
+  },
+  {
+   "path": "config/cdm.cfg",
+   "size": 1353
+  },
+  {
+   "path": "config/cfm.cfg",
+   "size": 9172
+  },
+  {
+   "path": "config/ChanceCubes/chancecubes.cfg",
+   "size": 3402
+  },
+  {
+   "path": "config/ChanceCubes/CustomRewards/Resourcepack/CustomSounds-Resourcepack.zip",
+   "size": 588
+  },
+  {
+   "path": "config/ChanceCubes/CustomRewards/Resourcepack/readme.txt",
+   "size": 113
+  },
+  {
+   "path": "config/ChanceCubes/CustomRewards/Sounds/sounds.json",
+   "size": 2
+  },
+  {
+   "path": "config/cheatytools.cfg",
+   "size": 626
+  },
+  {
+   "path": "config/ChickenChunks.cfg",
+   "size": 1147
+  },
+  {
+   "path": "config/chisel.cfg",
+   "size": 4835
+  },
+  {
+   "path": "config/chiseled_me.cfg",
+   "size": 5007
+  },
+  {
+   "path": "config/chiselsandbits.cfg",
+   "size": 104854
+  },
+  {
+   "path": "config/chiselsandbits_clipboard.cfg",
+   "size": 2239
+  },
+  {
+   "path": "config/ClientFixer.cfg",
+   "size": 213
+  },
+  {
+   "path": "config/codechicken/supporters.json",
+   "size": 728
+  },
+  {
+   "path": "config/codechicken/supporters.marker",
+   "size": 13
+  },
+  {
+   "path": "config/codechickenlib.cfg",
+   "size": 1495
+  },
+  {
+   "path": "config/colossalchests.cfg",
+   "size": 1832
+  },
+  {
+   "path": "config/cookingforblockheads.cfg",
+   "size": 1460
+  },
+  {
+   "path": "config/CoroUtil/BlockDestruction.cfg",
+   "size": 667
+  },
+  {
+   "path": "config/CoroUtil/General.cfg",
+   "size": 1427
+  },
+  {
+   "path": "config/crackedzombiemod.cfg",
+   "size": 4627
+  },
+  {
+   "path": "config/creativecore-client.json",
+   "size": 221
+  },
+  {
+   "path": "config/creativecore.json",
+   "size": 274
+  },
+  {
+   "path": "config/ctm.cfg",
+   "size": 240
+  },
+  {
+   "path": "config/cuisine.cfg",
+   "size": 5761
+  },
+  {
+   "path": "config/culinaryconstruct.cfg",
+   "size": 752
+  },
+  {
+   "path": "config/CustomNpcs.cfg",
+   "size": 1553
+  },
+  {
+   "path": "config/custom_potions/example_any_metadata.json_disabled",
+   "size": 298
+  },
+  {
+   "path": "config/custom_potions/example_instant_effect_ingredient_metadata.json_disabled",
+   "size": 318
+  },
+  {
+   "path": "config/custom_potions/example_normal_potion.json_disabled",
+   "size": 317
+  },
+  {
+   "path": "config/cyclopscore.cfg",
+   "size": 1132
+  },
+  {
+   "path": "config/davincisvessels.cfg",
+   "size": 1179
+  },
+  {
+   "path": "config/decocraft.cfg",
+   "size": 214
+  },
+  {
+   "path": "config/doggytalents.cfg",
+   "size": 4019
+  },
+  {
+   "path": "config/drones.cfg",
+   "size": 1476
+  },
+  {
+   "path": "config/ebwizardry/ebwizardry.cfg",
+   "size": 52018
+  },
+  {
+   "path": "config/engineersdecor.cfg",
+   "size": 12720
+  },
+  {
+   "path": "config/Experience Ore.cfg",
+   "size": 569
+  },
+  {
+   "path": "config/extraalchemy.cfg",
+   "size": 3464
+  },
+  {
+   "path": "config/extraanvils.json",
+   "size": 6875
+  },
+  {
+   "path": "config/ExtraBitManipulation/armor_data.cfg",
+   "size": 1089
+  },
+  {
+   "path": "config/ExtraBitManipulation/client.cfg",
+   "size": 43663
+  },
+  {
+   "path": "config/ExtraBitManipulation/common.cfg",
+   "size": 3787
+  },
+  {
+   "path": "config/ExtraBitManipulation/modeling_data.cfg",
+   "size": 25157
+  },
+  {
+   "path": "config/ExtraBitManipulation/sculpting_data.cfg",
+   "size": 924
+  },
+  {
+   "path": "config/ExtraBitManipulation/server.cfg",
+   "size": 6314
+  },
+  {
+   "path": "config/extragems.cfg",
+   "size": 1020
+  },
+  {
+   "path": "config/extra_alchemy_ring_whitelist.txt",
+   "size": 0
+  },
+  {
+   "path": "config/fairylights.cfg",
+   "size": 261
+  },
+  {
+   "path": "config/fancymenu/config.txt",
+   "size": 1714
+  },
+  {
+   "path": "config/fancymenu/customizablemenus.txt",
+   "size": 155
+  },
+  {
+   "path": "config/fancymenu/customization/.disabled/compot-8.0.txt",
+   "size": 3543
+  },
+  {
+   "path": "config/fancymenu/customization/compot.txt",
+   "size": 3541
+  },
+  {
+   "path": "config/fancymenu/customization/copyright.txt",
+   "size": 2164
+  },
+  {
+   "path": "config/fancymenu/customization/inv.txt",
+   "size": 1165
+  },
+  {
+   "path": "config/fancymenu/locals/de_de.local",
+   "size": 27376
+  },
+  {
+   "path": "config/fancymenu/locals/en_us.local",
+   "size": 113824
+  },
+  {
+   "path": "config/fancymenu/locals/pl_pl.local",
+   "size": 13858
+  },
+  {
+   "path": "config/fancymenu/locals/pt_br.local",
+   "size": 14283
+  },
+  {
+   "path": "config/fancymenu/locals/ru_ru.local",
+   "size": 155574
+  },
+  {
+   "path": "config/fancymenu/locals/uk_ua.local",
+   "size": 147984
+  },
+  {
+   "path": "config/fancymenu/locals/zh_cn.local",
+   "size": 52106
+  },
+  {
+   "path": "config/fancymenu/menu_identifiers.db",
+   "size": 10497
+  },
+  {
+   "path": "config/fancymenu/panoramas/bg.png",
+   "size": 910566
+  },
+  {
+   "path": "config/fancymenu/resources/splashes.txt",
+   "size": 460
+  },
+  {
+   "path": "config/fancymenu/user_variables.db",
+   "size": 137
+  },
+  {
+   "path": "config/fastbench.cfg",
+   "size": 296
+  },
+  {
+   "path": "config/FBP/AnimBlockBlacklist.txt",
+   "size": 0
+  },
+  {
+   "path": "config/FBP/FloatingMaterials.txt",
+   "size": 480
+  },
+  {
+   "path": "config/FBP/Particle.properties",
+   "size": 536
+  },
+  {
+   "path": "config/FBP/ParticleBlockBlacklist.txt",
+   "size": 0
+  },
+  {
+   "path": "config/fcl.cfg",
+   "size": 24
+  },
+  {
+   "path": "config/flansmod.cfg",
+   "size": 629
+  },
+  {
+   "path": "config/flansmodapocalypse.cfg",
+   "size": 1967
+  },
+  {
+   "path": "config/flansmodvehicles.cfg",
+   "size": 629
+  },
+  {
+   "path": "config/flashlight_v1.0.cfg",
+   "size": 155
+  },
+  {
+   "path": "config/flatcoloredblocks.cfg",
+   "size": 2154
+  },
+  {
+   "path": "config/foamfix.cfg",
+   "size": 7990
+  },
+  {
+   "path": "config/forge.cfg",
+   "size": 3955
+  },
+  {
+   "path": "config/forgeChunkLoading.cfg",
+   "size": 2293
+  },
+  {
+   "path": "config/forgeendertech/Biomes/minecraft$mutated_ice_flats.cfg",
+   "size": 603
+  },
+  {
+   "path": "config/forgeendertech/forgeendertech.cfg",
+   "size": 940
+  },
+  {
+   "path": "config/ForgottenItems.cfg",
+   "size": 3013
+  },
+  {
+   "path": "config/ForgottenItemsBannedList.cfg",
+   "size": 6491
+  },
+  {
+   "path": "config/ForgottenItemsCustomRecipes.cfg",
+   "size": 272
+  },
+  {
+   "path": "config/fpsreducer/fpsreducer.cfg",
+   "size": 3370
+  },
+  {
+   "path": "config/Fureniku's Cities/FlenixCities_Core.cfg",
+   "size": 154
+  },
+  {
+   "path": "config/Fureniku's Roads.cfg",
+   "size": 1880
+  },
+  {
+   "path": "config/Galacticraft/chunkloading.conf",
+   "size": 157
+  },
+  {
+   "path": "config/Galacticraft/core.conf",
+   "size": 11278
+  },
+  {
+   "path": "config/Galacticraft/miccore.conf",
+   "size": 302
+  },
+  {
+   "path": "config/Galacticraft/planets.conf",
+   "size": 2539
+  },
+  {
+   "path": "config/Galacticraft/power-GC3.conf",
+   "size": 1299
+  },
+  {
+   "path": "config/golems.cfg",
+   "size": 20561
+  },
+  {
+   "path": "config/grappling_hook.cfg",
+   "size": 4952
+  },
+  {
+   "path": "config/gravestone.cfg",
+   "size": 2304
+  },
+  {
+   "path": "config/hammercore/tile_entity_tick_slip.json",
+   "size": 25
+  },
+  {
+   "path": "config/hammercore.cfg",
+   "size": 1184
+  },
+  {
+   "path": "config/harvestcraft.cfg",
+   "size": 14552
+  },
+  {
+   "path": "config/harvestcraft_fruittree.cfg",
+   "size": 65635
+  },
+  {
+   "path": "config/hbm/assemblerConfig.cfg",
+   "size": 724
+  },
+  {
+   "path": "config/hbm/hbm.cfg",
+   "size": 17019
+  },
+  {
+   "path": "config/hbm/solinium.cfg",
+   "size": 95
+  },
+  {
+   "path": "config/hole_filler_mod.cfg",
+   "size": 1966
+  },
+  {
+   "path": "config/ibeeditor.cfg",
+   "size": 399
+  },
+  {
+   "path": "config/IC2.ini",
+   "size": 12228
+  },
+  {
+   "path": "config/ichunutil.cfg",
+   "size": 4995
+  },
+  {
+   "path": "config/ichunutil_keybinds.cfg",
+   "size": 2153
+  },
+  {
+   "path": "config/immersiveengineering.cfg",
+   "size": 26189
+  },
+  {
+   "path": "config/industrialrenewal.cfg",
+   "size": 5204
+  },
+  {
+   "path": "config/ironchest.cfg",
+   "size": 163
+  },
+  {
+   "path": "config/itemphysic-client.json",
+   "size": 164
+  },
+  {
+   "path": "config/itemphysic.json",
+   "size": 10715
+  },
+  {
+   "path": "config/jarm.cfg",
+   "size": 818
+  },
+  {
+   "path": "config/jurassicraft.cfg",
+   "size": 1366
+  },
+  {
+   "path": "config/kiwi.cfg",
+   "size": 2409
+  },
+  {
+   "path": "config/kjellcraft.cfg",
+   "size": 115
+  },
+  {
+   "path": "config/knapm/knapm.cfg",
+   "size": 1004
+  },
+  {
+   "path": "config/konkrete/locals/de_de.local",
+   "size": 369
+  },
+  {
+   "path": "config/konkrete/locals/en_us.local",
+   "size": 426
+  },
+  {
+   "path": "config/konkrete/locals/pl_pl.local",
+   "size": 313
+  },
+  {
+   "path": "config/konkrete/locals/pt_br.local",
+   "size": 322
+  },
+  {
+   "path": "config/literalascension.cfg",
+   "size": 7412
+  },
+  {
+   "path": "config/littletiles-client.json",
+   "size": 500
+  },
+  {
+   "path": "config/littletiles.json",
+   "size": 1338
+  },
+  {
+   "path": "config/loadmyresources/config.cfg",
+   "size": 79
+  },
+  {
+   "path": "config/locks.cfg",
+   "size": 2003
+  },
+  {
+   "path": "config/loliasm/methods-stable_39.csv",
+   "size": 315657
+  },
+  {
+   "path": "config/loliasm.cfg",
+   "size": 16885
+  },
+  {
+   "path": "config/loliasm.json",
+   "size": 1526
+  },
+  {
+   "path": "config/lot.cfg",
+   "size": 1678
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/bow_drops.txt",
+   "size": 3644
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/drops.txt",
+   "size": 23720
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/luck_crafting.txt",
+   "size": 331
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/natural_gen.txt",
+   "size": 1037
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/potion_drops.txt",
+   "size": 5124
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/properties.txt",
+   "size": 63
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/recipes.txt",
+   "size": 36
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/bow/meteor.schematic",
+   "size": 198
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/gen/gen_good.schematic",
+   "size": 206
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/break_stage_1.schematic",
+   "size": 188
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/break_stage_2.schematic",
+   "size": 227
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/break_stage_3.schematic",
+   "size": 269
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/break_stage_4.schematic",
+   "size": 277
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/break_stage_5.schematic",
+   "size": 311
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/giant_lucky_block.schematic",
+   "size": 358
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/giant_lucky_block_inner_bad.luckystruct",
+   "size": 581
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/giant_blocks/giant_lucky_block_inner_good.luckystruct",
+   "size": 807
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/lucky/lucky_fort.schematic",
+   "size": 162
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/lucky/lucky_fort_inner.luckystruct",
+   "size": 190
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/lucky/lucky_temple.schematic",
+   "size": 245
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/lucky/lucky_temple_inner.luckystruct",
+   "size": 334
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/other/bedrock_problem.schematic",
+   "size": 239
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/other/bouncing_castle.schematic",
+   "size": 170
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/other/drill_hole.schematic",
+   "size": 179
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/other/lucky_choice_left.luckystruct",
+   "size": 265
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/other/lucky_choice_right.luckystruct",
+   "size": 265
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/other/wishing_well.schematic",
+   "size": 171
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/traps/anvil_trap.schematic",
+   "size": 246
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/traps/lava_trap.schematic",
+   "size": 231
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/traps/pit_trap.schematic",
+   "size": 152
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures/traps/water_trap.schematic",
+   "size": 156
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/structures.txt",
+   "size": 2130
+  },
+  {
+   "path": "config/lucky_block/version-7.6.0/sword_drops.txt",
+   "size": 2348
+  },
+  {
+   "path": "config/lunatriuscore.cfg",
+   "size": 116
+  },
+  {
+   "path": "config/malisiscore.cfg",
+   "size": 88
+  },
+  {
+   "path": "config/malisisdoors.cfg",
+   "size": 281
+  },
+  {
+   "path": "config/mcef.cfg",
+   "size": 1326
+  },
+  {
+   "path": "config/mcefFiles.lst",
+   "size": 1645
+  },
+  {
+   "path": "config/mcgltf.cfg",
+   "size": 717
+  },
+  {
+   "path": "config/mclib/config.json",
+   "size": 970
+  },
+  {
+   "path": "config/mclib/keybinds.json",
+   "size": 17678
+  },
+  {
+   "path": "config/mclib/op_access.json",
+   "size": 165
+  },
+  {
+   "path": "config/mcpaint.cfg",
+   "size": 2185
+  },
+  {
+   "path": "config/memorycleaner.cfg",
+   "size": 2127
+  },
+  {
+   "path": "config/metamorph/blacklist.json",
+   "size": 2
+  },
+  {
+   "path": "config/metamorph/config.json",
+   "size": 651
+  },
+  {
+   "path": "config/metamorph/list.json",
+   "size": 2
+  },
+  {
+   "path": "config/metamorph/morphs.json",
+   "size": 2
+  },
+  {
+   "path": "config/metamorph/remap.json",
+   "size": 2
+  },
+  {
+   "path": "config/metamorph/selectors.json",
+   "size": 2
+  },
+  {
+   "path": "config/minegems.cfg",
+   "size": 804
+  },
+  {
+   "path": "config/moarsigns.cfg",
+   "size": 139
+  },
+  {
+   "path": "config/MorePlayerModels.cfg",
+   "size": 1075
+  },
+  {
+   "path": "config/morph.cfg",
+   "size": 6099
+  },
+  {
+   "path": "config/movingelevators-common.toml",
+   "size": 595
+  },
+  {
+   "path": "config/MovingWorld/AssemblePriority.cfg",
+   "size": 15390
+  },
+  {
+   "path": "config/MovingWorld/Main.cfg",
+   "size": 5771
+  },
+  {
+   "path": "config/mowziesmobs.cfg",
+   "size": 34498
+  },
+  {
+   "path": "config/mtsconfig.json",
+   "size": 20865
+  },
+  {
+   "path": "config/mtsconfigclient.json",
+   "size": 20673
+  },
+  {
+   "path": "config/multistorage.cfg",
+   "size": 15969
+  },
+  {
+   "path": "config/mutantbeasts.cfg",
+   "size": 1351
+  },
+  {
+   "path": "config/opframe-client.json",
+   "size": 32
+  },
+  {
+   "path": "config/opframe.json",
+   "size": 627
+  },
+  {
+   "path": "config/particleculling.cfg",
+   "size": 1122
+  },
+  {
+   "path": "config/particleman.cfg",
+   "size": 98
+  },
+  {
+   "path": "config/patchouli.cfg",
+   "size": 552
+  },
+  {
+   "path": "config/pdp.cfg",
+   "size": 1589
+  },
+  {
+   "path": "config/phosphor.json",
+   "size": 111
+  },
+  {
+   "path": "config/pickletweaks.cfg",
+   "size": 11905
+  },
+  {
+   "path": "config/pixelmon.hocon",
+   "size": 26842
+  },
+  {
+   "path": "config/plonk.cfg",
+   "size": 442
+  },
+  {
+   "path": "config/portalgun.cfg",
+   "size": 3545
+  },
+  {
+   "path": "config/pregenerator/ClientConfig.cfg",
+   "size": 907
+  },
+  {
+   "path": "config/pregenerator/ExampleFile.txt",
+   "size": 3303
+  },
+  {
+   "path": "config/pregenerator/PregenConfig.cfg",
+   "size": 1763
+  },
+  {
+   "path": "config/ptrmodellib.cfg",
+   "size": 170
+  },
+  {
+   "path": "config/RailsOfWar.cfg",
+   "size": 1270
+  },
+  {
+   "path": "config/redstonepaste.cfg",
+   "size": 550
+  },
+  {
+   "path": "config/replaymod.cfg",
+   "size": 1472
+  },
+  {
+   "path": "config/resynth.cfg",
+   "size": 70399
+  },
+  {
+   "path": "config/resynth.id",
+   "size": 0
+  },
+  {
+   "path": "config/rustic.cfg",
+   "size": 8623
+  },
+  {
+   "path": "config/salwayseat.cfg",
+   "size": 502
+  },
+  {
+   "path": "config/schematica.cfg",
+   "size": 2693
+  },
+  {
+   "path": "config/scm.cfg",
+   "size": 973
+  },
+  {
+   "path": "config/scmall.cfg",
+   "size": 780
+  },
+  {
+   "path": "config/secretroomsmod.cfg",
+   "size": 1335
+  },
+  {
+   "path": "config/securitycraft.cfg",
+   "size": 3851
+  },
+  {
+   "path": "config/shetiphiancore.cfg",
+   "size": 396
+  },
+  {
+   "path": "config/simpleplanes.cfg",
+   "size": 475
+  },
+  {
+   "path": "config/simplyconveyors.cfg",
+   "size": 298
+  },
+  {
+   "path": "config/slabmachines.cfg",
+   "size": 1407
+  },
+  {
+   "path": "config/SmoothZoom.cfg",
+   "size": 188
+  },
+  {
+   "path": "config/soviet.cfg",
+   "size": 328
+  },
+  {
+   "path": "config/spectrite/config.cfg",
+   "size": 4045
+  },
+  {
+   "path": "config/splash.properties",
+   "size": 375
+  },
+  {
+   "path": "config/SRParasites.cfg",
+   "size": 204261
+  },
+  {
+   "path": "config/Stacksize.cfg",
+   "size": 1259
+  },
+  {
+   "path": "config/stupidthings.cfg",
+   "size": 2207
+  },
+  {
+   "path": "config/surge.cfg",
+   "size": 1274
+  },
+  {
+   "path": "config/T145/ElementalCreepers.cfg",
+   "size": 4679
+  },
+  {
+   "path": "config/techguns.cfg",
+   "size": 12775
+  },
+  {
+   "path": "config/trapcraft.cfg",
+   "size": 24
+  },
+  {
+   "path": "config/twilightforest.cfg",
+   "size": 11998
+  },
+  {
+   "path": "config/unloader.cfg",
+   "size": 773
+  },
+  {
+   "path": "config/vanillafix/config_version",
+   "size": 1
+  },
+  {
+   "path": "config/vanillafix.cfg",
+   "size": 463
+  },
+  {
+   "path": "config/VariedCommodities.cfg",
+   "size": 142
+  },
+  {
+   "path": "config/vehicle.cfg",
+   "size": 5684
+  },
+  {
+   "path": "config/vending.cfg",
+   "size": 635
+  },
+  {
+   "path": "config/wallpapercraft.cfg",
+   "size": 2351
+  },
+  {
+   "path": "config/webdisplays.cfg",
+   "size": 1735
+  },
+  {
+   "path": "config/wildlyeat.cfg",
+   "size": 9896
+  },
+  {
+   "path": "config/worldedit/worldedit.properties",
+   "size": 1056
+  },
+  {
+   "path": "config/xlfoodmod.cfg",
+   "size": 3760
+  },
+  {
+   "path": "config/xpholder.cfg",
+   "size": 503
+  },
+  {
+   "path": "config/xpt.cfg",
+   "size": 1123
+  },
+  {
+   "path": "Flan/Alcara_v1.jar",
+   "size": 3129896
+  },
+  {
+   "path": "Flan/Apocalypse-Content Pack-1.12.2-5.10.0.jar",
+   "size": 258919
+  },
+  {
+   "path": "Flan/BlackThorne Empire Vehicles [Flan] 1.12.2-5.5.2-1.10.0.zip",
+   "size": 23913427
+  },
+  {
+   "path": "Flan/manus-civil-content-pack-1-12-2.jar",
+   "size": 2450557
+  },
+  {
+   "path": "mods/!CustomNPCs_1.12.2-(05Jul20)-compot-edition.jar",
+   "size": 9935909
+  },
+  {
+   "path": "mods/!Decocraft-2.6.3_1.12.2-compot-edition.jar",
+   "size": 16738118
+  },
+  {
+   "path": "mods/!TabSorter.jar",
+   "size": 37349
+  },
+  {
+   "path": "mods/!techguns-1.12.2-2.0.2.0_pre3.2.jar",
+   "size": 28126750
+  },
+  {
+   "path": "mods/+TabSorterSecurityCraft.jar",
+   "size": 2798
+  },
+  {
+   "path": "mods/+VDeco_1.1.1_1.12.2.jar",
+   "size": 1321514
+  },
+  {
+   "path": "mods/--thebasicelements.jar",
+   "size": 188107
+  },
+  {
+   "path": "mods/-Just A Raft Mod-1.1.2-compot-edition.jar",
+   "size": 71110
+  },
+  {
+   "path": "mods/-secretroomsmod-1.12.2-5.6.4.jar",
+   "size": 338779
+  },
+  {
+   "path": "mods/-TabSorterFlansMod.jar",
+   "size": 5659
+  },
+  {
+   "path": "mods/.-Decocraft-2.6.3_1.12.2-tech-compot-edition.jar",
+   "size": 16703712
+  },
+  {
+   "path": "mods/1.12.2/commons-logging-api.jar",
+   "size": 26202
+  },
+  {
+   "path": "mods/1.12.2/jl1.0.jar",
+   "size": 105446
+  },
+  {
+   "path": "mods/1.12.2/jogg-0.0.7.jar",
+   "size": 6839
+  },
+  {
+   "path": "mods/1.12.2/jorbis.0.0.15.jar",
+   "size": 58917
+  },
+  {
+   "path": "mods/1.12.2/jspeex0.9.7.jar",
+   "size": 99833
+  },
+  {
+   "path": "mods/1.12.2/mcef-1.12.2-1.11b-coremod.jar",
+   "size": 6849
+  },
+  {
+   "path": "mods/1.12.2/mp3spi1.9.4.jar",
+   "size": 24538
+  },
+  {
+   "path": "mods/1.12.2/tritonus_share.jar",
+   "size": 102723
+  },
+  {
+   "path": "mods/1.12.2/vorbisspi1.0.2.jar",
+   "size": 13776
+  },
+  {
+   "path": "mods/;-Decocraft-2.6.3_1.12.2-dungeon-compot-edition.jar",
+   "size": 16709018
+  },
+  {
+   "path": "mods/;-malisisdoors-1.12.2-7.3.0.jar",
+   "size": 1741669
+  },
+  {
+   "path": "mods/;MutantBeasts-1.12.2-1.0.2-compot-edition.jar",
+   "size": 1196414
+  },
+  {
+   "path": "mods/A+Little+Extra+Tiles-1.0.20-1.jar",
+   "size": 2081580
+  },
+  {
+   "path": "mods/a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar",
+   "size": 16704482
+  },
+  {
+   "path": "mods/a-PTRLib-1.0.5.jar",
+   "size": 169749
+  },
+  {
+   "path": "mods/acid.jar",
+   "size": 15694
+  },
+  {
+   "path": "mods/alwayseat-1.1.jar",
+   "size": 6536
+  },
+  {
+   "path": "mods/any_dimension_mod_v1.3.4-compot-edition.jar",
+   "size": 7596002
+  },
+  {
+   "path": "mods/aperture-1.8.2-1.12.2.jar",
+   "size": 526351
+  },
+  {
+   "path": "mods/Apocalypse-Content Pack-1.12.2-5.10.0-compot-edition.jar",
+   "size": 258939
+  },
+  {
+   "path": "mods/Aquaculture-1.12.2-1.6.8.jar",
+   "size": 186686
+  },
+  {
+   "path": "mods/architecturecraft-1.12-3.95-compot-edition.jar",
+   "size": 919709
+  },
+  {
+   "path": "mods/asgardmod2.0-compot-edition.jar",
+   "size": 426457
+  },
+  {
+   "path": "mods/astikorcarts-1.12.2-0.1.2.7.jar",
+   "size": 102399
+  },
+  {
+   "path": "mods/AutoRegLib-1.3-32.jar",
+   "size": 108306
+  },
+  {
+   "path": "mods/AwesomeDiamondTools1.12.2-3.3.jar",
+   "size": 226395
+  },
+  {
+   "path": "mods/b-Decocraft-2.6.3_1.12.2-architecture-compot-edition.jar",
+   "size": 16720891
+  },
+  {
+   "path": "mods/b-ExtraBitManipulation-1.12.2-3.4.0.jar",
+   "size": 3833144
+  },
+  {
+   "path": "mods/b-spectrite-1.6.6-compot-edition.jar",
+   "size": 10116299
+  },
+  {
+   "path": "mods/Baubles-1.12-1.5.2.jar",
+   "size": 107028
+  },
+  {
+   "path": "mods/BearGryllsFanaticUpdate1.12.21.0.4.jar",
+   "size": 34463
+  },
+  {
+   "path": "mods/BedrockMiner-1.12.2-(v.1.0.5).jar",
+   "size": 64179
+  },
+  {
+   "path": "mods/betterbiomeblend-1.12.2-1.1.7-forge.jar",
+   "size": 37657
+  },
+  {
+   "path": "mods/BiblioCraft[v2.4.5][MC1.12.2].jar",
+   "size": 5122856
+  },
+  {
+   "path": "mods/BlackHoleStorage-1.12.2-12.3.35.jar",
+   "size": 1491678
+  },
+  {
+   "path": "mods/blockbuster-2.7.1-1.12.2.jar",
+   "size": 1965333
+  },
+  {
+   "path": "mods/blockcraftery-1.12.2-1.3.1-compot-edition.jar",
+   "size": 104936
+  },
+  {
+   "path": "mods/BlocksAlpha-V1.8-1.12.2.jar",
+   "size": 3861836
+  },
+  {
+   "path": "mods/Bookshelf-1.12.2-2.3.590.jar",
+   "size": 266636
+  },
+  {
+   "path": "mods/bookworm+-+2.2.0+(1.12.2).jar",
+   "size": 145706
+  },
+  {
+   "path": "mods/buildcraft-builders-7.99.24.8.jar",
+   "size": 509442
+  },
+  {
+   "path": "mods/buildcraft-compat-7.99.24.8.jar",
+   "size": 112459
+  },
+  {
+   "path": "mods/buildcraft-core-7.99.24.8.jar",
+   "size": 2823423
+  },
+  {
+   "path": "mods/buildcraft-energy-7.99.24.8.jar",
+   "size": 209778
+  },
+  {
+   "path": "mods/buildcraft-factory-7.99.24.8.jar",
+   "size": 243225
+  },
+  {
+   "path": "mods/buildcraft-robotics-7.99.24.8.jar",
+   "size": 114902
+  },
+  {
+   "path": "mods/buildcraft-silicon-7.99.24.8.jar",
+   "size": 299247
+  },
+  {
+   "path": "mods/buildcraft-transport-7.99.24.8.jar",
+   "size": 543349
+  },
+  {
+   "path": "mods/c-extraons-5.1.jar",
+   "size": 3450131
+  },
+  {
+   "path": "mods/c-gemmod-1.0.5.jar",
+   "size": 185213
+  },
+  {
+   "path": "mods/c-locks-2.5-compot-edition.jar",
+   "size": 481475
+  },
+  {
+   "path": "mods/cactus_vehicle_pack_v5.1_1.12.2.jar",
+   "size": 8138328
+  },
+  {
+   "path": "mods/camera-1.0.11.jar",
+   "size": 124352
+  },
+  {
+   "path": "mods/carryon-1.12.2-1.12.7.23.jar",
+   "size": 309188
+  },
+  {
+   "path": "mods/CasinoCraft_1.12.2_v09.jar",
+   "size": 1355621
+  },
+  {
+   "path": "mods/Chameleon-1.12-4.1.3.jar",
+   "size": 96859
+  },
+  {
+   "path": "mods/Cheaty-Tools-1.5.jar",
+   "size": 66114
+  },
+  {
+   "path": "mods/Chisel-MC1.12.2-1.0.2.45.jar",
+   "size": 4755282
+  },
+  {
+   "path": "mods/clientfixer-1.12.2-1.9.jar",
+   "size": 14337
+  },
+  {
+   "path": "mods/Clumps-3.1.2.jar",
+   "size": 13792
+  },
+  {
+   "path": "mods/CMDCam_v1.4.12_mc1.12.2.jar",
+   "size": 84908
+  },
+  {
+   "path": "mods/CoffeeSpawner-1.12-1.0.2.jar",
+   "size": 28654
+  },
+  {
+   "path": "mods/ColorfulLamps_1.12.2_1.0.1.jar",
+   "size": 40064
+  },
+  {
+   "path": "mods/ColorUtility-universal-1.0.4.jar",
+   "size": 19379
+  },
+  {
+   "path": "mods/compactxpbottles-1.12.2-1.0.1.jar",
+   "size": 18930
+  },
+  {
+   "path": "mods/Costume-1.12.2-1.0.4-compot-edition.jar",
+   "size": 54585
+  },
+  {
+   "path": "mods/crackedzombiemod-1.12.2-3.8.1-95.jar",
+   "size": 66271
+  },
+  {
+   "path": "mods/CraftTweaker2-1.12-4.1.20.jar",
+   "size": 1363036
+  },
+  {
+   "path": "mods/CreativeCore_v1.10.71_mc1.12.2.jar",
+   "size": 1321137
+  },
+  {
+   "path": "mods/creativefirework-1.0.2-compot-edition.jar",
+   "size": 32056
+  },
+  {
+   "path": "mods/CTM-MC1.12.2-1.0.2.31.jar",
+   "size": 199045
+  },
+  {
+   "path": "mods/ctrades-1.3.3.jar",
+   "size": 20544
+  },
+  {
+   "path": "mods/Cucumber-1.12.2-1.1.3.jar",
+   "size": 126699
+  },
+  {
+   "path": "mods/Cuisine-0.5.22-build929-compot-edition.jar",
+   "size": 1857744
+  },
+  {
+   "path": "mods/culinaryconstruct-1.3.4.jar",
+   "size": 101347
+  },
+  {
+   "path": "mods/CyclopsCore-1.12.2-1.5.0.jar",
+   "size": 1056580
+  },
+  {
+   "path": "mods/d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar",
+   "size": 139511
+  },
+  {
+   "path": "mods/davincisvessels-1.12-6.340-full-compot-edition.jar",
+   "size": 531482
+  },
+  {
+   "path": "mods/desktop.ini",
+   "size": 1474
+  },
+  {
+   "path": "mods/df-roads-1.4-mc1.12.2-compot-edition.jar",
+   "size": 46281095
+  },
+  {
+   "path": "mods/DoggyTalents-1.12.2-1.15.1.6.jar",
+   "size": 801797
+  },
+  {
+   "path": "mods/Drones-0.3.1.jar",
+   "size": 344798
+  },
+  {
+   "path": "mods/dynamictransport-1.0.2-alpha.jar",
+   "size": 106292
+  },
+  {
+   "path": "mods/ElectroblobsWizardry-4.3.4-MC1.12.2.jar",
+   "size": 10881050
+  },
+  {
+   "path": "mods/ElementalCreepers_1.12_v4.3.3.jar",
+   "size": 271140
+  },
+  {
+   "path": "mods/Emeralds-1.12.2-b2.jar",
+   "size": 98979
+  },
+  {
+   "path": "mods/EvenMoreTNT-1.0.1.jar",
+   "size": 431237
+  },
+  {
+   "path": "mods/experienceore-1.0.1.jar",
+   "size": 9955
+  },
+  {
+   "path": "mods/extendedIllagers-1.0.3.jar",
+   "size": 372996
+  },
+  {
+   "path": "mods/extraanvils-0.9-compot-edition.jar",
+   "size": 271759
+  },
+  {
+   "path": "mods/ExtraGolems-1.12-7.1.9.jar",
+   "size": 1017841
+  },
+  {
+   "path": "mods/f-ColossalChests-1.12.2-1.7.3.jar",
+   "size": 200954
+  },
+  {
+   "path": "mods/fairylights-2.1.10-1.12.2.jar",
+   "size": 1161891
+  },
+  {
+   "path": "mods/Fakename+MC1.12.2+v1.1.jar",
+   "size": 55803
+  },
+  {
+   "path": "mods/fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar",
+   "size": 1261388
+  },
+  {
+   "path": "mods/FastWorkbench-1.12.2-1.7.4.jar",
+   "size": 26635
+  },
+  {
+   "path": "mods/Fexcraft Common Library-1.12.57-compot-edition.jar",
+   "size": 314744
+  },
+  {
+   "path": "mods/Flan's Mod-1.12.2-5.10.0-compot-edition.jar",
+   "size": 2275289
+  },
+  {
+   "path": "mods/flashlight-1.1.2.jar",
+   "size": 19832
+  },
+  {
+   "path": "mods/foamfix-0.10.15-1.12.2.jar",
+   "size": 229335
+  },
+  {
+   "path": "mods/foamflower-1.12.2-1.0.0.0-beta1.jar",
+   "size": 67908
+  },
+  {
+   "path": "mods/Forgelin-1.8.4.jar",
+   "size": 6278399
+  },
+  {
+   "path": "mods/forgottenitems-1.12.2-1.2.1-compot-edition.jar",
+   "size": 1170630
+  },
+  {
+   "path": "mods/Fortit-decoration-school-furniture-1.12.2.jar",
+   "size": 711420
+  },
+  {
+   "path": "mods/Furenikus_Cities-1.0.0-beta-2-compot-edition.jar",
+   "size": 11229233
+  },
+  {
+   "path": "mods/furniture-6.3.2-1.12.2-compot-edition.jar",
+   "size": 2432655
+  },
+  {
+   "path": "mods/FutureVersions v1.3.1.jar",
+   "size": 10011886
+  },
+  {
+   "path": "mods/g-armorplus-1.12.2-11.27.0.68-compot-edition.jar",
+   "size": 1725942
+  },
+  {
+   "path": "mods/g-bedrocktools2-1.2.1-compot-edition.jar",
+   "size": 98791
+  },
+  {
+   "path": "mods/g-ChanceCubes-1.12.2-5.0.2.345-compot-edition.jar",
+   "size": 917626
+  },
+  {
+   "path": "mods/g-chiselsandbits-14.32.jar",
+   "size": 736218
+  },
+  {
+   "path": "mods/g-device-mod-0.4.1-1.12.2-compot-edition.jar",
+   "size": 2723140
+  },
+  {
+   "path": "mods/g-engineersdecor-1.12.2-1.1.1-compot-edition.jar",
+   "size": 1024666
+  },
+  {
+   "path": "mods/g-extraalchemy-forge-1.12-build11-0.5.4-compot-edition.jar",
+   "size": 223861
+  },
+  {
+   "path": "mods/g-ExtraGems+1.12.2++(v.1.2.4)-compot-edition.jar",
+   "size": 887194
+  },
+  {
+   "path": "mods/g-HammerLib-1.12.2-2.0.6.37-compot-edition.jar",
+   "size": 2884455
+  },
+  {
+   "path": "mods/g-industrialcraft-2-2.8.221-ex112-compot-edition.jar",
+   "size": 8468775
+  },
+  {
+   "path": "mods/g-soggytransportation+-+AB-1.0+(1.12.2)-compot-edition.jar",
+   "size": 968070
+  },
+  {
+   "path": "mods/Galacticraft-Planets-1.12.2-4.0.2.281.jar",
+   "size": 3987531
+  },
+  {
+   "path": "mods/GalacticraftCore-1.12.2-4.0.2.281.jar",
+   "size": 10631329
+  },
+  {
+   "path": "mods/GamemodeKeybind.jar",
+   "size": 25433
+  },
+  {
+   "path": "mods/GeneralMod.jar",
+   "size": 9699
+  },
+  {
+   "path": "mods/GiacomosExperienceSeedling-1.12.2-1.2.2.jar",
+   "size": 71247
+  },
+  {
+   "path": "mods/Globe-1.12.2-0.0.1.jar",
+   "size": 394451
+  },
+  {
+   "path": "mods/grapplemod-1.12.2-v12.3-compot-edition.jar",
+   "size": 432518
+  },
+  {
+   "path": "mods/gravestone-1.10.3.jar",
+   "size": 129433
+  },
+  {
+   "path": "mods/HarbourMania_1.12.2_1.0.0.jar",
+   "size": 2516357
+  },
+  {
+   "path": "mods/hole_filler_mod-1.2.4.1-mc_1.12.2-forge-compot-edition.jar",
+   "size": 146580
+  },
+  {
+   "path": "mods/Home_Security_Mod_1.12.2-compot-edition.jar",
+   "size": 55756
+  },
+  {
+   "path": "mods/iChunUtil-1.12.2-7.2.2.jar",
+   "size": 581963
+  },
+  {
+   "path": "mods/Immersive Vehicles Vanity-1.12.2-pre-2.4.0.jar",
+   "size": 62589405
+  },
+  {
+   "path": "mods/Immersive Vehicles-1.12.2-22.18.0-pre.jar",
+   "size": 6862044
+  },
+  {
+   "path": "mods/ImmersiveEngineering-0.12-98-compot-edition.jar",
+   "size": 6361804
+  },
+  {
+   "path": "mods/immersive_Pokers_Garage_1.1.jar",
+   "size": 2700012
+  },
+  {
+   "path": "mods/IndustrialRenewal_1.12.2-0.13.0.jar",
+   "size": 3766526
+  },
+  {
+   "path": "mods/ironchest-1.12.2-7.0.67.844-compot-edition.jar",
+   "size": 938690
+  },
+  {
+   "path": "mods/ItemPhysic_Full_1.4.34_mc1.12.2.jar",
+   "size": 52504
+  },
+  {
+   "path": "mods/jewellery-1.0.1.jar",
+   "size": 61824
+  },
+  {
+   "path": "mods/JumpPlates_1.0-compot-edition.jar",
+   "size": 52573
+  },
+  {
+   "path": "mods/JustMoreCakes-2.0_MC1.12.2.jar",
+   "size": 303402
+  },
+  {
+   "path": "mods/JustSandwich_1.12.2_1.2.1.jar.jar",
+   "size": 63991
+  },
+  {
+   "path": "mods/kidnapmod-1.12.2-1.1.4.jar",
+   "size": 483348
+  },
+  {
+   "path": "mods/Kiwi-1.12.2-0.5.3.32.jar",
+   "size": 119062
+  },
+  {
+   "path": "mods/kjlib-1.0.jar",
+   "size": 37802
+  },
+  {
+   "path": "mods/konkrete_forge_1.6.1_MC_1.12-1.12.2.jar",
+   "size": 618150
+  },
+  {
+   "path": "mods/leckmv-1.1-compot-edition.jar",
+   "size": 58182
+  },
+  {
+   "path": "mods/lightning_bolt-1.12-1.0-compot-edition.jar",
+   "size": 25090
+  },
+  {
+   "path": "mods/literalascension-1.12.2-2.0.0.0.jar",
+   "size": 1217551
+  },
+  {
+   "path": "mods/LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar",
+   "size": 1904122
+  },
+  {
+   "path": "mods/LivingExpMod1.12.2-compot-edition.jar",
+   "size": 54920
+  },
+  {
+   "path": "mods/llibrary-1.7.19-1.12.2.jar",
+   "size": 884837
+  },
+  {
+   "path": "mods/loadmyresources_forge_1.0.4_MC_1.12-1.12.2.jar",
+   "size": 27878
+  },
+  {
+   "path": "mods/LosV0.1.8.jar",
+   "size": 879987
+  },
+  {
+   "path": "mods/Lots-of-Things-V1.4.1-1.12.2.jar",
+   "size": 755308
+  },
+  {
+   "path": "mods/lucky-block-forge-1.12.2-2.0.jar",
+   "size": 221506
+  },
+  {
+   "path": "mods/LunatriusCore-1.12.2-1.2.0.42-universal.jar",
+   "size": 76753
+  },
+  {
+   "path": "mods/M.D.VideoGameConsolesMod1.12.21.0.1.jar",
+   "size": 132003
+  },
+  {
+   "path": "mods/magic-mirror-1.12.2-0.0.4.0.jar",
+   "size": 82418
+  },
+  {
+   "path": "mods/malisiscore-1.12.2-6.5.1.jar",
+   "size": 1939783
+  },
+  {
+   "path": "mods/mcef-1.12.2-1.11b.jar",
+   "size": 346727
+  },
+  {
+   "path": "mods/mclib-2.4.3-1.12.2.jar",
+   "size": 767461
+  },
+  {
+   "path": "mods/MCMultiPart-2.5.3.jar",
+   "size": 173426
+  },
+  {
+   "path": "mods/mcpaint-1.2.3.jar",
+   "size": 132220
+  },
+  {
+   "path": "mods/Mecha+Parts-Content+Pack-1.12.2-5.7.2.jar",
+   "size": 30825
+  },
+  {
+   "path": "mods/memory_repo/blusunrize/ImmersiveEngineering-core/0.12-98/ImmersiveEngineering-core-0.12-98.jar",
+   "size": 5971
+  },
+  {
+   "path": "mods/memory_repo/net/ilexiconn/llibrary-core/1.0.11-1.12.2/llibrary-core-1.0.11-1.12.2.jar",
+   "size": 446755
+  },
+  {
+   "path": "mods/memory_repo/net/ilexiconn/llibrary-core/1.0.11-1.12.2/llibrary-core-1.0.11-1.12.2.jar.meta",
+   "size": 8527
+  },
+  {
+   "path": "mods/memory_repo/shetiphian/asm/ShetiPhian-ASM/1.12.0/ShetiPhian-ASM-1.12.0.jar",
+   "size": 7086
+  },
+  {
+   "path": "mods/memory_repo/shetiphian/asm/ShetiPhian-ASM/1.12.0/ShetiPhian-ASM-1.12.0.jar.meta",
+   "size": 122
+  },
+  {
+   "path": "mods/metamorph-1.4-1.12.2.jar",
+   "size": 421252
+  },
+  {
+   "path": "mods/micdoodlecore-1.12.2-4.0.2.281.jar",
+   "size": 53300
+  },
+  {
+   "path": "mods/minerva-library-1.0.13.jar",
+   "size": 133294
+  },
+  {
+   "path": "mods/MmmMmmMmmMmm-1.12-1.14.jar",
+   "size": 33622
+  },
+  {
+   "path": "mods/MoarSigns-1.12.2-6.0.0.11.jar",
+   "size": 1712557
+  },
+  {
+   "path": "mods/Modern+Warfare-Content+Pack-1.12.2-5.8.2.jar",
+   "size": 30240221
+  },
+  {
+   "path": "mods/MorePlayerModels_1.12.2-(05Dec19)-compot-edition.jar",
+   "size": 936072
+  },
+  {
+   "path": "mods/more_experience_[1.12.2]_v.1.9.0-BETA.jar",
+   "size": 156166
+  },
+  {
+   "path": "mods/Morph-1.12.2-7.2.0.jar",
+   "size": 1061125
+  },
+  {
+   "path": "mods/movingelevators-1.4.12-forge-mc1.12.jar",
+   "size": 1284606
+  },
+  {
+   "path": "mods/movingworld_1.12_6.342.jar",
+   "size": 1255887
+  },
+  {
+   "path": "mods/mowziesmobs-1.5.8.jar",
+   "size": 5185246
+  },
+  {
+   "path": "mods/MTS_Heavy_Industrial_by_AdamRK_1.9.1.jar",
+   "size": 6108680
+  },
+  {
+   "path": "mods/MTS_Official_Pack_V23.jar",
+   "size": 4496217
+  },
+  {
+   "path": "mods/MultiColoredBlocks-1.12.2-1.9.jar",
+   "size": 408759
+  },
+  {
+   "path": "mods/mysticallib-1.12.2-1.2.0.jar",
+   "size": 371309
+  },
+  {
+   "path": "mods/n-MoreRoadV3.0.0-compot-edition.jar",
+   "size": 685976
+  },
+  {
+   "path": "mods/n-multistorage_1.12.0_1.4.11.jar",
+   "size": 1055072
+  },
+  {
+   "path": "mods/NefsMedievalPub+v0.9(1.12.2).jar",
+   "size": 3685608
+  },
+  {
+   "path": "mods/NotEnoughIDs-1.5.4.4.jar",
+   "size": 31782
+  },
+  {
+   "path": "mods/obfuscate-0.4.2-1.12.2.jar",
+   "size": 129099
+  },
+  {
+   "path": "mods/OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar",
+   "size": 79452
+  },
+  {
+   "path": "mods/Ore+Canes+Mod+(v.1.4.2).jar",
+   "size": 210315
+  },
+  {
+   "path": "mods/Painting-Selection-Gui-Revamped-Mod-1.12.2.jar",
+   "size": 72756
+  },
+  {
+   "path": "mods/Pam's HarvestCraft 1.12.2zg.jar",
+   "size": 4912890
+  },
+  {
+   "path": "mods/Particle1.12.2-1.0.0.jar",
+   "size": 130929
+  },
+  {
+   "path": "mods/Particlesv.1.0.0for1.12.2-compot-edition.jar",
+   "size": 87536
+  },
+  {
+   "path": "mods/Patchouli-1.0-20.jar",
+   "size": 466243
+  },
+  {
+   "path": "mods/phosphor-1.12.2-0.2.6+build50-universal.jar",
+   "size": 1082311
+  },
+  {
+   "path": "mods/PickleTweaks-1.12.2-2.1.2-compot-edition.jar",
+   "size": 250055
+  },
+  {
+   "path": "mods/PKC-FD-1.1-1.12.2.jar",
+   "size": 166076
+  },
+  {
+   "path": "mods/plonk-1.12.2-10.0.4.jar",
+   "size": 135036
+  },
+  {
+   "path": "mods/PortalGun-1.12.2-7.1.0.jar",
+   "size": 1717073
+  },
+  {
+   "path": "mods/Potato-vehicle-Industries-V5.jar",
+   "size": 16005806
+  },
+  {
+   "path": "mods/PotionFingers-r1.0-7.jar",
+   "size": 12531
+  },
+  {
+   "path": "mods/RailsOfWar_1.12.2_2006_1o1-compot-edition.jar",
+   "size": 6171464
+  },
+  {
+   "path": "mods/rainbowemeralds-1.0.0-compot-edition.jar",
+   "size": 29418
+  },
+  {
+   "path": "mods/rainbowitems-1.12.2-1.0.jar",
+   "size": 94879
+  },
+  {
+   "path": "mods/rainbowmods1.12.2vat_armour.jar",
+   "size": 80580
+  },
+  {
+   "path": "mods/RedstoneFlux-1.12-2.1.0.6-universal.jar",
+   "size": 36278
+  },
+  {
+   "path": "mods/redstonepaste_mc1.12_1.7.5.jar",
+   "size": 91771
+  },
+  {
+   "path": "mods/Reeves'sFurnitureMod-3.1.1-1.12.2.jar",
+   "size": 7773276
+  },
+  {
+   "path": "mods/replaymod-1.12.2-2.6.12.jar",
+   "size": 14147573
+  },
+  {
+   "path": "mods/Resynth-1.3.9_Minecraft-1.12.2.jar",
+   "size": 972694
+  },
+  {
+   "path": "mods/RikMuldsCore_1.3.1.jar",
+   "size": 624033
+  },
+  {
+   "path": "mods/ruby-2.1.jar",
+   "size": 137318
+  },
+  {
+   "path": "mods/safesafes-1.0.0.jar",
+   "size": 314225
+  },
+  {
+   "path": "mods/SandyOres1.12.21.4-compot-edition.jar",
+   "size": 288759
+  },
+  {
+   "path": "mods/Schematica-1.12.2-1.8.0.169-universal.jar",
+   "size": 336150
+  },
+  {
+   "path": "mods/SCM-v1.12.2-1.0.04a-compot-edition.jar",
+   "size": 16616992
+  },
+  {
+   "path": "mods/sdrones-1.3.1.jar",
+   "size": 221339
+  },
+  {
+   "path": "mods/securitycraft-v1.9.6-compot-edition.jar",
+   "size": 3530721
+  },
+  {
+   "path": "mods/shetiphiancore_1.12.0_3.5.9.jar",
+   "size": 406772
+  },
+  {
+   "path": "mods/Simple+Parts-Content+Pack-1.12.2-5.7.2.jar",
+   "size": 237132
+  },
+  {
+   "path": "mods/simplezoom-1.12.2-1.3.2-universal.jar",
+   "size": 5661
+  },
+  {
+   "path": "mods/Slab_Machines-1.0.7.jar",
+   "size": 229845
+  },
+  {
+   "path": "mods/speedyladders-1.12.2-8.jar",
+   "size": 19284
+  },
+  {
+   "path": "mods/stacksize-1.12.2-1.0.jar",
+   "size": 12959
+  },
+  {
+   "path": "mods/Stairs-1.12.2-b18.jar",
+   "size": 566947
+  },
+  {
+   "path": "mods/stonechests-1.0.0.jar",
+   "size": 55797
+  },
+  {
+   "path": "mods/SubLib-1.12.2.jar",
+   "size": 40890
+  },
+  {
+   "path": "mods/supermartijn642configlib-1.1.8-forge-mc1.12.jar",
+   "size": 204829
+  },
+  {
+   "path": "mods/SuperTNT_1.12.2_1.0.1_2.jar",
+   "size": 30175326
+  },
+  {
+   "path": "mods/Surge-1.12.2-2.0.79.jar",
+   "size": 957330
+  },
+  {
+   "path": "mods/TexFix+V-1.12-4.0.jar",
+   "size": 7052
+  },
+  {
+   "path": "mods/TheCampingMod_2.4.2-compot-edition.jar",
+   "size": 1131124
+  },
+  {
+   "path": "mods/TheColoredBlocks.jar",
+   "size": 21355
+  },
+  {
+   "path": "mods/thedragonlib-1.12.2-5.3.0.jar",
+   "size": 120010
+  },
+  {
+   "path": "mods/Titan-Content+Pack-1.12.2-5.7.2.jar",
+   "size": 80905
+  },
+  {
+   "path": "mods/tlskincape_1.12.2-1.4.jar",
+   "size": 193898
+  },
+  {
+   "path": "mods/Trapcraft_1.12_v2.4.3a_universal.jar",
+   "size": 106265
+  },
+  {
+   "path": "mods/Trin Decor Pack-1.12.2-2.1.0.jar",
+   "size": 5786309
+  },
+  {
+   "path": "mods/tschipplib-1.12.2-1.1.6.jar",
+   "size": 70912
+  },
+  {
+   "path": "mods/tweakergui-1.12.2-0.5-beta.jar",
+   "size": 142914
+  },
+  {
+   "path": "mods/twilightforest-1.12.2-3.11.1021-universal.jar",
+   "size": 28721862
+  },
+  {
+   "path": "mods/Useful_Glasses_Mod_1.12.2.jar",
+   "size": 71966
+  },
+  {
+   "path": "mods/VanillaFix-1.0.10-150.jar",
+   "size": 1025896
+  },
+  {
+   "path": "mods/VariedCommodities_1.12.2(21nov19).jar",
+   "size": 1567926
+  },
+  {
+   "path": "mods/vending-1.12.2-3.0.0.0.jar",
+   "size": 243547
+  },
+  {
+   "path": "mods/wallpapercraft-1.0.1-alpha.jar",
+   "size": 2095235
+  },
+  {
+   "path": "mods/webdisplays-1.12.2-1.1-compot-edition.jar",
+   "size": 706813
+  },
+  {
+   "path": "mods/wildlyeat-1.6.jar",
+   "size": 50528
+  },
+  {
+   "path": "mods/worldedit-forge-mc1.12-6.1.8-dist.jar",
+   "size": 1470354
+  },
+  {
+   "path": "mods/XpHolder-1.0.1-mc1.12.x.jar",
+   "size": 79185
+  },
+  {
+   "path": "mods/xpteleporters-1.12.2-2.0.2.jar",
+   "size": 50665
+  },
+  {
+   "path": "mods/y-Fureniku's Roads-1.0-compot-edition.jar",
+   "size": 2231432
+  },
+  {
+   "path": "mods/y-PaintingMod-MC1.12.2-compot-edition.jar",
+   "size": 2228874
+  },
+  {
+   "path": "mods/y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar",
+   "size": 1826276
+  },
+  {
+   "path": "mods/y-SimplyConveyors-4.0.4-compot-edition.jar",
+   "size": 272464
+  },
+  {
+   "path": "mods/y-SRParasites-1.12.2v1.9.5-compot-edition.jar",
+   "size": 9609245
+  },
+  {
+   "path": "mods/y-The Cactus Mod-1.2.1-compot-edition.jar",
+   "size": 665682
+  },
+  {
+   "path": "mods/z-hbm-1.8.4a-G.jar",
+   "size": 75657429
+  },
+  {
+   "path": "mods/Zombie-Content+Pack-1.12.2-5.8.5.jar",
+   "size": 490035
+  },
+  {
+   "path": "mods/[InstantMassiveStructuresMod-compot-edition].jar",
+   "size": 6338722
+  },
+  {
+   "path": "mods/]-chiseled-me-1.12-3.0.0.0-git-7c6a1ba.jar",
+   "size": 1181768
+  },
+  {
+   "path": "mods/]-Soviet-Era-0.4-b26-compot-edition.jar",
+   "size": 3278262
+  },
+  {
+   "path": "mods/]-Stupid Things-1.12.2-1.1.6-compot-edition.jar",
+   "size": 1204813
+  },
+  {
+   "path": "mods/]-XL_Food_Mod_1.12.2_1.9.2.jar",
+   "size": 400208
+  },
+  {
+   "path": "mods/^-vehicle-mod-0.44.1-1.12.2.jar",
+   "size": 2139906
+  },
+  {
+   "path": "mods/_MixinBootstrap-1.1.0.jar",
+   "size": 1119478
+  },
+  {
+   "path": "mods/_supermartijn642corelib-1.1.20a-forge-mc1.12.jar",
+   "size": 1525673
+  },
+  {
+   "path": "\u0441\u0431\u043e\u0440\u043a\u0430 9.png",
+   "size": 772460
+  }
+ ]
+}
