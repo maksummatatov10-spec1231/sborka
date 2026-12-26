@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import io
 import json
 import os
 import re
@@ -121,6 +122,19 @@ def check_deps(mc_dir: str) -> dict:
             provided[mid] = name
         for prov in meta.get("provides") or []:
             provided[prov] = name
+        # nested jars (Fabric jar-in-jar) also provide mods
+        for nested_name in jar.namelist():
+            if nested_name.startswith("META-INF/jars/") and nested_name.endswith(".jar"):
+                try:
+                    with zipfile.ZipFile(io.BytesIO(jar.read(nested_name))) as nj:
+                        if "fabric.mod.json" in nj.namelist():
+                            nmeta = json.loads(nj.read("fabric.mod.json").decode("utf-8", "replace"))
+                            if nmeta.get("id"):
+                                provided[nmeta["id"]] = f"{name}!{os.path.basename(nested_name)}"
+                            for prov in nmeta.get("provides") or []:
+                                provided[prov] = f"{name}!{os.path.basename(nested_name)}"
+                except Exception:
+                    pass
         deps = meta.get("depends") or {}
         if isinstance(deps, dict):
             for dep_id in deps:
@@ -272,6 +286,17 @@ def main() -> int:
         "mixin_errors": len(re.findall(r"Mixin apply failed|mixin.*failed", full, re.I)),
         "exceptions": len(re.findall(r"^\s*Exception", full, re.M)),
     }
+    try:
+        crash_files = sorted(glob.glob(os.path.join(mc_dir, "crash-reports", "*.txt")))
+        if crash_files:
+            os.makedirs(os.path.join(args.out, "crash-reports"), exist_ok=True)
+            newest = crash_files[-1]
+            shutil.copy(newest, os.path.join(args.out, "crash-reports", os.path.basename(newest)))
+            result["crash_report"] = open(newest, "r", errors="replace").read()[:4000]
+            result["crash_report_file"] = os.path.basename(newest)
+    except Exception as exc:
+        log(f"crash report copy failed: {exc!r}")
+
     result["duration_s"] = round(time.time() - start, 1)
     result["log_tail"] = "\n".join(full.splitlines()[-40:])
 
