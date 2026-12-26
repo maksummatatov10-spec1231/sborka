@@ -155,7 +155,7 @@
 
 ## Лог
 
-- ⛔️ из базы убран `BorderlessVulkan-26.3.jar` (конфликт с Moonlight: подменяет валидацию Identifier)
+- ⛔️ из базы убран `BorderlessVulkan-26.3.jar` (мод 26.3-сборки в пакете под 26.1.2, переключает режим окна и заставляет VulkanMod пересоздавать swapchain — источник падений IndexOutOfBounds в getColorAttachment)
 - ✅ база Vulkan Optimization: 28 модов
 - ➕ extra-dependency `geckolib` (exact)
 - ➕ extra-dependency `anthology` (exact)
