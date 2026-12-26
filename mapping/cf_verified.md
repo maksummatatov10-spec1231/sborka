@@ -1,0 +1,73 @@
+# CurseForge: проверка кандидатов под 26.1.2 / fabric
+
+- проверено: 67, найдено сборок: 9
+
+| мод Компота | проект на CurseForge | файл | размер |
+|---|---|---|---|
+| Techguns | ❌ no_target_build (`techguns`) | — | — |
+| CustomNPCs | ❌ no_target_build (`custom-npcs`) | — | — |
+| Flan's Mod | ❌ not_found (`flans-mod`) | — | — |
+| Immersive Vehicles | ❌ not_found (`immersive-vehicles`) | — | — |
+| Galacticraft | ❌ not_found (`galacticraft`) | — | — |
+| Mowzie's Mobs | ❌ no_target_build (`mowzies-mobs`) | — | — |
+| Doggy Talents | ❌ no_target_build (`doggy-talents`) | — | — |
+| LittleTiles | ❌ no_target_build (`littletiles`) | — | — |
+| Chisels & Bits | ❌ no_target_build (`chisels-bits`) | — | — |
+| Blockcraftery | ❌ no_target_build (`blockcraftery`) | — | — |
+| ArchitectureCraft | ❌ no_target_build (`architecturecraft`) | — | — |
+| AstikorCarts | ❌ no_target_build (`astikorcarts`) | — | — |
+| SimplePlanes | ❌ no_target_build (`simple-planes`) | — | — |
+| Portal Gun | ❌ not_found (`portalgun`) | — | — |
+| Pam's HarvestCraft | ❌ no_target_build (`pams-harvestcraft`) | — | — |
+| Aquaculture | ❌ no_target_build (`aquaculture`) | — | — |
+| Trapcraft | ❌ no_target_build (`trapcraft`) | — | — |
+| Secret Rooms | ❌ no_target_build (`secretroomsmod`) | — | — |
+| Black Hole Storage | ❌ no_target_build (`black-hole-storage`) | — | — |
+| Immersive Engineering | ❌ no_target_build (`immersive-engineering`) | — | — |
+| BiblioCraft | ❌ no_target_build (`bibliocraft`) | — | — |
+| MalisisDoors | ❌ no_target_build (`malisisdoors`) | — | — |
+| WebDisplays | ❌ not_found (`webdisplays`) | — | — |
+| WallpaperCraft | ❌ no_target_build (`wallpapercraft`) | — | — |
+| Schematica | ❌ no_target_build (`schematica`) | — | — |
+| Simply Conveyors | ❌ not_found (`simply-conveyors`) | — | — |
+| SRParasites | ❌ not_found (`srparasites`) | — | — |
+| Resynth | ❌ no_target_build (`resynth`) | — | — |
+| Culinary Construct | ❌ no_target_build (`culinary-construct`) | — | — |
+| CraftTweaker | ❌ no_target_build (`crafttweaker`) | — | — |
+| IndustrialCraft 2 | ❌ no_target_build (`industrial-craft`) | — | — |
+| Chance Cubes | ❌ no_target_build (`chance-cubes`) | — | — |
+| ArmorPlus | ❌ no_target_build (`armorplus`) | — | — |
+| Redstone Paste | ❌ no_target_build (`redstone-paste`) | — | — |
+| Potion Fingers | ❌ no_target_build (`potion-fingers`) | — | — |
+| The Camping Mod | ❌ no_target_build (`the-camping-mod`) | — | — |
+| Vending Block | ❌ no_target_build (`vending-block`) | — | — |
+| Moar Signs | ❌ no_target_build (`moarsigns`) | — | — |
+| Dragon Mounts | ❌ no_target_build (`dragon-mounts`) | — | — |
+| HBM Nuclear Tech | ❌ no_target_build (`hbms-nuclear-tech-mod`) | — | — |
+| Vic's Modern Warfare | ❌ not_found (`vics-modern-warfare`) | — | — |
+| Elemental Creepers | ❌ no_target_build (`elemental-creepers`) | — | — |
+| Extra Golems | ❌ no_target_build (`extra-golems`) | — | — |
+| Blockbuster | ❌ no_target_build (`blockbuster`) | — | — |
+| Aperture | ❌ no_target_build (`aperture`) | — | — |
+| Decocraft | [Decocraft](https://www.curseforge.com/minecraft/mc-mods/decocraft) | `decocraft-4.0.5-26.1-26.1.2-fabric.jar` | 18.3 MB |
+| NotEnoughIDs | ❌ no_target_build (`notenoughids`) | — | — |
+| FastWorkbench | ❌ no_target_build (`fastworkbench`) | — | — |
+| Tom's Storage | ❌ no_target_build (`toms-storage`) | — | — |
+| Handcrafted | ❌ no_target_build (`handcrafted`) | — | — |
+| Another Furniture | ❌ no_target_build (`another-furniture`) | — | — |
+| Chipped | ❌ not_found (`chipped`) | — | — |
+| Farmer's Delight | ❌ no_target_build (`farmers-delight`) | — | — |
+| Beautify | ❌ not_found (`beautify`) | — | — |
+| Create | ❌ no_target_build (`create`) | — | — |
+| Alex's Mobs | ❌ not_found (`alexs-mobs`) | — | — |
+| Point Blank | ❌ not_found (`point-blank`) | — | — |
+| Twilight Forest | ❌ not_found (`twilight-forest`) | — | — |
+| Minecraft Comes Alive | [MCA Reborn [Fabric/Forge]](https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn) | `mca-fabric-8.2.3-26.1.2.jar` | 12.7 MB |
+| Supplementaries | [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries-26.1.2-4.0.4-fabric.jar` | 13.9 MB |
+| Waystones | [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) | `waystones-fabric-26.1.2-26.1.2.19.jar` | 1.3 MB |
+| Macaw's Furniture | [Macaw's Furniture](https://www.curseforge.com/minecraft/mc-mods/macaws-furniture) | `mcw-furniture-3.4.2-mc26.1fabric.jar` | 2.4 MB |
+| Macaw's Doors | [Macaw's Doors](https://www.curseforge.com/minecraft/mc-mods/macaws-doors) | `mcw-doors-1.1.5-mc26.1fabric.jar` | 1.4 MB |
+| Macaw's Windows | [Macaw's Windows](https://www.curseforge.com/minecraft/mc-mods/macaws-windows) | `mcw-windows-2.4.2-mc26.1fabric.jar` | 1.4 MB |
+| Macaw's Roofs | [Macaw's Roofs](https://www.curseforge.com/minecraft/mc-mods/macaws-roofs) | `mcw-roofs-2.3.2-mc26.1fabric.jar` | 1.9 MB |
+| Macaw's Bridges | [Macaw's Bridges](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges) | `mcw-bridges-3.1.2-mc26.1fabric.jar` | 0.7 MB |
+| Macaw's Fences and Walls | ❌ not_found (`macaws-fences-and-walls`) | — | — |

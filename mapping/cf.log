@@ -1,0 +1,69 @@
+no_target_build  Techguns                                 -> techguns
+no_target_build  CustomNPCs                               -> custom-npcs
+not_found        Flan's Mod                               -> flans-mod
+not_found        Immersive Vehicles                       -> immersive-vehicles
+not_found        Galacticraft                             -> galacticraft
+no_target_build  Mowzie's Mobs                            -> mowzies-mobs
+no_target_build  Doggy Talents                            -> doggy-talents
+no_target_build  LittleTiles                              -> littletiles
+no_target_build  Chisels & Bits                           -> chisels-bits
+no_target_build  Blockcraftery                            -> blockcraftery
+no_target_build  ArchitectureCraft                        -> architecturecraft
+no_target_build  AstikorCarts                             -> astikorcarts
+no_target_build  SimplePlanes                             -> simple-planes
+not_found        Portal Gun                               -> portalgun
+no_target_build  Pam's HarvestCraft                       -> pams-harvestcraft
+no_target_build  Aquaculture                              -> aquaculture
+no_target_build  Trapcraft                                -> trapcraft
+no_target_build  Secret Rooms                             -> secretroomsmod
+no_target_build  Black Hole Storage                       -> black-hole-storage
+no_target_build  Immersive Engineering                    -> immersive-engineering
+no_target_build  BiblioCraft                              -> bibliocraft
+no_target_build  MalisisDoors                             -> malisisdoors
+not_found        WebDisplays                              -> webdisplays
+no_target_build  WallpaperCraft                           -> wallpapercraft
+no_target_build  Schematica                               -> schematica
+not_found        Simply Conveyors                         -> simply-conveyors
+not_found        SRParasites                              -> srparasites
+no_target_build  Resynth                                  -> resynth
+no_target_build  Culinary Construct                       -> culinary-construct
+no_target_build  CraftTweaker                             -> crafttweaker
+no_target_build  IndustrialCraft 2                        -> industrial-craft
+no_target_build  Chance Cubes                             -> chance-cubes
+no_target_build  ArmorPlus                                -> armorplus
+no_target_build  Redstone Paste                           -> redstone-paste
+no_target_build  Potion Fingers                           -> potion-fingers
+no_target_build  The Camping Mod                          -> the-camping-mod
+no_target_build  Vending Block                            -> vending-block
+no_target_build  Moar Signs                               -> moarsigns
+no_target_build  Dragon Mounts                            -> dragon-mounts
+no_target_build  HBM Nuclear Tech                         -> hbms-nuclear-tech-mod
+not_found        Vic's Modern Warfare                     -> vics-modern-warfare
+no_target_build  Elemental Creepers                       -> elemental-creepers
+no_target_build  Extra Golems                             -> extra-golems
+no_target_build  Blockbuster                              -> blockbuster
+no_target_build  Aperture                                 -> aperture
+ok               Decocraft                                -> decocraft                    decocraft-4.0.5-26.1-26.1.2-fabric.jar
+no_target_build  NotEnoughIDs                             -> notenoughids
+no_target_build  FastWorkbench                            -> fastworkbench
+no_target_build  Tom's Storage                            -> toms-storage
+no_target_build  Handcrafted                              -> handcrafted
+no_target_build  Another Furniture                        -> another-furniture
+not_found        Chipped                                  -> chipped
+no_target_build  Farmer's Delight                         -> farmers-delight
+not_found        Beautify                                 -> beautify
+no_target_build  Create                                   -> create
+not_found        Alex's Mobs                              -> alexs-mobs
+not_found        Point Blank                              -> point-blank
+not_found        Twilight Forest                          -> twilight-forest
+ok               Minecraft Comes Alive                    -> minecraft-comes-alive-reborn mca-fabric-8.2.3-26.1.2.jar
+ok               Supplementaries                          -> supplementaries              supplementaries-26.1.2-4.0.4-fabric.jar
+ok               Waystones                                -> waystones                    waystones-fabric-26.1.2-26.1.2.19.jar
+ok               Macaw's Furniture                        -> macaws-furniture             mcw-furniture-3.4.2-mc26.1fabric.jar
+ok               Macaw's Doors                            -> macaws-doors                 mcw-doors-1.1.5-mc26.1fabric.jar
+ok               Macaw's Windows                          -> macaws-windows               mcw-windows-2.4.2-mc26.1fabric.jar
+ok               Macaw's Roofs                            -> macaws-roofs                 mcw-roofs-2.3.2-mc26.1fabric.jar
+ok               Macaw's Bridges                          -> macaws-bridges               mcw-bridges-3.1.2-mc26.1fabric.jar
+not_found        Macaw's Fences and Walls                 -> macaws-fences-and-walls
+
+ok=9 / 67
