@@ -1,0 +1,8 @@
+[1/6] missing                      !CustomNPCs_1.12.2-(05Jul20)-compot-edition.jar         -> -
+[2/6] matched                      !Decocraft-2.6.3_1.12.2-compot-edition.jar              -> decocraft
+[3/6] missing                      !TabSorter.jar                                          -> -
+[4/6] missing                      !techguns-1.12.2-2.0.2.0_pre3.2.jar                     -> -
+[5/6] missing                      +TabSorterSecurityCraft.jar                             -> -
+[6/6] missing                      +VDeco_1.1.1_1.12.2.jar                                 -> -
+
+matched=1 partial=0 missing=5 errors=0

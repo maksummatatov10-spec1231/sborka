@@ -1,0 +1,94 @@
+{
+  "target": {
+    "minecraft": "26.1.2",
+    "loader": "fabric"
+  },
+  "results": [
+    {
+      "source_file": "!CustomNPCs_1.12.2-(05Jul20)-compot-edition.jar",
+      "source_ids": [
+        "customnpcs"
+      ],
+      "size": 9935909,
+      "queries": [
+        "customnpcs"
+      ],
+      "status": "missing",
+      "match": null
+    },
+    {
+      "source_file": "!Decocraft-2.6.3_1.12.2-compot-edition.jar",
+      "source_ids": [
+        "props"
+      ],
+      "size": 16738118,
+      "queries": [
+        "props",
+        "decocraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "decocraft",
+        "title": "Decocraft",
+        "description": "Decocraft adds in over 3000 decorations for your Minecraft World. This mod will definitely give you a lot more variety when decorating your builds. Many of the items are actually functional as well!",
+        "downloads": 1544542,
+        "project_id": "IZJSgKZe",
+        "version_id": "AvTZ1exr",
+        "version_number": "decocraft-4.0.5-26.1.x-fabric",
+        "published": "2026-12-18T07:30:34.212646Z",
+        "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "size": 18267073,
+        "sha1": "440893935f545859ced65294d503fff5053f6264",
+        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "score": 1.35
+    },
+    {
+      "source_file": "!TabSorter.jar",
+      "source_ids": [],
+      "size": 37349,
+      "queries": [
+        "tabsorter"
+      ],
+      "status": "missing",
+      "match": null
+    },
+    {
+      "source_file": "!techguns-1.12.2-2.0.2.0_pre3.2.jar",
+      "source_ids": [
+        "techguns",
+        "techguns_core"
+      ],
+      "size": 28126750,
+      "queries": [
+        "techguns",
+        "techguns core"
+      ],
+      "status": "missing",
+      "match": null
+    },
+    {
+      "source_file": "+TabSorterSecurityCraft.jar",
+      "source_ids": [],
+      "size": 2798,
+      "queries": [
+        "tabsortersecuritycraft"
+      ],
+      "status": "missing",
+      "match": null
+    },
+    {
+      "source_file": "+VDeco_1.1.1_1.12.2.jar",
+      "source_ids": [],
+      "size": 1321514,
+      "queries": [
+        "vdeco"
+      ],
+      "status": "missing",
+      "match": null
+    }
+  ]
+}
