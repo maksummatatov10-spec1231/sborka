@@ -94,7 +94,7 @@ jobs:
           export MESA_NO_ERROR=1
           export ALSOFT_DRIVERS=null
           export LIBGL_ALWAYS_SOFTWARE=1
-          export LAUNCH_EXTRA_ARGS="--width 1280 --height 720"
+          export LAUNCH_EXTRA_ARGS="--width 1280 --height 720 --ram 3G"
           # xvfb-run keeps the X server alive for the whole game process. No window
           # manager on purpose: openbox re-maps/re-sizes the client window and VulkanMod
           # 0.6.8 then throws IndexOutOfBounds in SwapChain.getColorAttachment.
