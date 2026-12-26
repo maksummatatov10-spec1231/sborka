@@ -1,6 +1,148 @@
 {
   "mrpack": "kompot-9.3-26.1.2-v3.mrpack",
   "minecraft": "26.1.2",
+  "missing_deps": [
+    {
+      "mod": "borderless_windowed_vulkan_bundle",
+      "needs": "borderless_windowed_vulkan",
+      "file": "BorderlessVulkan-26.3.jar"
+    },
+    {
+      "mod": "buildcraftunofficial",
+      "needs": "common-protection-api",
+      "file": "BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar"
+    },
+    {
+      "mod": "cameraoverhaul",
+      "needs": "cloth-config2",
+      "file": "CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar"
+    },
+    {
+      "mod": "c2me",
+      "needs": "c2me-base",
+      "file": "c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar"
+    },
+    {
+      "mod": "croptopia",
+      "needs": "epherolib",
+      "file": "croptopia-fabric-26.1.2-4.4.0.jar"
+    },
+    {
+      "mod": "debugify",
+      "needs": "fabric-resource-loader-v0",
+      "file": "debugify-26.1.2.3.jar"
+    },
+    {
+      "mod": "dynamic_fps",
+      "needs": "fabric-resource-loader-v0",
+      "file": "dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar"
+    },
+    {
+      "mod": "dynamic_fps",
+      "needs": "fabric-lifecycle-events-v1",
+      "file": "dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar"
+    },
+    {
+      "mod": "fastquit",
+      "needs": "fabric-resource-loader-v0",
+      "file": "fastquit-3.1.4+mc26.1.x.jar"
+    },
+    {
+      "mod": "malilib",
+      "needs": "fabric-networking-api-v1",
+      "file": "malilib-fabric-26.1.2-0.28.13.jar"
+    },
+    {
+      "mod": "malilib",
+      "needs": "fabric-resource-loader-v1",
+      "file": "malilib-fabric-26.1.2-0.28.13.jar"
+    },
+    {
+      "mod": "modmenu",
+      "needs": "fabric-resource-loader-v1",
+      "file": "modmenu-18.0.2.jar"
+    },
+    {
+      "mod": "modmenu",
+      "needs": "fabric-screen-api-v1",
+      "file": "modmenu-18.0.2.jar"
+    },
+    {
+      "mod": "modmenu",
+      "needs": "fabric-key-mapping-api-v1",
+      "file": "modmenu-18.0.2.jar"
+    },
+    {
+      "mod": "modmenu",
+      "needs": "fabric-lifecycle-events-v1",
+      "file": "modmenu-18.0.2.jar"
+    },
+    {
+      "mod": "pckr_vanilla_plus_armor",
+      "needs": "pckr_engine",
+      "file": "pckr-vanilla-plus-armor-0.1.0.jar"
+    },
+    {
+      "mod": "potionring",
+      "needs": "trinkets",
+      "file": "potionring-26.1-2.0.jar"
+    },
+    {
+      "mod": "replaymod",
+      "needs": "fabric-networking-api-v1",
+      "file": "replaymod-26.1-2.6.28.jar"
+    },
+    {
+      "mod": "replaymod",
+      "needs": "fabric-key-mapping-api-v1",
+      "file": "replaymod-26.1-2.6.28.jar"
+    },
+    {
+      "mod": "replaymod",
+      "needs": "fabric-resource-loader-v0",
+      "file": "replaymod-26.1-2.6.28.jar"
+    },
+    {
+      "mod": "trinkets_updated",
+      "needs": "yumi_mc_core",
+      "file": "trinkets-4.0.1+26.1.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "worldeditcui_protocol",
+      "file": "worldedit-mod-7.4.3.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "fabric-api-base",
+      "file": "worldedit-mod-7.4.3.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "fabric-command-api-v2",
+      "file": "worldedit-mod-7.4.3.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "fabric-lifecycle-events-v1",
+      "file": "worldedit-mod-7.4.3.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "fabric-events-interaction-v0",
+      "file": "worldedit-mod-7.4.3.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "fabric-networking-api-v1",
+      "file": "worldedit-mod-7.4.3.jar"
+    },
+    {
+      "mod": "yet_another_config_lib_v3",
+      "needs": "fabric-resource-loader-v1",
+      "file": "yet_another_config_lib_v3-3.9.7+26.1-fabric.jar"
+    }
+  ],
   "fabric_loader": "0.20.1",
   "mods": 122,
   "reached_menu": false,
@@ -16,5 +158,5 @@
     "exceptions": 0
   },
   "mods_loaded": null,
-  "log_tail": "[17:08:14] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.20.1\n[17:08:14] [main/INFO]: Mappings not present!\n[17:08:14] [ForkJoinPool-1-worker-2/WARN]: The mod \"utility-golems\" contains invalid entries in its mod json:\n- Unsupported root entry \"client\" at line 28 column 10\n[17:08:14] [ForkJoinPool-1-worker-1/WARN]: Mod me_friwi_jcef-api uses the version jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'jcef'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version\n[17:08:14] [main/WARN]: Mod resolution failed\n[17:08:14] [main/INFO]: Immediate reason: [HARD_DEP_NO_CANDIDATE croptopia 4.4.0 {depends epherolib @ [*]}, ROOT_FORCELOAD_SINGLE croptopia 4.4.0]\n[17:08:14] [main/INFO]: Reason: [HARD_DEP croptopia 4.4.0 {depends epherolib @ [*]}, HARD_DEP pckr_vanilla_plus_armor 0.1.0 {depends pckr_engine @ [*]}]\n[17:08:14] [main/INFO]: Fix: add [add:epherolib 1 ([(-∞,∞)]), add:pckr_engine 1 ([(-∞,∞)])], remove [], replace []\n[17:08:14] [main/ERROR]: Incompatible mods found!\nnet.fabricmc.loader.impl.FormattedException: Some of your mods are incompatible with the game or each other!\nA potential solution has been determined, this may resolve your problem:\n\t - Install epherolib, any version.\n\t - Install pckr_engine, any version.\nMore details:\n\t - Mod 'Croptopia' (croptopia) 4.4.0 requires any version of epherolib, which is missing!\n\t - Mod 'Vanilla+ Armor' (pckr_vanilla_plus_armor) 0.1.0 requires any version of pckr_engine, which is missing!\n\tat net.fabricmc.loader.impl.FormattedException.ofLocalized(FormattedException.java:51)\n\tat net.fabricmc.loader.impl.FabricLoaderImpl.load(FabricLoaderImpl.java:207)\n\tat net.fabricmc.loader.impl.launch.knot.Knot.init(Knot.java:142)\n\tat net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:66)\n\tat net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)"
+  "log_tail": "[17:10:40] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.20.1\n[17:10:40] [main/INFO]: Mappings not present!\n[17:10:40] [ForkJoinPool-1-worker-2/WARN]: Mod me_friwi_jcef-api uses the version jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'jcef'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version\n[17:10:40] [ForkJoinPool-1-worker-2/WARN]: The mod \"utility-golems\" contains invalid entries in its mod json:\n- Unsupported root entry \"client\" at line 28 column 10\n[17:10:41] [main/WARN]: Mod resolution failed\n[17:10:41] [main/INFO]: Immediate reason: [HARD_DEP_NO_CANDIDATE croptopia 4.4.0 {depends epherolib @ [*]}, ROOT_FORCELOAD_SINGLE croptopia 4.4.0]\n[17:10:41] [main/INFO]: Reason: [HARD_DEP croptopia 4.4.0 {depends epherolib @ [*]}, HARD_DEP pckr_vanilla_plus_armor 0.1.0 {depends pckr_engine @ [*]}]\n[17:10:41] [main/INFO]: Fix: add [add:epherolib 1 ([(-∞,∞)]), add:pckr_engine 1 ([(-∞,∞)])], remove [], replace []\n[17:10:41] [main/ERROR]: Incompatible mods found!\nnet.fabricmc.loader.impl.FormattedException: Some of your mods are incompatible with the game or each other!\nA potential solution has been determined, this may resolve your problem:\n\t - Install epherolib, any version.\n\t - Install pckr_engine, any version.\nMore details:\n\t - Mod 'Croptopia' (croptopia) 4.4.0 requires any version of epherolib, which is missing!\n\t - Mod 'Vanilla+ Armor' (pckr_vanilla_plus_armor) 0.1.0 requires any version of pckr_engine, which is missing!\n\tat net.fabricmc.loader.impl.FormattedException.ofLocalized(FormattedException.java:51)\n\tat net.fabricmc.loader.impl.FabricLoaderImpl.load(FabricLoaderImpl.java:207)\n\tat net.fabricmc.loader.impl.launch.knot.Knot.init(Knot.java:142)\n\tat net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:66)\n\tat net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)"
 }
