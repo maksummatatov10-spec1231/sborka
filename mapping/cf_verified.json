@@ -889,5 +889,27 @@
     "label": "PCKR Engine",
     "slug": "pckr-engine",
     "status": "not_found"
+  },
+  "CodecUI": {
+    "label": "CodecUI",
+    "slug": "codecui",
+    "status": "not_found"
+  },
+  "Common Protection API": {
+    "label": "Common Protection API",
+    "slug": "common-protection-api",
+    "status": "not_found"
+  },
+  "Yumi MC Core": {
+    "label": "Yumi MC Core",
+    "slug": "yumi-mc-core",
+    "status": "not_found"
+  },
+  "WorldEditCUI": {
+    "label": "WorldEditCUI",
+    "slug": "worldeditcui",
+    "title": "WorldEditCUI",
+    "project_id": 254692,
+    "status": "no_target_build"
   }
 }
