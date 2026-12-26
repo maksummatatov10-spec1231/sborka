@@ -37,13 +37,13 @@
 | [Kiwi 🥝](https://modrinth.com/mod/kiwi) | `26.0.22+fabric` | порт | `Kiwi-1.12.2-0.5.3.32.jar` |
 | [Konkrete](https://modrinth.com/mod/konkrete) | `1.10.2-26.1.1-fabric` | аналог | `konkrete_forge_1.6.1_MC_1.12-1.12.2.jar` |
 | [Litematica](https://modrinth.com/mod/litematica) | `0.27.15` | аналог | `Schematica-1.12.2-1.8.0.169-universal.jar` |
-| [Macaw's Bridges](https://modrinth.com/mod/macaws-bridges) | `3.1.2` | аналог | `Furenikus Cities / мосты` |
+| [Macaw's Bridges](https://modrinth.com/mod/macaws-bridges) | `3.1.2` | аналог | `Furenikus_Cities-1.0.0-beta-2-compot-edition.jar` |
 | [Macaw's Doors](https://modrinth.com/mod/macaws-doors) | `1.1.5` | аналог | `;-malisisdoors-1.12.2-7.3.0.jar` |
-| [Macaw's Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls) | `1.2.1` | аналог | `Trin Decor Pack-1.12.2-2.1.0.jar` |
+| [Macaw's Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls) | `1.2.1` | аналог | `a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar` |
 | [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture) | `3.4.2` | аналог | `furniture-6.3.2-1.12.2-compot-edition.jar` |
 | [Macaw's Roofs](https://modrinth.com/mod/macaws-roofs) | `2.3.2` | аналог | `Trin Decor Pack-1.12.2-2.1.0.jar` |
 | [Macaw's Stairs](https://modrinth.com/mod/macaws-stairs) | `1.0.2` | аналог | `Stairs-1.12.2-b18.jar` |
-| [Macaw's Windows](https://modrinth.com/mod/macaws-windows) | `2.4.2` | аналог | `Blockcraftery/стеклянный декор` |
+| [Macaw's Windows](https://modrinth.com/mod/macaws-windows) | `2.4.2` | аналог | `d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar` |
 | [Magic Mirror](https://modrinth.com/mod/qds-magic-mirror) | `1.2.3` | порт | `magic-mirror-1.12.2-0.0.4.0.jar` |
 | [MCEF Modern](https://modrinth.com/mod/mcef-modern) | `0.3.2+mc26.1.jcef143.0.14` | порт | `mcef-1.12.2-1.11b.jar` |
 | [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm) | `26.1.2-3.0.1` | порт | `MmmMmmMmmMmm-1.12-1.14.jar` |
@@ -140,11 +140,9 @@
 | проект | причина |
 |---|---|
 | `modular-drones` | дубликат |
-| `twilightforest` | нет сборки под целевую версию |
 
 ## Лог
 
 - ✅ база Vulkan Optimization: 29 модов
-- ⚠️ `twilightforest` — сборки под 26.1.2 fabric больше нет, пропущен
 - 🔗 обязательных зависимостей добавлено: 17
 - 🟠 добавлено с CurseForge: 1
