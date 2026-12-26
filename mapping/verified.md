@@ -1,6 +1,6 @@
 # Проверка кандидатов для 26.1.2/fabric
 
-- проверено: 59, найдено сборок: 20
+- проверено: 80, найдено сборок: 30
 
 | исходный мод | проект | версия |
 |---|---|---|
@@ -63,3 +63,24 @@
 | `sdrones-1.3.1.jar` | [Modular Drones](https://modrinth.com/mod/modular-drones) | `26.1.2-fabric-1.3.2` |
 | `-DavincisVessels-1.12-6.340-full-compot-edition.jar` | ❌ not_found (`?valkyrien skies`) | — |
 | `multi_storage` | ❌ not_found (`?expanded storage`) | — |
+| `content: мебель Decocraft/furniture` | [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture) | `3.4.2` |
+| `content: двери MalisisDoors` | [Macaw's Doors](https://modrinth.com/mod/macaws-doors) | `1.1.5` |
+| `content: окна/витражи` | [Macaw's Windows](https://modrinth.com/mod/macaws-windows) | `2.4.2` |
+| `content: крыши` | [Macaw's Roofs](https://modrinth.com/mod/macaws-roofs) | `2.3.2` |
+| `content: мосты` | [Macaw's Bridges](https://modrinth.com/mod/macaws-bridges) | `3.1.2` |
+| `content: заборы/стены` | [Macaw's Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls) | `1.2.1` |
+| `content: мебель Handcrafted` | ❌ no_target_build (`handcrafted`) | — |
+| `content: мебель Another Furniture` | ❌ no_target_build (`another-furniture`) | — |
+| `content: декор Supplementaries` | [Supplementaries](https://modrinth.com/mod/supplementaries) | `26.1.2-4.0.4` |
+| `content: блоки Chipped` | ❌ no_target_build (`chipped`) | — |
+| `content: декор Beautify` | ❌ no_target_build (`beautify`) | — |
+| `content: еда Farmer's Delight` | ❌ no_target_build (`farmers-delight`) | — |
+| `content: оружие Techguns/Flan's` | ❌ not_found (`point-blank`) | — |
+| `content: мобы/существа` | ❌ no_target_build (`alexs-mobs`) | — |
+| `content: техника IC2/BuildCraft` | ❌ no_target_build (`create`) | — |
+| `content: кровати/отдых` | ❌ not_found (`console`) | — |
+| `content: телепорты/пути` | [Waystones](https://modrinth.com/mod/waystones) | `26.1.2.19+fabric-26.1.2` |
+| `content: Twilight Forest` | ❌ not_found (`twilight-forest`) | — |
+| `content: Twilight Forest (поиск)` | [Twilight Forest - Dungeons & Villages](https://modrinth.com/mod/the-twilight-forest-dungeons-villages) | `for-ft-4.9.768-alpha` |
+| `content: мебель Macaw's (проверка)` | [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture) | `3.4.2` |
+| `content: ящики/склад` | ❌ not_found (`Toms Storage`) | — |

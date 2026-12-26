@@ -565,6 +565,228 @@
       "status": "not_found",
       "query": "expanded storage",
       "tried": []
+    },
+    "content: мебель Decocraft/furniture": {
+      "spec": "macaws-furniture",
+      "status": "ok",
+      "slug": "macaws-furniture",
+      "title": "Macaw's Furniture",
+      "version_number": "3.4.2",
+      "filename": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/RZnGeGr0/mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "size": 2386998,
+      "sha1": "576588f74667d00eb5735079967ed02894717cd6",
+      "sha512": "a5e160057af83025645f9cd51009cb2bd2a94f89a672e3afb54f447bf6eb980d8dde57baef21bd49c42f6f47a55a60e64181edeaf0dbcbf04f06e1f0202a2dcf",
+      "published": "2026-04-14T10:34:25.572686Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: двери MalisisDoors": {
+      "spec": "macaws-doors",
+      "status": "ok",
+      "slug": "macaws-doors",
+      "title": "Macaw's Doors",
+      "version_number": "1.1.5",
+      "filename": "mcw-doors-1.1.5-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/RG8zptcU/mcw-doors-1.1.5-mc26.1fabric.jar",
+      "size": 1448384,
+      "sha1": "a6a9a578b4753ae52d096c604bb1dfbe8764f543",
+      "sha512": "f0cf07ce4b162fb1775cb9ff041d6087ca05fae3e51fcb5f1a0a3d8fe08f1d8ca6acee6f6d60fbe58a8c369f5376d5b1ae8f1b4e77392b3d1a49f132dc3cd519",
+      "published": "2026-03-26T18:07:47.652982Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: окна/витражи": {
+      "spec": "macaws-windows",
+      "status": "ok",
+      "slug": "macaws-windows",
+      "title": "Macaw's Windows",
+      "version_number": "2.4.2",
+      "filename": "mcw-windows-2.4.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/YAGJmlsb/mcw-windows-2.4.2-mc26.1fabric.jar",
+      "size": 1402299,
+      "sha1": "669098c3fbed416e7362c19d2299078a209d57fb",
+      "sha512": "36366b22bd7317ca4f29851b9c01fa217fe024116df89a8332500b5136dab76cb81164c2575fb08d88cea0e002185422c2eeaa79d45c317d97f34a244fa58dc3",
+      "published": "2026-03-26T20:38:59.439090Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: крыши": {
+      "spec": "macaws-roofs",
+      "status": "ok",
+      "slug": "macaws-roofs",
+      "title": "Macaw's Roofs",
+      "version_number": "2.3.2",
+      "filename": "mcw-roofs-2.3.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/nOoMKDXX/mcw-roofs-2.3.2-mc26.1fabric.jar",
+      "size": 1925079,
+      "sha1": "5f4e51f3a2deb285eb723ea658ccd93df8268e38",
+      "sha512": "851e66252d34905cf733cc16ea7dc35fa8bc181399ccc13802e10ee271cd7b3cf2bd3c7b6eb7db7eeee237aa821002a2f5ef3525fee0770c97ca1331eb586823",
+      "published": "2026-03-26T20:38:40.635118Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мосты": {
+      "spec": "macaws-bridges",
+      "status": "ok",
+      "slug": "macaws-bridges",
+      "title": "Macaw's Bridges",
+      "version_number": "3.1.2",
+      "filename": "mcw-bridges-3.1.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/QLLyZd4W/mcw-bridges-3.1.2-mc26.1fabric.jar",
+      "size": 719848,
+      "sha1": "b86f331cab0a8bf03b2a4cd0e504100b85028390",
+      "sha512": "42c39a417b94cf773de91a651ad99c14c0e743f696bf74b42763584e0a94627b786fc84bcdb69bc47042b585abcb7bd5c195b7b608f62d4032d2cfd77d178bca",
+      "published": "2026-03-25T08:26:43.273677Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: заборы/стены": {
+      "spec": "macaws-fences-and-walls",
+      "status": "ok",
+      "slug": "macaws-fences-and-walls",
+      "title": "Macaw's Fences and Walls",
+      "version_number": "1.2.1",
+      "filename": "mcw-fences-1.2.1-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/GmwLse2I/versions/oWA108EY/mcw-fences-1.2.1-mc26.1fabric.jar",
+      "size": 705101,
+      "sha1": "df2ace69ba12fac09b7a8952ba730299f061b08e",
+      "sha512": "852d899e216db057c18d347126cd5aa5a712dec2126626fc50cbb1feafd10e1f3917cfb88ecb26e3a34cc47755521fcbcf5c64e31a03c1388299692c031f98c6",
+      "published": "2026-03-26T17:30:22.040606Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мебель Handcrafted": {
+      "spec": "handcrafted",
+      "status": "no_target_build",
+      "slug": "handcrafted",
+      "title": "Handcrafted"
+    },
+    "content: мебель Another Furniture": {
+      "spec": "another-furniture",
+      "status": "no_target_build",
+      "slug": "another-furniture",
+      "title": "Another Furniture"
+    },
+    "content: декор Supplementaries": {
+      "spec": "supplementaries",
+      "status": "ok",
+      "slug": "supplementaries",
+      "title": "Supplementaries",
+      "version_number": "26.1.2-4.0.4",
+      "filename": "supplementaries-26.1.2-4.0.4-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/5xWXxCzH/supplementaries-26.1.2-4.0.4-fabric.jar",
+      "size": 13944350,
+      "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7",
+      "sha512": "eb47dd14a5f55b411681b59b1d3e1e1e2352458ce44d1baab0a59f1e85b1a03b31957409b00deb5cbafd685817d7305d45bef48b9ec08086c6c563c04a21bdd1",
+      "published": "2026-12-08T13:23:56.637805Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: блоки Chipped": {
+      "spec": "chipped",
+      "status": "no_target_build",
+      "slug": "chipped",
+      "title": "Chipped"
+    },
+    "content: декор Beautify": {
+      "spec": "beautify",
+      "status": "no_target_build",
+      "slug": "beautify",
+      "title": "Beautify!"
+    },
+    "content: еда Farmer's Delight": {
+      "spec": "farmers-delight",
+      "status": "no_target_build",
+      "slug": "farmers-delight",
+      "title": "Farmer's Delight"
+    },
+    "content: оружие Techguns/Flan's": {
+      "spec": "point-blank",
+      "status": "not_found",
+      "query": "point-blank"
+    },
+    "content: мобы/существа": {
+      "spec": "alexs-mobs",
+      "status": "no_target_build",
+      "slug": "alexs-mobs",
+      "title": "Alex's Mobs"
+    },
+    "content: техника IC2/BuildCraft": {
+      "spec": "create",
+      "status": "no_target_build",
+      "slug": "create",
+      "title": "Create"
+    },
+    "content: кровати/отдых": {
+      "spec": "console",
+      "status": "not_found",
+      "query": "console"
+    },
+    "content: телепорты/пути": {
+      "spec": "waystones",
+      "status": "ok",
+      "slug": "waystones",
+      "title": "Waystones",
+      "version_number": "26.1.2.19+fabric-26.1.2",
+      "filename": "waystones-fabric-26.1.2-26.1.2.19.jar",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/oCv3D6bm/waystones-fabric-26.1.2-26.1.2.19.jar",
+      "size": 1253927,
+      "sha1": "5517b6347ce8da8bc34599caef9100295f252438",
+      "sha512": "e7eb3f5d4a76cf4e11196e30eb5986965bbeeb945cda748ce7028bb9700cb6d21da74215ea7444af2d3dbb6a7fd74dd56a4578733c203b17d829fbb83b4754a4",
+      "published": "2026-12-04T10:45:28.502236Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: Twilight Forest": {
+      "spec": "twilight-forest",
+      "status": "not_found",
+      "query": "twilight-forest"
+    },
+    "content: Twilight Forest (поиск)": {
+      "spec": "?twilight forest",
+      "status": "ok",
+      "slug": "the-twilight-forest-dungeons-villages",
+      "title": "Twilight Forest - Dungeons & Villages",
+      "version_number": "for-ft-4.9.768-alpha",
+      "filename": "tf_dnv-fabric-26.1.2-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/eDeSn4Ds/versions/hPYbuaFt/tf_dnv-fabric-26.1.2-2.0.3.jar",
+      "size": 279573,
+      "sha1": "402128ee8eb5ecf1dc2dbe3cb6489bd1e2ebc6d5",
+      "sha512": "b365bc529e76dbfe0ef898d929d22c946b94bcc1680ab4cbcce5d9705793c45dea9f762afcc51bc4ac2490b108b313e4ba2ded8e9386d78b01ba978f6a090d1f",
+      "published": "2026-10-26T15:46:32.305464Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мебель Macaw's (проверка)": {
+      "spec": "macaws-furniture",
+      "status": "ok",
+      "slug": "macaws-furniture",
+      "title": "Macaw's Furniture",
+      "version_number": "3.4.2",
+      "filename": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/RZnGeGr0/mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "size": 2386998,
+      "sha1": "576588f74667d00eb5735079967ed02894717cd6",
+      "sha512": "a5e160057af83025645f9cd51009cb2bd2a94f89a672e3afb54f447bf6eb980d8dde57baef21bd49c42f6f47a55a60e64181edeaf0dbcbf04f06e1f0202a2dcf",
+      "published": "2026-04-14T10:34:25.572686Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: ящики/склад": {
+      "spec": "Toms Storage",
+      "status": "not_found",
+      "query": "Toms Storage"
     }
   }
 }

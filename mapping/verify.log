@@ -57,5 +57,26 @@ not_found        thedragonlib-1.12.2-5.3.0.jar                -> ?dragon mounts
 ok               sdrones-1.3.1.jar                            -> modular-drones               26.1.2-fabric-1.3.2
 not_found        -DavincisVessels-1.12-6.340-full-compot-edit -> ?valkyrien skies             
 not_found        multi_storage                                -> ?expanded storage            
+ok               content: мебель Decocraft/furniture          -> macaws-furniture             3.4.2
+ok               content: двери MalisisDoors                  -> macaws-doors                 1.1.5
+ok               content: окна/витражи                        -> macaws-windows               2.4.2
+ok               content: крыши                               -> macaws-roofs                 2.3.2
+ok               content: мосты                               -> macaws-bridges               3.1.2
+ok               content: заборы/стены                        -> macaws-fences-and-walls      1.2.1
+no_target_build  content: мебель Handcrafted                  -> handcrafted                  
+no_target_build  content: мебель Another Furniture            -> another-furniture            
+ok               content: декор Supplementaries               -> supplementaries              26.1.2-4.0.4
+no_target_build  content: блоки Chipped                       -> chipped                      
+no_target_build  content: декор Beautify                      -> beautify                     
+no_target_build  content: еда Farmer's Delight                -> farmers-delight              
+not_found        content: оружие Techguns/Flan's              -> point-blank                  
+no_target_build  content: мобы/существа                       -> alexs-mobs                   
+no_target_build  content: техника IC2/BuildCraft              -> create                       
+not_found        content: кровати/отдых                       -> console                      
+ok               content: телепорты/пути                      -> waystones                    26.1.2.19+fabric-26.1.2
+not_found        content: Twilight Forest                     -> twilight-forest              
+ok               content: Twilight Forest (поиск)             -> ?twilight forest             for-ft-4.9.768-alpha
+ok               content: мебель Macaw's (проверка)           -> macaws-furniture             3.4.2
+not_found        content: ящики/склад                         -> Toms Storage                 
 
-ok=20 / 59
+ok=30 / 80
