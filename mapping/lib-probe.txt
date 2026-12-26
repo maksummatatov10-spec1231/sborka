@@ -38,3 +38,62 @@ project codecui-lib: ERROR <HTTPError 404: 'Not Found'>
    26.1.2-4.0.2                 ['fabric'] 2026-11-29 deps=[('twkfQtEc', 'required', None)]
    26.1.2-4.0.2                 ['neoforge'] 2026-11-29 deps=[('twkfQtEc', 'required', None)]
 moonlight title: Moonlight Lib updated: 2026-12-26T06:04:10.078602Z
+
+===== author projects (mehvahdjukaar) =====
+mehvahdjukaar: 45 projects
+   quark                              Quark  loaders=['forge', 'neoforge'] updated=2026-12-25
+   vista_tv                           vista  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   modelfix                           Model Gap Fix  loaders=['fabric', 'forge', 'neoforge', 'quilt'] updated=2025-10-14
+   carpeted-stairs                    Carpeted Stairs & Slabs  loaders=['fabric', 'forge'] updated=2023-07-20
+   packs-editor                       Nautilus Studio - Packs Editor IDE  loaders=['fabric', 'neoforge'] updated=2026-12-26
+   supplementaries                    Supplementaries  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   doom-gloom                         Doom & Gloom  loaders=['fabric', 'forge', 'neoforge'] updated=2026-09-18
+   randomium-ore                      Randomium Ore  loaders=['fabric', 'forge', 'neoforge'] updated=2026-10-15
+   splattermod                        Immersive Blood Splatters  loaders=['fabric', 'neoforge'] updated=2026-09-03
+   smarter-farmers-farmers-replant    Smarter Farmers (farmers replant)  loaders=['fabric', 'forge', 'neoforge'] updated=2025-10-18
+   zeta                               Zeta  loaders=['forge', 'neoforge'] updated=2026-11-25
+   advancement-frames                 Advancement Frames  loaders=['fabric', 'forge', 'neoforge'] updated=2026-10-06
+   goated                             You've Goat to be Kidding Me  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-09
+   moyai                              Moyai  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-11
+   fast-paintings                     Fast Paintings  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-17
+   every-compat                       Every Compat (Wood Good)  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-25
+   mystical-oak-tree                  Mystical Oak Tree  loaders=['fabric', 'forge', 'neoforge'] updated=2025-09-03
+   stone-zone                         Every Compat (Stone Zone)  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-25
+   better-lily-pads                   Better Lily Pads  loaders=['fabric', 'forge'] updated=2023-08-23
+   polylight                          PolyLight -  Simple Colored Lights  loaders=['minecraft'] updated=2026-12-16
+   moonlight                          Moonlight Lib  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   haunted-harvest                    Haunted Harvest  loaders=['fabric', 'forge', 'neoforge'] updated=2026-10-29
+   singleplayer-jitter-fix            Singleplayer Jitter Fix  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-25
+   farmers-delight-refabricated       Farmer's Delight Refabricated  loaders=['fabric'] updated=2026-12-16
+   heartstone                         Heartstone  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-08
+   a-good-place                       A Good Place  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-10
+   polyshader                         PolyShader  loaders=['minecraft'] updated=2026-05-26
+   labels                             Storage Labels  loaders=['fabric', 'forge', 'neoforge'] updated=2026-09-16
+   sunbathing-godrays                 Sunbathing Godrays  loaders=['minecraft'] updated=2026-10-28
+   sleep-tight                        Sleep Tight  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-26
+   map-atlases                        Map Atlases  loaders=['fabric'] updated=2026-09-27
+   amendments                         Amendments  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-18
+   supplementaries-squared            Supplementaries Squared  loaders=['fabric', 'forge', 'neoforge'] updated=2026-06-17
+   iris-bonk                          Iris core sharers compat fix  loaders=['fabric'] updated=2026-08-02
+   autoreglib                         AutoRegLib  loaders=['forge'] updated=2022-11-20
+   irisbonk                           Iris Bonk  loaders=['fabric', 'neoforge'] updated=2026-11-18
+   polytone                           Polytone  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   moonlitnights                      Moonlit Nights  loaders=['minecraft'] updated=2026-10-17
+   vertical-slabs-compat              Vertical Slabs Compat  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-07
+   map-atlases-forge                  Map Atlases [Forge]  loaders=['forge', 'neoforge'] updated=2026-09-27
+   snowy-spirit                       Snowy Spirit  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-19
+   just-enough-effect-descriptions-jeed Just Enough Effect Descriptions (JEED)  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-13
+   veil-bonk                          Veil Bonk  loaders=['neoforge'] updated=2026-12-13
+   universal-sawmill                  Sawmill  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-23
+   mmmmmmmmmmmm                       MmmMmmMmmMmm  loaders=['fabric', 'forge', 'neoforge'] updated=2026-09-17
+
+===== description greps (codec / library notes) =====
+
+-- moonlight: title=Moonlight Lib loaders=['fabric', 'forge', 'neoforge'] game_versions=['1.20.4', '1.21', '1.21.1', '26.1.2']
+    Features of this library are:
+
+-- supplementaries: title=Supplementaries loaders=['fabric', 'forge', 'neoforge'] game_versions=['1.20.1', '1.21', '1.21.1', '26.1.2']
+    > The mod requires Moonlight Library<br>
+dummmmmmy: ERROR <HTTPError 404: 'Not Found'>
+
+-- amendments: title=Amendments loaders=['fabric', 'forge', 'neoforge'] game_versions=['1.20.4', '1.21', '1.21.1', '26.1.2']
