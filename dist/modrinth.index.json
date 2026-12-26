@@ -21,21 +21,6 @@
       "fileSize": 4059194
     },
     {
-      "path": "mods/aaa_particles-fabric-26.1.2-2.2.3.jar",
-      "hashes": {
-        "sha1": "24643c9dd30505ddc57ba077262fd5ad0053cc8c",
-        "sha512": "b767b12fbb98453af52f176c557e411be3ebaeb864d2517c5fbd762f6e700691cabfa5e6714d53da5da19075804785f33933e76c3d003ab15d707331bca025f6"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/En8uHTOK/versions/gY1Ig5nY/aaa_particles-fabric-26.1.2-2.2.3.jar"
-      ],
-      "fileSize": 5676699
-    },
-    {
       "path": "mods/anthology-1.2.1+26.1-fabric.jar",
       "hashes": {
         "sha1": "95374ca4d705d5834bacdbf6d329d36df2ed4f69",

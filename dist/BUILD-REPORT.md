@@ -2,14 +2,13 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **122** (перенесено из Компота: 69, зависимостей: 19, с CurseForge: 5)
-- суммарный вес: 353.3 MB
+- всего модов: **121** (перенесено из Компота: 68, зависимостей: 19, с CurseForge: 5)
+- суммарный вес: 347.6 MB
 
 ## Перенесённые моды
 
 | мод | версия | тип | источник версии | исходник |
 |---|---|---|---|---|
-| [AAA Particles](https://modrinth.com/mod/aaa-particles) | `fabric-26.1.2-2.2.3` | аналог | exact | `Particlesv.1.0.0for1.12.2-compot-edition.jar` |
 | [Aperture](https://modrinth.com/mod/aperture-ce) | `1.1.0` | порт | exact | `aperture-1.8.2-1.12.2.jar` |
 | [Athena](https://modrinth.com/mod/athena-ctm) | `4.7.3` | аналог | exact | `CTM-MC1.12.2-1.0.2.31.jar` |
 | [Better Biome Blend](https://modrinth.com/mod/better-biome-blend) | `26.1-1.4.2-fabric` | порт | exact | `betterbiomeblend-1.12.2-1.1.7-forge.jar` |
@@ -152,6 +151,7 @@
 | проект | причина |
 |---|---|
 | `dynamic-flashlight` | сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2 |
+| `aaa-particles` | AAA Particles 2.2.3 @Overwrite'ит Identifier.isValidNamespace, из-за чего Moonlight (4.1+) отказывается стартовать: sanity-check на '#invalid:ResourceLocation'. Фикса под 26.1.2 нет. |
 | `vanilla-plus-armor` | зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается |
 
 ## Лог
