@@ -383,7 +383,14 @@ def main() -> int:
 
     shot = os.path.join(args.out, "screenshots", "main-menu.png")
     if menu_at is not None or proc.poll() is None:
-        if screenshot(args.display, shot, mc_dir):
+        ok = False
+        for attempt in range(1, 4):          # a few tries: dynamic-fps may need focus first
+            if screenshot(args.display, shot, mc_dir):
+                ok = True
+                break
+            log(f"  screenshot attempt {attempt} failed, retrying")
+            time.sleep(5)
+        if ok:
             result["screenshot"] = shot
             result["reached_menu"] = menu_at is not None
             log(f"screenshot saved: {shot} ({os.path.getsize(shot)} bytes)")

@@ -43,7 +43,7 @@ jobs:
           sudo apt-get install -y -qq --no-install-recommends \
             xvfb x11-apps mesa-vulkan-drivers libgl1-mesa-dri mesa-utils imagemagick libopenal1 \
             libx11-6 libxext6 libxrandr2 libxinerama1 libxcursor1 libxi6 libxxf86vm1 \
-            libglx-mesa0 libegl1 libgl1 xdotool x11-utils
+            libglx-mesa0 libegl1 libgl1 xdotool x11-utils openbox xcompmgr
           ls /usr/share/vulkan/icd.d/ || true
           vulkaninfo --summary 2>/dev/null | head -20 || true
 
@@ -83,9 +83,12 @@ jobs:
           ICD=$(ls /usr/share/vulkan/icd.d/*lvp*.json 2>/dev/null | head -1)
           echo "ICD: ${ICD:-<none, letting the loader pick>}"
           if [ -n "$ICD" ]; then export VK_ICD_FILENAMES="$ICD"; fi
-          # xvfb-run keeps the X server alive for the whole game process
+          # xvfb-run keeps the X server alive for the whole game process; openbox is
+          # what makes the client window focused/mapped, otherwise dynamic-fps clamps
+          # the frame rate to 0 and every screenshot comes out black
           xvfb-run -a -s "-screen 0 1280x720x24 -ac +extension GLX +extension RANDR +render" \
-            python -u scripts/launch_test.py --mrpack "$MYPACK" --workdir .launch-test --out test 2>&1 | tee test-launch.log
+            bash -c 'openbox --sm-disable >/dev/null 2>&1 & sleep 2; python -u scripts/launch_test.py "$@"' -- \
+            --mrpack "$MYPACK" --workdir .launch-test --out test 2>&1 | tee test-launch.log
 
       - name: Show result
         if: always()
