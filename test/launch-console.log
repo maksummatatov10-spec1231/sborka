@@ -1,10 +1,12 @@
 === launch round 1/6 ===
-[launch-test] mods: 20/117 (31 MB)
-[launch-test] mods: 40/117 (100 MB)
-[launch-test] mods: 60/117 (128 MB)
-[launch-test] mods: 80/117 (150 MB)
-[launch-test] mods: 100/117 (266 MB)
-[launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
+               total        used        free      shared  buff/cache   available
+Mem:           15983        1762       11041          47        3559       14220
+[launch-test] mods: 20/116 (26 MB)
+[launch-test] mods: 40/116 (97 MB)
+[launch-test] mods: 60/116 (116 MB)
+[launch-test] mods: 80/116 (151 MB)
+[launch-test] mods: 100/116 (271 MB)
+[launch-test] mods downloaded: 116 (306.0 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
 [launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
@@ -18,18 +20,20 @@
 [launch-test] installing Minecraft 26.1.2 ...
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
-[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
+[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx3G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=30.9s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=271 duration=46.0s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 === launch round 2/6 ===
-[launch-test] mods: 20/117 (42 MB)
-[launch-test] mods: 40/117 (63 MB)
-[launch-test] mods: 60/117 (116 MB)
-[launch-test] mods: 80/117 (150 MB)
-[launch-test] mods: 100/117 (176 MB)
-[launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
+               total        used        free      shared  buff/cache   available
+Mem:           15983        1508       11058          47        3804       14474
+[launch-test] mods: 20/116 (42 MB)
+[launch-test] mods: 40/116 (97 MB)
+[launch-test] mods: 60/116 (129 MB)
+[launch-test] mods: 80/116 (165 MB)
+[launch-test] mods: 100/116 (242 MB)
+[launch-test] mods downloaded: 116 (306.0 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
 [launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
@@ -43,4 +47,100 @@ no actionable culprit, retrying (lavapipe flakiness)
 [launch-test] installing Minecraft 26.1.2 ...
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
-[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
+[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx3G -XX:+UseG1GC ... (39 args)
+[launch-test] crash marker found in log
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test]   screenshot attempt 1 failed, retrying
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test]   screenshot attempt 2 failed, retrying
+[launch-test] result: reached_menu=False crashed=True mods_loaded=271 duration=57.5s
+verdict: none|no culprit in this round
+no actionable culprit, retrying (lavapipe flakiness)
+=== launch round 3/6 ===
+               total        used        free      shared  buff/cache   available
+Mem:           15983        1350       11211          48        3808       14632
+[launch-test] mods: 20/116 (39 MB)
+[launch-test] mods: 40/116 (99 MB)
+[launch-test] mods: 60/116 (118 MB)
+[launch-test] mods: 80/116 (149 MB)
+[launch-test] mods: 100/116 (201 MB)
+[launch-test] mods downloaded: 116 (306.0 MB); stale removed: 0
+[launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
+[launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
+[launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
+[launch-test]     total entries=1147
+[launch-test]     id=moonlight version=26.1.2-4.4.5 depends={'fabric-api': '>=0.155.2+26.1.2', 'fabricloader': '>=0.19.3', 'minecraft': '=26.1.2'}
+[launch-test] static dependency check: 4 missing requirement(s)
+[launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
+[launch-test]    - c2me needs 'c2me-base' (file c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar)
+[launch-test]    - trinkets_updated needs 'yumi_mc_core' (file trinkets-4.0.1+26.1.jar)
+[launch-test]    - worldedit needs 'worldeditcui_protocol' (file worldedit-mod-7.4.3.jar)
+[launch-test] installing Minecraft 26.1.2 ...
+[launch-test] installing Fabric 0.20.1 ...
+[launch-test] version id: fabric-loader-0.20.1-26.1.2
+[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx3G -XX:+UseG1GC ... (39 args)
+[launch-test] process exited early with code 255
+[launch-test] result: reached_menu=False crashed=True mods_loaded=271 duration=46.0s
+verdict: none|no culprit in this round
+no actionable culprit, retrying (lavapipe flakiness)
+=== launch round 4/6 ===
+               total        used        free      shared  buff/cache   available
+Mem:           15983        1538       11023          48        3809       14444
+[launch-test] mods: 20/116 (36 MB)
+[launch-test] mods: 40/116 (97 MB)
+[launch-test] mods: 60/116 (118 MB)
+[launch-test] mods: 80/116 (147 MB)
+[launch-test] mods: 100/116 (185 MB)
+[launch-test] mods downloaded: 116 (306.0 MB); stale removed: 0
+[launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
+[launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
+[launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
+[launch-test]     total entries=1147
+[launch-test]     id=moonlight version=26.1.2-4.4.5 depends={'fabric-api': '>=0.155.2+26.1.2', 'fabricloader': '>=0.19.3', 'minecraft': '=26.1.2'}
+[launch-test] static dependency check: 4 missing requirement(s)
+[launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
+[launch-test]    - c2me needs 'c2me-base' (file c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar)
+[launch-test]    - trinkets_updated needs 'yumi_mc_core' (file trinkets-4.0.1+26.1.jar)
+[launch-test]    - worldedit needs 'worldeditcui_protocol' (file worldedit-mod-7.4.3.jar)
+[launch-test] installing Minecraft 26.1.2 ...
+[launch-test] installing Fabric 0.20.1 ...
+[launch-test] version id: fabric-loader-0.20.1-26.1.2
+[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx3G -XX:+UseG1GC ... (39 args)
+[launch-test] crash marker found in log
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test]   screenshot attempt 1 failed, retrying
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test]   screenshot attempt 2 failed, retrying
+[launch-test] result: reached_menu=False crashed=True mods_loaded=271 duration=75.5s
+verdict: none|no culprit in this round
+no actionable culprit, retrying (lavapipe flakiness)
+=== launch round 5/6 ===
+               total        used        free      shared  buff/cache   available
+Mem:           15983        1015       11543          48        3811       14967
+[launch-test] mods: 20/116 (31 MB)
+[launch-test] mods: 40/116 (99 MB)
+[launch-test] mods: 60/116 (117 MB)
+[launch-test] mods: 80/116 (135 MB)
+[launch-test] mods: 100/116 (266 MB)
+[launch-test] mods downloaded: 116 (306.0 MB); stale removed: 0
+[launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
+[launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
+[launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
+[launch-test]     total entries=1147
+[launch-test]     id=moonlight version=26.1.2-4.4.5 depends={'fabric-api': '>=0.155.2+26.1.2', 'fabricloader': '>=0.19.3', 'minecraft': '=26.1.2'}
+[launch-test] static dependency check: 4 missing requirement(s)
+[launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
+[launch-test]    - c2me needs 'c2me-base' (file c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar)
+[launch-test]    - trinkets_updated needs 'yumi_mc_core' (file trinkets-4.0.1+26.1.jar)
+[launch-test]    - worldedit needs 'worldeditcui_protocol' (file worldedit-mod-7.4.3.jar)
+[launch-test] installing Minecraft 26.1.2 ...
+[launch-test] installing Fabric 0.20.1 ...
+[launch-test] version id: fabric-loader-0.20.1-26.1.2
+[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx3G -XX:+UseG1GC ... (39 args)
+[launch-test] main menu markers seen after 60s, letting it settle
+[launch-test]   in-game F2 screenshot: 2026-12-26_19.23.28.png (1063423 bytes)
+[launch-test]   in-game F2 screenshot: 2026-12-26_19.23.34.png (1221726 bytes)
+[launch-test] screenshot saved: test/screenshots/main-menu.png (1221726 bytes)
+[launch-test] result: reached_menu=True crashed=False mods_loaded=271 duration=69.2s
+verdict: ok|test/screenshots/main-menu.png
+pack reached the main menu
