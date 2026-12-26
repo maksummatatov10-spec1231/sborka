@@ -8,9 +8,24 @@
       "size": 9935909,
       "sha1": "b3ae5c476d0e176569e382763f2997657761a8c4",
       "sha512": "9e0a39af427633648e572cc9b98528c26ddd2694fdd337a04994705b6ef0d33738fe6a01e4349b6ff8fba898b5709865f4b430a528badf0fd6ce61b1a93fef2d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "customnpcs",
+          "name": "CustomNPCs",
+          "version": "1.12",
+          "authors": [
+            [
+              "Noppes"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -19,9 +34,24 @@
       "size": 16738118,
       "sha1": "41031f9bb27e4656acd9333e46a40e7d567f1849",
       "sha512": "c5dacb9b007e4fc1fa3bad03d088d4ffdd3c6a276d23fc4a0fad83cadec852e633f1cdd7492f653b9e21d22cbebef245ecf4fcca060946ace9ed253629df8820",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "props",
+          "name": "Decocraft",
+          "version": "2.6.3_1.12.2",
+          "authors": [
+            [
+              "RazzleberryFox"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -41,9 +71,37 @@
       "size": 28126750,
       "sha1": "65a5cc41422bc665ec4b7d5e115efc7d95b002d7",
       "sha512": "caa7d0a2a77b1746335452dbe9e7021479742ccbfc23e5d90892f2dd78eb7114f39970b731dd4073830c0cf23edb223afecd412222b0e8647879f9d49593724d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "techguns",
+          "name": "Techguns",
+          "version": "1.12.2-2.0.2.0",
+          "authors": [
+            [
+              "pWn3d_1337, Th3_St4lk3r"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "techguns_core",
+          "name": "Techguns Core",
+          "version": "1.0",
+          "authors": [
+            [
+              "pWn3d_1337, Th3_St4lk3r"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2",
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -74,9 +132,24 @@
       "size": 188107,
       "sha1": "6bad3a78bc489a2acebd5883e6018f9f4ef81f26",
       "sha512": "27e0f295ed53a20e5f0cd82bb4c88061af6bd663f5276d107f426971a9740be9c79fe9d278946c42fe8df35972a42c9d8252a4864176914a2aa2faeb640f0562",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "guru",
+          "name": "The Basic Elements",
+          "version": "unknown",
+          "authors": [
+            [
+              "Gurujive"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -85,9 +158,25 @@
       "size": 71110,
       "sha1": "54f3cc1289603e63eaf11479904dfe9d70f69f84",
       "sha512": "efcd998899c2cea87edb66d5c6e6cd4c115f72bb39227db770d4bcc3d72656ae01a62774bc667990c42857a332bfdc74c42125161e7ee90685fdc92212893146",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "jarm",
+          "name": "Just A Raft Mod",
+          "version": "1.1.2",
+          "authors": [
+            [
+              "Mrbysco",
+              "svennieke"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -96,9 +185,24 @@
       "size": 338779,
       "sha1": "29494ff913918894e2bcc8cfc27c17bbbb0743bb",
       "sha512": "4cf76023f84d91a00ba94d577679dafc660e432be022b87c1f408afbf0bb745e481f620d329e667b99d6cb0610f93c340287074a4aec47b6cf7418f275604ed2",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "secretroomsmod",
+          "name": "Secret Rooms 5",
+          "version": "5.6.4",
+          "authors": [
+            [
+              "Wyn Price"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -118,9 +222,24 @@
       "size": 16703712,
       "sha1": "ba96a4fbcfcd3c365b754d8faddf10814805d030",
       "sha512": "e67bc9dcdd58f4ff322c8db4374d0afc0d0d99248212037aa08de41529b1ce26e48798eb3932653751fd3651967c6c253a2ceb767af7dd666ac4166cabcbe38c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "props",
+          "name": "Decocraft",
+          "version": "2.6.3_1.12.2",
+          "authors": [
+            [
+              "RazzleberryFox"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -129,9 +248,24 @@
       "size": 16709018,
       "sha1": "f8f8daba8d8a61b69e1e6c385d1aaff81f73a494",
       "sha512": "ac86a75e860d0fb25a917148033d9af472204fbf063dedf0b37814d1137fa5e8f7663d99a26602b1b480767affc34baabee863b0ba00a2827b605499b0b9295a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "props",
+          "name": "Decocraft",
+          "version": "2.6.3_1.12.2",
+          "authors": [
+            [
+              "RazzleberryFox"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -140,9 +274,20 @@
       "size": 1741669,
       "sha1": "87e694ed0722b4106242faf5dd33f7e86929ec88",
       "sha512": "df6443de6a4c5e40ea635e6d3d3b25dcf60f9c53ae0377eb9db3c7c1b08b63f326d30e3178cdf3b2cdcbe1d26041465714835c77690e4fc1ecceecb735f62cd3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "malisisdoors",
+          "name": "MalisisDoors",
+          "version": "1.12.2-7.3.0",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -151,9 +296,24 @@
       "size": 1196414,
       "sha1": "03b7311bf04568725084388d6695a9ab128b3e72",
       "sha512": "6cd90ff5e10881d84a6e0a8585b404f80667bc9a5a0f57239303e490bc9ae23e57488fd75d0b5d995a862ce48261da1b73d076131944fd43848fe56ae95e6ce9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mutantbeasts",
+          "name": "Mutant Beasts",
+          "version": "1.12.2-1.0.2",
+          "authors": [
+            [
+              "Chumbanotz"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -162,9 +322,24 @@
       "size": 6338722,
       "sha1": "0388c21950468097cc92ae57784f07ee6e8a3b42",
       "sha512": "b12cbb22830f2d6955f33a6aee3fa6c8f98c908df870de7e0e753acacb172a59e80a79723aefe3a07c0e3482ca4809daca7ee5dc25374510f8af880ac46e7e25",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "imsm",
+          "name": "Instant Massive Structures Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "SimJoo"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -173,10 +348,11 @@
       "size": 1181768,
       "sha1": "283aa3dafe4e6032323fd1b4c950a202dece4dcd",
       "sha512": "108b5e86654912e1baaa38406289a1065fb5d4b9bff8c41b94194b5557dec933f56cbbab9ef7124d9663c6c8a2edce40b70bc55a1cf951886c529ce05adb4174",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 4 column 66 (char 119)"
     },
     {
       "file": "]-Soviet-Era-0.4-b26-compot-edition.jar",
@@ -184,9 +360,24 @@
       "size": 3278262,
       "sha1": "1669a3ef0586ad9bd850e553c3580df739a433ec",
       "sha512": "32bdefc2fd821161422908158f33a0844f0186a0c4734e3b6192090692404d465e3486e5105098f1975a1a84332aece9fd0693cf85806727f66ebb69a348eae5",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "soviet",
+          "name": "Soviet Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "LegendGamer"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -195,9 +386,26 @@
       "size": 1204813,
       "sha1": "aefcdd58a7320ce1f0b7137d41cc00eb5cb22301",
       "sha512": "83fd059d6ac0f14a074545c9e82138411a865cd653a717a48b0cca24359ac0fa4b8de99b57232be5c198fd4ccbbfdfc010f5b77e41f04a6bf8d7be8c5f90f7d0",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "stupidthings",
+          "name": "Stupid Things",
+          "version": "1.1.6",
+          "authors": [
+            [
+              "Furgl"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "Forge"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -206,9 +414,24 @@
       "size": 400208,
       "sha1": "a6ff1eeb31ddfa7f5ed4605e53b0efa9fb4feea1",
       "sha512": "07a47941d513d544e2f34e8cedff1c38b370a51cbc3dea7ebb1f9f54ea090d1c7595a6cc7c8a9e882272175f3802ff44bc3e0d087e2b4f1ed96b14cbda750d8e",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "xlfoodmod",
+          "name": "XL Food Mod",
+          "version": "1.9.2",
+          "authors": [
+            [
+              "mariot7"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -217,9 +440,24 @@
       "size": 2139906,
       "sha1": "67d58525bf858bbce303343c22bec62af38d4a84",
       "sha512": "9fe3ecbb9bbeb5d06eabbaca1ddae9d2e50a756e6088725bbed9058b87640737ef97b90c0514b3b7f22b34d5b29748423957fd8ed5b6e9346b74250565cf88f6",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "vehicle",
+          "name": "MrCrayfish's Vehicle Mod",
+          "version": "0.44.1",
+          "authors": [
+            [
+              "MrCrayfish"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -239,9 +477,24 @@
       "size": 1525673,
       "sha1": "f9b0ff733d8544b6c1e7e4450022492bbcd9ab98",
       "sha512": "44fbd1e4996963cb1069f90d50cad7d97bf594ae0a40babaf6b2d288b9869336e62fb6689cda9a08557f4d4a26fbb333fffb912b87279dec628142a43bf13f33",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "supermartijn642corelib",
+          "name": "SuperMartijn642's Core Lib",
+          "version": "1.1.20+a",
+          "authors": [
+            [
+              "SuperMartijn642"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -250,9 +503,24 @@
       "size": 2081580,
       "sha1": "5422e0b0003ad45c443f03d928f47f838828f737",
       "sha512": "a81d300d60d95110d02d55ed23f15b84ba88f4a6e6d1f5d7e95a296bcea94c79e16216c06cb57cbc6f67051ff58a39358d86612390887bbc06bb4151f98c554c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "alet",
+          "name": "A Little Extra Tiles",
+          "version": "1.0.10",
+          "authors": [
+            [
+              "_Doc"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -261,9 +529,24 @@
       "size": 16704482,
       "sha1": "267c7acea63d11f150b1a0fb437ae045f2674eee",
       "sha512": "dc289c25e9547811b0e1374323bb9492afc7f9e2575185df35a3147c46581d238f114cd13bf43087b46e46d18bc35b53baf49ec2c222d742222a37e5996ca03a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "props",
+          "name": "Decocraft",
+          "version": "2.6.3_1.12.2",
+          "authors": [
+            [
+              "RazzleberryFox"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -272,9 +555,24 @@
       "size": 169749,
       "sha1": "c33ddf5660c2a1c39537bd6552b2cdd73b654e18",
       "sha512": "f4e174c40f6d269e002efaa1cef843e9f1b779d018aadce045a73b32f78817eae6ad51aae346cdbc4e29dea65aaba088ddfcd053fcf11c795d8f24cf9370d0dd",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "examplemod",
+          "name": "Example Mod",
+          "version": "1.0.5",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -283,9 +581,25 @@
       "size": 15694,
       "sha1": "74c70e2b3f1682a5e006ce6130e813d650a76ed1",
       "sha512": "48cc2c0fec3fcc8d3ac6b2c657c749a2c2725fa4de0ef57f9bdb6bdb248ebbcafb64d648c15b21523e8027d01e304de43ae06c7312cd3aea0a87dc09a5562eed",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "acid",
+          "name": "acid",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "Undercover_Luk",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -294,9 +608,24 @@
       "size": 6536,
       "sha1": "2b36b62ce4c9f268254f7fba0cedc69a57ab6eb8",
       "sha512": "a19669078763aeeff036c7bca79b2d4e58c7e0a8ca33804ed54f03681f68734d6edecd5aba522c5213a1990149ab38715636c1657ac1461c21586e63c3b7a179",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "salwayseat",
+          "name": "Always Eat Mod",
+          "version": "1.1",
+          "authors": [
+            [
+              "suppergerrie2"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -305,9 +634,25 @@
       "size": 7596002,
       "sha1": "91c948e86ee48bb7e94429ef3d84657559ab985a",
       "sha512": "955171a5c802ce5d6b658434d82889b7bf2c4bd34e931dba0a0815819d9d7fdf77bcdad6d1150214c984b8becbea8dae90239c8da47f8d38a8f0aed62811345f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "any_dimension_mod",
+          "name": "Any Dimension Mod",
+          "version": "1.3.4",
+          "authors": [
+            [
+              "luxluxdev",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -316,9 +661,24 @@
       "size": 526351,
       "sha1": "478f82fd24180d134de2cd4361579606d192b99a",
       "sha512": "41bccc8e7fa034901358b7a257c0bb6effaddf841afe6221013176d800ec092f917ab6d969f38d2c090fef891436d729e57e7414b1cd28120b7eac3469ef92c7",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "aperture",
+          "name": "Aperture",
+          "version": "1.8.2-1.12.2",
+          "authors": [
+            [
+              "mchorse"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -338,9 +698,24 @@
       "size": 186686,
       "sha1": "9db4558bc156fbcd201625c6ccb0df52fec52c0f",
       "sha512": "4e3bf1d4cb18f1bf03a8a156571e7a60e65126a809005f067aca24e3b05c137af23b421b82487a96b12d6dd425e7e37d51822e1cdba3904e505f3eb3e17e1156",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "aquaculture",
+          "name": "Aquaculture",
+          "version": "1.12.2-1.6.8",
+          "authors": [
+            [
+              "Team Metallurgy"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -349,8 +724,22 @@
       "size": 919709,
       "sha1": "520387ff7daee6bf9275bfe60c2ab5b6a6eb7bed",
       "sha512": "5a6a2298ed004908c73cf2fdafcf75ae2da3615495a8fa174e6643bfe636eec7c5d71845beb1cca02950ab27a72572fb5dba169d42717c0cd6dc32d905927f46",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "architecturecraft",
+          "name": "ArchitectureCraft",
+          "version": "@VERSION@",
+          "authors": [
+            [
+              "gcewing (Original Developer)",
+              "darkevilmac (Maintainer)"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -360,9 +749,25 @@
       "size": 426457,
       "sha1": "ba1a3370bd3e5f4f64f5e0d54067fa88e85be782",
       "sha512": "4fed7b3a4501faee723b76ba8270fd84dafc3ba8085afdb11fa034919b6f8a667d92a44be85340e01a016531329d64fccc34e7a060a5b370de94b9ae8d3192b2",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "asgardswords",
+          "name": "AsgardSwords",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "nemezissfpro",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -371,9 +776,24 @@
       "size": 102399,
       "sha1": "bd04f75a7942976e4580f48683f80d48af39e3fb",
       "sha512": "bc6539dae7679798963a1aa119f36e0722a82d24941bed20b1262fb6af2e5ee5e9730b39d7cb323b70c1c4ae394eeddd3150238b2c73faf8ba4d05e24bb8117b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "astikorcarts",
+          "name": "AstikorCarts",
+          "version": "0.1.2.7",
+          "authors": [
+            [
+              "MennoMax"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -382,9 +802,24 @@
       "size": 108306,
       "sha1": "267269ca7f1a71fb3bb35bdb8e61702a4da6263e",
       "sha512": "863f62eb54bd5b545a136c2b3d00dfa0a0788ca65257507238b5f3af85ac8419697ec3f566bb11fb1ad787f0fa05184a22633de83953c1c01ff23b99b1f190bb",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "autoreglib",
+          "name": "AutoRegLib",
+          "version": "1.3-32",
+          "authors": [
+            [
+              "Vazkii"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -393,9 +828,24 @@
       "size": 226395,
       "sha1": "fd12c9a8e140b6310657a54a89243a21a07451e6",
       "sha512": "99113f14c6f233f0f1bc1274b384df18f7bbb3114fa301beabcfac6263d7edcb4d4b34bda7edc0bccc6a0fb7a23c64f272b3b14d8e09f38e0eafce20c09f8644",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "awesome_diamond_tools",
+          "name": "Awesome Diamond Tools",
+          "version": "3.0.0",
+          "authors": [
+            [
+              "Sasha Wai"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -404,9 +854,24 @@
       "size": 16720891,
       "sha1": "1106bd88d82ff80756359df09e4b1f67aca81eed",
       "sha512": "59a9c1cae3910de47f5a7628990f9f2fda3b45d0762db36f2904fd0a637e44c80af8a2c1f10da475ef5b91abfec61433b7509d8e7a74f14fb9cc5d8ae90d0269",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "props",
+          "name": "Decocraft",
+          "version": "2.6.3_1.12.2",
+          "authors": [
+            [
+              "RazzleberryFox"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -415,9 +880,26 @@
       "size": 3833144,
       "sha1": "8a27579961fa4254302036b113219abe1a7a45b2",
       "sha512": "9acbef02028bdcb850ef575dbcd978c9592b59f21ddf277a3f43cdacbc08b63e453bbef9b972091ff3adbdaca9112c19aa51df251082c2f290f7b8bb665cd7d4",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "extrabitmanipulation",
+          "name": "Extra Bit Manipulation",
+          "version": "1.12.2-3.4.0",
+          "authors": [
+            [
+              "Phylogeny"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "chiselsandbits"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -426,9 +908,24 @@
       "size": 10116299,
       "sha1": "b38c819e186a473540da021ef9571f3c263c3014",
       "sha512": "1bd7cd906845225fc3e4ffdb217f77e227a81fe79b1ca75297a3e9134614466a4aa40d29f36873cebbb66c14ff725384d8f9c7f0e2dc74018e663454f95fd772",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "spectrite",
+          "name": "Spectrite",
+          "version": "1.6.6",
+          "authors": [
+            [
+              "Samuel Harbord"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -437,9 +934,24 @@
       "size": 107028,
       "sha1": "6acb5c72913afc584710a03c306bc3a5fd915c6d",
       "sha512": "21784a3f9b307cb98b0d491d8a3b46aa5b03a079558a503f0c3119d29cf59f891a8e64b08b72f05c79ca3fad93cfe812b08bf042255e65bf8ad27679c9ca6628",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "baubles",
+          "name": "Baubles",
+          "version": "1.12-1.5.2",
+          "authors": [
+            [
+              "Azanor"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -448,9 +960,24 @@
       "size": 34463,
       "sha1": "4d51226db99d8bbe421e086c525cae7cd35953bd",
       "sha512": "97c2ecc15a386897c72a06d6d33a55a4d77a0358975129f48fd7d48c4474d11ff2c959b53ea85ca7c14618e61486934e7e12fa16609aecceb07a80ba55f6107f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "beargryllsfanaticupdate",
+          "name": "Bear Grylls Fanatic Update",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "PK, MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -459,9 +986,24 @@
       "size": 64179,
       "sha1": "b6def89c7c3821f906ad3ac3e1876af8396616e8",
       "sha512": "0e158722e39da1c68c820314870ea3909dc66597c91789237694e098641c754af836fdb416936c3f0509918c7c00b2cee6dafcabdc944b03e38952cd97303058",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "bedrockminer",
+          "name": "Bedrock Miner",
+          "version": "1.0.5",
+          "authors": [
+            [
+              "XxRexRaptorxX (RexRaptor)"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.0,1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -470,9 +1012,24 @@
       "size": 37657,
       "sha1": "a9463fed7357f39515707b5bbb4cac780916abf5",
       "sha512": "a90ed0b665507e434ede0a6c1521bd106fc483eb3260772d080e4c9f55dc7319d69480048a4e96ffe2adc390483b7588ffa7a34e725a57d44ad17d9ccc67f9ea",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "betterbiomeblend",
+          "name": "Better Biome Blend",
+          "version": "1.12.2-1.1.7-forge",
+          "authors": [
+            [
+              "FionaTheMortal"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -481,8 +1038,21 @@
       "size": 5122856,
       "sha1": "74d9f70c5fead2c17054953fae26af8d9fb7fd84",
       "sha512": "31580e74d5edfa018a67ead85b21af13a6646801d0c12a5f5bf90ee0eca7fe814e9ba6cfcbad9fa0764522a7c87eea28169eb5c62965215eff86031c75300a26",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "bibliocraft",
+          "name": "BiblioCraft",
+          "version": "2.4.5",
+          "authors": [
+            [
+              "Joseph 'Nuchaz' Sinclair"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -492,8 +1062,21 @@
       "size": 1491678,
       "sha1": "cbfc400e697ccd12a3a09cfe6e438e6cf3084e84",
       "sha512": "1f8b8c06e36e54dc43eed01cdd4b179e5f5b317de29d6f1e47ae87ceb7c9a1030bec428a821622cb8746a9457c0af9cfcacd39dcf8b1dbb561257e0eca8ba2e0",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "blackholestorage",
+          "name": "Black Hole Storage",
+          "version": "unknown",
+          "authors": [
+            [
+              "Zeitheron"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -503,9 +1086,30 @@
       "size": 1965333,
       "sha1": "6bd1b06c68f5fba9d2feb951302f262d5f76fa47",
       "sha512": "fe4cc828971aa6ee2581fe4672e78974dcc6f21d05dde010fd6447e250339a9f368e4bf129091b93b2ee6aa4ad9af4fc1f26d286767af81a32d8c715435d532b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "blockbuster",
+          "name": "Blockbuster",
+          "version": "2.7.1-1.12.2",
+          "authors": [
+            [
+              "mchorse",
+              "Chryfi",
+              "MiaoNLI",
+              "Evanechecssss"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "mclib",
+            "metamorph"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -514,9 +1118,25 @@
       "size": 104936,
       "sha1": "fb2d986a9fa94e16410a1f769d61212da69d98f4",
       "sha512": "cb95deb79254be4e332d20ee6bf55b0b0e36a8f854e6af75b56e400f4d345f8c936a9b501b1f9c221dc336fcd092a25ca12bba22bfb033fb613e975d3d637bd4",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "blockcraftery",
+          "name": "Blockcraftery",
+          "version": "1.2.0",
+          "authors": [
+            [
+              "Elucent",
+              "EpicSquid"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -525,9 +1145,24 @@
       "size": 3861836,
       "sha1": "b94fb598ded5da8c9b0d761963d21d9f96d600c2",
       "sha512": "d4f71f210550c7ff75e330f869bd64d94c0fdf3f8144c78745e9838864aeb78ac0211f40b02f22493cc8b2ec90672fa6136f3ce285d9dcc9b4bf26016fbb187d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "blocksalpha",
+          "name": "BlocksAlpha",
+          "version": "1.8",
+          "authors": [
+            [
+              "HadiBuilds"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -536,8 +1171,22 @@
       "size": 266636,
       "sha1": "83a1864dd78f48102609849dd36866d6cf32b907",
       "sha512": "a3217d1072d98c9c3ff2d9190a7c37cc81aad390179ac72abea7edea3485c6f2851a6cc5f94f07c229d5ac1fd78db58f558b45a299ceaae11ccdfd1aa351fcd7",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "bookshelf",
+          "name": "Bookshelf",
+          "version": "2.3.590",
+          "authors": [
+            [
+              "darkhax",
+              "lclc98"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -547,9 +1196,24 @@
       "size": 145706,
       "sha1": "8663ead5f15c8d604bfd16399ef081d1eaef591e",
       "sha512": "a5f5a8a70442641dff49de94d04927cff180cd2cd89434c80836f6976c8e912c208cd44ba5950ffdd28a9534fa8f2e6bd2d4f72834fc0f4eaf6b8886ef035203",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "bookworm",
+          "name": "Bookworm API",
+          "version": "2.2.0",
+          "authors": [
+            [
+              "SoggyMustache, Knightworm"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -558,9 +1222,25 @@
       "size": 509442,
       "sha1": "fbe9253bc4d6d530569066f453347d8d880f3551",
       "sha512": "37d3b0daacbc9a1d2b3d40f2657c717fdcc9b4a748c5086b855e5eecd1353d2c3df73160693f689f453849fa899e141b471c0578ab05585382244f6d2d56740a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftbuilders",
+          "name": "BuildCraft Builders",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -569,9 +1249,24 @@
       "size": 112459,
       "sha1": "d3a903d81245b1cdda799a0e6824ca9e0f376eae",
       "sha512": "0b5100e23c392b9b298ce27aecaf2bc1ef281cda61b3b5dc7670def1477670c085cd028824aac18089dbc98ae90575b05665b1779b6307df8d8e1fb2ee67e726",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftcompat",
+          "name": "BuildCraft Compat",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -580,9 +1275,39 @@
       "size": 2823423,
       "sha1": "a1af189d976ca0c4198ad1414ad303902dd7cb18",
       "sha512": "d912ddf6334888112f4069fa08f1815bedd8e01b4f977ec1bd0c2992eafdd97b204ddac13c05de1caec1dde776e3bbcd1a461a4704f6b0c9cebc48c977ca8f4f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftlib",
+          "name": "BuildCraft Lib",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "buildcraftcore",
+          "name": "BuildCraft",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2",
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -591,9 +1316,25 @@
       "size": 209778,
       "sha1": "8b395c7944f9e936dfb60f776a1a0b21cf1c90ae",
       "sha512": "e59fee2b81ffbe424e4f27015b3bf419d04fa6aba463350bade13f7f3948b52313aa61943ba2f46a889b187c9997c52a41564b4e14a56b9c4ebc24ee1a51fd64",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftenergy",
+          "name": "BuildCraft Energy",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -602,9 +1343,25 @@
       "size": 243225,
       "sha1": "61d2691a379fbed934c4422a8e867630507f283d",
       "sha512": "594600ae1d2454465c2dedd6025079c57eb538f72a05efbcc056bcabbce0e680c6c06688e0ee9fa6ef36e24e4a85519f62adfec8012622f2ea8d9172762c528c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftfactory",
+          "name": "BuildCraft Factory",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -613,9 +1370,25 @@
       "size": 114902,
       "sha1": "72bfb402cd4d663340ed2e8851c28458ab8fa3f7",
       "sha512": "c85b5cebc2e9734478b9e416e4b5afe6d04d0fefb019bec977b22a53bed6fd77a132b627356a75d5e68729ea71f7937d285f2cf18d266fd61b73d98dd2daca66",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftrobotics",
+          "name": "BuildCraft Robotics",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -624,9 +1397,25 @@
       "size": 299247,
       "sha1": "3e0dc090e60e4b4a5b1d2df8222524d0f7ef4a44",
       "sha512": "c6de77ed3ac7cc83df302c212685770211ed07a7850407fb0115260b08dd9b27772356a06c6f48cdf15cd58690c2748d84a12a0c6cf45c57faefb4ec99fc9d54",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcraftsilicon",
+          "name": "BuildCraft Silicon",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -635,9 +1424,25 @@
       "size": 543349,
       "sha1": "890254491c97ba2ab84b73443e974bb8f31ab05b",
       "sha512": "df9e711f418dcdbc10a61caa5f0b0292599abc06c946692ca5b34341acd27f991caff5a46b844ffa5cc668074c35422684d75269749156148e9601d73186402f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "buildcrafttransport",
+          "name": "BuildCraft Transport",
+          "version": "7.99.24.8",
+          "authors": [
+            [
+              "SpaceToad",
+              "BuildCraft Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -646,9 +1451,25 @@
       "size": 3450131,
       "sha1": "3501a97b5ef6779157e845e9421c0033b73ba194",
       "sha512": "08523b1ca600dd99621c69ef7d3a993c07775bfaca0e81dd39e4d13307215a5a462de1c8b0ac3d50e1d5bacfedfc6571c09b9d1080c09a3db29faf562993601f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "extraons",
+          "name": "Extra-Ons",
+          "version": "5.1",
+          "authors": [
+            [
+              "spjoes",
+              "Dbrown55"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "[1.12,1.12.2]"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -657,9 +1478,24 @@
       "size": 185213,
       "sha1": "051d68709dfebe932df01fb29183a68f3b4013b4",
       "sha512": "110013f0f9ef98f408948693197f6d57a559b37b5243ee879731de5527a93a9e6f7e27a9df92b1516ae5e6af7d787a9420b41468357d27a8af9104b1dbb65bcb",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "gm",
+          "name": "Gem Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "Tom"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.0"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -668,9 +1504,24 @@
       "size": 481475,
       "sha1": "b8a2c22cdce8fa1c53c484624a26d50dc89bc125",
       "sha512": "2fdd7f8fb93b6fb1786b2afcbdd62e3f73c0fa7f8699891bf4a8808d832310d8c7d507cdc2b15850f7f508fa09bd052e3a4a06a2eed95d16c62026e33bf09cc6",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "locks",
+          "name": "Locks",
+          "version": "2.5",
+          "authors": [
+            [
+              "Melonslise"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -690,9 +1541,24 @@
       "size": 124352,
       "sha1": "56dcc457fba27d0f56c61557ac49ced4f3e380b3",
       "sha512": "09fa5080fc147cbf5dd947c1b8e1eabc19b8cf78c08aaca7dffde0b0f3d9c58d87f5d894fd9617b0c470eab93d15d79bafdfe172898e58ab7a2da1721d1922bb",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "camera",
+          "name": "Camera Mod",
+          "version": "1.0.11",
+          "authors": [
+            [
+              "Max Henkel"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -701,9 +1567,24 @@
       "size": 309188,
       "sha1": "6b48020b113f227d92a2d5ea3d763c9bf6196554",
       "sha512": "a16b7805ff74b6138004b6f1f3ffcabacaa7e77cc498229ddae0cae54945eefa57c19f4296a70f629a90b83dbbf6f42f1e2e5d8ee75185e7341c6220f5e1ca94",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "carryon",
+          "name": "Carry On",
+          "version": "1.12.3",
+          "authors": [
+            [
+              "Tschipp, Purplicious_Cow, cy4n"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -712,9 +1593,24 @@
       "size": 1355621,
       "sha1": "f194b8a30b01821e661206c6277e05e11bdc57ba",
       "sha512": "c1baa90b74d338adc4ba4ab0cd974ee0e02010af23a557200abe4cf17c2d59168c0f5474ae82eae365e788b09b003b4bd21a6f6446a2d430d2e6b52fcc540a8a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "casinocraft",
+          "name": "CasinoCraft",
+          "version": "Version 9",
+          "authors": [
+            [
+              "Epidra"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -723,8 +1619,23 @@
       "size": 96859,
       "sha1": "5ed3dd5fd1ebded57bfe525b4ece11232bd14e5e",
       "sha512": "4711328d97ea49ae9090f145609c4ac2c69e6bc1bf4605f7df2ee50db4b01596fbcfba3b5b8ad6dc38bb56e240995afaf2f94ce2e7a9fb3bae66dde581520a12",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "chameleon",
+          "name": "Chameleon",
+          "version": "1.12-4.1.3",
+          "authors": [
+            [
+              "jaquadro"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forge"
+          ]
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -734,10 +1645,11 @@
       "size": 66114,
       "sha1": "d868e9acf764d7472b2df0d6e9c7dd2198b51c32",
       "sha512": "839231768cebfef6f380a6a7ea8f9a9e530299cf60513d16a44c90efad217577d0e25a9e2ce48de40d6498f8163b0f4d784976bff18a5df478c28269b3c5cbde",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 5 column 62 (char 117)"
     },
     {
       "file": "Chisel-MC1.12.2-1.0.2.45.jar",
@@ -745,10 +1657,11 @@
       "size": 4755282,
       "sha1": "d378cee9195841ea78bb9800f543d718ef2c60ef",
       "sha512": "c8b7b9e25e9a37cd35c78382c9143801ae9aadc8e2a873c95fd9df22c97d5ddd6c3d4fe855e14575cbc0a7204064c891c4a9025e352008ce59abf7b46b6a77b9",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 11 column 53 (char 384)"
     },
     {
       "file": "clientfixer-1.12.2-1.9.jar",
@@ -767,9 +1680,24 @@
       "size": 13792,
       "sha1": "6ea78bea8006e3924bc37c2aef0115134c8af07b",
       "sha512": "2a72aa558da9a214e209bd7d8903aa9cbc7e9d54665097b2770ae9cb4113f101ff52d04b9459510cede3aa33ed535111a1e9b26e38f334b7fa768e5ab59ce0ad",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "clumps",
+          "name": "Clumps",
+          "version": "3.1.2",
+          "authors": [
+            [
+              "Jaredlll08"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -778,9 +1706,24 @@
       "size": 84908,
       "sha1": "8e5485ea81192fdb82a64392491da1dd97dc0d10",
       "sha512": "f55729c05d603ee52afee30be134a60c6e4e0828bc5763131732ce254e9e4ef4a79e27d1042a15adf02c84d1e19cb2aade9bef797e1da732b284892459e903a3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cmdcam",
+          "name": "CMDCam",
+          "version": "unknown",
+          "authors": [
+            [
+              "CreativeMD"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -789,9 +1732,24 @@
       "size": 28654,
       "sha1": "e8dd0cb01d9d91f22894d69c7d0b6df2776832c4",
       "sha512": "81a28ecc58c202b2d56a4018e8e3cf7c7952004c467886d2f5d7283ddf5278cdf95638641ec5f6b15f9e05276dc0ddca36058ad4ddbd3bbbeb25c7a26479d023",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "coffeespawner",
+          "name": "Coffee Spawner",
+          "version": "1.12-1.0.2",
+          "authors": [
+            [
+              "Ruuubi"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -800,9 +1758,24 @@
       "size": 40064,
       "sha1": "5fb6a5218368586e11e1e2482c0312e66775848f",
       "sha512": "e5728c25278ee5180e3180b28d735b7618dd73125640dd0838fc91954413c214c518aea799417dfda9075b044e5ccb48b51cdd2f6f5d3171d0f4a4ff9e967e46",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "colorfullamps",
+          "name": "Colorful Lamps",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "Razzokk"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -833,8 +1806,22 @@
       "size": 54585,
       "sha1": "dd9b58d8d9b2279936fc14df1a65629c3fa4d22d",
       "sha512": "406ed3b711457cd747feeb3222fc69b71b3afd24671530567628885ac268f2c246945efb4608d6ab4369fdb27466b53db1873f089c35a546acff4d0dffc2f1e3",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "costume",
+          "name": "Costume",
+          "version": "1.0.4",
+          "authors": [
+            [
+              "Darkhax",
+              "Wolfy Paws"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -844,10 +1831,11 @@
       "size": 66271,
       "sha1": "35fd2b820855acd895a27d32517c6276cd9a0c4a",
       "sha512": "c1dc364755f2b5fc3f8736257e919d45c2170e512e6a030994695030f52392993b213b897d06cfcf38e2e90177a4d40538eed3c861ddfdc4199ecee853512412",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Expecting ',' delimiter: line 6 column 18 (char 153)"
     },
     {
       "file": "CraftTweaker2-1.12-4.1.20.jar",
@@ -855,9 +1843,25 @@
       "size": 1363036,
       "sha1": "5f0699d9dc850ce29fae8329e4b7089a88cd1fb0",
       "sha512": "cf762f28d87bf3f93e649a1b7f879dfae2f707f1588f2176adbdd7704aa8d44c512dd402a7bc49cd941f385af9c1a090f47823dda4290578915e00f33c9e4957",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "crafttweaker",
+          "name": "CraftTweaker2",
+          "version": "1.12-4.1.20",
+          "authors": [
+            [
+              "StanHebben",
+              "Jaredlll08"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -866,9 +1870,25 @@
       "size": 1321137,
       "sha1": "2c60a20ae9c9431a3b215a331c2b2af7fa3a060c",
       "sha512": "a2e063f4b66a7f2e9bb3d09bdc62224e828d022737a6bbbd32b0d6329cbe6b72a5057761a1dca41db9dc2c1d7f1bb34324f94977810ba405a5947b083ff038a2",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "creativecore",
+          "name": "CreativeCore",
+          "version": "1.10",
+          "authors": [
+            [
+              "CreativeMD",
+              "N247S"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -877,9 +1897,24 @@
       "size": 32056,
       "sha1": "0390959650defd42038d4b591879299d8f248a53",
       "sha512": "65f41e82a387a641abf950dc82357d45e5588e22037dab7b1d92da17d86bb352d8c6ddb761790a74d0bc329073ccbccfe31b4e38dbbcbc4a4ae48db8d41eff81",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "examplemod",
+          "name": "Example Mod",
+          "version": "1.0.2",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -888,9 +1923,26 @@
       "size": 199045,
       "sha1": "892e0788531269bfa2f356e4e12825e19d4e5412",
       "sha512": "e15d82e8d4d6634aecb0e78d1e950893b4828b05002de3ed2ea35d6d91f2b1d3a1a9897239816a92e85219405431c2b41388a427eb3338b87f6b49726f2377d9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ctm",
+          "name": "CTM",
+          "version": "MC1.12.2-1.0.2.31",
+          "authors": [
+            [
+              "tterrag",
+              "Drullkus",
+              "minecreatr"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -899,9 +1951,24 @@
       "size": 20544,
       "sha1": "145f89b1f70dcff950bc4a7a41c3f65652fb9e8b",
       "sha512": "f4c64ca972b17e3c8ee90064c26c1f2d5572db44349dcb5ec2bce99e7958e001b4795928af7b5f440100a47e192a30409aa84529140c484071c9968e345940da",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ctrades",
+          "name": "Custom Trades Mod",
+          "version": "1.3.3",
+          "authors": [
+            [
+              "supercat765"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -910,9 +1977,24 @@
       "size": 126699,
       "sha1": "8be30f1977cd9df566dfbae2977793335e576591",
       "sha512": "6ff79bef778a5b4af863afe44f2e55ebb2621e1d2cd3e83bffd974070b3006a24300f990f55a8fcb15ce87541162f28bce560f62950a57eb32b074582729ba5e",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cucumber",
+          "name": "Cucumber Library",
+          "version": "1.1.3",
+          "authors": [
+            [
+              "BlakeBr0"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -921,8 +2003,27 @@
       "size": 1857744,
       "sha1": "a93b22f89931837823f758c370166b9827252c41",
       "sha512": "0fb0c2595793978c6bd5ef6e32471d08f115bd0c9939f221baf36b8dce02b8db69ca951adea31743b6f997ca33066880a8799efcd2b5afba9c6c5c0d21d1ec0d",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cuisine",
+          "name": "Cuisine",
+          "version": "0.5.22",
+          "authors": [
+            [
+              "Snownee",
+              "3TUSK",
+              "YurisCat",
+              "WZD"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forge@[14.23.5.2768,)",
+            "kiwi@[0.5, 0.7)"
+          ]
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -932,9 +2033,24 @@
       "size": 101347,
       "sha1": "08b6d4dbe26ac0772b75803d0a740a62f9bb6df7",
       "sha512": "d764f5f9623e4148b98b69d008e644b1d6c49e8ee2750a7b0d2f628f58bbab57b1aebf596d0603307d8c6c69237e2c0c54bb3fe56f695e08fe93c75db1a30b23",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "culinaryconstruct",
+          "name": "Culinary Construct",
+          "version": "1.3.4",
+          "authors": [
+            [
+              "C4"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -943,9 +2059,25 @@
       "size": 1056580,
       "sha1": "cc9273e9497134632d9aa65e97ac57311cc8dcbf",
       "sha512": "940274aad4abbf53a174bb7aca083ae8b8c9dc822b237b3129a6490d9b7b7138ad377c263652b4453543f6f68a90829c59742b1803f2b89487f0032429ee211b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cyclopscore",
+          "name": "Cyclops Core",
+          "version": "1.12.2-1.5.0",
+          "authors": [
+            [
+              "rubensworks (aka kroeserr)",
+              "immortaleeb (aka _EeB_)"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -954,9 +2086,24 @@
       "size": 139511,
       "sha1": "d570ad543b7210a1775ea8951334ba2330e2e35a",
       "sha512": "6f04e10f91de13f2c0154350bc9d00234ed512a7aaa238d65ac23ce19663cdeaf9a5771b547cac0d5158fe30a6b2460bcb381a4a6f3755eed94b5b9966c01ee7",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "flatcoloredblocks",
+          "name": "Flat Colored Blocks",
+          "version": "mc1.12-6.8",
+          "authors": [
+            [
+              "AlgorithmX2"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -965,10 +2112,11 @@
       "size": 531482,
       "sha1": "e8e52a917932c99b2ff37e313325137ce4b9bcec",
       "sha512": "6df857f014fcc8c778fd0a9b6ae3746ac445fddac6af584ae010c6d3dc100660a114f4db1acd04446fb627ea94c0684eaed4cff2f672127a5fb3a0388fd2901a",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 5 column 58 (char 138)"
     },
     {
       "file": "df-roads-1.4-mc1.12.2-compot-edition.jar",
@@ -976,9 +2124,24 @@
       "size": 46281095,
       "sha1": "f5f3c3de1c1d9a53fbdeec0c9533a33e5b42d62b",
       "sha512": "3ee14c8855cd7c42425f4ba8c9cf32934f873ab21a898fff44bcc3177986271774d287f9d205616664ab781b9843fb0125d4fac27f2654cd433cda35413b87ed",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "df-roads",
+          "name": "derfl007's Road Mod",
+          "version": "1.4-mc1.12.2",
+          "authors": [
+            [
+              "derfl007"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -987,9 +2150,24 @@
       "size": 801797,
       "sha1": "9b1db59fdb6b1875360ba5835fc9d818e8b3eca5",
       "sha512": "d00e9c2dedb562912aaa967e4dc08b4732ce081658279678a29a71e83de121d23319155242a4fddb865551c98268e58c2918ffcdbe0aa9e429ae1c91160a3e0e",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "doggytalents",
+          "name": "Doggy Talents",
+          "version": "1.15.1.6",
+          "authors": [
+            [
+              "percivalalb"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -998,8 +2176,21 @@
       "size": 344798,
       "sha1": "0c401fc42fca81685f9a72bfdf7b11f15e4a2bb9",
       "sha512": "20cbfffa6f9c7f3707a02082d0dd90da5ec73524d4e4ac01d26e40ecc1203e152938630573ace34cc5e89dff48a3ad5d6e781c0150ea83e14d323e617dc7c6e6",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "drones",
+          "name": "drones",
+          "version": "0.3.1",
+          "authors": [
+            [
+              "vadis365"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1009,9 +2200,24 @@
       "size": 106292,
       "sha1": "a092c608edfb1ac11658e1f2a0d3f5c24c7bde8f",
       "sha512": "6a9c0041786814055e7eb33b5c23dcc5f987b03769f5458ec517e9b9b069071127047769785b27f045b9b155bdcf1c9d600f28f9abca1cc3f4a5dfd987849c44",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "dynamictransport",
+          "name": "Dynamic Transport",
+          "version": "1.0.2-alpha",
+          "authors": [
+            [
+              "Tarig0"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1020,10 +2226,11 @@
       "size": 10881050,
       "sha1": "c5abfd9b95a769df4ce68fc248d806659e4ad635",
       "sha512": "84946c98253d7253bb09f956a772da4602cb98d78248cb457ee87783eaf19e1a16c88b8df314277a915532e5d70f5651c2314bbb6f21b609968a29139fa301aa",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 8 column 16 (char 208)"
     },
     {
       "file": "ElementalCreepers_1.12_v4.3.3.jar",
@@ -1042,9 +2249,24 @@
       "size": 98979,
       "sha1": "32a3bfaab73aff8592a1e7dbebfebf73cd897b02",
       "sha512": "a587ddf6b6086541eab8beadd5c44ff50e5148ce1fb903cbecdde46e6805c67fcdd154e36dcc292ce44c43b316b53208d444738d6a4363a17c79959f24abcf69",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "emeralds",
+          "name": "Pl3xEmeralds",
+          "version": "1.12.2-b2",
+          "authors": [
+            [
+              "BillyGalbreath"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1053,9 +2275,24 @@
       "size": 431237,
       "sha1": "a1bd44b5e82ce70dc4a883ef1ab150e5e8e8d8b2",
       "sha512": "aea325ce7fe80a9e2f88b63c01121121e34e98cff4b236d5dcaaca9724e1f8da626181393c70c2a00acfe2c49d4d9a218e140c253c5a89021bcfe7a742e4264b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "examplemod",
+          "name": "Example Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1064,9 +2301,25 @@
       "size": 9955,
       "sha1": "cd40d17f3318ef76bb2a63a98d481d7f6ba5e858",
       "sha512": "fea6bb88db496ec87beeccfa180a505cc2c1708d1f8b02b24336e82e4041cc77dc2db94b662a11130ed321960bd1890c1c2d6c63824b9322a5d1b29883186bdc",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "experienceore",
+          "name": "Experience Ore",
+          "version": "1.0.1",
+          "authors": [
+            [
+              "Cazsius",
+              "thePalindrome"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1075,9 +2328,24 @@
       "size": 372996,
       "sha1": "d8263a2e4f24914197bf49821cee7515f992f26b",
       "sha512": "ec00ee6ccb394afdb57bcf236fbb851fe41e8f848335f553abc648544560e793744ec833d788c92e880b6f44930bc117067934391925c988665a26fce7037e39",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "examplemod",
+          "name": "Example Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1086,8 +2354,21 @@
       "size": 271759,
       "sha1": "76e048f6de0589608227cb91e213be6225fc20cb",
       "sha512": "68ff5a8355a0abd18f074fac8e8b6ab6399addc00d920be0109502677aac89b2a772e35007d01fd145ed8e41610618afd896d3b2b8e3acf5bc9aa7a0a2a6205c",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "extraanvils",
+          "name": "Extra Anvils",
+          "version": "0.9",
+          "authors": [
+            [
+              "Tfarecnim"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1097,9 +2378,25 @@
       "size": 1017841,
       "sha1": "11243c81c8741a4b75f8396efe1c99375d9e0b1c",
       "sha512": "945f57b82ddcb40c3f019502299b02e31f5557f2b893bb996c06e1bc7e2b663816cddd48b15932e9fafc7508c613b1505a0e59d85e52e252826d4adc215c10be",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "golems",
+          "name": "Extra Golems",
+          "version": "7.1.9",
+          "authors": [
+            [
+              "skyjay1",
+              "MMD Team"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1108,9 +2405,27 @@
       "size": 200954,
       "sha1": "23ed78b55237d1ead295bcb21887a689b8772960",
       "sha512": "c87dbd38f93077c0bcbc4eacde5bb643b852cf0c71f7af97725ffd87d49c66c3ab13e474e48d76066eae1d64a833222a2122615cc3e8b1ff72f6fbb7fccd7ab3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "colossalchests",
+          "name": "Colossal Chests",
+          "version": "1.12.2-1.7.3",
+          "authors": [
+            [
+              "rubensworks (aka kroeserr)"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forge",
+            "cyclopscore"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1119,9 +2434,24 @@
       "size": 1161891,
       "sha1": "a7db03a36c06adea03dfb41319bfb14a60542497",
       "sha512": "c131d1826af97021f782d20ea429a1ea7f53e9977b1001cad2fcd6647f9607c4954d0c3432007732711e705d1f2bb73980730422180ac7f6a676e79dd95cb10c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "fairylights",
+          "name": "Fairy Lights",
+          "version": "2.1.10",
+          "authors": [
+            [
+              "pau101"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1141,9 +2471,24 @@
       "size": 1261388,
       "sha1": "40c861c55fb5ac525810e8fd317a443696a99ba6",
       "sha512": "7315c359f1021af36ef8c34f8f2a6ba5677cfa6a201cc38d298ad2eca645a992e2e615056f974f3a1cd109b945d6c1525db3c4b9dd246e7655fe1e885229a536",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "fancymenu",
+          "name": "FancyMenu",
+          "version": "2.14.9",
+          "authors": [
+            [
+              "Keksuccino"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1152,9 +2497,24 @@
       "size": 26635,
       "sha1": "cb783cacf4a367dc462af0e2b28a7e6306067bcb",
       "sha512": "340f8f59eeb8219264edc42de08017ba2c20a3dfb25d6053ca6f33cfa7e7222bea8c6f296f0d30f7f4ef0d75763defefe4e6452b3437ad4159f5892dc47ebdc4",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "fastbench",
+          "name": "FastWorkbench",
+          "version": "1.12.2-1.7.4",
+          "authors": [
+            [
+              "Shadows_of_Fire"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1163,9 +2523,38 @@
       "size": 314744,
       "sha1": "f5070d3d1bacf7e8975c0f49cb7ed44de70fbee0",
       "sha512": "fe48c6cdbd76dfaad14e40779f63c3e5003704a48fb77e1e320ff454368c0ed0bf89de5ff45f8f1bb38409b6d987461f75a9b6bca904091c8652cecc0a684ece",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "fcl",
+          "name": "Fexcraft Common Library",
+          "version": "1.12.57",
+          "authors": [
+            [
+              "FEX___96"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "tmt",
+          "name": "(Fex's) Turbo Model Thingy",
+          "version": "1.12.57",
+          "authors": [
+            [
+              "GaryCXJk",
+              "FEX___96"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2",
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1174,9 +2563,39 @@
       "size": 2275289,
       "sha1": "c2ab6b1f286db00d16cec0fd7006effbe70600f5",
       "sha512": "5ac80af6be0e6e827e995b3decb072003574ce7c6011f818a4de4451d3711de181ef989813edc6ecd1f94ebaebeb3f51546dd03229ddaa97bb39f9ae1797a80f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "flansmod",
+          "name": "Flan's Mod",
+          "version": "5.10.0",
+          "authors": [
+            [
+              "jamioflan"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "flansmodapocalypse",
+          "name": "Flan's Mod: Apocalypse",
+          "version": "1.4.0",
+          "authors": [
+            [
+              "jamioflan"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "flansmod"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2",
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1185,9 +2604,24 @@
       "size": 19832,
       "sha1": "ee64939e507095da7b760807e9846acd879b140b",
       "sha512": "a3eee5ff5d218d0fe408dc4e684918d4f27abaa6ead393a1337fb5ed8beca2e9e76914c3c410c5fbe71450a4c844d6c16a672f7c23b1e6105eb807115b6e73cf",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "dgflashlight",
+          "name": "Simple Flashlight Port",
+          "version": "1.1.2",
+          "authors": [
+            [
+              "EdeK_"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1196,8 +2630,21 @@
       "size": 229335,
       "sha1": "b179ee981e06e396cb060045cb076c857985494a",
       "sha512": "64770f694bc4d4537d1296a41a20e38878df4f6cb83b8276e9869c62bd28168392186999e8ef9a553173afe09f985ae3ec667a45a58cef5dfc12b6805da7f7f2",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "foamfix",
+          "name": "FoamFix",
+          "version": "@VERSION@",
+          "authors": [
+            [
+              "asiekierka"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1207,9 +2654,24 @@
       "size": 67908,
       "sha1": "ed6f1a1114d464b91bff8358ad66834f22e9bbe5",
       "sha512": "71befb51bcf3367a244ba55dfe94569c3d1d1fbd5968a54d6a5f62df5bb2edb4113f526cf2a023131c53cec352963ae5a39cd639f55aeb91d7cbf6ee6f7be9f7",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "foamflower",
+          "name": "Foamflower",
+          "version": "1.12.2-1.0.0.0-beta1",
+          "authors": [
+            [
+              "kamildanak"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1218,9 +2680,24 @@
       "size": 6278399,
       "sha1": "7a87553fcb808a45d9c7e03f113b355ac7fd10d7",
       "sha512": "6b59fc70ce0ecaf7b500e8a0da124b6f09fb61866d551d321204e5ff3fe3b2fe3f8379ce0cb5898b0398931ae5fa3d4aaeae4107ee4c9a9ec001f918d821683d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "forgelin",
+          "name": "Shadowfacts' Forgelin",
+          "version": "1.8.4",
+          "authors": [
+            [
+              "shadowfacts"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1229,9 +2706,24 @@
       "size": 1170630,
       "sha1": "31fbc2c19da61a457adbd5faaa2d09025d6d8670",
       "sha512": "d60f5bea30fa490e02f5ce278b186b9ad5caf2c8db46bc6e2e3ca66cc6ff24438a189132587a2d3efa36b432504b9a6c69410750fc985a5cec904b6e2ca7021a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "forgottenitems",
+          "name": "Forgotten Items",
+          "version": "1.2.1",
+          "authors": [
+            [
+              "Tschipp"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1240,9 +2732,24 @@
       "size": 711420,
       "sha1": "60de3c0cb9516d4765ecd6c9657b38caaf8e4717",
       "sha512": "851642422529f66766dafad1e4f62368fd06fd4a4aa787926c57c0eeebefd2816a3718cbcc409da9892e9cafe22b20b744bb603151d613d93101f212379f8f5d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "fortit",
+          "name": "fortit",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "05122, Fortit"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1251,9 +2758,20 @@
       "size": 11229233,
       "sha1": "abeb7df3ef842e4fc6d903a45b56b3bc59fd40b5",
       "sha512": "5fd1a53cbdf0b9f0bec2cccfdbaeb21d58d5697435d6c3fae707c132753ae288b7082ac0701cfb1e0e364bd7a5e1f97f4a421b0201aafde8feed7628ce3068f3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "furenikuscities",
+          "name": "Fureniku's Cities",
+          "version": "${version}",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1262,9 +2780,24 @@
       "size": 2432655,
       "sha1": "48d64db3395a918bb3c0570f399fcca5055b4ca8",
       "sha512": "5087a35efcf91a8e6db807035c73d0161b0c2da1cd40e7c9716333c7bf34a019693ad404702a8759432fdd08a099b574447cf01041286d437e8c88e643fbbb58",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cfm",
+          "name": "MrCrayfish's Furniture Mod",
+          "version": "6.3.2",
+          "authors": [
+            [
+              "MrCrayfish"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1273,9 +2806,24 @@
       "size": 10011886,
       "sha1": "949a233ed26289cc7c8127900f387cb16560dca3",
       "sha512": "79f18d28b750aa0e9aedd0c99647fca0ba9c76a511b2c663e9db2b7a35dbf1b982f008eb7584ccbc8a813616721027654b63461a91eddc4fe40041269b8b4980",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "futureminecraf",
+          "name": "Future Versions",
+          "version": "1.3.1",
+          "authors": [
+            [
+              "TipTopMTG"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1284,9 +2832,24 @@
       "size": 1725942,
       "sha1": "01d288aeee1246133d8ba291d77d368453fe9a8a",
       "sha512": "fe1c8cd0fa7e78d724d96957f195b5d8bd4c711832209e8d98103a1f839b520ecbb0e716b0a9ba9b4428fe67bc8e5a9fa9fdf10d0b90bafe0176df835b15a5d1",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "armorplus",
+          "name": "ArmorPlus",
+          "version": "${version}",
+          "authors": [
+            [
+              "sokratis12GR"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1295,9 +2858,24 @@
       "size": 98791,
       "sha1": "e2cce173546b593473fba3e83c250e8df3cea425",
       "sha512": "65e8367a06eb85f3d948068b87aef07958dd9b4abee6b3933911b306643ae674df5a029226083e90cf1b86f9fe46f480518e2ffd2b060fcdbae2347f5fe7b43d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "bedrocktools2",
+          "name": "Bedrock Tools 2",
+          "version": "1.2.1",
+          "authors": [
+            [
+              "Tanttinator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1306,9 +2884,24 @@
       "size": 917626,
       "sha1": "dba942b7734e6c5ccb939b2d88115b94b5449d41",
       "sha512": "53f5645d22709cf700cb5354a12ba8ecd13d321d089f34438b9fa89c80bc594d6f10319fd61077b7269e104a78f1d5575be72370ceed650ccf85fb5c0d89a3f3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "chancecubes",
+          "name": "Chance Cubes",
+          "version": "1.12.2-5.0.2.345",
+          "authors": [
+            [
+              "Turkey2349"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1317,9 +2910,24 @@
       "size": 736218,
       "sha1": "61f1b466d1041192b4a6389e66f8589e52ac96ec",
       "sha512": "2a8613a66056d04333438fc47a2897bad076338e61c0d5ded337684dabc10ba99f43b208d7c359b2c245ffab062e88a60bab59b233eace667b0b4a2ad9be930d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "chiselsandbits",
+          "name": "Chisels & Bits",
+          "version": "14.32",
+          "authors": [
+            [
+              "AlgorithmX2"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1328,9 +2936,24 @@
       "size": 2723140,
       "sha1": "ccf1ebd5f4a205f657433124002dd2d082579f33",
       "sha512": "e3c6121c1ff672ba66cc3c6029be00067f0ba74d4879a613b9605437c4c8425c8708352e074a7174ed23c419c2816f5bcb78a901b8d11e6e5b9a08c1f36691a5",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cdm",
+          "name": "MrCrayfish's Device Mod",
+          "version": "0.4.1",
+          "authors": [
+            [
+              "MrCrayfish"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1339,9 +2962,24 @@
       "size": 1024666,
       "sha1": "7e9889726fbb70bb646a24912a55bb145220ce1a",
       "sha512": "0b9cc6ca49ffc1ecde5fe7a35b7536111bacaa26ef536ca7bf567335d80b593c28480fa41d515236dc61891c4cea7433c1e6129147d286cd7d81079e4e234f10",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "engineersdecor",
+          "name": "Engineer's Decor",
+          "version": "1.1.1",
+          "authors": [
+            [
+              "wile"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1350,10 +2988,11 @@
       "size": 223861,
       "sha1": "1de04834540130f5f8eaa9d5dfc9cf6c8f1920cb",
       "sha512": "330cf05caf1ad68bae90884ba0cd8194ab7eb218c19c1c0560f4cd76923f20d4a939f443aaccaecd17f73dbd3501b078c6e4f0204b55ad9aa04a9083ecf0e2ba",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Expecting value: line 14 column 20 (char 346)"
     },
     {
       "file": "g-ExtraGems+1.12.2++(v.1.2.4)-compot-edition.jar",
@@ -1361,9 +3000,24 @@
       "size": 887194,
       "sha1": "2d191854cd0ba3f361bc646339c2660a21dc1c5b",
       "sha512": "cb7214e8b5f3aaeb4891eb4d17af2d3c0249cdcac8e84d1fed3d4c4363c959717402d1e2805575cec7ad04708e1c37bde30f0db0a4e3ce57c36716302338c544",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "minegems",
+          "name": "\ufffdeExtraGems",
+          "version": "1.2.4",
+          "authors": [
+            [
+              "\ufffd7XxRexRaptorxX (RexRaptor)"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1372,8 +3026,21 @@
       "size": 2884455,
       "sha1": "ff930b0612ee89fb287cc4684fa2e64a22ed48df",
       "sha512": "7a22e0945d0bc6d5a4ca3613b5168d54b32bb543c02580f4ce2cea7d056fce62809ed6e5c6144dbd6b0c04915802750bc1edf8bc6ae8354c7e56e92aaa043b4e",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "hammercore",
+          "name": "HammerLib",
+          "version": "unknown",
+          "authors": [
+            [
+              "Zeitheron"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1383,9 +3050,38 @@
       "size": 8468775,
       "sha1": "43066284cdabc441cfa14c2c1fd29a4374210b73",
       "sha512": "5ec29acd5ae56176c8925a20677e506a9c50219a67e5be013466d91480673fc2955636eed90c77146e30779a5b913ba3778af28de5d686cd870ba17da0e90f1c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ic2",
+          "name": "IndustrialCraft 2",
+          "version": "2.8.221-ex112",
+          "authors": [
+            [
+              "Alblaka",
+              "Player",
+              "RichardG",
+              "Thunderdark",
+              "GregoriusT",
+              "alexthesax",
+              "Drashian",
+              "Elementalist",
+              "Feanturi",
+              "Lurch1985",
+              "SirusKing",
+              "tahu44",
+              "Aroma1997",
+              "estebes",
+              "Chocohead"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1394,9 +3090,24 @@
       "size": 968070,
       "sha1": "572680b112ec52c292ebac163ded73419864f5f3",
       "sha512": "5507cdbcec804c72051e64f38c9c913d12d1f1cbec79f77acf9a2ab08980d2c10ef06026454d8cb41200f9254f48e9f32a4798c1b8fb400ef0b6cac67d3201b7",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "soggytransportation",
+          "name": "\ufffdbSoggyMustache's Transportation",
+          "version": "\ufffdb1.12.2-AB-1",
+          "authors": [
+            [
+              "\ufffd3SoggyMustache (George Kazanjian)"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "\ufffd31.10"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1427,9 +3138,25 @@
       "size": 25433,
       "sha1": "a9805685448855c3be32457ce56677a05dbc7dd6",
       "sha512": "2c05656d8858a95d1febf50d9a195e3445c3a791a435048402c57b79ce33f36dd5a6f24c6a5aeca329bbd962ffd6dbed5ab7070ddc9e37ff88d4d7f20cfe14d8",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "gamemodekeybind",
+          "name": "Gamemode Keybind",
+          "version": "Definitive",
+          "authors": [
+            [
+              "Noah",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1449,9 +3176,24 @@
       "size": 71247,
       "sha1": "3e2c7759f77593870ab04cbd964a2d135181e3ce",
       "sha512": "8403570f54fec7b9b24bba0e2a2464416df303720f618beb1699c55211f8eb9d1db037d63f4cbad2a8afecda8f7c848c9906d737451f49aa244a6b82a6e46b5c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "giacomos_exp",
+          "name": "Exp Seedling Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "Zacomat"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1460,8 +3202,21 @@
       "size": 394451,
       "sha1": "deb0f7d5c5aa945afed2266ed3031c7f77eca4d0",
       "sha512": "733c85f1fa9afb8f60563935c208deaa4f1e9e8d30df7967ff2625a58cc7760120781c5970d5b1a826d752ad41f843336d46cd9d3e2f5fc065fb3fd8b9ce8a29",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "globe",
+          "name": "Globe",
+          "version": "1.12.2-0.0.1",
+          "authors": [
+            [
+              "iChun"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1471,9 +3226,24 @@
       "size": 432518,
       "sha1": "e63be6c819855e772cba7a79aa9de631a1ce9e71",
       "sha512": "283ca21b8307c6f27130a49f9c90dd9473ae38b958c5f251d4ae4f8261fd8352e6bec81a360a1de17ace32dd51ef6ee6da995e53f5c03b927cb65bcb3b8156f9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "grapplemod",
+          "name": "Grappling hook mod",
+          "version": "1.12.2-v12.3",
+          "authors": [
+            [
+              "yyon"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1502,9 +3272,24 @@
       "size": 2516357,
       "sha1": "cc70132387fcd862a353a3aaa9ce3deaa9692cc2",
       "sha512": "4766a3a2a8e07a4260806cb795a94b29a05c2f6996a65ac5fe7a7138d652fe2c621e15f25d22a43513d1d73151ff41b32f206479c4e7ad49d12a7138f0ea585a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "harbour_mania",
+          "name": "Harbour Mania",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "LEOSAURE"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1513,9 +3298,24 @@
       "size": 146580,
       "sha1": "5479e76e2f2ff05d487f7316c50adb6d0a2ea438",
       "sha512": "0e82fc923e2c1ba498c64168413f2db6748c92a7de7b47bec048fee3b5d775b669eda4869fa232d899611d0ec1463754cdc4b6817678ff03ab9a3524c967546f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "hole_filler_mod",
+          "name": "Hole Filler Mod",
+          "version": "1.2.4",
+          "authors": [
+            [
+              "DannyBoyThomas"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1524,9 +3324,24 @@
       "size": 55756,
       "sha1": "50425fb9ff2b041fc083da8699ce30bc011b4ec7",
       "sha512": "ecb421976d4252edc9b6892e85f3ac77d510783aedf41822368185fc334faa07c1bf46e1805373cba9428b641886bd05c057cf5d32f81280b7ca00bd5aae5798",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lasers-addon",
+          "name": "Home Security",
+          "version": "1.0-1.12.2",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1535,8 +3350,21 @@
       "size": 581963,
       "sha1": "2b53b0f9543c98adb0b89caa4da954a477259367",
       "sha512": "b15eddff4bb559977d240deca0049f9fe3fab0fb0fe68705d4fb7cae1c15d61df7172374f18b56074443d37e4fdffca9ff1ad8dbec0d6be075136eb43beefc31",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ichunutil",
+          "name": "iChunUtil",
+          "version": "1.12.2-7.2.2",
+          "authors": [
+            [
+              "iChun"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1546,9 +3374,27 @@
       "size": 62589405,
       "sha1": "68286c1448834439ceb99748653542b559562d6d",
       "sha512": "bf83784aa0878f23e2e751d36ab888686efaeaa73c937f6786f2051c9b1870e42edfcc798e570af8b58b2e6527b63986774b367395f0f094767ee5a62681a8ea",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ivv",
+          "name": "Immersive Vehicles Vanity",
+          "version": "unknown",
+          "authors": [
+            [
+              "cowboycosmic",
+              "LauraDarkez",
+              "HashimIsaPotato",
+              "TheOddlySeagull"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1557,9 +3403,20 @@
       "size": 6862044,
       "sha1": "709870c406e6cc43ce2e5d883defb141ac7a6d95",
       "sha512": "c9b24adc522df0805193569de4000c9d3697a12ea05a3f561ca08d9146513b62892ebe9275858dbb86f97013eb70b5f26df3ebd783443c383232753652dcbbe1",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mts",
+          "name": "Immersive Vehicles (formerly MTS)",
+          "version": "22.17.0",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1568,8 +3425,17 @@
       "size": 2700012,
       "sha1": "94920046d2ac066e4134e1b4e7dbbefe786fc60f",
       "sha512": "7d228fa4c53cec6937b16648af777244e99932f26e1817ea4e42355f3c040df44ac8b63731c3b0f26ca28c688fd979f45da6988e540511f8436ff1b35ae52864",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ipg",
+          "name": "immersive Poker's Garage",
+          "version": "unknown",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1579,9 +3445,25 @@
       "size": 6361804,
       "sha1": "c0dc97186bbc825c2481629bee3645812f84fae1",
       "sha512": "c8593d68dea267c08d077dfcd5c74814aa1bbfcd2c0ba1916b37f9994dae127665df4b6cc4116174fa2ea23f936dfdae117d05fed7c427e41f961c7b836c0f54",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "immersiveengineering",
+          "name": "Immersive Engineering",
+          "version": "0.12-98",
+          "authors": [
+            [
+              "BluSunrize",
+              "Damien A.W. Hazard"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1590,9 +3472,24 @@
       "size": 3766526,
       "sha1": "843b79bfdf65ab188a36abc3de4800e8a2185ba3",
       "sha512": "80205f9c9506e8eb8adbffaafbbfa2b19f5428073efc1526c0e611b40139c20494d0d684245b3634e86174333c8657080ca8a7a520b3dbe571d81482277842a5",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "industrialrenewal",
+          "name": "Industrial Renewal",
+          "version": "0.13.0",
+          "authors": [
+            [
+              "CassioKF"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1601,10 +3498,11 @@
       "size": 938690,
       "sha1": "b9b9161925b530ec11824c5ba4fa641010659079",
       "sha512": "7fd3c5468123572e4b5d5e44846c104566b39cb875cd78f56219d258095c2f9751aefbd79347d4e69e414a75e8bfd98d02977644460e137cc511de529af885bb",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 5 column 77 (char 128)"
     },
     {
       "file": "ItemPhysic_Full_1.4.34_mc1.12.2.jar",
@@ -1612,9 +3510,24 @@
       "size": 52504,
       "sha1": "7b5691bd9eeac36de3a924fadf500353e0c00a9f",
       "sha512": "10ad9e26dd3c1d722cf186ada90e7c5f30fab054854bfdbd99eb0c6f314da0066bb8133910c6c51925d359cbcb21a9a427e77cc9ad5375804f6d17504c7a996a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "itemphysic",
+          "name": "ItemPhysic",
+          "version": "unknown",
+          "authors": [
+            [
+              "CreativeMD"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1623,9 +3536,25 @@
       "size": 61824,
       "sha1": "06ea84f2eea258324a7187844a3d80d778ba9a79",
       "sha512": "f452ac4ba22b3f027d17d9d0b6abcd4b09b18f5ed4e38ec13a101a3e62a3e28d2b533e453c815bf8742aaa0fb47c97c0cd337e3923ad195ed241d4fd2508ce5d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "jewellerymod",
+          "name": "Jewellery",
+          "version": "1.0.1",
+          "authors": [
+            [
+              "Kethas",
+              "ICallHax_TV"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1634,9 +3563,26 @@
       "size": 52573,
       "sha1": "9ccf83f70d0786addd136eb90293798b3d5104b7",
       "sha512": "d329dca3a9a4aebbd1dd4d19328128632bdb32e7dc767523f9e55c0295dc83886a6305f66486f1ddf485281e15a47a17c6f65ccbc7a84e664dfc0ff3ee041fd9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "jumpplates",
+          "name": "JumpPlates",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "\ufffdbiDinya\ufffdf",
+              "\ufffddZarak\ufffdf",
+              "\ufffdeDesha\ufffdf"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1645,10 +3591,11 @@
       "size": 303402,
       "sha1": "87e4aadb75e6ef9e4788a21b9856cc641498d7fa",
       "sha512": "4bbc350885c2a1456231a2b0fd3e50c1f7db436f4ce922c09ac15022708c474403584c02fa17c4b769f00f67dd5377912a58a7c7c5fa908b8b89ea2d1f6210d8",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 5 column 91 (char 162)"
     },
     {
       "file": "JustSandwich_1.12.2_1.2.1.jar.jar",
@@ -1656,9 +3603,25 @@
       "size": 63991,
       "sha1": "51f8501bd5307cc134ab7024ccc25d6224e8a66c",
       "sha512": "c549576ba82a027b1f45aaf05589ce022f99af436d8b364d422e78b75e0207ee121fd95bbe2b9560878c98ebafe9fd0a5d27481c15b641921d3240f32f5f0912",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "justsandwich",
+          "name": "Just Sandwich",
+          "version": "1.2.1",
+          "authors": [
+            [
+              "Spoocer",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1667,10 +3630,11 @@
       "size": 483348,
       "sha1": "9756ac53ac40aad7ff1ba53aabdbde2850a612d2",
       "sha512": "79b7ec3703eef29083247ca491b07a6ba3211d9cbaea6a17c3476fc36725543d2410ec4bd88332a353852a7fd2066dc0106b3e13ec4783d281c320eb44c08825",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 5 column 93 (char 140)"
     },
     {
       "file": "Kiwi-1.12.2-0.5.3.32.jar",
@@ -1678,10 +3642,11 @@
       "size": 119062,
       "sha1": "a7bf1a653653b7b6885af49be18348613874fb22",
       "sha512": "befbf7c4b917f398c10cfc97903baefe82186fff207a77443eb6489a6fbc2f5f0bab67f8dee3a3459b7762ec7912f144e72f1b82f6d468e887267dfdd95a0df7",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 11 column 44 (char 225)"
     },
     {
       "file": "kjlib-1.0.jar",
@@ -1689,9 +3654,24 @@
       "size": 37802,
       "sha1": "a5143177bcec9c15c78dd13e2a048c827d73fc61",
       "sha512": "0656ed082259ab87821a400dd54962fd10c99d44c396f69ac9297c5427a1866b78495037c3e9716ef6ef699ab6337bb8604b0bd8b8baad2de05273e0ffa227db",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "kjlib",
+          "name": "KJ Lib",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "kjmaster1"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1700,9 +3680,24 @@
       "size": 618150,
       "sha1": "d8853dbd60fd050709d2d687d875cb0d93806e92",
       "sha512": "e7c53957dacc9ab66b44315df77dd63497a35f1e8610de0dc6ed8b80d37d778085802d5736e96e059c29d234ec142f9167c90d9ced31120999f6921827e68841",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "konkrete",
+          "name": "Konkrete",
+          "version": "1.6.1",
+          "authors": [
+            [
+              "Keksuccino"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1711,9 +3706,24 @@
       "size": 58182,
       "sha1": "78bf39c8904a7e3fe64a78aa0e2680530d58e87c",
       "sha512": "e3a528301c6de9ad920e739dea182d50d6a7a968669ada1279f4d1f4cad081ce14ca4e0593dab42ef572e7108d98d8bf092931f5235894a220417d9fe183a258",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lockyzextrachromakeymod",
+          "name": "Lockyz Extra Chroma Key Mod",
+          "version": "V.1.1.0",
+          "authors": [
+            [
+              "Lockyz"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1722,9 +3732,24 @@
       "size": 25090,
       "sha1": "ea6008a98a79b74d4bacc7258c481d572eed1336",
       "sha512": "5d102cbaf6babfc8479c7b9228f39c6f01e076e38186f66b948e66149142769501de91e58c6b0566902d1e02f8595abd784037ab8cf3888821ca7552c559e572",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lightning_bolt",
+          "name": "Lightning Bolt Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "Rain Zhao AKA raintrollstar"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1733,9 +3758,26 @@
       "size": 1217551,
       "sha1": "802651a5692667ccf10d3f16f0929cd583afb23b",
       "sha512": "a44f8624bc859ac329898acc16405b7f9834e9721b0353075d551012ec44bc7e992aea7bdb95b3a47cd0cefa3b1abe66f170aee38b3d576f1e464feaf4a0d559",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "literalascension",
+          "name": "Literal Ascension",
+          "version": "1.12.2-2.0.0.0",
+          "authors": [
+            [
+              "JamiesWhiteShirt"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forgelin"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1744,9 +3786,25 @@
       "size": 1904122,
       "sha1": "42789e57011b7ab8f29741db4ddda94a7f119fb3",
       "sha512": "616e99bfeab0010963c64a51a2f8f62f323f619304974ddaab4aff134a3ebaa1a88757290565b83586924fe445d4e0b2bb12e4c3994e8ba39697c10319d9c5b5",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "littletiles",
+          "name": "LittleTiles",
+          "version": "unknown",
+          "authors": [
+            [
+              "CreativeMD",
+              "Shana"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1755,9 +3813,24 @@
       "size": 54920,
       "sha1": "92f10563f856e4a0f8491bfa3910ba062589f8c1",
       "sha512": "0b579a112c41109b7ca6861c4cab1b97e99b9d28ae2e48612ee0eb26e84b743086608898cdc2e45d7a02c20b9239d9741bf82a03d1a27b6e797830fcd87199c3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lem",
+          "name": "Living Exp Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "Fun_Cat"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1766,8 +3839,22 @@
       "size": 884837,
       "sha1": "0b5233474cba0b6ad18fdd7c1f58ffe34b32605c",
       "sha512": "5eebc99b02b1bb6356fde898f5352cf0eccc2076e3e7867a7c112019dd0fec754ac7b8520d371453f4c7c08ec01caf7b96f6b7eb5fa5f9fb0a79bee1d272eb24",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "llibrary",
+          "name": "LLibrary",
+          "version": "1.7.19-1.12.2",
+          "authors": [
+            [
+              "iLexiconn",
+              "gegy1000"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -1777,9 +3864,24 @@
       "size": 27878,
       "sha1": "a858ea488dcc2194715f1564f1b13a1382d047cc",
       "sha512": "5835cb3bf32f1bf59b7b5401a661e866b9a8f5897e74075f27d7e74fb9c1032444421c30e35dcffa0ccd16e9a6bc7a9f9a6b087d1f2964607898ec861a7aa087",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "loadmyresources",
+          "name": "Load My Resources",
+          "version": "1.0.4",
+          "authors": [
+            [
+              "Keksuccino"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "${mcversion}"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1788,9 +3890,25 @@
       "size": 879987,
       "sha1": "d0f13270e9a6546372848959c94479dce8a278a5",
       "sha512": "76065e728cd876b6e34a5735b9beccb6f6ea3e6da0c638c753d8211a22d00ebbca1e6be4218272663e5729a585a98925be85149e69b62849689ac4200aab69bc",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "los",
+          "name": "LOS",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "Maxim",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1799,9 +3917,24 @@
       "size": 755308,
       "sha1": "dd28658d9f668fd5f1fa5bd8920935cf9a05c0aa",
       "sha512": "96f0390e5f5d4033ab48ccc5ed72e51c15796c075c18fb72f7f98eb2b82e71970a390da85a179fd81b3ec2456ecdac6dc66c54386953eccfa9369df33bf18a0a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lot",
+          "name": "Lots of Things",
+          "version": "1.12.2",
+          "authors": [
+            [
+              "Dexter Lowery ~ superdextor"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1810,9 +3943,24 @@
       "size": 221506,
       "sha1": "8dfcad872fb16b7c1bab5a55c0d359e281729c23",
       "sha512": "943655979deca527470f6755cb25e98ecb5f46a735c3c3f91b488440cd20e31887fe18ee013fbfcffccf4fe4142b1c2a844f6dde5bf55f108bce4262c71fd751",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lucky",
+          "name": "Lucky Block",
+          "version": "7.6.0",
+          "authors": [
+            [
+              "Alex Socha"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1821,9 +3969,26 @@
       "size": 76753,
       "sha1": "f70b39168f2a02d47792cf29bef432e20d0bcd57",
       "sha512": "da93d52083ef42903f4048a9c19184ecc6c44601165cd144c58697bd294a26ecc38f7ad0711fdd35deda9173aeaef71042cf53f7e2259e8ed625f14e0c347bc0",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "lunatriuscore",
+          "name": "LunatriusCore",
+          "version": "1.2.0.42",
+          "authors": [
+            [
+              "Lunatrius"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forge@[14.23.0.2491,)"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1852,9 +4017,24 @@
       "size": 82418,
       "sha1": "69e3f15794cd29f0d5222565beafc4f3bb34f79a",
       "sha512": "80fcc996b39a66e7b16d5609e729ce62f3d949794950dd7c656b0a6a046c358abd414996a910372f149cdfc1a70c47171367e2b8e5bbcbd40c907d25355e1385",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "magic_mirror",
+          "name": "Magic Mirror",
+          "version": "1.12.2-0.0.4.0",
+          "authors": [
+            [
+              "Tom Boshoven"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1863,9 +4043,28 @@
       "size": 1939783,
       "sha1": "4b4a9fd82030ec2e31e64c9807779695323800c3",
       "sha512": "da65180733a9f2151542bb038ef58bad21dd3ebe4dcc6c1bb3dce79e0eed1e91231f104addd038b3dde4a0562db82a44fe6cc27c9376a61345d7eb9f40d1465a",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "malisiscore",
+          "name": "MalisisCore",
+          "version": "1.12.2-6.5.1-SNAPSHOT",
+          "authors": [
+            [
+              "Ordinastie",
+              "PaleoCrafter",
+              "AlmuraDev"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forge@14.23.5.2768"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1874,9 +4073,24 @@
       "size": 346727,
       "sha1": "fb70438f9de4e20b99ce906e09ea72aa0831364d",
       "sha512": "dd72ce6fada1b1728faa35d605f7694378dd374121382c4cab7a77e976c7bcf6323f125cb14bce6bae694550082a620186f72664fa24f6a75b5dc91f079acbc3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mcef",
+          "name": "Minecraft Chromium Embedded Framework",
+          "version": "1.12.2-1.11b",
+          "authors": [
+            [
+              "montoyo"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1885,9 +4099,24 @@
       "size": 767461,
       "sha1": "450948175153effc4f30f593a12ae0d8f6421873",
       "sha512": "152d32c39f7b2f69dc71e052657b7884bfed5de8419e4be688fe9863e5b106176a2f00b9b93efe4b9e20067f5c3013d0384a4a0061b08e6dca61db47223272da",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mclib",
+          "name": "McLib",
+          "version": "2.4.3-1.12.2",
+          "authors": [
+            [
+              "mchorse"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1907,9 +4136,24 @@
       "size": 132220,
       "sha1": "88e3499e9f520dddbf5f61f8d6a9b33cfb502889",
       "sha512": "bd7efaf16ea26d630d076bb8fe45f77133d79ef0f927ef0af7a92e9c5201b4311f1c3fe813ce407a60566daed9f827d8b832ddd667e2e1ad31ac9a7032ddad4c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mcpaint",
+          "name": "MC Paint",
+          "version": "1.2.3",
+          "authors": [
+            [
+              "ichttt"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1929,9 +4173,27 @@
       "size": 421252,
       "sha1": "108567e4887640f8b6154e7d91c9c75bc7e5c8cf",
       "sha512": "10f0197b387e9cec50df5e33b32898f7e1f88235d70da1a9b9d114d12d2eadbe8e62629f4818ca892e445992eba0eeb14a79d9836569aa89cf09e196b7a064f4",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "metamorph",
+          "name": "Metamorph",
+          "version": "1.4-1.12.2",
+          "authors": [
+            [
+              "mchorse",
+              "asanetargoss"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "mclib"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1951,9 +4213,24 @@
       "size": 133294,
       "sha1": "048be08731b1d7f8642710ed576dc4d63f06474f",
       "sha512": "056901a034ac64bc972c40a7baa96045a9ffc96567f27decab6af4e49d348891f00bdc21674d22554f2c1df1e326dbad5a93865093e776c0740f2c392099dfc0",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "minerva",
+          "name": "Minerva Library",
+          "version": "1.0.13",
+          "authors": [
+            [
+              "Zabi94"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1962,9 +4239,24 @@
       "size": 33622,
       "sha1": "77ae10c019948bf1aec61b266e870609d8481058",
       "sha512": "6926bf60254f9af1ef1050709a75539edd3008c15c329e3562b38ed065d3f9fe27f4a2f81bc9e2e544194fe0dea6fa2af13395a1d74652dfb9445325562a33fc",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "testdummy",
+          "name": "MmmMmmMmmMmm",
+          "version": "1.12-1.14",
+          "authors": [
+            [
+              "boni"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1973,9 +4265,24 @@
       "size": 1712557,
       "sha1": "b79040a2a08a8a958d0708178639063825c83ec8",
       "sha512": "8bd48d567c35b06d5967e16f507d2c671ba39758677231349644e1522efdcfad50c750b2af70a6a52f1e97b9aa923aa0540e1aa120163caa3ff2035d3e3f4980",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "moarsigns",
+          "name": "MoarSigns",
+          "version": "6.0.0.11",
+          "authors": [
+            [
+              "Gory_Moon"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -1995,9 +4302,25 @@
       "size": 156166,
       "sha1": "1d66b3f1556a9a2dec806a959107d8e770e6677d",
       "sha512": "e626ea501b3870e2d07bcaf0d5a0bd21916e5e175f98882efec7ec20c6fee2f12daf43f4e873c8149bee848ce21fe86570e0e3651a658be5f270b16b56e42d58",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mexp",
+          "name": "More Experience",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "LocronGames",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2006,9 +4329,24 @@
       "size": 936072,
       "sha1": "1d9d3169780e650b2fa06be731cddbf55fec4d0e",
       "sha512": "5fe71082f4d4a7e798b3305b6e259c807b992d6e3c999dd9d696267d28ca5a739230989482af65f75747bb672393012fdc27e26cf8d19ec02f92ff65ac5338a1",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "moreplayermodels",
+          "name": "MorePlayerModels",
+          "version": "(05Dec19)",
+          "authors": [
+            [
+              "Noppes"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2017,8 +4355,17 @@
       "size": 1061125,
       "sha1": "fd7da2d218aab946f14b4016fe34f36cb7db746b",
       "sha512": "2397a282a1ab737f8072995cefe013279f30a2cd0597554f8c9e8ce8882f0ce70dadcbf113a0dc7cfe0b1e1dbf8fbdd8a86ef7687be8446a780404cb9dc6fa40",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "morph",
+          "name": "Morph",
+          "version": "1.12.2-7.2.0",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -2028,9 +4375,24 @@
       "size": 1284606,
       "sha1": "aa1a550a6dc82400d1d96011e6603dd1d0624ffd",
       "sha512": "5155caad1f76f8e49bb05210e8d88125199dc8ec5598f9947492414cd90e0a73c853c9ee59ebdccddf4ae7a0b152032191df958022291733781d1abc39969803",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "movingelevators",
+          "name": "Moving Elevators",
+          "version": "1.4.12",
+          "authors": [
+            [
+              "SuperMartijn642"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2039,9 +4401,24 @@
       "size": 1255887,
       "sha1": "38efa813a7958be4a5b71a477cd2b24f316c8221",
       "sha512": "3363ccc953d2ce41cc7e38fdbb7d4e35823cbb2a77d28bd23ca66002170602d289ed19912f09f66cb01bffa57e17d2b087f969374cbf1504ec952a56169df02e",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "MovingWorld",
+          "name": "Moving World",
+          "version": "1.12-6.342",
+          "authors": [
+            [
+              "Darkevilmac, Large portions of code based on Archimedes' Ships"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2050,9 +4427,25 @@
       "size": 5185246,
       "sha1": "67e9952fa9aff4441959a4ceaa0e1b67dd7e5c00",
       "sha512": "7dcc4d41082610904d065f86aee8931ba07b3fad39e239a181478c8dfdd6c28958594a31c57408996a62588c5f58ece49e0b4190947f324ece70bd0f2d55f891",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mowziesmobs",
+          "name": "Mowzie's Mobs",
+          "version": "1.5.8",
+          "authors": [
+            [
+              "BobMowzie",
+              "pau101"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2061,8 +4454,17 @@
       "size": 6108680,
       "sha1": "f5488f66530a3b33aa71a3033c3fb96ef7097f3d",
       "sha512": "b07d4cf2b325bacad1b010c5312b5274c06650bf0201499d08054811985ac0303af92f7a6cb07df16a61fa1983e62f2592536a357ce3e7b06956e7296c42995d",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mtsheavyindustrialbyadamrk",
+          "name": "MTS Heavy Industrial Pack by AdamRK",
+          "version": "unknown",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -2083,9 +4485,24 @@
       "size": 408759,
       "sha1": "c3b9e22fb4e9291fd86e62dee5c35e8c293635fb",
       "sha512": "dd9908c55d6ec67ba7f02469a565e644a716944e6b56cdf00dc580378aac582ef1cdf923765cdb1db550cb8dbba8b5926f4d70f0c80f616076f20d2fdf8f2c4c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "multicoloredblocks",
+          "name": "MultiColored Blocks",
+          "version": "1.12.2-1.9",
+          "authors": [
+            [
+              "V5 MINECRAFT"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2094,9 +4511,25 @@
       "size": 371309,
       "sha1": "b9144c653f8e231166b19249da7b35a7fe99cd3d",
       "sha512": "6234507ad6284e3fb4b60b5178d60fd4645b6dce85c7757a33083374a681067bc325056dc8a26d3daa57fad9da8ef4d6f8194c7c8f83e800039640349bc101da",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "mysticallib",
+          "name": "Mystical Lib",
+          "version": "1.1.1",
+          "authors": [
+            [
+              "EpicSquid",
+              "Elucent"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2105,9 +4538,25 @@
       "size": 685976,
       "sha1": "0e037aedc2a53bd24e90b62e4d606e8386e56e0c",
       "sha512": "2d3c34ee6215a7a3d078dfbd2f653d9b5b7e4ec21ef89c693fddd2cb2dfc4b6c6bb1f1a5417b01e6346c8ab7180c517f2c7c6830e61723863f33813cb484afea",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "new_road",
+          "name": "More Road",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "LucasGames19140",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2116,9 +4565,24 @@
       "size": 1055072,
       "sha1": "3b331f387501da598430e57b833867f3bf31ae1b",
       "sha512": "97447d39261e563bb28b6a3495c90bef882292160a72ac307b1f077609f761311cc06ad8a8d619258eee90d90c3f3ed9e7892713aee7ee976b1c7218b9f3c845",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "multistorage",
+          "name": "Multi-Storage",
+          "version": "1.12.0-1.4.11",
+          "authors": [
+            [
+              "ShetiPhian"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2147,9 +4611,25 @@
       "size": 31782,
       "sha1": "30c75dbc917207050762c8ff77e70f57944f5a48",
       "sha512": "aba2d23f60d479fab780ab082c87cb67cd34133c00bc6c8d6cc7d8bf876fc2d5926cb6a117645b7bcca81494ad4af3be68a8b3f6730707b7767174881b8dd470",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "neid",
+          "name": "NotEnoughIDs",
+          "version": "1.5.4.4",
+          "authors": [
+            [
+              "fewizz",
+              "Player"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2178,9 +4658,24 @@
       "size": 79452,
       "sha1": "ea2e025fbe71285ff1bc65a6260813b75d8ec732",
       "sha512": "6b660d2180cc49aa1f0e4eaa00380be1043486cc08080e1cdba974c1eebc6e1f542ecf283b6fb720695f609988663999eced24e8a7f8f910d50836fc37042532",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "opframe",
+          "name": "OnlinePictureFrame",
+          "version": "1.1",
+          "authors": [
+            [
+              "CreativeMD"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.10.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2189,9 +4684,25 @@
       "size": 210315,
       "sha1": "009708ed68e7fc79fb51b7b09e169871af5a7537",
       "sha512": "15990f3122edfd732169993bf3415615d7e4ed8a2e773c51d7f626e19883ec4a2d4679250c881b1d6aa96cfde4a407dcccee3058907a7446bd7dd98a14210e86",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "ore_canes",
+          "name": "Ore Canes",
+          "version": "1.4.2",
+          "authors": [
+            [
+              "SrSiles",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2200,9 +4711,24 @@
       "size": 72756,
       "sha1": "2361fee3855e1841ab17373cbe7e4c9c583d43cb",
       "sha512": "b80e4e350e66c7e1ae837ad83bd297c5a67e2a99d68a41951af81ab84ac9d5e42622f2548e9fcbb3db3ec1dd615932686e60298f624e8d55e3adba254c674dc9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "paintingselgui",
+          "name": "PaintingSelectionGui",
+          "version": "PSG Revamed-1.12.2-1.1.0.1",
+          "authors": [
+            [
+              "Davidee, Subaraki"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2211,9 +4737,24 @@
       "size": 4912890,
       "sha1": "a064b434253305424755943dd66f389855ade953",
       "sha512": "6f1d9c2bc96f4fea68d51afbb765be61167b465114b485087a05e2af0b964cc2c3af7f705699a32eadc5e1ed198a914517d7be28813577d72a5e893cd37de9e8",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "harvestcraft",
+          "name": "Pam's HarvestCraft",
+          "version": "1.12.2zg",
+          "authors": [
+            [
+              "Pamela Collins"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2222,9 +4763,25 @@
       "size": 130929,
       "sha1": "a7e3069ad78f2888e2282dfdd7471a0d71ac1e18",
       "sha512": "e0e14f0adcd92bfab9b2e98f2fdee13086445b0fd78b3c23f8362b4bb4587e5962946b33dd5e3061bbdd88edefb40bc60ed5637d83a3ffdac1e09e6bb77763b6",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "particleplus",
+          "name": "Particle+",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "Plush Bros Inc",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2233,9 +4790,24 @@
       "size": 87536,
       "sha1": "d8b62795656ab450dc494472fa5f6d434f28ca73",
       "sha512": "801b8e741b2d171b086ce0ca0ef9d7d5e4aaf1d9ffc2eb4902e470fc9ac5c79cffb07737eb75d6e5680e25fd952e9b9d283d3a4794580ce0e1d935cb54283845",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "particles",
+          "name": "Particle Blocks",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "Geroya_TV, MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2244,9 +4816,24 @@
       "size": 466243,
       "sha1": "9804876a655365926757eda750189cd97b5bad69",
       "sha512": "482ca6289bf5cdcb4302e0c1f6a910008e7493eb26ffde5f9c8957d7bd78e1f91617622616ac0cef1d0d96093590d37ff56469f9f61bc233277e8610c7f121e0",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "patchouli",
+          "name": "Patchouli",
+          "version": "1.0-20",
+          "authors": [
+            [
+              "Vazkii"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2255,10 +4842,11 @@
       "size": 1082311,
       "sha1": "d4781f46fb18f0c6ed03893465244e7ec7dc8b8c",
       "sha512": "796acef4bc3c7f14bfd261dad0a4e70eac756a6685a10515bbc256b9d7bc386d925b239a110d8144bb108cdfecfa9f5cee2e19a54fd5b28b2c8dff390b4dd25a",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 5 column 192 (char 271)"
     },
     {
       "file": "PickleTweaks-1.12.2-2.1.2-compot-edition.jar",
@@ -2266,9 +4854,24 @@
       "size": 250055,
       "sha1": "99afbd224dbfab6e9c5270bd9db2b22bea4b9d83",
       "sha512": "289b4d9f46840cd351230219a23b742462f017f9a9198434a95d160f5b8017fb5295c2a5f954c0299460d1feb1f24350aee194b8ecaa0168c6236c2d400e936d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "pickletweaks",
+          "name": "Pickle Tweaks",
+          "version": "2.1.2",
+          "authors": [
+            [
+              "BlakeBr0"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2277,9 +4880,24 @@
       "size": 166076,
       "sha1": "c80c44593bff3715ded3d81c7c0f3ab0cf6729b3",
       "sha512": "9ef9b552c06c571db6627e76ae43b3a38c8f81ca4140cf4d84a9fd430af117f7b138449aaee3d422e0d9da32c5665e2c65aff4efde30a2b82751db09dfdc48f8",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "fallen_doors",
+          "name": "Fallen Doors",
+          "version": "PKC-FD-1.1-1.12.2",
+          "authors": [
+            [
+              "Pretentious kid"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2288,9 +4906,24 @@
       "size": 135036,
       "sha1": "b7eca14b96a7b07cfd9cbdd7cd88fab94f5bc98e",
       "sha512": "f36fad8c1664834803bc01885967a21d777ed28cb3096130ddda18e81896cb42f32070bfd057cd39178fa6e7ddd27c46b28c8e2d0f39fb1a9858f5f082f5ebec",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "plonk",
+          "name": "Plonk",
+          "version": "10.0.4",
+          "authors": [
+            [
+              "BlueAgent"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2299,8 +4932,21 @@
       "size": 1717073,
       "sha1": "2796a6f3723be6fddfdc547a59cc4420a34d823d",
       "sha512": "95f3c938f4a8b9c742853b90f0e34ee4b30e548a8a25247a2ae27f7c19dd224f44e056b39da13ec12d7dfce50cb8386ea54658245975376b8771a5b9c9717de5",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "portalgun",
+          "name": "PortalGun",
+          "version": "1.12.2-7.1.0",
+          "authors": [
+            [
+              "iChun"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -2321,9 +4967,24 @@
       "size": 12531,
       "sha1": "ff6443ea0bebfe496d3567f72216c9ce7e6690cb",
       "sha512": "4f7daacb024eb2cf9fa80f2b031ff8186c00318424d876c058ef52a79281f9950579d79cb050947080cf0ac2864766da1a03565184e3fd433de09d9a0356db54",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "potionfingers",
+          "name": "Potion Fingers",
+          "version": "r1.0-6",
+          "authors": [
+            [
+              "Vazkii"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2343,9 +5004,24 @@
       "size": 29418,
       "sha1": "447db1d9a87e58c54aa583f1ce856d0478c63620",
       "sha512": "3a5739f5aed36d625506fa4c76b7307846d1848b435fa1f4bfaedaf71d325c3c001b47e8534f30252a9f8672ea8b9fd987de7277249135f1a511671561a4e6e7",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "rainbowemeralds",
+          "name": "rainbowemeralds",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "User, MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2354,9 +5030,24 @@
       "size": 94879,
       "sha1": "f20b83a16a42a4834289cb371c2d69fb22a63cd7",
       "sha512": "564215541df3bfc0faa59595960e5b76944168c9d46912f8a4e845b2523395b79fee58e7c0753636385d24e35bc7cb7046f23cc559df9ae1fb3d0a5e1707b140",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "new_rainbow_itemvlad",
+          "name": "NEW rainbow item(vlad)",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "User, MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2365,9 +5056,25 @@
       "size": 80580,
       "sha1": "ec41ce859b85a720034bca7eb7416c7bda7ead52",
       "sha512": "d33ed31efbbc70be42711a0810f3a9f192d5e3de9fc4a7ce67038cbdc0dee1a221b8577a12e5111c2bc91209b5cbea8a6fc2f8ca03da3f79b5f7c0ee064c48a3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "rainbowmods",
+          "name": "RainbowMods",
+          "version": "2.7.5",
+          "authors": [
+            [
+              "AlexToolS",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2376,9 +5083,24 @@
       "size": 36278,
       "sha1": "ed67a4ce69c8831b7536b2623a857fefc8257e62",
       "sha512": "140ad82538add11d4c7d8f732c81ef9481a3776c4ea6b45b6328bdf540a463de7e5ce936920212c55555da2b06b08366860b9523b40f1cd1a14db70ca7d6f695",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "redstoneflux",
+          "name": "Redstone Flux",
+          "version": "2.1.0.6",
+          "authors": [
+            [
+              "Team CoFH"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2387,9 +5109,24 @@
       "size": 91771,
       "sha1": "44c312abe9f2c1b65f82cc865b13047281f3e579",
       "sha512": "5d09d7b13c93e87c1f8ba45677a1e9dc031bec69263c56c9f68070a31d1163a921162b937dd41ca6d7db16d92d64396c4ee224bde51648a63b2076b5f027f9a1",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "redstonepaste",
+          "name": "Redstone Paste",
+          "version": "mc1.12-1.7.5",
+          "authors": [
+            [
+              "FyberOptic"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2418,9 +5155,123 @@
       "size": 14147573,
       "sha1": "2fcba90a651656b4fbc7fc4542a9609c69b69980",
       "sha512": "0a2875f92c77b3e997ba1805e3be8d2bb5a6613ed11ee9ac53f2e3afbf1cf185548f714e8ecca52523887987bb35ab1a1d690f1ea589f14d62aa78c05598e38c",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "replaymod",
+          "name": "Replay Mod",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-recording",
+          "name": "Replay Mod - Recording",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-replay",
+          "name": "Replay Mod - Replay",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-simplepathing",
+          "name": "Replay Mod - Simple Pathing",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-render",
+          "name": "Replay Mod - Render",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-editor",
+          "name": "Replay Mod - Replay Editor",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-extras",
+          "name": "Replay Mod - Extras",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        },
+        {
+          "id": "replaymod-compat",
+          "name": "Replay Mod - Compatibility",
+          "version": "1.12.2-2.6.12",
+          "authors": [
+            [
+              "CrushedPixel",
+              "johni0702"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2",
+        "1.12.2",
+        "1.12.2",
+        "1.12.2",
+        "1.12.2",
+        "1.12.2",
+        "1.12.2",
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2429,10 +5280,11 @@
       "size": 972694,
       "sha1": "e5d3dcea1468fa83151f64101cdaa3fdb8637bf3",
       "sha512": "832998798890762b3aee70ad7d64407e547e3b3a97ea017832e918a1777fa47fa2e40ce4cd77a37ba248cc36fe422a81cab1679aa2c3449e1011c4bee8921df2",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 11 column 15 (char 343)"
     },
     {
       "file": "RikMuldsCore_1.3.1.jar",
@@ -2440,9 +5292,20 @@
       "size": 624033,
       "sha1": "2f15bffb9182dc437769be55447a5bdabc5cdd6c",
       "sha512": "455087ba383c876f4bd4eabaa6d5e42e719ac878e5d619240dcd4390c3976b4a8884a395dde4f6d18df80737b5c1098e772cb5703ee3096011586a967a8d9144",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "corerm",
+          "name": "RikMuld's Core",
+          "version": "1.3.1",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2471,9 +5334,24 @@
       "size": 314225,
       "sha1": "19f24eb861fdb4e690f5af8a2820def86f0efbe6",
       "sha512": "f5a5f9b39b679ffab9919ca6a2d5be6898fe98a96ca8d7b6cde8c2fcdb3d1d0478502ef7d239decdde240804949546b7962e6a55304ed5a8d8369d185ee82112",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "safesafes",
+          "name": "Safe Safes",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "artemosik, MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2482,9 +5360,25 @@
       "size": 288759,
       "sha1": "84b52091a5b9ca8683f04675ee40e74587fb64a7",
       "sha512": "b9aee2a30b050f5768e56fa6dd568cc0f428a8976728b3ab6e6e836e9ddb5cb9478ef4968f3d26d8fb046f74a20de32fd71ebea746ba0c781a9100ca32a1e528",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "sandyores",
+          "name": "SandyOres",
+          "version": "1.4.0",
+          "authors": [
+            [
+              "hense",
+              "MCreator"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2493,9 +5387,27 @@
       "size": 336150,
       "sha1": "cc8c851bc47ecf314c3974e3b90acfa1a62105ac",
       "sha512": "12c404d3147b795d6216b9443d3dc18f279d9f7979b8ed263d4e21f764980615fd968f26dc093f51715acc8115aaebbbe3270ae4d93408e9e6ec6ec0d9a64ad9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "schematica",
+          "name": "Schematica",
+          "version": "1.8.0.169",
+          "authors": [
+            [
+              "Lunatrius"
+            ]
+          ],
+          "environment": null,
+          "depends": [
+            "forge@[14.23.0.2491,)",
+            "lunatriuscore@[1.2.0.42,)"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2504,9 +5416,25 @@
       "size": 16616992,
       "sha1": "d763a90295767eebb620975d773123af6221f31a",
       "sha512": "8155cebb38243f32402ca3d6ef0418c55957941255c91a96a17f4ae4a28d4b86a8c1fe98599463e33dae22ce7d1549d977f716a6993d3d86e1f4b61398eac24b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "scm",
+          "name": "Saracalia's City Mod",
+          "version": "1.0.04a",
+          "authors": [
+            [
+              "FEX___96",
+              "Saracalia"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2515,10 +5443,11 @@
       "size": 221339,
       "sha1": "49a46b809e282b7cc24150ee779aebfc2f3b70d5",
       "sha512": "ec1cfddfa8669a526177f70e259a81481a8f7efcd7d261431189fcac5dd3da5e829da989810e6cf0c9ea7ec036ec37f4514bc8d262db93c4ddb43c12384453c3",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 11 column 61 (char 304)"
     },
     {
       "file": "securitycraft-v1.9.6-compot-edition.jar",
@@ -2526,9 +5455,26 @@
       "size": 3530721,
       "sha1": "0ccf61c240f4b793702e99753e3224aa440b3724",
       "sha512": "716777c1753e626b01de387ae1dab7267ad77e7c7eae055cf1262e57ba26980be5a021bab0e9ca8bc3e60e1d637f3b7f4fa79179753c944c48a6c87dfa5ee067",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "securitycraft",
+          "name": "SecurityCraft",
+          "version": "v1.9.6",
+          "authors": [
+            [
+              "Geforce",
+              "bl4ckscor3",
+              "Redstone_Dubstep"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2537,9 +5483,24 @@
       "size": 406772,
       "sha1": "d345402a63b14554e81ca546f1b64285d3ecb7b6",
       "sha512": "65d6d49557d3bb69f46fc40dfcdd1793585c2871f5840a0f2db6054e7ca54abec35cfd4a56a66c38874c1cc729c6a8e428a2bcbdf3dc8eb9327d127a01e1dcef",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "shetiphiancore",
+          "name": "ShetiPhian-Core",
+          "version": "1.12.0-3.5.9",
+          "authors": [
+            [
+              "ShetiPhian"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2559,9 +5520,24 @@
       "size": 5661,
       "sha1": "f73a9296b8960d3ce75cec83a85c9097960979f5",
       "sha512": "7735e4878418e28f928eb83463de9c9bac8e6c7284deea54af2d8bdf88c9f58237874dc5cb27d54a27bd2702800fbd57b165b46cb253d730af3b7333407deffa",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "simplezoom",
+          "name": "Simple Zoom",
+          "version": "1.2.0",
+          "authors": [
+            [
+              "UnRealDinnerbone"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2570,9 +5546,24 @@
       "size": 229845,
       "sha1": "d51f425de4d3b911c711ea870763c78af9e23441",
       "sha512": "eeb7f568144285c736d87fa90de49ff647f71846874cb76f721422e6bec1f3b026cbaf17e024479120d9c3752ddda79910188bbfe384da88320f2e34aacf6b18",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "slabmachines",
+          "name": "Slab Machines",
+          "version": "1.0.7",
+          "authors": [
+            [
+              "Mrbysco"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2581,9 +5572,24 @@
       "size": 19284,
       "sha1": "74cc5c38422a97834b9c83e63e66d6b08f0d94fa",
       "sha512": "7840f89986a2212de11a9386d2da3aec2dc8b7afb1cae5e73771979dccd69157482fbd4c077369f88bf0e53262344b23e5c6af927d22e47e7d63cb0e64c2d79d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "examplemod",
+          "name": "Example Mod",
+          "version": "1.12.2-8",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2592,9 +5598,24 @@
       "size": 12959,
       "sha1": "b0dedf890244f4d7abab582f01059036a609b0ec",
       "sha512": "a6d6d6fb8c2a417877e204dd8d907c7af1256b00d3584345fc150c42d4a9c7b8073880e0cba53a8fed0b6a358c1a79c16b4c27119c80d232bcdfd0481ee5ffe2",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "stacksize",
+          "name": "Stacksize Mod",
+          "version": "1.12.2-1.0",
+          "authors": [
+            [
+              "wwrpg"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2603,9 +5624,24 @@
       "size": 566947,
       "sha1": "fcbc38939ecdeda269b39662537ad0d00d30635c",
       "sha512": "91162f314e5e60353062e7e635a4356265892dfe5d2ece94d99e58f650ca73a71c38a2a825e923090b666159572957597548622ab6e7bd7b46bf32ef5188d91f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "stairs",
+          "name": "Stairs",
+          "version": "1.12.2-b18",
+          "authors": [
+            [
+              "BillyGalbreath"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2614,9 +5650,24 @@
       "size": 55797,
       "sha1": "c338220ba41d5d50c4593772c4e607561c309cee",
       "sha512": "0c9ca6c30ff0db810377f897de09c24cde10cb23e8d7a4b1dd57f00efd93fd96f524f4073f73ae2a03ce01f034303cba827d487a3404be546df69cfecc492cb9",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "stonechests",
+          "name": "Stone Chests",
+          "version": "1.0.0",
+          "authors": [
+            [
+              "kjmaster1"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2625,9 +5676,24 @@
       "size": 40890,
       "sha1": "9b9152cdfac710be1e1b0af4aca9415d62df40ad",
       "sha512": "09b8524a7008905583f159c6cffd91d3e441947bb57052945d68f821eb60f063b90860f07f36511f144586ed24afd2a87052b7c42d7c42d75776004abcf18be2",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "subcommonlib",
+          "name": "Subaraki's Common Library",
+          "version": "sublib-1.12.2-1.2.0.4",
+          "authors": [
+            [
+              "Subaraki"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2636,9 +5702,24 @@
       "size": 204829,
       "sha1": "49f6b461ff22ad8e23bb99679c1f64eee85ee958",
       "sha512": "2d495cc90642860af0263899645910c75c42bac5fb9631689f3212c47d30669bd90238ebcd6079afd2d935825b7a63b2f45e1678fc40f35e323e396658e67c28",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "supermartijn642configlib",
+          "name": "SuperMartijn642's Config Library",
+          "version": "1.1.8",
+          "authors": [
+            [
+              "SuperMartijn642"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2647,9 +5728,24 @@
       "size": 30175326,
       "sha1": "a570d4d5690365600bee4e275a1271f11a242a9a",
       "sha512": "dad6dbe59b4a1abf3e4d6e7f809d63b1beeb041ab0a50a5f63cddcd115a0f12eaa8f7785fd217fa87b3fe259c6e33f2a58ad90d62ea90459108471822863039d",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "supertnt",
+          "name": "Super TNT Mod",
+          "version": "1.0.1",
+          "authors": [
+            [
+              "Xeraster"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2658,9 +5754,26 @@
       "size": 957330,
       "sha1": "f7197d44a0f1fb1af216d3ba6b7e3c1ed06a36e9",
       "sha512": "904234b16b5d928a8fe893b0f5a7087acb2091a88805ba180e35fd6a6eb9be64bf2ec1d8c3be04541f5ac699af3d21543d84b6245c01c770b3ccb60411e75be3",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "surge",
+          "name": "Surge",
+          "version": "2.0.79",
+          "authors": [
+            [
+              "Darkhax",
+              "Jaredlll08",
+              "lclc98"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2680,9 +5793,20 @@
       "size": 1131124,
       "sha1": "66bfadd7a4f1169eba9d48cc7ce70e135e4126f6",
       "sha512": "805161f0cbc8511b017d5677629d770efa18debee574e8767dadebc7d7738a5255a893a704e10d80a4b2ba5db355aa94911faae3413e5c2a6b7b6201fe17f53b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "camping",
+          "name": "The Camping Mod 2",
+          "version": "2.4.2",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2691,9 +5815,24 @@
       "size": 21355,
       "sha1": "bf856ad7cad6837b590bf43f18549556267e688c",
       "sha512": "e23bd0eacaa184ab786235044055b2af2d2306489ffa8067d9254188c0f062108c625aa708691e54bc1b6a02f7842215d2a01f81db58e34563dc7b98a12bd168",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "examplemod",
+          "name": "Example Mod",
+          "version": "1.0",
+          "authors": [
+            [
+              "ExampleDude"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.7.10"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2702,9 +5841,24 @@
       "size": 120010,
       "sha1": "8b74708e6cea88f6939306d069505db74e2e2f6a",
       "sha512": "754f403baad2d9a98400860b1dc79b0a7145ff74f9befe38e629aedd9b4b08758e5d872e708df55c38d2193f7fbc500d91e0accfd6eb4061639398badb0a29e1",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "thedragonlib",
+          "name": "TheDragonLib",
+          "version": "1.12.2-5.3.0",
+          "authors": [
+            [
+              "sokratis12GR and Moritz30 in association with TheDragonTeam."
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2724,9 +5878,24 @@
       "size": 193898,
       "sha1": "d0483ac68cbeea22d6a2c46984c4cc7de4d3ce42",
       "sha512": "475b2501761ef9fd870ff0c8e981504b64d8688bdde4a36d150956271a7c059579eb7590af25812849efaef6550904304a8cabbdc5897c3679b40c9a5585122b",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "tlauncher_custom_cape_skin",
+          "name": "TLSkinCape",
+          "version": "1.4",
+          "authors": [
+            [
+              "tlauncher.org"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2735,9 +5904,20 @@
       "size": 106265,
       "sha1": "a82c3d7422963893b5cda0586e93ad6e662344f5",
       "sha512": "d4e61840200f77d9ad678fe15b1bcc38be266a88fffd44a5aedf2fefa12e1b63d7e350f7cc7fbe92cae0472a8a88018d4724dea99bc8c7502342da97c903fe59",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "Trapcraft",
+          "name": "Trapcraft",
+          "version": "v2.4.3a",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2746,9 +5926,24 @@
       "size": 5786309,
       "sha1": "9b33ed40987cffafe0155add1e792a6787f10663",
       "sha512": "edf4f46b1725e16e31211484f0d4ce32e04caf91700bff9b71fef31d9393bf8422fc735ec05c1df2f5e97b171e7c8e323f62af10a9ca8384713da489dd70bbc4",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "iv_tdp",
+          "name": "Trin Decor Pack",
+          "version": "unknown",
+          "authors": [
+            [
+              "TheOddlySeagull"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2757,9 +5952,24 @@
       "size": 70912,
       "sha1": "e2e17e705697bcdbecaaca3980221c4fff05afb9",
       "sha512": "bf37e509bc150f5a5358a40ce46e9348ab5c0d2ab68cc169ea2dc80099fac8412f392670a9fa43ba33dc6c40441b4b711aa52629576c5b1c786cb9c13a636551",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "tschipplib",
+          "name": "TschippLib",
+          "version": "1.1.6",
+          "authors": [
+            [
+              "Tschipp"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2768,9 +5978,24 @@
       "size": 142914,
       "sha1": "e0fe0ef8b286455e73d353d2cdd9ab1aa97eddbe",
       "sha512": "a9db57d094a0d4f4a4464ee612787b475f26bdd0bf2d29ba33612a5ebc8e04490c7505603ba589c6652aa50558e2f28f0d22be101676b3a01b5fa2304d5905e5",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "tweakergui",
+          "name": "Tweaker GUI",
+          "version": "0.5 beta",
+          "authors": [
+            [
+              "SuoLianGao"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2779,9 +6004,30 @@
       "size": 28721862,
       "sha1": "a4c2d01f98350fe41374666db8e1419f770a1609",
       "sha512": "81d4d01dc4bb53c0c9d4dae13411667959ffbd760e346d792eb2c23beb37a9410380fd16037308cc5103de69e828faed2e4ca45bb82521abf7eb486156280899",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "twilightforest",
+          "name": "The Twilight Forest",
+          "version": "3.11.1021",
+          "authors": [
+            [
+              "Benimatic",
+              "AtomicBlom",
+              "Drullkus",
+              "Killer_Demon",
+              "quadraxis",
+              "Tamaized",
+              "williewillus"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2790,9 +6036,24 @@
       "size": 71966,
       "sha1": "11ebaeeae9fa27b96c60ade3b7b0660671bef2e7",
       "sha512": "85d97e4c77b6ddb512bc8ab67a7ee8cd38df7da24049dd6b0be299c30c8778f5670b4b34fa9015537a53b6e4bb0836fdbb11ece5b81300856dd65fcf20b2ef08",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "usefulglasses",
+          "name": "Useful Glasses",
+          "version": "1.1a",
+          "authors": [
+            [
+              "_Socol_"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2801,9 +6062,25 @@
       "size": 1025896,
       "sha1": "646fc28aa81773662e33a3b447e830b816528fc9",
       "sha512": "dd5f85a44ab2aeefdff0bc69fd7634ffdc44121dcb41623f444fff0b14cdeacd472be99a1dbe7446b2aabe1343333dceedea0f05f16ee95896f24d9db9e96495",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "vanillafix",
+          "name": "VanillaFix",
+          "version": "1.0.10-150",
+          "authors": [
+            [
+              "Runemoro",
+              "ZombieHDGaming"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2812,9 +6089,24 @@
       "size": 1567926,
       "sha1": "a429f05e02d894e896ac90be979074ad2a1fe65f",
       "sha512": "571dbe4d1d0c8529303d19de2d3352de03b5fc86bab026299ca45da686b21c875fe3b89cba5ad6fd34ed7dca643b5eff7f7d8294a28dacf7c82992ea83bd9585",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "variedcommodities",
+          "name": "Varied Commodities",
+          "version": "1.0",
+          "authors": [
+            [
+              "Noppes"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2823,9 +6115,20 @@
       "size": 243547,
       "sha1": "b37d664445e20004b65cebdd59853bb6e7af518c",
       "sha512": "22c527bd58ca495a11be70687895da4910b7229244424f43de7832381a6d37f2aca120f4e4e46f6fbca639d61c1b92ffb7140c9f423ea86b05e97d807aeeeed8",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "vending",
+          "name": "Vending",
+          "version": "1.12.2-3.0.0.0",
+          "authors": [],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2834,9 +6137,25 @@
       "size": 2095235,
       "sha1": "6ee46a9f9a0a26cb8cb4c43a043e417ecc2c847f",
       "sha512": "0997bf2c462d74d9d08c99c2c859b6be68e581635c6804484109d5f2ecf14161d81e4dfbc02945edcab210e178e6755938007fa993806eab3c0202f672491564",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "wallpapercraft",
+          "name": "WallpaperCraft",
+          "version": "1.0.1-alpha",
+          "authors": [
+            [
+              "TheRealForceX",
+              "oliviaoliviasson"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2845,9 +6164,24 @@
       "size": 706813,
       "sha1": "9d28b10fc12631115316427a1b3d7a014c5b7542",
       "sha512": "74547a08ed20411b94235a1c854aab8e6fa1c3dbb3dfab68f32fec13b3df959a454b34995516b2007391daf8edba4f30ae33336c1f44b53456ce066cc6140bf0",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "webdisplays",
+          "name": "WebDisplays",
+          "version": "1.12.2-1.1",
+          "authors": [
+            [
+              "montoyo"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2856,8 +6190,21 @@
       "size": 50528,
       "sha1": "825feda622e0612ceea7e00f9e247e6b7c622dcc",
       "sha512": "ef8793a28f4041239ed784abf860846ac2b4364ffeee72c16c03412c16b9904530b22b39d4153478f4329af03e7934acca03d91abf788f8b36e4430a2e4560fa",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "wildlyeat",
+          "name": "Wildly Eat Mod",
+          "version": "1.6",
+          "authors": [
+            [
+              "Cotic"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -2867,9 +6214,22 @@
       "size": 1470354,
       "sha1": "ffb5a45078209e17c966fc25c726a005bf0325b0",
       "sha512": "fa07f4b325ff755ea7282347541a5b0fd72c84af65bd8cda097dfeeb93bd2fc16156562ff1a5fa7158c313bd81b692c37c2978b5b124261fa3ba42b1c1fc0bff",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "worldedit",
+          "name": "WorldEdit",
+          "version": "6.1.8-SNAPSHOT;cd4729f",
+          "authors": [],
+          "environment": null,
+          "depends": [
+            "Forge@[14.21.1.2443,)"
+          ]
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2878,9 +6238,24 @@
       "size": 79185,
       "sha1": "be10e909ca4d5b105fc02aacc628cc621d9133bc",
       "sha512": "40a069d0ed3ee3dbdda6fac376e2a3c6dd201ffb5042cf5c4b91e021ec38d3eeed050c881e3c4b2274dea1211f7baf6ff4b27025079249f1b8ff2c9a47766b5f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "xpholder",
+          "name": "XP Holder",
+          "version": "1.0.1-mc1.12.x",
+          "authors": [
+            [
+              "Insane96MCP"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2889,8 +6264,21 @@
       "size": 50665,
       "sha1": "812af4a4ab88bbb16dc11dd05be2b0bbc9544869",
       "sha512": "2da403ce8807331dba49d2ac1d3a55b2bcac9f15bbedf2d2c82e87d446ea643e6cd89c6954977dcd62a4781c7d8f288b3b4402e972b3e6b3a3f6e1159c5fb270",
-      "loader": "unknown",
-      "mods": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "XPT",
+          "name": "XP Teleporters",
+          "version": "1.12.2-2.0.2",
+          "authors": [
+            [
+              "LatvianModder"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
       "minecraft": [],
       "fabric_api_needed": null
     },
@@ -2900,9 +6288,24 @@
       "size": 2231432,
       "sha1": "3de7cc608241716949666ad5235523c7e9bf505e",
       "sha512": "22c013b552fc5eef0f03096aef877331b6f7973da94a6478c375dbbdf88b3f2db8206b4dc19a619252f247ac82ae340f90b2e02b15c4d115acf8e4f124d6cc49",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "furenikusroads",
+          "name": "Fureniku's Roads",
+          "version": "1.0",
+          "authors": [
+            [
+              "Fureniku"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2911,10 +6314,11 @@
       "size": 2228874,
       "sha1": "cc0014ea09f7a4e9318408e28b095567fdf08c8e",
       "sha512": "7bdd8d7ec4014a8e17225bff76b0c6dd296027fde4d5b3d8f52a9ec0024172debd94a044bff0c0751570e0bf15b11e98927b334f313f7cdeefac9df7bb69d08b",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 11 column 43 (char 374)"
     },
     {
       "file": "y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar",
@@ -2922,9 +6326,25 @@
       "size": 1826276,
       "sha1": "a4b6cc7c6c49ea2936f0fd59855e28f960f1eddb",
       "sha512": "838f86437787f4bbab97602b31c9af37b3d4b4b5d2088ba4f8114fc0771024a0bde04f9d2c3cecf916f4875b4a9da1c8166a4768f30a7451e9eaf1c6193e566f",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "simpleplanes",
+          "name": "simpleplanes",
+          "version": "1.12.2-3.0.1.7",
+          "authors": [
+            [
+              "adoxentor",
+              "przemyk"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2933,9 +6353,24 @@
       "size": 272464,
       "sha1": "0227728cbfad1e1784ee87c83cfbab7a0dd15fea",
       "sha512": "9b936ac1ef04ab615168d5b28895552c5bec4019fd86f321985dd64f6dec9edef1e2ed97465ffa2d33bdbd445b280d257abe1cd3e486946e24f5cad400efa867",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "simplyconveyors",
+          "name": "Simply Conveyors & More",
+          "version": "4.0.4",
+          "authors": [
+            [
+              "Zundrel"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2944,9 +6379,24 @@
       "size": 9609245,
       "sha1": "0a1171f8809e5bbab9157ddf35ced94b73415770",
       "sha512": "9a67c1020973907f1da628d7d1d70ac09446cc1a2c389243beed4bf2a591ce0b0416577cf568d27d06b3e4a427f217de394e1f4e2c1d695ad824656a4b1a60ec",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "srparasites",
+          "name": "Scape and Run Parasites",
+          "version": "1.9.4",
+          "authors": [
+            [
+              "Dhanantry"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2955,9 +6405,24 @@
       "size": 665682,
       "sha1": "ac9f3b31b575cfeeb6c5a7d6d90c4dedcd273200",
       "sha512": "0cf4a7f47f35130dfd6ccf611b018505bbbdab83cd3c0337908b8903c774ff58f5082c20a4841995511bbf6bc54ab0695f14747ad89512bd0f079dff47c07249",
-      "loader": "unknown",
-      "mods": [],
-      "minecraft": [],
+      "loader": "forge-legacy",
+      "mods": [
+        {
+          "id": "cactusmod",
+          "name": "The Cactus Mod",
+          "version": "1.2.1",
+          "authors": [
+            [
+              "Mrbysco"
+            ]
+          ],
+          "environment": null,
+          "depends": []
+        }
+      ],
+      "minecraft": [
+        "1.12.2"
+      ],
       "fabric_api_needed": null
     },
     {
@@ -2966,10 +6431,11 @@
       "size": 75657429,
       "sha1": "3bf515a690d84625bf9dabf2a6e0991ba2de0e00",
       "sha512": "ae8e9bec0ad98dc5dd720c2be8907dd05639b2f399b0f0e16488aaf3d4b7062a7e14ed1aa8c2c5954d628be286c19fea4076a3d83a3fd3efb3d3dd07a95038dc",
-      "loader": "unknown",
+      "loader": "forge-legacy",
       "mods": [],
       "minecraft": [],
-      "fabric_api_needed": null
+      "fabric_api_needed": null,
+      "error": "bad mcmod.info: Invalid control character at: line 7 column 17 (char 181)"
     },
     {
       "file": "Zombie-Content+Pack-1.12.2-5.8.5.jar",
