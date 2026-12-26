@@ -64,7 +64,14 @@ jobs:
             .launch-test/assets
             .launch-test/libraries
             .launch-test/versions
+            .launch-test/runtime
           key: mc-26.1.2-fabric-0.20.1
+
+      - name: Cache pack mods (keyed by the .mrpack itself)
+        uses: actions/cache@v4
+        with:
+          path: .launch-test/mods
+          key: mods-${{ hashFiles('dist/*.mrpack') }}
 
       - name: Launch and screenshot
         run: |

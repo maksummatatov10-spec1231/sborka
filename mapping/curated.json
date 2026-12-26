@@ -449,7 +449,11 @@
     "anthology",
     "epherolib",
     "pckr-engine",
-    "puzzles-lib"
+    "puzzles-lib",
+    "codecui",
+    "common-protection-api",
+    "yumi-mc-core",
+    "worldeditcui"
   ],
   "extra_deps_note": "Зависимости, которые моды из сборки требуют, но Modrinth не отдаёт их в графе зависимостей (Fabric при запуске ругается HARD_DEP_NO_CANDIDATE)."
 }
