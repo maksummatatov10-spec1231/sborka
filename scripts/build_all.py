@@ -89,6 +89,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", required=True)
     ap.add_argument("--curated", default="mapping/curated.json")
+    ap.add_argument("--cf", default="mapping/cf_verified.json", help="CurseForge resolver output")
     ap.add_argument("--outdir", default="dist")
     ap.add_argument("--name", default="Компот 9.3 → Vulkan 26.1.2")
     ap.add_argument("--version-id", default="kompot-9.3-26.1.2-v1")
@@ -195,6 +196,37 @@ def main() -> int:
 
     log.append(f"- 🔗 обязательных зависимостей добавлено: {len(dep_added)}")
 
+    # --- CurseForge additions ----------------------------------------------
+    # Моды, которых нет на Modrinth под 26.1.2, но которые публикуются на CurseForge.
+    cf_taken: list[dict] = []
+    cf_path = args.cf
+    if os.path.exists(cf_path):
+        cf = json.load(open(cf_path, encoding="utf-8"))
+        curated_slugs = {i["slug"] for i in curated["include"]}
+        for label, item in cf.items():
+            if item.get("status") != "ok":
+                continue
+            if item.get("slug") in curated_slugs:
+                continue  # уже взято с Modrinth
+            entry = {
+                "path": f"mods/{item['filename']}",
+                "hashes": {"sha1": item["sha1"], "sha512": item["sha512"]},
+                "env": {"client": "required", "server": "required"},
+                "downloads": [item["url"]],
+                "fileSize": item.get("size", 0),
+            }
+            if add(entry, "curseforge", item.get("title") or label):
+                cf_taken.append({
+                    "label": label,
+                    "title": item.get("title") or label,
+                    "slug": item.get("slug"),
+                    "filename": item["filename"],
+                    "version": item.get("display"),
+                })
+        log.append(f"- 🟠 добавлено с CurseForge: {len(cf_taken)}")
+    else:
+        log.append("- 🟠 файл CurseForge-резолва не найден, шаг пропущен")
+
     index = {
         "formatVersion": 1,
         "game": "minecraft",
@@ -219,7 +251,8 @@ def main() -> int:
         "",
         f"- Minecraft **{mc}**, Fabric, fabric-loader `{loader_version}`",
         f"- файл: `{out_path}`",
-        f"- всего модов: **{len(files)}** (из них перенесено из Компота: {len(included)}, зависимостей: {len(dep_added)})",
+        f"- всего модов: **{len(files)}** (из них перенесено из Компота: {len(included)},"
+        f" зависимостей: {len(dep_added)}, с CurseForge: {len(cf_taken)})",
         f"- суммарный вес: {total / 1e6:.1f} MB",
         "",
         "## Перенесённые моды",
@@ -233,6 +266,10 @@ def main() -> int:
     report += ["", "## Автоматически подтянутые зависимости", "", "| мод | версия |", "|---|---|"]
     for d in sorted(dep_added, key=lambda x: str(x["title"]).lower()):
         report.append(f"| {d['title']} | `{d['version_number']}` |")
+    if cf_taken:
+        report += ["", "## Добавлено с CurseForge", "", "| мод | файл | версия |", "|---|---|---|"]
+        for c in sorted(cf_taken, key=lambda x: str(x["title"]).lower()):
+            report.append(f"| [{c['title']}](https://www.curseforge.com/minecraft/mc-mods/{c['slug']}) | `{c['filename']}` | {c['version'] or '—'} |")
     report += ["", "## База: Vulkan Optimization 26.1.2-6.2", "", "| файл |", "|---|"]
     for b in sorted(base_mods):
         report.append(f"| `{b}` |")
