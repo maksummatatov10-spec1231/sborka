@@ -436,5 +436,13 @@
       "slug": "lbr",
       "reason": "Lucky Block Reborn — датапак-переосмысление, не тот же мод"
     }
-  ]
+  ],
+  "extra_deps": [
+    "geckolib",
+    "anthology",
+    "epherolib",
+    "pckr-engine",
+    "puzzles-lib"
+  ],
+  "extra_deps_note": "Зависимости, которые моды из сборки требуют, но Modrinth не отдаёт их в графе зависимостей (Fabric при запуске ругается HARD_DEP_NO_CANDIDATE)."
 }

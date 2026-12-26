@@ -80,6 +80,28 @@ def pick_version(slug_or_id: str, mc: str, loader: str, pin: str | None = None,
     return None, "none"
 
 
+def compact(text: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (text or "").lower())
+
+
+def slug_by_name(name: str) -> str | None:
+    """Dependencies sometimes arrive without project_id, only a file name.
+    Ask Modrinth search and accept the hit whose slug/title matches the name."""
+    base = re.sub(r"[-_.]?v?\d[\w.+\-]*\.jar$", "", name or "", flags=re.I)
+    base = base or name
+    query = re.sub(r"[^A-Za-z0-9]+", " ", base).strip()
+    if not query:
+        return None
+    q = urllib.parse.urlencode({"query": query, "limit": 5, "facets": json.dumps([["project_type:mod"]])})
+    data = http_json(f"{API}/search?{q}") or {}
+    target = compact(base)
+    for hit in data.get("hits", []):
+        if compact(hit.get("slug", "")) == target or compact(hit.get("title", "")) == target \
+           or target in compact(hit.get("slug", "")) or compact(hit.get("title", "")) in target:
+            return hit["slug"]
+    return None
+
+
 def primary_file(version: dict) -> dict:
     files = version.get("files") or []
     return next((f for f in files if f.get("primary")), files[0])
@@ -156,11 +178,22 @@ def main() -> int:
     skipped: list[dict] = []
     versions_cache: dict[str, dict] = {}
 
+    skip_map: dict[str, str] = {}
+    for item in curated["include"]:
+        if item.get("skip"):
+            skip_map[item["slug"]] = item.get("skip_reason", "помечен skip в curated.json")
+
+    seen_curated: set[str] = set()
     for item in curated["include"]:
         slug = item["slug"]
-        if item.get("skip"):
-            skipped.append({"slug": slug, "reason": item.get("skip_reason", "помечен skip в curated.json")})
+        if slug in skip_map:
+            if slug not in seen_curated:
+                skipped.append({"slug": slug, "reason": skip_map[slug]})
+                seen_curated.add(slug)
             continue
+        if slug in seen_curated:
+            continue
+        seen_curated.add(slug)
         version, how = pick_version(slug, mc, loader, item.get("pin"))
         if not version:
             skipped.append({"slug": slug, "reason": f"нет сборки под {mc}/{loader}"})
@@ -197,7 +230,21 @@ def main() -> int:
                 continue
             pid = dep.get("project_id")
             vid = dep.get("version_id")
-            if not pid or pid in seen_projects:
+            if not pid:
+                guess = slug_by_name(dep.get("file_name") or "")
+                if not guess:
+                    continue
+                versions = versions_for(guess, [mc], loader)
+                if not versions:
+                    versions = versions_for(guess, FALLBACK_MC, loader)
+                if versions:
+                    project = http_json(f"{API}/project/{guess}") or {}
+                    if add(entry_from_version(versions[0], project)) == "ok":
+                        dep_added.append({"slug": project.get("slug", guess),
+                                          "title": project.get("title", guess),
+                                          "version_number": versions[0].get("version_number")})
+                continue
+            if pid in seen_projects:
                 continue
             dep_version = None
             if vid:
@@ -218,12 +265,69 @@ def main() -> int:
                 resolve_deps(dep_version, depth + 1)
             time.sleep(0.08)
 
-    for slug, version in versions_cache.items():
+    unresolved_ids: set[str] = set()
+
+    def collect_unresolved(version: dict, depth: int = 0):
+        """Second pass: remember which project ids stayed unresolved."""
+        if depth > 5:
+            return
+        for dep in version.get("dependencies") or []:
+            if dep.get("dependency_type") != "required":
+                continue
+            pid = dep.get("project_id")
+            if pid and pid in seen_projects:
+                continue
+            if pid and pid in unresolved_ids:
+                continue
+            if pid:
+                unresolved_ids.add(pid)
+
+    for slug in curated.get("extra_deps", []):
+        if slug in seen_curated:
+            continue
+        version, how = pick_version(slug, mc, loader)
+        if not version:
+            log.append(f"- ⚠️ extra-dependency `{slug}` недоступна под {mc}")
+            continue
+        project = http_json(f"{API}/project/{slug}") or {}
+        if add(entry_from_version(version, project)) == "ok":
+            dep_added.append({"slug": project.get("slug", slug),
+                              "title": project.get("title", slug),
+                              "version_number": version.get("version_number")})
+            versions_cache[f"extra:{slug}"] = version
+            log.append(f"- ➕ extra-dependency `{slug}` ({how})")
+
+    for slug, version in list(versions_cache.items()):
+        if slug.startswith("extra:"):
+            continue
         resolve_deps(version)
+    for slug, version in list(versions_cache.items()):
+        collect_unresolved(version)
     log.append(f"- 🔗 обязательных зависимостей добавлено: {len(dep_added)}")
     if unresolved:
         names = ", ".join(sorted({u["project"] for u in unresolved}))
         log.append(f"- ⚠️ не найдено обязательных зависимостей: {names}")
+
+    if unresolved_ids:
+        broken = []
+        for item in list(included):
+            version = versions_cache.get(item["slug"])
+            if not version:
+                continue
+            needs = [d for d in (version.get("dependencies") or [])
+                     if d.get("dependency_type") == "required" and d.get("project_id") in unresolved_ids]
+            if not needs:
+                continue
+            broken.append(item)
+            included.remove(item)
+            fname = item["filename"].lower()
+            files[:] = [f for f in files if os.path.basename(f["path"]).lower() != fname]
+            seen_files.discard(fname)
+            skipped.append({"slug": item["slug"],
+                            "reason": "удалён: обязательная зависимость недоступна под "
+                                      f"{mc} ({', '.join(str(n.get('file_name') or n.get('project_id')) for n in needs)})"})
+        if broken:
+            log.append(f"- ❌ удалены из-за недоступных зависимостей: {', '.join(i['slug'] for i in broken)}")
 
     # --- CurseForge additions ----------------------------------------------
     cf_taken: list[dict] = []
