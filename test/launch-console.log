@@ -1,8 +1,8 @@
 [launch-test] mods: 20/122 (21 MB)
-[launch-test] mods: 40/122 (70 MB)
-[launch-test] mods: 60/122 (89 MB)
-[launch-test] mods: 80/122 (135 MB)
-[launch-test] mods: 100/122 (151 MB)
+[launch-test] mods: 40/122 (65 MB)
+[launch-test] mods: 60/122 (84 MB)
+[launch-test] mods: 80/122 (120 MB)
+[launch-test] mods: 100/122 (152 MB)
 [launch-test] mods: 120/122 (261 MB)
 [launch-test] mods downloaded: 122 (353.3 MB)
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
@@ -21,4 +21,4 @@
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=282 duration=24.0s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=282 duration=39.0s
