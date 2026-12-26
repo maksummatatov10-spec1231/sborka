@@ -377,14 +377,14 @@ def main() -> int:
             result["crashed"] = True
             log("crash marker found in log")
             break
-        menu_now = (sum(1 for m in MENU_MARKERS if m in tail) >= 2
-                    or re.search(r"Game took [\d.]+ seconds to start", tail) is not None
-                    or "VulkanMod Device Manager" in tail and "Game took" in tail)
+        # the only marker that really means "title screen is up" is the startup timer:
+        # the generic ones fire while the Mojang loading overlay is still filling.
+        menu_now = re.search(r"Game took [\d.]+ seconds to start", tail) is not None
         if menu_at is None and menu_now:
             menu_at = time.time() - start
             result["menu_wait_s"] = round(menu_at, 1)
             log(f"main menu markers seen after {menu_at:.0f}s, letting it settle")
-            time.sleep(12)  # let the title screen finish drawing
+            time.sleep(15)  # let the title screen finish drawing
             break
         time.sleep(3)
     else:
