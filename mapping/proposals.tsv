@@ -59,3 +59,25 @@ thedragonlib-1.12.2-5.3.0.jar	?dragon mounts
 sdrones-1.3.1.jar	modular-drones
 -DavincisVessels-1.12-6.340-full-compot-edition.jar	?valkyrien skies
 multi_storage	?expanded storage
+# --- контентные аналоги вместо непортируемого (мебель, декор, еда, оружие, техника) ---
+content: мебель Decocraft/furniture	macaws-furniture
+content: двери MalisisDoors	macaws-doors
+content: окна/витражи	macaws-windows
+content: крыши	macaws-roofs
+content: мосты	macaws-bridges
+content: заборы/стены	macaws-fences-and-walls
+content: мебель Handcrafted	handcrafted
+content: мебель Another Furniture	another-furniture
+content: декор Supplementaries	supplementaries
+content: блоки Chipped	chipped
+content: декор Beautify	beautify
+content: еда Farmer's Delight	farmers-delight
+content: оружие Techguns/Flan's	point-blank
+content: мобы/существа	alexs-mobs
+content: техника IC2/BuildCraft	create
+content: кровати/отдых	console
+content: телепорты/пути	waystones
+content: Twilight Forest	twilight-forest
+content: Twilight Forest (поиск)	?twilight forest
+content: мебель Macaw's (проверка)	macaws-furniture
+content: ящики/склад	Toms Storage	toms-storage
