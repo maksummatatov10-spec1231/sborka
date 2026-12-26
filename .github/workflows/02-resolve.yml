@@ -67,7 +67,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p mapping
-          LIMIT="${INPUT_LIMIT:-6}"
+          LIMIT="${INPUT_LIMIT:-0}"
           MIN_SCORE="${INPUT_MIN_SCORE:-0.6}"
           echo "limit=$LIMIT min_score=$MIN_SCORE mc=$MC loader=$LOADER"
           python -u scripts/resolve.py \
