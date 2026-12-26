@@ -13,12 +13,12 @@ _cf-lb_
 ### cf api v1 (no key) -> HTTP 403 (37B) :: https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=techguns
 Forbidden: API Key missing or invalid
 
-### cf mod page -> HTTP 403 (5138B) :: https://www.curseforge.com/minecraft/mc-mods/jei
-<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-bH57MUzSfBhnMZvEMvYkJD&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#
+### cf mod page -> HTTP 403 (5149B) :: https://www.curseforge.com/minecraft/mc-mods/jei
+<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-aIybsK0mb1HltA6e4o5ehW&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#
 
 ### forgecdn -> HTTP 404 (312B) :: https://mediafilez.forgecdn.net/files/5000/1/test.jar
 <?xml version="1.0" encoding="UTF-8"?>
-<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>files/5000/1/test.jar</Key><RequestId>CST7NMSXPNDWJDV4</RequestId><HostId>+uJCqIGPtYsoNXizlTqA0MaDPUQpLxL4HCfB5XTiICan6EEyuRz7Xd3E6YPtz47Pe8Zf2xZatXypYgJzC7YIjSTjxoOF0m8h</HostId></Error>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>files/5000/1/test.jar</Key><RequestId>5R98B9V1KFRWCRNK</RequestId><HostId>gQJ/uxfCQe2oY+5HuhEbxcIvYshcbc+tBCDIUitwF5mor8ZyhOkKfDyI3BNaNg+AI3OVkcLIt2Dy0HeXGl/UP37+ZIXZId10</HostId></Error>
 
 ### ftb api -> HTTP 200 (219B) :: https://api.modpacks.ch/public/modpack/search/8?term=techguns
 {
