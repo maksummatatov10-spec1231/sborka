@@ -1048,6 +1048,40 @@
       "loaders": [
         "fabric"
       ]
+    },
+    "dep2: codecui": {
+      "spec": "?codec ui",
+      "status": "not_found",
+      "query": "codec ui",
+      "tried": []
+    },
+    "dep2: common-protection-api": {
+      "spec": "?common protection api",
+      "status": "not_found",
+      "query": "common protection api",
+      "tried": []
+    },
+    "dep2: yumi-mc-core": {
+      "spec": "?yumi",
+      "status": "not_found",
+      "query": "yumi",
+      "tried": []
+    },
+    "dep2: worldeditcui": {
+      "spec": "?worldedit cui",
+      "status": "ok",
+      "slug": "worldedit-cui",
+      "title": "WorldEdit CUI",
+      "version_number": "26.1.1+01",
+      "filename": "WorldEditCUI-26.1.1+01.jar",
+      "url": "https://cdn.modrinth.com/data/NSLJJooQ/versions/ATxdcInV/WorldEditCUI-26.1.1%2B01.jar",
+      "size": 685215,
+      "sha1": "681144303ab33550102bd37c084cd5a148d99e4a",
+      "sha512": "426449eda6ad193fac1f27a2aa38178998e31a3e503afb61762667e5cc4b43b57c5feb3a6f2dfffb54bcc29e512de9ca9b8dc8ed657de726b8279a24375b6e39",
+      "published": "2026-04-08T10:23:10.783914Z",
+      "loaders": [
+        "fabric"
+      ]
     }
   }
 }

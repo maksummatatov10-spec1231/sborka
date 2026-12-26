@@ -107,5 +107,9 @@ no_target_build  opt: Vulkan дополнение                       -> vulka
 no_target_build  dep: epherolib                               -> epherolib                    
 not_found        dep: pckr-engine                             -> pckr-engine                  
 ok               dep: geckolib                                -> geckolib                     5.5.3
+not_found        dep2: codecui                                -> ?codec ui                    
+not_found        dep2: common-protection-api                  -> ?common protection api       
+not_found        dep2: yumi-mc-core                           -> ?yumi                        
+ok               dep2: worldeditcui                           -> ?worldedit cui               26.1.1+01
 
-ok=40 / 107
+ok=41 / 111

@@ -1,6 +1,6 @@
 # Проверка кандидатов для 26.1.2/fabric
 
-- проверено: 107, найдено сборок: 40
+- проверено: 111, найдено сборок: 41
 
 | исходный мод | проект | версия |
 |---|---|---|
@@ -111,3 +111,7 @@
 | `dep: epherolib` | ❌ no_target_build (`epherolib`) | — |
 | `dep: pckr-engine` | ❌ not_found (`pckr-engine`) | — |
 | `dep: geckolib` | [Geckolib](https://modrinth.com/mod/geckolib) | `5.5.3` |
+| `dep2: codecui` | ❌ not_found (`?codec ui`) | — |
+| `dep2: common-protection-api` | ❌ not_found (`?common protection api`) | — |
+| `dep2: yumi-mc-core` | ❌ not_found (`?yumi`) | — |
+| `dep2: worldeditcui` | [WorldEdit CUI](https://modrinth.com/mod/worldedit-cui) | `26.1.1+01` |
