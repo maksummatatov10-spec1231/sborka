@@ -1,10 +1,10 @@
-=== launch round 1/6 ===
-[launch-test] mods: 20/118 (27 MB)
-[launch-test] mods: 40/118 (106 MB)
-[launch-test] mods: 60/118 (123 MB)
-[launch-test] mods: 80/118 (155 MB)
-[launch-test] mods: 100/118 (250 MB)
-[launch-test] mods downloaded: 118 (315.3 MB); stale removed: 0
+=== launch round 1/3 ===
+[launch-test] mods: 20/117 (16 MB)
+[launch-test] mods: 40/117 (53 MB)
+[launch-test] mods: 60/117 (77 MB)
+[launch-test] mods: 80/117 (111 MB)
+[launch-test] mods: 100/117 (121 MB)
+[launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
 [launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
@@ -20,6 +20,6 @@
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=275 duration=36.7s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=46.0s
 verdict: none|no culprit in this round
 no actionable culprit, stopping
