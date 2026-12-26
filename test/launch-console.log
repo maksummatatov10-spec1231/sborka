@@ -1,8 +1,9 @@
-[launch-test] mods: 20/120 (59 MB)
-[launch-test] mods: 40/120 (124 MB)
-[launch-test] mods: 60/120 (143 MB)
-[launch-test] mods: 80/120 (172 MB)
-[launch-test] mods: 100/120 (199 MB)
+=== launch round 1/6 ===
+[launch-test] mods: 20/120 (46 MB)
+[launch-test] mods: 40/120 (122 MB)
+[launch-test] mods: 60/120 (141 MB)
+[launch-test] mods: 80/120 (170 MB)
+[launch-test] mods: 100/120 (185 MB)
 [launch-test] mods: 120/120 (334 MB)
 [launch-test] mods downloaded: 120 (333.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
@@ -20,5 +21,10 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] process exited early with code -6
-[launch-test] result: reached_menu=False crashed=True mods_loaded=279 duration=63.0s
+[launch-test] crash marker found in log
+[launch-test]   grabbed window 0x600007
+[launch-test]   xwd frame looks blank (1 distinct colours)
+[launch-test] screenshot saved: test/screenshots/main-menu.png (9130 bytes)
+[launch-test] result: reached_menu=False crashed=True mods_loaded=279 duration=57.6s
+verdict: none|no culprit in this round
+no actionable culprit, stopping
