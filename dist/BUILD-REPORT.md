@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **121** (перенесено из Компота: 71, зависимостей: 17, с CurseForge: 4)
-- суммарный вес: 351.8 MB
+- всего модов: **122** (перенесено из Компота: 70, зависимостей: 19, с CurseForge: 4)
+- суммарный вес: 352.2 MB
 
 ## Перенесённые моды
 
@@ -26,7 +26,6 @@
 | [CreativeCore](https://modrinth.com/mod/creativecore) | `2.14.16` | порт | exact | `CreativeCore_v1.10.71_mc1.12.2.jar` |
 | [Debugify](https://modrinth.com/mod/debugify) | `26.1.2.3` | аналог | exact | `VanillaFix-1.0.10-150.jar` |
 | [Decocraft](https://modrinth.com/mod/decocraft) | `decocraft-4.0.5-26.1.x-fabric` | порт | exact | `!Decocraft-2.6.3_1.12.2-compot-edition.jar` |
-| [Dynamic Flashlight](https://modrinth.com/mod/dynamic-flashlight) | `3.0.0-beta.1-fabric-26.1` | аналог | exact | `flashlight-1.1.2.jar` |
 | [Exordium](https://modrinth.com/mod/exordium) | `2.1.1` | аналог | exact | `BetterFPS-1.4.8.jar` |
 | [Fairy Lights](https://modrinth.com/mod/fairy-lights-fabric) | `1.2.5+26.1.2_fabric` | порт | exact | `fairylights-2.1.10-1.12.2.jar` |
 | [FancyMenu](https://modrinth.com/mod/fancymenu) | `3.11.2-26.1.2-fabric` | аналог | exact | `fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar` |
@@ -85,12 +84,14 @@
 
 | мод | версия |
 |---|---|
+| Anthology: Time & Space API | `1.2.1+26.1-fabric` |
 | Architectury API | `20.2.21+fabric` |
 | Balm | `26.1.2.16+fabric-26.1.2` |
 | Cryonic Config | `fabric-26.1.2-1.0.1` |
 | Cyclops Core | `26.1.2-1.32.0` |
 | Forge Config API Port | `26.1.5` |
 | FSMM - Fex's Small Money Mod | `3.2.1` |
+| Geckolib | `5.5.3` |
 | Herbcraft-BCKS|百草可食 | `1.1.4` |
 | MaLiLib | `0.28.13` |
 | Melody | `1.0.16-26.1.1-fabric` |
@@ -150,11 +151,15 @@
 
 | проект | причина |
 |---|---|
-| `modular-drones` | duplicate |
 | `dynamic-flashlight` | сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2 |
 
 ## Лог
 
 - ✅ база Vulkan Optimization: 29 модов
-- 🔗 обязательных зависимостей добавлено: 17
+- ➕ extra-dependency `geckolib` (exact)
+- ➕ extra-dependency `anthology` (exact)
+- ⚠️ extra-dependency `epherolib` недоступна под 26.1.2
+- ⚠️ extra-dependency `pckr-engine` недоступна под 26.1.2
+- ➕ extra-dependency `puzzles-lib` (exact)
+- 🔗 обязательных зависимостей добавлено: 19
 - 🟠 добавлено с CurseForge: 4

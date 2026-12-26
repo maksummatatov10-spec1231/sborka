@@ -36,6 +36,21 @@
       "fileSize": 5676699
     },
     {
+      "path": "mods/anthology-1.2.1+26.1-fabric.jar",
+      "hashes": {
+        "sha1": "95374ca4d705d5834bacdbf6d329d36df2ed4f69",
+        "sha512": "181af8cc5c636ae5750aa3a38c2db8ea58a2e252e0b831b42c7dc51fde0d9bc6fedebffbdc96e7fc38342bff49aa640f4d2f89f557ba6e38a0381511a61dfcbb"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/L7cI8p0P/versions/oyh3dJuz/anthology-1.2.1%2B26.1-fabric.jar"
+      ],
+      "fileSize": 716059
+    },
+    {
       "path": "mods/aperture-1.1.0.jar",
       "hashes": {
         "sha1": "3946b067099c4474eda577701d4967048542bedf",
@@ -621,21 +636,6 @@
       "path": "mods/ferritecore-9.0.0-fabric.jar"
     },
     {
-      "path": "mods/flashlight-3.0.0-beta.1-fabric-26.1.jar",
-      "hashes": {
-        "sha1": "7972b885c6070a570b8aa6b3128282da1172c8c0",
-        "sha512": "3a6b6f436fc64814b487a9708e4bb6e0705476af71764902a92c5713e7e5c797ca2f323bd38d84d72952ea36e4d676ddefd0e98e2cead53b2da51c78e15a2243"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/SemszBhn/versions/oZCoxszo/flashlight-3.0.0-beta.1-fabric-26.1.jar"
-      ],
-      "fileSize": 974149
-    },
-    {
       "path": "mods/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
       "hashes": {
         "sha1": "82e4deaa210b75d3b51a268769ad24cc85796235",
@@ -709,6 +709,21 @@
         "sha512": "c5655807d1c80dd3cdd899435f7938ef9875c5cf5e86bae2313a5e0b2751ed33edeb6b2dce4a8ac4178fda90622008047524b92533466e44920dca4191fe4006"
       },
       "path": "mods/fzzy_config-0.7.7+26.1.jar"
+    },
+    {
+      "path": "mods/geckolib-fabric-26.1.2-5.5.3.jar",
+      "hashes": {
+        "sha1": "9fdedaea3b8b3ffe2761b9746bc8a41df9ab0f48",
+        "sha512": "3ef5829a878bc576da0f6ed02e7ce48f71ad9074b1d602bfe8da5716e2455e5cfc1365ca27cdade8b3bc648dd4582957ef3770a0a924cddc896f843bad8379b1"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rZnYqWVd/geckolib-fabric-26.1.2-5.5.3.jar"
+      ],
+      "fileSize": 695575
     },
     {
       "path": "mods/gravestones-1.4.3+26.1+A.jar",
