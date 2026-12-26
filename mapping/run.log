@@ -11,7 +11,7 @@
 [11/266] matched                      .-Decocraft-2.6.3_1.12.2-tech-compot-edition.jar        -> decocraft
 [12/266] matched                      ;-Decocraft-2.6.3_1.12.2-dungeon-compot-edition.jar     -> decocraft
 [13/266] missing                      ;-malisisdoors-1.12.2-7.3.0.jar                         -> -
-[14/266] missing                      ;MutantBeasts-1.12.2-1.0.2-compot-edition.jar           -> -
+[14/266] matched                      ;MutantBeasts-1.12.2-1.0.2-compot-edition.jar           -> mutant-monsters
 [15/266] missing                      [InstantMassiveStructuresMod-compot-edition].jar        -> -
 [16/266] missing                      ]-chiseled-me-1.12-3.0.0.0-git-7c6a1ba.jar              -> -
 [17/266] missing                      ]-Soviet-Era-0.4-b26-compot-edition.jar                 -> -
@@ -50,7 +50,7 @@
 [50/266] missing                      bookworm+-+2.2.0+(1.12.2).jar                           -> -
 [51/266] missing                      buildcraft-builders-7.99.24.8.jar                       -> -
 [52/266] missing                      buildcraft-compat-7.99.24.8.jar                         -> -
-[53/266] missing                      buildcraft-core-7.99.24.8.jar                           -> -
+[53/266] matched                      buildcraft-core-7.99.24.8.jar                           -> buildcraft-unofficial
 [54/266] missing                      buildcraft-energy-7.99.24.8.jar                         -> -
 [55/266] missing                      buildcraft-factory-7.99.24.8.jar                        -> -
 [56/266] missing                      buildcraft-robotics-7.99.24.8.jar                       -> -
@@ -132,7 +132,7 @@
 [132/266] missing                      GiacomosExperienceSeedling-1.12.2-1.2.2.jar             -> -
 [133/266] matched                      Globe-1.12.2-0.0.1.jar                                  -> big-globe
 [134/266] missing                      grapplemod-1.12.2-v12.3-compot-edition.jar              -> -
-[135/266] missing                      gravestone-1.10.3.jar                                   -> -
+[135/266] matched                      gravestone-1.10.3.jar                                   -> pneumono_gravestones
 [136/266] missing                      HarbourMania_1.12.2_1.0.0.jar                           -> -
 [137/266] matched                      hole_filler_mod-1.2.4.1-mc_1.12.2-forge-compot-edition. -> hole-filler-mod
 [138/266] missing                      Home_Security_Mod_1.12.2-compot-edition.jar             -> -
@@ -153,7 +153,7 @@
 [153/266] missing                      kjlib-1.0.jar                                           -> -
 [154/266] matched                      konkrete_forge_1.6.1_MC_1.12-1.12.2.jar                 -> konkrete
 [155/266] missing                      leckmv-1.1-compot-edition.jar                           -> -
-[156/266] missing                      lightning_bolt-1.12-1.0-compot-edition.jar              -> -
+[156/266] matched                      lightning_bolt-1.12-1.0-compot-edition.jar              -> lightingmod
 [157/266] missing                      literalascension-1.12.2-2.0.0.0.jar                     -> -
 [158/266] missing                      LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar          -> -
 [159/266] missing                      LivingExpMod1.12.2-compot-edition.jar                   -> -
@@ -169,7 +169,7 @@
 [169/266] matched                      mcef-1.12.2-1.11b.jar                                   -> mcef-modern
 [170/266] missing                      mclib-2.4.3-1.12.2.jar                                  -> -
 [171/266] missing                      MCMultiPart-2.5.3.jar                                   -> -
-[172/266] missing                      mcpaint-1.2.3.jar                                       -> -
+[172/266] matched                      mcpaint-1.2.3.jar                                       -> mc-paintball
 [173/266] missing                      Mecha+Parts-Content+Pack-1.12.2-5.7.2.jar               -> -
 [174/266] missing                      metamorph-1.4-1.12.2.jar                                -> -
 [175/266] missing                      micdoodlecore-1.12.2-4.0.2.281.jar                      -> -
@@ -191,13 +191,13 @@
 [191/266] missing                      n-multistorage_1.12.0_1.4.11.jar                        -> -
 [192/266] missing                      NefsMedievalPub+v0.9(1.12.2).jar                        -> -
 [193/266] missing                      NotEnoughIDs-1.5.4.4.jar                                -> -
-[194/266] missing                      obfuscate-0.4.2-1.12.2.jar                              -> -
+[194/266] matched                      obfuscate-0.4.2-1.12.2.jar                              -> deobfuscator
 [195/266] missing                      OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar                 -> -
 [196/266] missing                      Ore+Canes+Mod+(v.1.4.2).jar                             -> -
 [197/266] missing                      Painting-Selection-Gui-Revamped-Mod-1.12.2.jar          -> -
 [198/266] missing                      Pam's HarvestCraft 1.12.2zg.jar                         -> -
 [199/266] matched                      Particle1.12.2-1.0.0.jar                                -> particle-rain
-[200/266] missing                      Particlesv.1.0.0for1.12.2-compot-edition.jar            -> -
+[200/266] matched                      Particlesv.1.0.0for1.12.2-compot-edition.jar            -> aaa-particles
 [201/266] matched                      Patchouli-1.0-20.jar                                    -> patchouli
 [202/266] missing                      phosphor-1.12.2-0.2.6+build50-universal.jar             -> -
 [203/266] missing                      PickleTweaks-1.12.2-2.1.2-compot-edition.jar            -> -
@@ -225,7 +225,7 @@
 [225/266] matched                      securitycraft-v1.9.6-compot-edition.jar                 -> securitycraft-fabric
 [226/266] missing                      shetiphiancore_1.12.0_3.5.9.jar                         -> -
 [227/266] missing                      Simple+Parts-Content+Pack-1.12.2-5.7.2.jar              -> -
-[228/266] missing                      simplezoom-1.12.2-1.3.2-universal.jar                   -> -
+[228/266] matched                      simplezoom-1.12.2-1.3.2-universal.jar                   -> simplezoomx
 [229/266] missing                      Slab_Machines-1.0.7.jar                                 -> -
 [230/266] missing                      speedyladders-1.12.2-8.jar                              -> -
 [231/266] matched                      stacksize-1.12.2-1.0.jar                                -> stacksize
@@ -265,4 +265,4 @@
 [265/266] missing                      z-hbm-1.8.4a-G.jar                                      -> -
 [266/266] missing                      Zombie-Content+Pack-1.12.2-5.8.5.jar                    -> -
 
-matched=50 partial=0 missing=216 errors=0
+matched=58 partial=0 missing=208 errors=0

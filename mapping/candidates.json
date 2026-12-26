@@ -14,7 +14,8 @@
         "customnpcs"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "!Decocraft-2.6.3_1.12.2-compot-edition.jar",
@@ -44,7 +45,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 1.0,
+          "slug": "decocraft-complete-collection",
+          "title": "Decocraft Complete Collection"
+        },
+        {
+          "score": 1.0,
+          "slug": "decocraft-medieval",
+          "title": "Decocraft Medieval"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "!TabSorter.jar",
@@ -54,7 +72,8 @@
         "tabsorter"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "!techguns-1.12.2-2.0.2.0_pre3.2.jar",
@@ -68,7 +87,8 @@
         "techguns core"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "+TabSorterSecurityCraft.jar",
@@ -78,7 +98,8 @@
         "tabsortersecuritycraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "+VDeco_1.1.1_1.12.2.jar",
@@ -88,7 +109,8 @@
         "vdeco"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "--thebasicelements.jar",
@@ -101,7 +123,8 @@
         "thebasicelements"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "-Just A Raft Mod-1.1.2-compot-edition.jar",
@@ -114,7 +137,8 @@
         "just raft mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "-secretroomsmod-1.12.2-5.6.4.jar",
@@ -126,7 +150,8 @@
         "secretroomsmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "-TabSorterFlansMod.jar",
@@ -136,7 +161,8 @@
         "tabsorterflansmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": ".-Decocraft-2.6.3_1.12.2-tech-compot-edition.jar",
@@ -167,7 +193,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 0.85
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.818,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.733,
+          "slug": "decocraft-citylife",
+          "title": "Decocraft City Life"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": ";-Decocraft-2.6.3_1.12.2-dungeon-compot-edition.jar",
@@ -198,7 +241,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 0.85
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.818,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.75,
+          "slug": "decocraft-seasons",
+          "title": "Decocraft Seasons"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": ";-malisisdoors-1.12.2-7.3.0.jar",
@@ -210,7 +270,8 @@
         "malisisdoors"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": ";MutantBeasts-1.12.2-1.0.2-compot-edition.jar",
@@ -219,11 +280,34 @@
       ],
       "size": 1196414,
       "queries": [
-        "mutant-monsters",
-        "mutantbeasts"
+        "mutant-monsters"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "mutant-monsters",
+        "title": "Mutant Monsters",
+        "description": "The mutants are back! Face scary creatures and powerful beasts like never before.",
+        "downloads": 5494270,
+        "project_id": "derP0ten",
+        "version_id": "JObgXJHj",
+        "version_number": "26.1.5",
+        "published": "2026-12-21T10:38:05.060347Z",
+        "filename": "mutantmonsters-v26.1.5-mc26.1.x+fabric.jar",
+        "url": "https://cdn.modrinth.com/data/derP0ten/versions/JObgXJHj/mutantmonsters-v26.1.5-mc26.1.x%2Bfabric.jar",
+        "size": 1368528,
+        "sha1": "81eb65490ee7a9277c0a52376e3f39e3fc1bae4c",
+        "sha512": "e82aa6d21b52fe6b15a92ba9ce97fc88fafe3a22fcbf3e752b3cd18065f7e9896d28e0574cfc1a3f5d19c8c19d4beb16ae4e6454b4d74cb6475bc54e427d72be",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "mutant-monsters",
+          "title": "Mutant Monsters"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "[InstantMassiveStructuresMod-compot-edition].jar",
@@ -235,7 +319,8 @@
         "imsm"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "]-chiseled-me-1.12-3.0.0.0-git-7c6a1ba.jar",
@@ -245,7 +330,8 @@
         "chiseled git 7c6a1ba"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "]-Soviet-Era-0.4-b26-compot-edition.jar",
@@ -258,7 +344,8 @@
         "soviet era"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "]-Stupid Things-1.12.2-1.1.6-compot-edition.jar",
@@ -271,7 +358,8 @@
         "stupid things"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "]-XL_Food_Mod_1.12.2_1.9.2.jar",
@@ -301,6 +389,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "tasty-vanilla",
+          "title": "Tasty Vanilla | Food Mod"
+        },
+        {
+          "score": 0.5,
+          "slug": "addadd",
+          "title": "Additional Additions: Vanilla+ QoL, Sniffers, Music, Food"
+        },
+        {
+          "score": 0.5,
+          "slug": "cook-your-food",
+          "title": "Cook your food"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -330,6 +435,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "fvtm",
+          "title": "Fex's Vehicle & Transportation Mod"
+        },
+        {
+          "score": 0.667,
+          "slug": "vehicle-upgrade",
+          "title": "Vehicle Upgrade"
+        },
+        {
+          "score": 0.667,
+          "slug": "roads-n-vehicles",
+          "title": "Roads 'n' Vehicles"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -340,7 +462,8 @@
         "mixinbootstrap"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "_supermartijn642corelib-1.1.20a-forge-mc1.12.jar",
@@ -352,7 +475,8 @@
         "supermartijn642corelib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "A+Little+Extra+Tiles-1.0.20-1.jar",
@@ -365,7 +489,8 @@
         "little extra tiles"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar",
@@ -396,7 +521,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 0.85
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.846,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.759,
+          "slug": "decocraft-hobbies",
+          "title": "Decocraft Hobbies"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "a-PTRLib-1.0.5.jar",
@@ -409,7 +551,8 @@
         "ptrlib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "acid.jar",
@@ -438,6 +581,23 @@
         "client_side": "optional",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "acid_rain",
+          "title": "Acid Rain"
+        },
+        {
+          "score": 0.167,
+          "slug": "net-music",
+          "title": "Net Music"
+        },
+        {
+          "score": 0.091,
+          "slug": "old-pearl-barter-rate",
+          "title": "Old Pearl Barter Rate"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -451,7 +611,8 @@
         "alwayseat"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "any_dimension_mod_v1.3.4-compot-edition.jar",
@@ -463,7 +624,24 @@
         "any dimension mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.312,
+          "slug": "cookies-waypoints",
+          "title": "Waypoints By Cookie"
+        },
+        {
+          "score": 0.231,
+          "slug": "corndawgcoco-back-command",
+          "title": "/back Command"
+        },
+        {
+          "score": 0.077,
+          "slug": "world-origin",
+          "title": "World Origin"
+        }
+      ]
     },
     {
       "source_file": "aperture-1.8.2-1.12.2.jar",
@@ -492,6 +670,18 @@
         "client_side": "required",
         "server_side": "unsupported"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "aperture-ce",
+          "title": "Aperture"
+        },
+        {
+          "score": 0.333,
+          "slug": "portal-music-discs",
+          "title": "portal music discs"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -502,7 +692,8 @@
         "apocalypse content pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Aquaculture-1.12.2-1.6.8.jar",
@@ -514,7 +705,8 @@
         "aquaculture"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "architecturecraft-1.12-3.95-compot-edition.jar",
@@ -526,7 +718,8 @@
         "architecturecraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "asgardmod2.0-compot-edition.jar",
@@ -539,7 +732,8 @@
         "asgardmod2"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "astikorcarts-1.12.2-0.1.2.7.jar",
@@ -551,7 +745,14 @@
         "astikorcarts"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.522,
+          "slug": "useful-carts",
+          "title": "Useful Carts"
+        }
+      ]
     },
     {
       "source_file": "AutoRegLib-1.3-32.jar",
@@ -563,7 +764,8 @@
         "autoreglib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "AwesomeDiamondTools1.12.2-3.3.jar",
@@ -576,7 +778,8 @@
         "awesomediamondtools"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "b-Decocraft-2.6.3_1.12.2-architecture-compot-edition.jar",
@@ -607,7 +810,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 0.85
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.818,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.72,
+          "slug": "decocraft-seasons",
+          "title": "Decocraft Seasons"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "b-ExtraBitManipulation-1.12.2-3.4.0.jar",
@@ -619,7 +839,8 @@
         "extrabitmanipulation"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "b-spectrite-1.6.6-compot-edition.jar",
@@ -631,7 +852,8 @@
         "spectrite"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Baubles-1.12-1.5.2.jar",
@@ -643,7 +865,14 @@
         "baubles"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.3,
+          "slug": "fancy-trinkets",
+          "title": "Fancy Trinkets"
+        }
+      ]
     },
     {
       "source_file": "BearGryllsFanaticUpdate1.12.21.0.4.jar",
@@ -655,7 +884,8 @@
         "beargryllsfanaticupdate"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "BedrockMiner-1.12.2-(v.1.0.5).jar",
@@ -667,7 +897,8 @@
         "bedrockminer"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "betterbiomeblend-1.12.2-1.1.7-forge.jar",
@@ -679,7 +910,8 @@
         "betterbiomeblend"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "BiblioCraft[v2.4.5][MC1.12.2].jar",
@@ -691,7 +923,8 @@
         "bibliocraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "BlackHoleStorage-1.12.2-12.3.35.jar",
@@ -703,7 +936,8 @@
         "blackholestorage"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "blockbuster-2.7.1-1.12.2.jar",
@@ -715,7 +949,8 @@
         "blockbuster"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "blockcraftery-1.12.2-1.3.1-compot-edition.jar",
@@ -727,7 +962,8 @@
         "blockcraftery"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "BlocksAlpha-V1.8-1.12.2.jar",
@@ -757,6 +993,23 @@
         "client_side": "required",
         "server_side": "unsupported"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "sodium-shadowy-path-blocks",
+          "title": "Sodium Shadowy Path Blocks (SSPB)"
+        },
+        {
+          "score": 1.0,
+          "slug": "huge-structure-blocks",
+          "title": "Huge Structure Blocks"
+        },
+        {
+          "score": 1.0,
+          "slug": "better-compressed-blocks",
+          "title": "Better Compressed Blocks"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -786,6 +1039,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "bookshelf-lib",
+          "title": "Bookshelf"
+        },
+        {
+          "score": 1.0,
+          "slug": "bookshelf-inspector",
+          "title": "Bookshelf Inspector"
+        },
+        {
+          "score": 1.0,
+          "slug": "chiseled-bookshelf-visualizer",
+          "title": "Chiseled Bookshelf Visualizer"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -798,7 +1068,8 @@
         "bookworm"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "buildcraft-builders-7.99.24.8.jar",
@@ -812,7 +1083,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.65,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.591,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
     },
     {
       "source_file": "buildcraft-compat-7.99.24.8.jar",
@@ -826,7 +1114,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.684,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        }
+      ]
     },
     {
       "source_file": "buildcraft-core-7.99.24.8.jar",
@@ -841,8 +1146,42 @@
         "buildcraft core",
         "buildcraft"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "buildcraft-unofficial",
+        "title": "BuildCraft Redux",
+        "description": "BuildCraft 7.x & 8.x improved and unified on modern MC: pipes, engines, oil, quarries, builders, logic gates AND robots.",
+        "downloads": 7353,
+        "project_id": "cg00eho3",
+        "version_id": "gqIcNqQA",
+        "version_number": "2026.5.1+mc26.1.2-fabric",
+        "published": "2026-12-13T05:33:12.775006Z",
+        "filename": "BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/cg00eho3/versions/gqIcNqQA/BuildCraftRedux-2026.5.1%2Bmc26.1.2-fabric.jar",
+        "size": 7308756,
+        "sha1": "68e5532f0d8b6defe12acb8b449dbac1ac104f1f",
+        "sha512": "ae41d72dcb7482c1e5bc9366a1634f5d8e0032873513dcb0b410cce1c852761645fd41802f9aab5162a3129ded49efeac66adfb9ee7197e2575eec7b030a1608",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 0.828,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.65,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ],
+      "score": 0.828
     },
     {
       "source_file": "buildcraft-energy-7.99.24.8.jar",
@@ -856,7 +1195,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.71,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.632,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.571,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
     },
     {
       "source_file": "buildcraft-factory-7.99.24.8.jar",
@@ -870,7 +1226,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.718,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.688,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.605,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
     },
     {
       "source_file": "buildcraft-robotics-7.99.24.8.jar",
@@ -884,7 +1257,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.7,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.591,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
     },
     {
       "source_file": "buildcraft-silicon-7.99.24.8.jar",
@@ -898,7 +1288,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.625,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.605,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
     },
     {
       "source_file": "buildcraft-transport-7.99.24.8.jar",
@@ -912,7 +1319,24 @@
         "buildcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.625,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.556,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
     },
     {
       "source_file": "c-extraons-5.1.jar",
@@ -924,7 +1348,8 @@
         "extraons"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "c-gemmod-1.0.5.jar",
@@ -937,7 +1362,24 @@
         "gemmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.435,
+          "slug": "gamemodeshortcuts",
+          "title": "Gamemode Shortcuts"
+        },
+        {
+          "score": 0.333,
+          "slug": "tinycommands",
+          "title": "Tiny Commands"
+        },
+        {
+          "score": 0.211,
+          "slug": "saros-easy-gm-switch",
+          "title": "Saro\u00b4s Easy GM Switch"
+        }
+      ]
     },
     {
       "source_file": "c-locks-2.5-compot-edition.jar",
@@ -966,6 +1408,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "simple-locks",
+          "title": "Simple Locks"
+        },
+        {
+          "score": 0.714,
+          "slug": "itemlocks",
+          "title": "ItemLocks"
+        },
+        {
+          "score": 0.667,
+          "slug": "lockkey",
+          "title": "Lockkey"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -976,7 +1435,8 @@
         "cactus vehicle pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "camera-1.0.11.jar",
@@ -1005,6 +1465,23 @@
         "client_side": "required",
         "server_side": "unsupported"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "cameraoverhaul",
+          "title": "Camera Overhaul"
+        },
+        {
+          "score": 1.0,
+          "slug": "camera-utils",
+          "title": "Camera Utils"
+        },
+        {
+          "score": 1.0,
+          "slug": "real-camera",
+          "title": "Real Camera"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1034,6 +1511,13 @@
         "client_side": "unsupported",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "serverside-carryon",
+          "title": "Serverside CarryOn"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1047,7 +1531,8 @@
         "casinocraft v09"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Chameleon-1.12-4.1.3.jar",
@@ -1076,6 +1561,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "chameleon-hide-and-seek",
+          "title": "Chameleon"
+        },
+        {
+          "score": 1.0,
+          "slug": "blocka-chameleon",
+          "title": "Blocka Chameleon"
+        },
+        {
+          "score": 1.0,
+          "slug": "map-chameleon",
+          "title": "Map Chameleon"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1086,7 +1588,8 @@
         "cheaty tools"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Chisel-MC1.12.2-1.0.2.45.jar",
@@ -1113,6 +1616,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "chisel-reborn",
+          "title": "Chisel Reborn"
+        },
+        {
+          "score": 0.706,
+          "slug": "chiseled-lib",
+          "title": "Chiseled Lib"
+        },
+        {
+          "score": 0.545,
+          "slug": "chiseledenchants",
+          "title": "chiseledEnchants"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1123,7 +1643,8 @@
         "clientfixer"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Clumps-3.1.2.jar",
@@ -1152,7 +1673,19 @@
         "client_side": "optional",
         "server_side": "optional"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "clumps",
+          "title": "Clumps"
+        },
+        {
+          "score": 1.0,
+          "slug": "ly-clumps",
+          "title": "Clumps"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "CMDCam_v1.4.12_mc1.12.2.jar",
@@ -1164,7 +1697,8 @@
         "cmdcam"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "CoffeeSpawner-1.12-1.0.2.jar",
@@ -1176,7 +1710,8 @@
         "coffeespawner"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ColorfulLamps_1.12.2_1.0.1.jar",
@@ -1188,7 +1723,8 @@
         "colorfullamps"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ColorUtility-universal-1.0.4.jar",
@@ -1198,7 +1734,8 @@
         "colorutility"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "compactxpbottles-1.12.2-1.0.1.jar",
@@ -1208,7 +1745,8 @@
         "compactxpbottles"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Costume-1.12.2-1.0.4-compot-edition.jar",
@@ -1220,7 +1758,8 @@
         "costume"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "crackedzombiemod-1.12.2-3.8.1-95.jar",
@@ -1230,7 +1769,8 @@
         "crackedzombiemod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "CraftTweaker2-1.12-4.1.20.jar",
@@ -1243,7 +1783,8 @@
         "crafttweaker2"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "CreativeCore_v1.10.71_mc1.12.2.jar",
@@ -1272,7 +1813,14 @@
         "client_side": "required",
         "server_side": "optional"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "creativecore",
+          "title": "CreativeCore"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "creativefirework-1.0.2-compot-edition.jar",
@@ -1285,7 +1833,8 @@
         "creativefirework"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "CTM-MC1.12.2-1.0.2.31.jar",
@@ -1314,6 +1863,13 @@
         "client_side": "required",
         "server_side": "unsupported"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "athena-ctm",
+          "title": "Athena"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1326,7 +1882,8 @@
         "ctrades"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Cucumber-1.12.2-1.1.3.jar",
@@ -1338,7 +1895,8 @@
         "cucumber"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Cuisine-0.5.22-build929-compot-edition.jar",
@@ -1351,7 +1909,24 @@
         "cuisine build929"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.609,
+          "slug": "herbcraft_cuisine",
+          "title": "Herbcraft_Cuisine|\u767e\u8349\u53ef\u98df\uff1a\u81b3\u623f\u5206\u518c"
+        },
+        {
+          "score": 0.3,
+          "slug": "xercas-kitchen",
+          "title": "Xerca's Kitchen"
+        },
+        {
+          "score": 0.222,
+          "slug": "morrocan-food",
+          "title": "Moroccan Food"
+        }
+      ]
     },
     {
       "source_file": "culinaryconstruct-1.3.4.jar",
@@ -1363,7 +1938,8 @@
         "culinaryconstruct"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "CyclopsCore-1.12.2-1.5.0.jar",
@@ -1375,7 +1951,8 @@
         "cyclopscore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar",
@@ -1387,7 +1964,8 @@
         "flatcoloredblocks"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "davincisvessels-1.12-6.340-full-compot-edition.jar",
@@ -1397,7 +1975,8 @@
         "davincisvessels full"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "df-roads-1.4-mc1.12.2-compot-edition.jar",
@@ -1427,6 +2006,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "the-roads-more-travelled",
+          "title": "The Roads More Travelled [TRMT]"
+        },
+        {
+          "score": 1.0,
+          "slug": "countereds-settlement-roads",
+          "title": "Countered's Settlement Roads"
+        },
+        {
+          "score": 1.0,
+          "slug": "roads-n-vehicles",
+          "title": "Roads 'n' Vehicles"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1439,7 +2035,8 @@
         "doggytalents"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Drones-0.3.1.jar",
@@ -1468,6 +2065,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "modular-drones",
+          "title": "Modular Drones"
+        },
+        {
+          "score": 1.0,
+          "slug": "craftable-drones",
+          "title": "Craftable Drones"
+        },
+        {
+          "score": 0.4,
+          "slug": "wots",
+          "title": "Squishables"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1480,7 +2094,8 @@
         "dynamictransport"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ElectroblobsWizardry-4.3.4-MC1.12.2.jar",
@@ -1490,7 +2105,8 @@
         "electroblobswizardry"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ElementalCreepers_1.12_v4.3.3.jar",
@@ -1500,7 +2116,8 @@
         "elementalcreepers"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Emeralds-1.12.2-b2.jar",
@@ -1529,6 +2146,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "villagers-drop-emeralds-on-death",
+          "title": "Villagers Drop Emeralds on Death"
+        },
+        {
+          "score": 1.0,
+          "slug": "emeraldsplus",
+          "title": "Emeralds Plus"
+        },
+        {
+          "score": 1.0,
+          "slug": "emeralds-galore",
+          "title": "Emeralds Galore"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1542,7 +2176,8 @@
         "evenmoretnt"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "experienceore-1.0.1.jar",
@@ -1554,7 +2189,8 @@
         "experienceore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "extendedIllagers-1.0.3.jar",
@@ -1567,7 +2203,8 @@
         "extendedillagers"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "extraanvils-0.9-compot-edition.jar",
@@ -1579,7 +2216,8 @@
         "extraanvils"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ExtraGolems-1.12-7.1.9.jar",
@@ -1592,7 +2230,24 @@
         "extragolems"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.632,
+          "slug": "utility-golems",
+          "title": "Utility Golems"
+        },
+        {
+          "score": 0.571,
+          "slug": "smart-copper-golems",
+          "title": "Smart Copper Golems"
+        },
+        {
+          "score": 0.545,
+          "slug": "useful-snow-golems",
+          "title": "Useful Snow Golems"
+        }
+      ]
     },
     {
       "source_file": "f-ColossalChests-1.12.2-1.7.3.jar",
@@ -1604,7 +2259,8 @@
         "colossalchests"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "fairylights-2.1.10-1.12.2.jar",
@@ -1616,7 +2272,8 @@
         "fairylights"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Fakename+MC1.12.2+v1.1.jar",
@@ -1643,6 +2300,18 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "saros-fakename-port",
+          "title": "Saro\u00b4s Fakename Port"
+        },
+        {
+          "score": 0.667,
+          "slug": "fakenameenhanced",
+          "title": "FakeNameEnhanced"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1672,7 +2341,24 @@
         "client_side": "required",
         "server_side": "optional"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "fancymenu",
+          "title": "FancyMenu"
+        },
+        {
+          "score": 0.357,
+          "slug": "drippy-loading-screen",
+          "title": "Drippy Loading Screen"
+        },
+        {
+          "score": 0.333,
+          "slug": "spiffyhud",
+          "title": "SpiffyHUD"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "FastWorkbench-1.12.2-1.7.4.jar",
@@ -1685,7 +2371,8 @@
         "fastworkbench"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Fexcraft Common Library-1.12.57-compot-edition.jar",
@@ -1715,7 +2402,14 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "fcl",
+          "title": "Fexcraft Common Library"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "Flan's Mod-1.12.2-5.10.0-compot-edition.jar",
@@ -1730,7 +2424,14 @@
         "flan mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.625,
+          "slug": "flan-tools",
+          "title": "Flan Tools"
+        }
+      ]
     },
     {
       "source_file": "flashlight-1.1.2.jar",
@@ -1760,6 +2461,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "dynamic-flashlight",
+          "title": "Dynamic Flashlight"
+        },
+        {
+          "score": 1.0,
+          "slug": "flashlights",
+          "title": "Flashlight: Shader Light Engine"
+        },
+        {
+          "score": 0.556,
+          "slug": "handheld-moon",
+          "title": "Handheld Moon - (with flashlight)"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1772,7 +2490,8 @@
         "foamfix"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "foamflower-1.12.2-1.0.0.0-beta1.jar",
@@ -1784,7 +2503,8 @@
         "foamflower"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Forgelin-1.8.4.jar",
@@ -1797,7 +2517,24 @@
         "lin"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "sdlink",
+          "title": "Simple Discord Link"
+        },
+        {
+          "score": 0.6,
+          "slug": "maplink",
+          "title": "Map Link  (formerly Remote Player Waypoints for Xaero's Map)"
+        },
+        {
+          "score": 0.4,
+          "slug": "new-linked-chests",
+          "title": "Linked Chests"
+        }
+      ]
     },
     {
       "source_file": "forgottenitems-1.12.2-1.2.1-compot-edition.jar",
@@ -1809,7 +2546,8 @@
         "forgottenitems"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Fortit-decoration-school-furniture-1.12.2.jar",
@@ -1822,7 +2560,8 @@
         "fortit decoration school furniture"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Furenikus_Cities-1.0.0-beta-2-compot-edition.jar",
@@ -1835,7 +2574,8 @@
         "furenikus cities"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "furniture-6.3.2-1.12.2-compot-edition.jar",
@@ -1865,6 +2605,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "macaws-furniture",
+          "title": "Macaw's Furniture"
+        },
+        {
+          "score": 1.0,
+          "slug": "paladins-furniture",
+          "title": "Paladin's Furniture Mod"
+        },
+        {
+          "score": 1.0,
+          "slug": "exlines-furniture",
+          "title": "Exline's Furniture"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1878,7 +2635,8 @@
         "futureversions"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-armorplus-1.12.2-11.27.0.68-compot-edition.jar",
@@ -1890,7 +2648,8 @@
         "armorplus"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-bedrocktools2-1.2.1-compot-edition.jar",
@@ -1902,7 +2661,8 @@
         "bedrocktools2"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-ChanceCubes-1.12.2-5.0.2.345-compot-edition.jar",
@@ -1914,7 +2674,8 @@
         "chancecubes"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-chiselsandbits-14.32.jar",
@@ -1926,7 +2687,8 @@
         "chiselsandbits"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-device-mod-0.4.1-1.12.2-compot-edition.jar",
@@ -1956,6 +2718,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "yesserusers-ice-cream-mod",
+          "title": "yesseruser's Ice cream Mod"
+        },
+        {
+          "score": 0.5,
+          "slug": "ice-age-frozen-world",
+          "title": "Ice Age - Frozen World"
+        },
+        {
+          "score": 0.5,
+          "slug": "boats-on-ice",
+          "title": "Boats On Ice"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -1968,7 +2747,8 @@
         "engineersdecor"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-extraalchemy-forge-1.12-build11-0.5.4-compot-edition.jar",
@@ -1978,7 +2758,8 @@
         "extraalchemy build11"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-ExtraGems+1.12.2++(v.1.2.4)-compot-edition.jar",
@@ -1991,7 +2772,8 @@
         "extragems"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-HammerLib-1.12.2-2.0.6.37-compot-edition.jar",
@@ -2004,7 +2786,8 @@
         "hammerlib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-industrialcraft-2-2.8.221-ex112-compot-edition.jar",
@@ -2017,7 +2800,8 @@
         "industrialcraft ex112"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "g-soggytransportation+-+AB-1.0+(1.12.2)-compot-edition.jar",
@@ -2029,7 +2813,8 @@
         "soggytransportation"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Galacticraft-Planets-1.12.2-4.0.2.281.jar",
@@ -2039,7 +2824,8 @@
         "galacticraft planets"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "GalacticraftCore-1.12.2-4.0.2.281.jar",
@@ -2049,7 +2835,8 @@
         "galacticraftcore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "GamemodeKeybind.jar",
@@ -2061,7 +2848,8 @@
         "gamemodekeybind"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "GeneralMod.jar",
@@ -2071,7 +2859,8 @@
         "generalmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "GiacomosExperienceSeedling-1.12.2-1.2.2.jar",
@@ -2084,7 +2873,8 @@
         "giacomosexperienceseedling"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Globe-1.12.2-0.0.1.jar",
@@ -2113,6 +2903,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "big-globe",
+          "title": "Big Globe"
+        },
+        {
+          "score": 1.0,
+          "slug": "big-globe-farmers-delight-compatibility",
+          "title": "Big Globe - Farmer's Delight Compatibility"
+        },
+        {
+          "score": 1.0,
+          "slug": "chance-globe",
+          "title": "Chance Globe"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2125,7 +2932,8 @@
         "grapplemod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "gravestone-1.10.3.jar",
@@ -2137,8 +2945,42 @@
         "gravestone-mod",
         "gravestone"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "pneumono_gravestones",
+        "title": "Gravestones",
+        "description": "Adds highly configurable Graves that spawn on death to hold your items",
+        "downloads": 1372627,
+        "project_id": "Heh3BbSv",
+        "version_id": "1U85VrM8",
+        "version_number": "1.4.3+26.1+A",
+        "published": "2026-11-09T20:02:01.380508Z",
+        "filename": "gravestones-1.4.3+26.1+A.jar",
+        "url": "https://cdn.modrinth.com/data/Heh3BbSv/versions/1U85VrM8/gravestones-1.4.3%2B26.1%2BA.jar",
+        "size": 301700,
+        "sha1": "b7b18115b1a1281d839d021ad250a11a40a7e759",
+        "sha512": "7c5b3f14764b40ac6a27ec995c5c927eef4191edaed0c8130c62d91096bb5c47884480c1ad3ddb5687a6375c67c3a9545a6d23b36988eb400f71dfd571848de9",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 0.952,
+          "slug": "pneumono_gravestones",
+          "title": "Gravestones"
+        },
+        {
+          "score": 0.833,
+          "slug": "gravestones-mod",
+          "title": "Gravestones Mod"
+        },
+        {
+          "score": 0.667,
+          "slug": "grave-robber",
+          "title": "Grave Robber"
+        }
+      ],
+      "score": 0.952
     },
     {
       "source_file": "HarbourMania_1.12.2_1.0.0.jar",
@@ -2151,7 +2993,8 @@
         "harbourmania"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "hole_filler_mod-1.2.4.1-mc_1.12.2-forge-compot-edition.jar",
@@ -2180,6 +3023,13 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "hole-filler-mod",
+          "title": "Hole Filler Mod"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2193,7 +3043,8 @@
         "home security mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "iChunUtil-1.12.2-7.2.2.jar",
@@ -2205,7 +3056,8 @@
         "ichunutil"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Immersive Vehicles Vanity-1.12.2-pre-2.4.0.jar",
@@ -2218,7 +3070,14 @@
         "immersive vehicles vanity"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.074,
+          "slug": "donk",
+          "title": "DONK!"
+        }
+      ]
     },
     {
       "source_file": "Immersive Vehicles-1.12.2-22.18.0-pre.jar",
@@ -2231,7 +3090,19 @@
         "immersive vehicles"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.4,
+          "slug": "anticheatmts",
+          "title": "MTSAntiCheat"
+        },
+        {
+          "score": 0.375,
+          "slug": "my-totem-sounds",
+          "title": "My Totem Sounds (MTS)"
+        }
+      ]
     },
     {
       "source_file": "immersive_Pokers_Garage_1.1.jar",
@@ -2244,7 +3115,8 @@
         "immersive pokers garage"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ImmersiveEngineering-0.12-98-compot-edition.jar",
@@ -2256,7 +3128,8 @@
         "immersiveengineering"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "IndustrialRenewal_1.12.2-0.13.0.jar",
@@ -2268,7 +3141,8 @@
         "industrialrenewal"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ironchest-1.12.2-7.0.67.844-compot-edition.jar",
@@ -2295,7 +3169,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "ironchest",
+          "title": "Iron Chests"
+        },
+        {
+          "score": 0.556,
+          "slug": "iron-tanks",
+          "title": "Iron Tanks"
+        },
+        {
+          "score": 0.412,
+          "slug": "irontanks-community-edition",
+          "title": "IronTanks Community Edition"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "ItemPhysic_Full_1.4.34_mc1.12.2.jar",
@@ -2304,8 +3195,7 @@
       ],
       "size": 52504,
       "queries": [
-        "itemphysic",
-        "itemphysic full"
+        "itemphysic"
       ],
       "status": "matched",
       "match": {
@@ -2325,7 +3215,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 0.85
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "itemphysic",
+          "title": "ItemPhysic"
+        },
+        {
+          "score": 0.833,
+          "slug": "itemphysic-lite",
+          "title": "ItemPhysic Lite"
+        },
+        {
+          "score": 0.667,
+          "slug": "itemphysicliteconfig",
+          "title": "ItemPhysic Lite Config"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "jewellery-1.0.1.jar",
@@ -2338,7 +3245,8 @@
         "jewellery"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "JumpPlates_1.0-compot-edition.jar",
@@ -2350,7 +3258,8 @@
         "jumpplates"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "JustMoreCakes-2.0_MC1.12.2.jar",
@@ -2360,7 +3269,8 @@
         "justmorecakes"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "JustSandwich_1.12.2_1.2.1.jar.jar",
@@ -2373,7 +3283,8 @@
         "justsandwich jar"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "kidnapmod-1.12.2-1.1.4.jar",
@@ -2383,7 +3294,8 @@
         "kidnapmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Kiwi-1.12.2-0.5.3.32.jar",
@@ -2410,7 +3322,24 @@
         "client_side": "optional",
         "server_side": "optional"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "kiwi",
+          "title": "Kiwi \ud83e\udd5d"
+        },
+        {
+          "score": 1.0,
+          "slug": "kiwi-customization",
+          "title": "Kiwi Customization"
+        },
+        {
+          "score": 0.571,
+          "slug": "jagms-kiwis",
+          "title": "Jagm's Kiwis"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "kjlib-1.0.jar",
@@ -2422,7 +3351,8 @@
         "kjlib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "konkrete_forge_1.6.1_MC_1.12-1.12.2.jar",
@@ -2451,7 +3381,14 @@
         "client_side": "optional",
         "server_side": "optional"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "konkrete",
+          "title": "Konkrete"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "leckmv-1.1-compot-edition.jar",
@@ -2464,7 +3401,8 @@
         "leckmv"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "lightning_bolt-1.12-1.0-compot-edition.jar",
@@ -2475,8 +3413,42 @@
       "queries": [
         "lightning bolt"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "lightingmod",
+        "title": "LightningMod",
+        "description": "A simple mod that gives you the ability to control how many lightning bolts appear during thunder",
+        "downloads": 14850,
+        "project_id": "rc5Lp21j",
+        "version_id": "AUhUMZB7",
+        "version_number": "2.4-mc26.1",
+        "published": "2026-06-24T20:47:29.491268Z",
+        "filename": "lightningmod-2.4-mc26.1.jar",
+        "url": "https://cdn.modrinth.com/data/rc5Lp21j/versions/AUhUMZB7/lightningmod-2.4-mc26.1.jar",
+        "size": 56496,
+        "sha1": "f9cfcb8b0d32656f31414b5610d265c1efb85d97",
+        "sha512": "b856ce629e79522cc9208dbf87d7d4e60c64dadd69f9eed52d3c2bcbd2344f16fa420026ed242d325d3f2486ac7cb39f73479f962aa4a2a2556250b6b4e8fff1",
+        "client_side": "optional",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 0.8,
+          "slug": "lightingmod",
+          "title": "LightningMod"
+        },
+        {
+          "score": 0.741,
+          "slug": "lightningdeath",
+          "title": "Lightning Death"
+        },
+        {
+          "score": 0.514,
+          "slug": "disable-lightning-render",
+          "title": "Disable Lightning Render"
+        }
+      ],
+      "score": 0.8
     },
     {
       "source_file": "literalascension-1.12.2-2.0.0.0.jar",
@@ -2488,7 +3460,8 @@
         "literalascension"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar",
@@ -2500,7 +3473,8 @@
         "littletiles"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "LivingExpMod1.12.2-compot-edition.jar",
@@ -2513,7 +3487,24 @@
         "livingexpmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.545,
+          "slug": "the-lemon",
+          "title": "The Lemon"
+        },
+        {
+          "score": 0.429,
+          "slug": "battle-music",
+          "title": "Battle Music"
+        },
+        {
+          "score": 0.385,
+          "slug": "villager-pickup",
+          "title": "Villager Pickup"
+        }
+      ]
     },
     {
       "source_file": "llibrary-1.7.19-1.12.2.jar",
@@ -2525,7 +3516,8 @@
         "llibrary"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "loadmyresources_forge_1.0.4_MC_1.12-1.12.2.jar",
@@ -2538,7 +3530,8 @@
         "loadmyre"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "LosV0.1.8.jar",
@@ -2551,7 +3544,24 @@
         "losv0"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.462,
+          "slug": "lost-relics",
+          "title": "Lost Relics"
+        },
+        {
+          "score": 0.429,
+          "slug": "big-lost-city",
+          "title": "Big Lost City"
+        },
+        {
+          "score": 0.375,
+          "slug": "the-lost-castle",
+          "title": "The Lost Castle"
+        }
+      ]
     },
     {
       "source_file": "Lots-of-Things-V1.4.1-1.12.2.jar",
@@ -2564,7 +3574,24 @@
         "lots things"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.5,
+          "slug": "lotas-light",
+          "title": "LoTAS-Light"
+        },
+        {
+          "score": 0.5,
+          "slug": "lottweaks",
+          "title": "LotTweaks"
+        },
+        {
+          "score": 0.476,
+          "slug": "lotus-blooms",
+          "title": "Lotus Blooms"
+        }
+      ]
     },
     {
       "source_file": "lucky-block-forge-1.12.2-2.0.jar",
@@ -2593,6 +3620,23 @@
         "client_side": "optional",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "lbr",
+          "title": "Lucky Block Reborn"
+        },
+        {
+          "score": 0.952,
+          "slug": "luckyblocks",
+          "title": "Lucky Blocks"
+        },
+        {
+          "score": 0.952,
+          "slug": "ly-lucky-blocks",
+          "title": "Lucky Blocks"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2605,7 +3649,8 @@
         "lunatriuscore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "M.D.VideoGameConsolesMod1.12.21.0.1.jar",
@@ -2618,7 +3663,8 @@
         "videogameconsolesmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "magic-mirror-1.12.2-0.0.4.0.jar",
@@ -2647,6 +3693,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "qds-magic-mirror",
+          "title": "Magic Mirror"
+        },
+        {
+          "score": 0.815,
+          "slug": "magic-mirrors-plus",
+          "title": "Magic Mirrors Plus - Teleporting Mirrors"
+        },
+        {
+          "score": 0.121,
+          "slug": "subzerodittos-moonshine",
+          "title": "Subzeroditto's Moonshine"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2659,7 +3722,8 @@
         "malisiscore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "mcef-1.12.2-1.11b.jar",
@@ -2688,6 +3752,23 @@
         "client_side": "required",
         "server_side": "unsupported"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "mcef-modern",
+          "title": "MCEF Modern"
+        },
+        {
+          "score": 0.25,
+          "slug": "minechromium",
+          "title": "MineChromium"
+        },
+        {
+          "score": 0.211,
+          "slug": "chromium-browser-mc",
+          "title": "Chromium Browser"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2700,7 +3781,8 @@
         "mclib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "MCMultiPart-2.5.3.jar",
@@ -2710,7 +3792,8 @@
         "mcmultipart"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "mcpaint-1.2.3.jar",
@@ -2721,8 +3804,42 @@
       "queries": [
         "mcpaint"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "mc-paintball",
+        "title": "MC Paintball",
+        "description": "Minecraft Paintball (MCPaintball) Brings The Fun Of Paintballing Into Minecraft For A New Way To PvP. With Multiple Teams and Classes To Choose From. We Provide The Gear, You Bring And Hone Your Skills To Dominate The Battlefield.",
+        "downloads": 3284,
+        "project_id": "Q1n1q73T",
+        "version_id": "szjX1Ohr",
+        "version_number": "2.2.0",
+        "published": "2026-09-09T18:17:34.198608Z",
+        "filename": "26.1-MCPaintball-2.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/Q1n1q73T/versions/szjX1Ohr/26.1-MCPaintball-2.2.0.jar",
+        "size": 422587,
+        "sha1": "e6cc533f6a7366843e2bb8c9124dedefdb6fc419",
+        "sha512": "ac91134ca01a689d861e10e5d78ac890cac26f5a2f908e1d1ee08c4b429dac51fe66f356e953d89b186e2fb6ceaf2bf375634899dbe85f78e01835bcf45173ae",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 0.778,
+          "slug": "mc-paintball",
+          "title": "MC Paintball"
+        },
+        {
+          "score": 0.375,
+          "slug": "my-dress-up-darling-paintings",
+          "title": "My Dress-Up Darling Paintings"
+        },
+        {
+          "score": 0.37,
+          "slug": "breaking-bad-paintings",
+          "title": "Breaking Bad Paintings"
+        }
+      ],
+      "score": 0.778
     },
     {
       "source_file": "Mecha+Parts-Content+Pack-1.12.2-5.7.2.jar",
@@ -2732,7 +3849,8 @@
         "mecha parts content pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "metamorph-1.4-1.12.2.jar",
@@ -2744,7 +3862,8 @@
         "metamorph"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "micdoodlecore-1.12.2-4.0.2.281.jar",
@@ -2754,7 +3873,8 @@
         "micdoodlecore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "minerva-library-1.0.13.jar",
@@ -2767,7 +3887,8 @@
         "minerva library"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "MmmMmmMmmMmm-1.12-1.14.jar",
@@ -2797,7 +3918,14 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "mmmmmmmmmmmm",
+          "title": "MmmMmmMmmMmm"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "MoarSigns-1.12.2-6.0.0.11.jar",
@@ -2809,7 +3937,8 @@
         "moarsigns"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Modern+Warfare-Content+Pack-1.12.2-5.8.2.jar",
@@ -2819,7 +3948,8 @@
         "modern warfare content pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "more_experience_[1.12.2]_v.1.9.0-BETA.jar",
@@ -2849,6 +3979,23 @@
         "client_side": "optional",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "spacialspuds-advancements",
+          "title": "Experience More Advancements"
+        },
+        {
+          "score": 0.538,
+          "slug": "moreenchantments",
+          "title": "More Enchants"
+        },
+        {
+          "score": 0.345,
+          "slug": "betterhitsounds",
+          "title": "BetterHitSounds"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2861,7 +4008,8 @@
         "moreplayermodels"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Morph-1.12.2-7.2.0.jar",
@@ -2890,6 +4038,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "modern-morph",
+          "title": "Modern Morph"
+        },
+        {
+          "score": 1.0,
+          "slug": "block-o-morph",
+          "title": "Block'oMorph"
+        },
+        {
+          "score": 0.833,
+          "slug": "morphic",
+          "title": "Morphic"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -2902,7 +4067,8 @@
         "movingelevators"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "movingworld_1.12_6.342.jar",
@@ -2915,7 +4081,8 @@
         "movingworld"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "mowziesmobs-1.5.8.jar",
@@ -2927,7 +4094,8 @@
         "mowziesmobs"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "MTS_Heavy_Industrial_by_AdamRK_1.9.1.jar",
@@ -2940,7 +4108,8 @@
         "mts heavy industrial adamrk"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "MTS_Official_Pack_V23.jar",
@@ -2950,7 +4119,8 @@
         "mts official pack v23"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "MultiColoredBlocks-1.12.2-1.9.jar",
@@ -2962,7 +4132,8 @@
         "multicoloredblocks"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "mysticallib-1.12.2-1.2.0.jar",
@@ -2992,6 +4163,23 @@
         "client_side": "optional",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "my-m",
+          "title": "Mystic Magics"
+        },
+        {
+          "score": 0.706,
+          "slug": "mysticsuite",
+          "title": "MysticSuite"
+        },
+        {
+          "score": 0.632,
+          "slug": "mystical-index",
+          "title": "Mystical Index"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -3005,7 +4193,14 @@
         "moreroadv3"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.242,
+          "slug": "zens-better-pillager-outposts",
+          "title": "ZEN's Better Pillager Outposts"
+        }
+      ]
     },
     {
       "source_file": "n-multistorage_1.12.0_1.4.11.jar",
@@ -3017,7 +4212,8 @@
         "multistorage"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "NefsMedievalPub+v0.9(1.12.2).jar",
@@ -3030,7 +4226,8 @@
         "nefsmedievalpub"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "NotEnoughIDs-1.5.4.4.jar",
@@ -3043,7 +4240,8 @@
         "notenoughids"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "obfuscate-0.4.2-1.12.2.jar",
@@ -3054,8 +4252,42 @@
       "queries": [
         "obfuscate"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "deobfuscator",
+        "title": "Deobfuscator",
+        "description": "Deobfuscate obfuscated/magic text.",
+        "downloads": 2362,
+        "project_id": "4LSo8KZj",
+        "version_id": "ItnnSbrO",
+        "version_number": "1.0+26.1-26.2",
+        "published": "2026-08-17T21:51:43.063892Z",
+        "filename": "deobfuscator-1.0+26.1+.jar",
+        "url": "https://cdn.modrinth.com/data/4LSo8KZj/versions/ItnnSbrO/deobfuscator-1.0%2B26.1%2B.jar",
+        "size": 51797,
+        "sha1": "220d17a839b57078d770c6352f2a23b4ecfce3fb",
+        "sha512": "b0f62a8967f1ae00cd62a2b361bbe4a0a872b30973d21fb377db232b93232d8221fcd98d5b75a08d47a7b2cc11eca98a47956076ca5e275ffed8fd21980a36b7",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 0.762,
+          "slug": "deobfuscator",
+          "title": "Deobfuscator"
+        },
+        {
+          "score": 0.286,
+          "slug": "sneaky-curses",
+          "title": "Sneaky Curses"
+        },
+        {
+          "score": 0.091,
+          "slug": "hide-invis-msgs",
+          "title": "Hide Invis Msgs"
+        }
+      ],
+      "score": 0.762
     },
     {
       "source_file": "OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar",
@@ -3068,7 +4300,8 @@
         "onlinepicframe"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Ore+Canes+Mod+(v.1.4.2).jar",
@@ -3081,7 +4314,8 @@
         "ore canes mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Painting-Selection-Gui-Revamped-Mod-1.12.2.jar",
@@ -3094,7 +4328,8 @@
         "painting selection gui revamped mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Pam's HarvestCraft 1.12.2zg.jar",
@@ -3107,7 +4342,8 @@
         "pam harvestcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Particle1.12.2-1.0.0.jar",
@@ -3137,6 +4373,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "particle-rain",
+          "title": "Particle Rain"
+        },
+        {
+          "score": 1.0,
+          "slug": "particle-core",
+          "title": "Particle Core"
+        },
+        {
+          "score": 1.0,
+          "slug": "particle-effects",
+          "title": "Particle Effects"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -3149,8 +4402,42 @@
         "particles",
         "particlesv 0for"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "aaa-particles",
+        "title": "AAA Particles",
+        "description": "Effekseer loader on MC 1.18+",
+        "downloads": 3755582,
+        "project_id": "En8uHTOK",
+        "version_id": "gY1Ig5nY",
+        "version_number": "fabric-26.1.2-2.2.3",
+        "published": "2026-07-10T11:58:21.682258Z",
+        "filename": "aaa_particles-fabric-26.1.2-2.2.3.jar",
+        "url": "https://cdn.modrinth.com/data/En8uHTOK/versions/gY1Ig5nY/aaa_particles-fabric-26.1.2-2.2.3.jar",
+        "size": 5676699,
+        "sha1": "24643c9dd30505ddc57ba077262fd5ad0053cc8c",
+        "sha512": "b767b12fbb98453af52f176c557e411be3ebaeb864d2517c5fbd762f6e700691cabfa5e6714d53da5da19075804785f33933e76c3d003ab15d707331bca025f6",
+        "client_side": "required",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 0.857,
+          "slug": "aaa-particles",
+          "title": "AAA Particles"
+        },
+        {
+          "score": 0.783,
+          "slug": "smart-particles",
+          "title": "Smart Particles"
+        },
+        {
+          "score": 0.71,
+          "slug": "aaa-particles-world",
+          "title": "AAA Particles: World"
+        }
+      ],
+      "score": 0.857
     },
     {
       "source_file": "Patchouli-1.0-20.jar",
@@ -3179,7 +4466,24 @@
         "client_side": "required",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "patchouli",
+          "title": "Patchouli"
+        },
+        {
+          "score": 0.308,
+          "slug": "simpletranslation",
+          "title": "simpletranslation"
+        },
+        {
+          "score": 0.2,
+          "slug": "modonomicon",
+          "title": "Modonomicon"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "phosphor-1.12.2-0.2.6+build50-universal.jar",
@@ -3190,7 +4494,8 @@
         "phosphor"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "PickleTweaks-1.12.2-2.1.2-compot-edition.jar",
@@ -3202,7 +4507,8 @@
         "pickletweaks"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "PKC-FD-1.1-1.12.2.jar",
@@ -3215,7 +4521,8 @@
         "pkc"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "plonk-1.12.2-10.0.4.jar",
@@ -3227,7 +4534,8 @@
         "plonk"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "PortalGun-1.12.2-7.1.0.jar",
@@ -3239,7 +4547,8 @@
         "portalgun"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Potato-vehicle-Industries-V5.jar",
@@ -3249,7 +4558,8 @@
         "potato vehicle industries"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "PotionFingers-r1.0-7.jar",
@@ -3261,7 +4571,8 @@
         "potionfingers"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "RailsOfWar_1.12.2_2006_1o1-compot-edition.jar",
@@ -3271,7 +4582,8 @@
         "railsofwar 2006 1o1"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "rainbowemeralds-1.0.0-compot-edition.jar",
@@ -3283,7 +4595,8 @@
         "rainbowemeralds"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "rainbowitems-1.12.2-1.0.jar",
@@ -3296,7 +4609,8 @@
         "rainbowitems"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "rainbowmods1.12.2vat_armour.jar",
@@ -3309,7 +4623,8 @@
         "rainbowmods vat armour"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "RedstoneFlux-1.12-2.1.0.6-universal.jar",
@@ -3321,7 +4636,8 @@
         "redstoneflux"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "redstonepaste_mc1.12_1.7.5.jar",
@@ -3333,7 +4649,8 @@
         "redstonepaste"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Reeves'sFurnitureMod-3.1.1-1.12.2.jar",
@@ -3346,7 +4663,8 @@
         "reeves sfurnituremod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "replaymod-1.12.2-2.6.12.jar",
@@ -3382,7 +4700,24 @@
         "client_side": "required",
         "server_side": "unsupported"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "replaymod",
+          "title": "ReplayMod"
+        },
+        {
+          "score": 1.0,
+          "slug": "pv-addon-replaymod",
+          "title": "pv-addon-replaymod"
+        },
+        {
+          "score": 1.0,
+          "slug": "replaymod-audio-render",
+          "title": "ReplayMod Audio Render"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "Resynth-1.3.9_Minecraft-1.12.2.jar",
@@ -3392,7 +4727,8 @@
         "resynth minecraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "RikMuldsCore_1.3.1.jar",
@@ -3405,7 +4741,8 @@
         "rikmuldscore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "ruby-2.1.jar",
@@ -3434,6 +4771,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "ruby-blocks-items",
+          "title": "Ruby Blocks & Items!"
+        },
+        {
+          "score": 1.0,
+          "slug": "alunas-ruby-tools",
+          "title": "Aluna's Ruby Tools"
+        },
+        {
+          "score": 1.0,
+          "slug": "fabric-language-ruby",
+          "title": "Fabric Language Ruby"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -3446,7 +4800,8 @@
         "safesafes"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "SandyOres1.12.21.4-compot-edition.jar",
@@ -3458,7 +4813,8 @@
         "sandyores"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Schematica-1.12.2-1.8.0.169-universal.jar",
@@ -3470,7 +4826,19 @@
         "schematica"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.526,
+          "slug": "archetect",
+          "title": "Archetect"
+        },
+        {
+          "score": 0.27,
+          "slug": "projection-opens-genshin-crash",
+          "title": "Projection Opens Genshin / Crash"
+        }
+      ]
     },
     {
       "source_file": "SCM-v1.12.2-1.0.04a-compot-edition.jar",
@@ -3482,7 +4850,8 @@
         "scm"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "sdrones-1.3.1.jar",
@@ -3492,7 +4861,8 @@
         "sdrones"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "securitycraft-v1.9.6-compot-edition.jar",
@@ -3521,6 +4891,13 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "securitycraft-fabric",
+          "title": "SecurityCraft (Fabric)"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -3533,7 +4910,8 @@
         "shetiphiancore"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Simple+Parts-Content+Pack-1.12.2-5.7.2.jar",
@@ -3543,7 +4921,8 @@
         "simple parts content pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "simplezoom-1.12.2-1.3.2-universal.jar",
@@ -3554,8 +4933,32 @@
       "queries": [
         "simplezoom"
       ],
-      "status": "missing",
-      "match": null
+      "status": "matched",
+      "match": {
+        "slug": "simplezoomx",
+        "title": "Simple ZOOM X",
+        "description": "Simple zoom mod for fabric",
+        "downloads": 722,
+        "project_id": "TyGMHSNp",
+        "version_id": "g7jXIdVL",
+        "version_number": "1.0",
+        "published": "2026-06-03T21:19:23.304981Z",
+        "filename": "WRNZOOM.jar",
+        "url": "https://cdn.modrinth.com/data/TyGMHSNp/versions/g7jXIdVL/WRNZOOM.jar",
+        "size": 5495,
+        "sha1": "5276beaf59994aeb75947394349cf74fafae9493",
+        "sha512": "c8cf27a97e32118eea030149ca9fe596d14f6f775a82c84d33d0474f10fe809f3dd3b5350fe0086b3062e1eb5e4246e1215a57208a93426bc8e5c1cc0c337913",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 0.952,
+          "slug": "simplezoomx",
+          "title": "Simple ZOOM X"
+        }
+      ],
+      "score": 0.952
     },
     {
       "source_file": "Slab_Machines-1.0.7.jar",
@@ -3568,7 +4971,8 @@
         "slab machines"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "speedyladders-1.12.2-8.jar",
@@ -3581,7 +4985,8 @@
         "speedyladders"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "stacksize-1.12.2-1.0.jar",
@@ -3610,7 +5015,24 @@
         "client_side": "optional",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "stacksize",
+          "title": "StackSize"
+        },
+        {
+          "score": 0.857,
+          "slug": "stacksizefix",
+          "title": "Stack Size Fix"
+        },
+        {
+          "score": 0.75,
+          "slug": "stacksizetweaks",
+          "title": "Stack Size Tweaks"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "Stairs-1.12.2-b18.jar",
@@ -3639,6 +5061,23 @@
         "client_side": "required",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "macaws-stairs",
+          "title": "Macaw's Stairs"
+        },
+        {
+          "score": 1.0,
+          "slug": "six-stairs",
+          "title": "6 Stairs"
+        },
+        {
+          "score": 1.0,
+          "slug": "backported-wool-stairs-slabs",
+          "title": "Backported Wool Stairs & Slabs"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -3651,7 +5090,8 @@
         "stonechests"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "SubLib-1.12.2.jar",
@@ -3664,7 +5104,8 @@
         "sublib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "supermartijn642configlib-1.1.8-forge-mc1.12.jar",
@@ -3676,7 +5117,8 @@
         "supermartijn642configlib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "SuperTNT_1.12.2_1.0.1_2.jar",
@@ -3688,7 +5130,8 @@
         "supertnt"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Surge-1.12.2-2.0.79.jar",
@@ -3717,6 +5160,13 @@
         "client_side": "optional",
         "server_side": "required"
       },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "surge-enchantment",
+          "title": "Surge Enchantment"
+        }
+      ],
       "score": 1.0
     },
     {
@@ -3727,7 +5177,8 @@
         "texfix"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "TheCampingMod_2.4.2-compot-edition.jar",
@@ -3740,7 +5191,8 @@
         "thecampingmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "TheColoredBlocks.jar",
@@ -3753,7 +5205,8 @@
         "thecoloredblocks"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "thedragonlib-1.12.2-5.3.0.jar",
@@ -3765,7 +5218,8 @@
         "thedragonlib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Titan-Content+Pack-1.12.2-5.7.2.jar",
@@ -3775,7 +5229,8 @@
         "titan content pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "tlskincape_1.12.2-1.4.jar",
@@ -3788,7 +5243,8 @@
         "tlskincape"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Trapcraft_1.12_v2.4.3a_universal.jar",
@@ -3801,7 +5257,8 @@
         "trapcraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Trin Decor Pack-1.12.2-2.1.0.jar",
@@ -3814,7 +5271,8 @@
         "trin decor pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "tschipplib-1.12.2-1.1.6.jar",
@@ -3826,7 +5284,8 @@
         "tschipplib"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "tweakergui-1.12.2-0.5-beta.jar",
@@ -3838,7 +5297,8 @@
         "tweakergui"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "twilightforest-1.12.2-3.11.1021-universal.jar",
@@ -3850,7 +5310,8 @@
         "twilightforest"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Useful_Glasses_Mod_1.12.2.jar",
@@ -3863,7 +5324,8 @@
         "useful glasses mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "VanillaFix-1.0.10-150.jar",
@@ -3876,7 +5338,8 @@
         "vanillafix 150"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "VariedCommodities_1.12.2(21nov19).jar",
@@ -3888,7 +5351,8 @@
         "variedcommodities"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "vending-1.12.2-3.0.0.0.jar",
@@ -3901,7 +5365,14 @@
         "vending"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.0,
+          "slug": "fsmm-shop-block",
+          "title": "FSMM Shop Block"
+        }
+      ]
     },
     {
       "source_file": "wallpapercraft-1.0.1-alpha.jar",
@@ -3914,7 +5385,8 @@
         "papercraft"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "webdisplays-1.12.2-1.1-compot-edition.jar",
@@ -3926,7 +5398,8 @@
         "webdisplays"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "wildlyeat-1.6.jar",
@@ -3938,7 +5411,8 @@
         "wildlyeat"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "worldedit-forge-mc1.12-6.1.8-dist.jar",
@@ -3967,7 +5441,24 @@
         "client_side": "unsupported",
         "server_side": "required"
       },
-      "score": 1.35
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "worldedit",
+          "title": "WorldEdit"
+        },
+        {
+          "score": 1.0,
+          "slug": "worldedit-cui",
+          "title": "WorldEdit CUI"
+        },
+        {
+          "score": 1.0,
+          "slug": "worldedit-items",
+          "title": "WorldEdit Items"
+        }
+      ],
+      "score": 1.25
     },
     {
       "source_file": "XpHolder-1.0.1-mc1.12.x.jar",
@@ -3979,7 +5470,8 @@
         "xpholder"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "xpteleporters-1.12.2-2.0.2.jar",
@@ -3992,7 +5484,8 @@
         "xpteleporters"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "y-Fureniku's Roads-1.0-compot-edition.jar",
@@ -4005,7 +5498,8 @@
         "fureniku roads"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "y-PaintingMod-MC1.12.2-compot-edition.jar",
@@ -4015,7 +5509,8 @@
         "paintingmod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar",
@@ -4027,7 +5522,8 @@
         "simpleplanes"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "y-SimplyConveyors-4.0.4-compot-edition.jar",
@@ -4039,7 +5535,8 @@
         "simplyconveyors"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "y-SRParasites-1.12.2v1.9.5-compot-edition.jar",
@@ -4051,7 +5548,8 @@
         "srparasites"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "y-The Cactus Mod-1.2.1-compot-edition.jar",
@@ -4064,7 +5562,24 @@
         "the cactus mod"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.462,
+          "slug": "cactus-clickgui",
+          "title": "Cactus-Clickgui"
+        },
+        {
+          "score": 0.381,
+          "slug": "phantom-addon",
+          "title": "Phantom"
+        },
+        {
+          "score": 0.357,
+          "slug": "arlo-the-little-guy",
+          "title": "Arlo the Little Guy"
+        }
+      ]
     },
     {
       "source_file": "z-hbm-1.8.4a-G.jar",
@@ -4074,7 +5589,8 @@
         "hbm"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     },
     {
       "source_file": "Zombie-Content+Pack-1.12.2-5.8.5.jar",
@@ -4084,7 +5600,8 @@
         "zombie content pack"
       ],
       "status": "missing",
-      "match": null
+      "match": null,
+      "alternatives": []
     }
   ]
 }
