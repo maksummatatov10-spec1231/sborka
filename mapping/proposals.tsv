@@ -81,3 +81,30 @@ content: Twilight Forest	twilight-forest
 content: Twilight Forest (поиск)	?twilight forest
 content: мебель Macaw's (проверка)	macaws-furniture
 content: ящики/склад	Toms Storage	toms-storage
+# --- дополнительные аналоги: оружие, техника, космос, еда, транспорт, оптимизация ---
+content: оружие Techguns/Flan's	unofficial-tacz-refabricated
+content: оружие TaCZ	tacz
+content: техника IC2/IE	modern-industrialization
+content: техника IC2	tech-reborn
+content: космос Galacticraft	ad-astra
+content: еда Pam's/Cuisine	croptopia
+content: кемпинг TheCampingMod	comforts
+content: мобы Mowzie's/NPC	naturalist
+content: декор блоки Chisel/BlocksAlpha	blockus
+content: декор блоки	chipped-blocks
+content: склад MultiStorage	expanded-storage
+content: транспорт SimplePlanes	immersive-aircraft
+content: деревни NPC	guard-villagers
+opt: потоковая загрузка	threadtweak
+opt: быстрая загрузка	fastload
+opt: отложенная загрузка	lazy-dfu
+opt: исправление багов	debugify
+opt: утечки памяти	memoryleakfix
+opt: быстрый выход	fastquit
+opt: листья	cull-less-leaves
+opt: блочные сущности	enhanced-block-entities
+opt: мгновенный рендер	immediatelyfast
+opt: чанки	ksyxis
+opt: рендер	exordium
+opt: Vulkan дополнение	not-enough-vulkan
+opt: Vulkan дополнение	vulkanmod-extra
