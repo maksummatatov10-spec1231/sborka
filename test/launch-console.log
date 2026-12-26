@@ -1,9 +1,9 @@
-=== launch round 1/3 ===
-[launch-test] mods: 20/117 (16 MB)
-[launch-test] mods: 40/117 (53 MB)
-[launch-test] mods: 60/117 (77 MB)
-[launch-test] mods: 80/117 (111 MB)
-[launch-test] mods: 100/117 (121 MB)
+=== launch round 1/6 ===
+[launch-test] mods: 20/117 (24 MB)
+[launch-test] mods: 40/117 (64 MB)
+[launch-test] mods: 60/117 (128 MB)
+[launch-test] mods: 80/117 (145 MB)
+[launch-test] mods: 100/117 (264 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -19,7 +19,10 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
-[launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=46.0s
-verdict: none|no culprit in this round
-no actionable culprit, stopping
+[launch-test] main menu markers seen after 60s, letting it settle
+[launch-test]   in-game F2 screenshot: 2026-12-26_18.49.17.png
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test] screenshot saved: test/screenshots/main-menu.png (0 bytes)
+[launch-test] result: reached_menu=True crashed=False mods_loaded=272 duration=71.8s
+verdict: ok|test/screenshots/main-menu.png
+pack reached the main menu
