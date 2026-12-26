@@ -1,6 +1,6 @@
 # CurseForge: проверка кандидатов под 26.1.2 / fabric
 
-- проверено: 101, найдено сборок: 17
+- проверено: 103, найдено сборок: 18
 
 | мод Компота | проект на CurseForge | файл | размер |
 |---|---|---|---|
@@ -105,3 +105,5 @@
 | Debugify | [Debugify](https://www.curseforge.com/minecraft/mc-mods/debugify) | `debugify-26.1.2.3.jar` | 0.4 MB |
 | MemoryLeakFix | ❌ no_target_build (`memoryleakfix`) | — | — |
 | ImmediatelyFast | [ImmediatelyFast](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) | `ImmediatelyFast-Fabric-1.15.4-26.1.jar` | 0.3 MB |
+| Epherolib | [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib) | `epherolib-fabric-26.1-1.3.0.jar` | 0.7 MB |
+| PCKR Engine | ❌ not_found (`pckr-engine`) | — | — |

@@ -100,5 +100,7 @@ no_target_build  FastLoad                                 -> fastload
 ok               Debugify                                 -> debugify                     debugify-26.1.2.3.jar
 no_target_build  MemoryLeakFix                            -> memoryleakfix
 ok               ImmediatelyFast                          -> immediatelyfast              ImmediatelyFast-Fabric-1.15.4-26.1.jar
+ok               Epherolib                                -> epherolib                    epherolib-fabric-26.1-1.3.0.jar
+not_found        PCKR Engine                              -> pckr-engine
 
-ok=17 / 101
+ok=18 / 103

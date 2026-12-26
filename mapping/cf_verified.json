@@ -864,5 +864,30 @@
     "url": "https://mediafilez.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
     "sha1": "87bbbd24853f863bcb08cf0424daeb3485797430",
     "sha512": "8f386e2297e2191810f86b4e36e3ce9e52e8dcf731ea9092d9c543d929950f03bbdfd1035f8d5d2cce4fa7891d0491a48731e9ae509b89e2934989c8e34557a9"
+  },
+  "Epherolib": {
+    "label": "Epherolib",
+    "slug": "epherolib",
+    "title": "EpheroLib",
+    "project_id": 885449,
+    "status": "ok",
+    "file_id": 7937978,
+    "filename": "epherolib-fabric-26.1-1.3.0.jar",
+    "display": "epherolib-fabric-26.1-1.3.0.jar",
+    "uploaded_at": "2026-04-17T01:53:19.67Z",
+    "size": 744094,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar",
+      "https://edge.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar",
+      "https://media.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar",
+    "sha1": "63683cf493f035213b04f06e0cf47a3971e591d4",
+    "sha512": "61bb4f960b8dfcf3225f408a42665deda6d3684357f69920e76bdba389ca4093875b068d6d44a4485fcbbf6f3e2ab81c12f33c99f26324cb2f91a2b6e6afcdb7"
+  },
+  "PCKR Engine": {
+    "label": "PCKR Engine",
+    "slug": "pckr-engine",
+    "status": "not_found"
   }
 }
