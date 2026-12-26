@@ -456,5 +456,8 @@
   "extra_deps_note": "Зависимости, которые моды из сборки требуют, но Modrinth не отдаёт их в графе зависимостей (Fabric при запуске ругается HARD_DEP_NO_CANDIDATE).",
   "dep_pins": {
     "moonlight": "26.1.2-4.4.5"
-  }
+  },
+  "base_skip": [
+    "aaa_particles"
+  ]
 }

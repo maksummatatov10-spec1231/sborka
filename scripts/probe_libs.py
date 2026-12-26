@@ -55,6 +55,7 @@ for slug in ("codecui", "codec-ui", "codecui-lib"):
         print(f"project {slug}: ERROR {exc!r}")
 
 search("codecui")
+search("aaa particles")
 search("codec ui moonlight")
 search("yumi")
 search("common protection api")
@@ -62,6 +63,7 @@ search("codec", versions=["26.1.2"])
 search("config lib mehvahdjukaar", versions=["26.1.2"])
 
 print("\n===== moonlight / supplementaries version matrix =====")
+versions("aaa-particles")
 versions("moonlight")
 versions("supplementaries")
 try:

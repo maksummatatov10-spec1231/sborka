@@ -166,7 +166,15 @@ def main() -> int:
 
     # --- base ---------------------------------------------------------------
     base_mods = []
+    base_skip = [t.lower() for t in (curated.get("base_skip") or [])]
     for entry in base_index["files"]:
+        fname_l = os.path.basename(entry["path"]).lower()
+        hit = next((t for t in base_skip if t in fname_l), None)
+        if hit:
+            skipped_base.append(os.path.basename(entry["path"]))
+            log.append(f"- ⛔️ из базы убран `{os.path.basename(entry['path'])}` "
+                       f"(конфликт с Moonlight: подменяет валидацию Identifier)")
+            continue
         pid = (re.search(r"/data/([A-Za-z0-9]+)/", entry["downloads"][0]) or [None, ""])[1]
         entry["_project_id"] = pid
         if add(entry) == "ok":
@@ -179,6 +187,7 @@ def main() -> int:
     versions_cache: dict[str, dict] = {}
 
     pin_map: dict[str, str] = curated.get("dep_pins", {}) or {}
+    skipped_base: list[str] = []
     skip_map: dict[str, str] = {}
     for item in curated["include"]:
         if item.get("skip"):
