@@ -87,6 +87,12 @@ jobs:
           ICD=$(ls /usr/share/vulkan/icd.d/*lvp*.json 2>/dev/null | head -1)
           echo "ICD: ${ICD:-<none, letting the loader pick>}"
           if [ -n "$ICD" ]; then export VK_ICD_FILENAMES="$ICD"; fi
+          # lavapipe likes more threads and no vsync on a 4-core runner
+          export LP_NUM_THREADS="$(nproc)"
+          export MESA_VK_WSI_PRESENT_MODE=immediate
+          export MESA_NO_ERROR=1
+          export ALSOFT_DRIVERS=null
+          export LIBGL_ALWAYS_SOFTWARE=1
           # xvfb-run keeps the X server alive for the whole game process; openbox is
           # what makes the client window focused/mapped, otherwise dynamic-fps clamps
           # the frame rate to 0 and every screenshot comes out black

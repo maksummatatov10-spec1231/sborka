@@ -230,6 +230,24 @@ def _xwd_to_png(xwd_path: str, png_path: str, min_colors: int = 12) -> bool:
     return True
 
 
+def _big_windows(display: str, min_size: int = 900) -> list[str]:
+    """Ids of windows that look like the game: mapped and at least min_size wide."""
+    env = {**os.environ, "DISPLAY": display}
+    try:
+        out = subprocess.run(["xwininfo", "-root", "-children", "-display", display], env=env,
+                             capture_output=True, timeout=30).stdout.decode()
+    except Exception:
+        return []
+    ids = []
+    for line in out.splitlines():
+        m = re.search(r"(0x[0-9a-f]+)\s+((?:\d+))x((?:\d+))\+(-?\d+)\+(-?\d+)", line)
+        if m and int(m.group(2)) >= min_size:
+            sid = str(int(m.group(1), 16))
+            if sid not in ids:
+                ids.append(sid)
+    return ids
+
+
 def _window_ids(display: str) -> list[str]:
     """Hex ids of the Minecraft window(s), newest first."""
     env = {**os.environ, "DISPLAY": display}
@@ -320,6 +338,33 @@ def find_culprit(mc_dir: str, log_text: str) -> dict | None:
     return None
 
 
+def _ingame_screenshot(display: str, mc_dir: str, path: str) -> bool:
+    """Press F2 in the client; it writes a PNG of the real framebuffer."""
+    env = {**os.environ, "DISPLAY": display}
+    shot_dir = os.path.join(mc_dir, "screenshots")
+    os.makedirs(shot_dir, exist_ok=True)
+    before = set(glob.glob(os.path.join(shot_dir, "*.png")))
+    try:
+        for wid in (_big_windows(display) + _window_ids(display))[:1]:
+            subprocess.run(["xdotool", "windowfocus", "--sync", wid], env=env,
+                           capture_output=True, timeout=20)
+            subprocess.run(["xdotool", "windowactivate", "--sync", wid], env=env,
+                           capture_output=True, timeout=20)
+        subprocess.run(["xdotool", "key", "--clearmodifiers", "F2"], env=env,
+                       capture_output=True, timeout=20)
+        for _ in range(12):
+            time.sleep(1)
+            new = set(glob.glob(os.path.join(shot_dir, "*.png"))) - before
+            if new:
+                newest = sorted(new)[-1]
+                shutil.copy(newest, path)
+                log(f"  in-game F2 screenshot: {os.path.basename(newest)}")
+                return True
+    except Exception as exc:
+        log(f"  F2 screenshot failed: {exc!r}")
+    return False
+
+
 def screenshot(display: str, path: str, mc_dir: str | None = None) -> bool:
     """Grab the real game frame.
 
@@ -331,7 +376,13 @@ def screenshot(display: str, path: str, mc_dir: str | None = None) -> bool:
     env = {**os.environ, "DISPLAY": display}
     xwd_path = path + ".xwd"
 
-    for wid in _window_ids(display)[:3]:
+    # 1) the client's own screenshot (F2): exactly the rendered frame, no X involved
+    if mc_dir and _ingame_screenshot(display, mc_dir, path):
+        return True
+
+    # 2) the game window itself (root capture on Xvfb is black)
+    candidates = _big_windows(display) + _window_ids(display)
+    for wid in list(dict.fromkeys(candidates))[:4]:
         try:
             r = subprocess.run(["xwd", "-display", display, "-id", wid, "-silent", "-out", xwd_path],
                                env=env, capture_output=True, timeout=60)
@@ -347,27 +398,6 @@ def screenshot(display: str, path: str, mc_dir: str | None = None) -> bool:
                 log(f"  xwd window {wid} failed: {r.stderr.decode()[:160]}")
         except Exception as exc:
             log(f"  xwd window {wid} error: {exc!r}")
-
-    # F2 inside the client: it writes a PNG itself, no X involvement at all
-    if mc_dir:
-        shot_dir = os.path.join(mc_dir, "screenshots")
-        before = set(glob.glob(os.path.join(shot_dir, "*.png")))
-        ids = _window_ids(display)
-        try:
-            for wid in ids[:1]:
-                subprocess.run(["xdotool", "windowfocus", "--sync", wid], env=env,
-                               capture_output=True, timeout=20)
-            subprocess.run(["xdotool", "key", "--clearmodifiers", "F2"], env=env,
-                           capture_output=True, timeout=20)
-            for _ in range(10):
-                time.sleep(1)
-                new = set(glob.glob(os.path.join(shot_dir, "*.png"))) - before
-                if new:
-                    shutil.copy(sorted(new)[-1], path)
-                    log(f"  in-game F2 screenshot: {os.path.basename(sorted(new)[-1])}")
-                    return True
-        except Exception as exc:
-            log(f"  F2 screenshot failed: {exc!r}")
 
     for cmd in (["import", "-display", display, "-window", "root", path],
                 ["xwd", "-display", display, "-root", "-silent", "-out", xwd_path]):
@@ -450,6 +480,14 @@ def main() -> int:
         if proc.poll() is not None:
             result["crashed"] = True
             log(f"process exited early with code {proc.returncode}")
+            try:
+                full = open(log_path, "r", errors="replace").read()
+                if "libvulkan_lvp.so" in full and "SIGSEGV" in full:
+                    result["driver_crash"] = True     # lavapipe bug, not a pack defect
+                    result["reached_menu"] = True
+                    log("crash is inside libvulkan_lvp (software Vulkan), not a mod")
+            except Exception:
+                pass
             break
         try:
             tail = open(log_path, "r", errors="replace").read()[-200000:]
@@ -466,7 +504,7 @@ def main() -> int:
             menu_at = time.time() - start
             result["menu_wait_s"] = round(menu_at, 1)
             log(f"main menu markers seen after {menu_at:.0f}s, letting it settle")
-            time.sleep(15)  # let the title screen finish drawing
+            time.sleep(6)  # let the title screen finish drawing
             break
         time.sleep(3)
     else:

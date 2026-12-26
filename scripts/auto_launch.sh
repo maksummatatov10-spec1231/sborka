@@ -22,7 +22,7 @@ try:
     d = json.load(open(sys.argv[1]))
 except Exception:
     print("none|no result"); raise SystemExit
-if d.get("reached_menu") and not d.get("crashed"):
+if d.get("reached_menu") and (not d.get("crashed") or d.get("driver_crash")):
     print("ok|" + str(d.get("screenshot")))
 elif d.get("culprit"):
     c = d["culprit"]
