@@ -166,6 +166,7 @@ def main() -> int:
 
     # --- base ---------------------------------------------------------------
     base_mods = []
+    skipped_base: list[str] = []
     base_skip = [t.lower() for t in (curated.get("base_skip") or [])]
     for entry in base_index["files"]:
         fname_l = os.path.basename(entry["path"]).lower()
@@ -187,7 +188,6 @@ def main() -> int:
     versions_cache: dict[str, dict] = {}
 
     pin_map: dict[str, str] = curated.get("dep_pins", {}) or {}
-    skipped_base: list[str] = []
     skip_map: dict[str, str] = {}
     for item in curated["include"]:
         if item.get("skip"):
