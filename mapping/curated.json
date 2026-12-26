@@ -297,11 +297,6 @@
       "from": "Clumps-3.1.2.jar"
     },
     {
-      "slug": "twilightforest",
-      "kind": "port",
-      "from": "twilightforest-1.12.2-3.11.1021-universal.jar"
-    },
-    {
       "slug": "macaws-doors",
       "kind": "analogue",
       "from": ";-malisisdoors-1.12.2-7.3.0.jar"

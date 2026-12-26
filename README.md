@@ -44,7 +44,7 @@
 ferritecore, modernfix, moreculling, entityculling, badoptimizations, ScalableLux, particle core,
 dynamic FPS, VMP, zoomify, fabric-api, cloth-config и др.
 
-**+ порты Компота:** Decocraft, Twilight Forest, Chisel Reborn, SecurityCraft, BuildCraft Redux,
+**+ порты Компота:** Decocraft, Chisel Reborn, SecurityCraft, BuildCraft Redux,
 Aperture, Secret Rooms: Rehidden, Fairy Lights, Colossal Chests, Storage Drawers, Moving Elevators,
 Modular Drones, Iron Chests, Fex's Vehicle & Transportation, WorldEdit, Patchouli, ItemPhysic,
 ReplayMod, CreativeCore, Kiwi, Bookshelf, Gravestone, Magic Mirror, Cactus Mod, Modern Portal Gun,
