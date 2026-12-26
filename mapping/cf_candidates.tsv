@@ -104,3 +104,5 @@ FastLoad	fastload
 Debugify	debugify
 MemoryLeakFix	memoryleakfix
 ImmediatelyFast	immediatelyfast
+Epherolib	epherolib
+PCKR Engine	pckr-engine

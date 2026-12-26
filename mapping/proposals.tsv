@@ -108,3 +108,6 @@ opt: чанки	ksyxis
 opt: рендер	exordium
 opt: Vulkan дополнение	not-enough-vulkan
 opt: Vulkan дополнение	vulkanmod-extra
+dep: epherolib	epherolib
+dep: pckr-engine	pckr-engine
+dep: geckolib	geckolib
