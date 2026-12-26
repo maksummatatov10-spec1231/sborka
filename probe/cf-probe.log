@@ -9,10 +9,10 @@ ERROR: AttributeError("'str' object has no attribute 'get'")
 by id ok: Just Enough Items (JEI) files: 4230
 
 ===== duckduckgo html =====
-ddg html len: 15285 slugs: []
+ddg html len: 15273 slugs: []
 
 ===== bing =====
-bing html len: 118331 slugs: []
+bing html len: 119867 slugs: []
 
 ===== lite duckduckgo =====
 lite ddg len: 15225 slugs: []
