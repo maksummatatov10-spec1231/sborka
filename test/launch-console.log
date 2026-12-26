@@ -16,4 +16,4 @@
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=280 duration=27.0s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=280 duration=30.0s
