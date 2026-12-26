@@ -1,6 +1,6 @@
 # CurseForge: проверка кандидатов под 26.1.2 / fabric
 
-- проверено: 85, найдено сборок: 10
+- проверено: 101, найдено сборок: 17
 
 | мод Компота | проект на CurseForge | файл | размер |
 |---|---|---|---|
@@ -89,3 +89,19 @@
 | Alex's Mobs (вариант 1) | ❌ not_found (`alexs-mobs`) | — | — |
 | Beautify (вариант 1) | ❌ not_found (`beautify-1-16`) | — | — |
 | Point Blank (вариант 1) | ❌ not_found (`point-blank-1-20`) | — | — |
+| TaCZ Refabricated | [[UNOFFICIAL]TaCZ Refabricated](https://www.curseforge.com/minecraft/mc-mods/unofficial-tacz-refabricated) | `TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar` | 69.0 MB |
+| Timeless and Classics Zero | ❌ no_target_build (`timeless-and-classics-zero`) | — | — |
+| Immersive Aircraft | [Immersive Aircraft](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft) | `immersive_aircraft-fabric-1.7.0+26.1.2.jar` | 2.6 MB |
+| Croptopia | [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) | `croptopia-fabric-26.1.2-4.4.0.jar` | 2.7 MB |
+| Comforts | [Comforts](https://www.curseforge.com/minecraft/mc-mods/comforts) | `comforts-fabric-15.0.0+26.1.2.jar` | 1.0 MB |
+| Ad Astra | ❌ no_target_build (`ad-astra`) | — | — |
+| Modern Industrialization | ❌ no_target_build (`modern-industrialization`) | — | — |
+| Tech Reborn | ❌ not_found (`tech-reborn`) | — | — |
+| Guard Villagers | ❌ no_target_build (`guard-villagers`) | — | — |
+| Naturalist | ❌ no_target_build (`naturalist`) | — | — |
+| Blockus | [Blockus](https://www.curseforge.com/minecraft/mc-mods/blockus) | `blockus-2.16.10-26.1.2.jar` | 7.2 MB |
+| ThreadTweak | ❌ not_found (`threadtweak`) | — | — |
+| FastLoad | ❌ no_target_build (`fastload`) | — | — |
+| Debugify | [Debugify](https://www.curseforge.com/minecraft/mc-mods/debugify) | `debugify-26.1.2.3.jar` | 0.4 MB |
+| MemoryLeakFix | ❌ no_target_build (`memoryleakfix`) | — | — |
+| ImmediatelyFast | [ImmediatelyFast](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) | `ImmediatelyFast-Fabric-1.15.4-26.1.jar` | 0.3 MB |

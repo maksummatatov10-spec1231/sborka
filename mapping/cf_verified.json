@@ -665,5 +665,204 @@
     "label": "Point Blank (вариант 1)",
     "slug": "point-blank-1-20",
     "status": "not_found"
+  },
+  "TaCZ Refabricated": {
+    "label": "TaCZ Refabricated",
+    "slug": "unofficial-tacz-refabricated",
+    "title": "[UNOFFICIAL]TaCZ Refabricated",
+    "project_id": 1627909,
+    "status": "ok",
+    "file_id": 9842364,
+    "filename": "TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+    "display": "TACZ-Refabricated-26.1.2-1.2.0+fabric.26.1.2.R1.jar",
+    "uploaded_at": "2026-11-27T08:01:39.827Z",
+    "size": 68994593,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+      "https://edge.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+      "https://media.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+    "sha1": "3323e6c5a2050c31965dd71d545c0f3aff41a3ec",
+    "sha512": "a74198d53426e2c4cfbd54cf14b8ea6e1b3dda9f9f19735b42ae0d5610628f5b536714c9e9883580b799032a50e7d41c8ffbab3079a4f94a322020ff3e86176a"
+  },
+  "Timeless and Classics Zero": {
+    "label": "Timeless and Classics Zero",
+    "slug": "timeless-and-classics-zero",
+    "title": "[TaCZ] Timeless and Classics Zero Guns",
+    "project_id": 1028108,
+    "status": "no_target_build"
+  },
+  "Immersive Aircraft": {
+    "label": "Immersive Aircraft",
+    "slug": "immersive-aircraft",
+    "title": "Immersive Aircraft",
+    "project_id": 666014,
+    "status": "ok",
+    "file_id": 9246720,
+    "filename": "immersive_aircraft-fabric-1.7.0+26.1.2.jar",
+    "display": "[Fabric 26.1.2] Immersive Aircraft - 1.7.0",
+    "uploaded_at": "2026-10-18T19:27:52.777Z",
+    "size": 2566033,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+      "https://edge.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+      "https://media.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+    "sha1": "719030872a824640a5c3b1da2e4108c2a55dc041",
+    "sha512": "0beeb0c56166f10eeb97740879a520bac358087affdf66a13876fe22450abffd593e2eccf424d2712b75c9beecd21e3ca176fbcf25b58d50a3a16908107de35f"
+  },
+  "Croptopia": {
+    "label": "Croptopia",
+    "slug": "croptopia",
+    "title": "Croptopia",
+    "project_id": 415438,
+    "status": "ok",
+    "file_id": 10181790,
+    "filename": "croptopia-fabric-26.1.2-4.4.0.jar",
+    "display": "croptopia-fabric-26.1.2-4.4.0.jar",
+    "uploaded_at": "2026-12-10T03:27:53.173Z",
+    "size": 2690768,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar",
+      "https://edge.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar",
+      "https://media.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar",
+    "sha1": "55741ed58bd6383b69204de4be45bab5b3d5c18b",
+    "sha512": "e7fcd6d226537158f300c26fc0b5ada446ef5163f0e2d8f61f01facf51fb497a17a90b9d5fe0e687498ed83c16eaf2ace9f0f043ff85c65dc4255735ccb81459"
+  },
+  "Comforts": {
+    "label": "Comforts",
+    "slug": "comforts",
+    "title": "Comforts",
+    "project_id": 276951,
+    "status": "ok",
+    "file_id": 8297534,
+    "filename": "comforts-fabric-15.0.0+26.1.2.jar",
+    "display": "comforts-fabric-15.0.0+26.1.2.jar",
+    "uploaded_at": "2026-06-22T01:57:38.507Z",
+    "size": 961535,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar",
+      "https://edge.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar",
+      "https://media.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar",
+    "sha1": "f9bd0875fede3cd84b4369d859647c6e299e1f6f",
+    "sha512": "c1988a7085b66ebc96fb19bd10b7906e769930efbcd1ae5d02a123653d7b4af20dd68121500db476cdc64d77944c54a96a2c43869df4422b6df6517108893ccf"
+  },
+  "Ad Astra": {
+    "label": "Ad Astra",
+    "slug": "ad-astra",
+    "title": "Ad Astra",
+    "project_id": 635042,
+    "status": "no_target_build"
+  },
+  "Modern Industrialization": {
+    "label": "Modern Industrialization",
+    "slug": "modern-industrialization",
+    "title": "Modern Industrialization",
+    "project_id": 405388,
+    "status": "no_target_build"
+  },
+  "Tech Reborn": {
+    "label": "Tech Reborn",
+    "slug": "tech-reborn",
+    "status": "not_found"
+  },
+  "Guard Villagers": {
+    "label": "Guard Villagers",
+    "slug": "guard-villagers",
+    "title": "Guard Villagers",
+    "project_id": 360203,
+    "status": "no_target_build"
+  },
+  "Naturalist": {
+    "label": "Naturalist",
+    "slug": "naturalist",
+    "title": "Naturalist",
+    "project_id": 627986,
+    "status": "no_target_build"
+  },
+  "Blockus": {
+    "label": "Blockus",
+    "slug": "blockus",
+    "title": "Blockus",
+    "project_id": 312289,
+    "status": "ok",
+    "file_id": 10140808,
+    "filename": "blockus-2.16.10-26.1.2.jar",
+    "display": "(26.1.2) Blockus 2.16.10+26.1.2",
+    "uploaded_at": "2026-12-08T17:20:16.843Z",
+    "size": 7230475,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar",
+      "https://edge.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar",
+      "https://media.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar",
+    "sha1": "dbb37c0ed8fbc739d5638d037911047179422512",
+    "sha512": "abeb36db9b3dd401e305dc5a054027736d1eb290622dc6638d9fd936f5f8c093191070a5aef2143f103d333890dda6e71542fd019d051cd40a67a126358ce937"
+  },
+  "ThreadTweak": {
+    "label": "ThreadTweak",
+    "slug": "threadtweak",
+    "status": "not_found"
+  },
+  "FastLoad": {
+    "label": "FastLoad",
+    "slug": "fastload",
+    "title": "Fastload",
+    "project_id": 630620,
+    "status": "no_target_build"
+  },
+  "Debugify": {
+    "label": "Debugify",
+    "slug": "debugify",
+    "title": "Debugify",
+    "project_id": 596224,
+    "status": "ok",
+    "file_id": 8999715,
+    "filename": "debugify-26.1.2.3.jar",
+    "display": "Debugify 26.1.2.3",
+    "uploaded_at": "2026-09-28T13:01:54.72Z",
+    "size": 367957,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar",
+      "https://edge.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar",
+      "https://media.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar",
+    "sha1": "ff796bbd70e0538debe80a2e013487b7fefbbf43",
+    "sha512": "14a451a3a14133f6211ed562426571f3f9a804b8b38da0ece0f8cfa513894b7467ec8640c3381e266920206fecc07ea1328d2b6d69237c0102aa45739108f2ca"
+  },
+  "MemoryLeakFix": {
+    "label": "MemoryLeakFix",
+    "slug": "memoryleakfix",
+    "title": "MemoryLeakFix",
+    "project_id": 627566,
+    "status": "no_target_build"
+  },
+  "ImmediatelyFast": {
+    "label": "ImmediatelyFast",
+    "slug": "immediatelyfast",
+    "title": "ImmediatelyFast",
+    "project_id": 686911,
+    "status": "ok",
+    "file_id": 10309769,
+    "filename": "ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+    "display": "ImmediatelyFast 1.15.4",
+    "uploaded_at": "2026-12-14T18:46:52.3Z",
+    "size": 316342,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+      "https://edge.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+      "https://media.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+    "sha1": "87bbbd24853f863bcb08cf0424daeb3485797430",
+    "sha512": "8f386e2297e2191810f86b4e36e3ce9e52e8dcf731ea9092d9c543d929950f03bbdfd1035f8d5d2cce4fa7891d0491a48731e9ae509b89e2934989c8e34557a9"
   }
 }
