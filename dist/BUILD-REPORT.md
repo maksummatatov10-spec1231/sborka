@@ -2,7 +2,7 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **120** (перенесено из Компота: 67, зависимостей: 19, с CurseForge: 5)
+- всего модов: **119** (перенесено из Компота: 67, зависимостей: 19, с CurseForge: 5)
 - суммарный вес: 333.6 MB
 
 ## Перенесённые моды
@@ -116,7 +116,6 @@
 | файл |
 |---|
 | `BadOptimizations-2.4.1-26.1-fabric.jar` |
-| `BorderlessVulkan-26.3.jar` |
 | `MouseTweaks-fabric-mc26.1-2.31.jar` |
 | `NoChatReports-FABRIC-26.1-v2.19.0.jar` |
 | `ScalableLux-fabric-0.3.0-alpha.0.2-all.jar` |
@@ -156,7 +155,8 @@
 
 ## Лог
 
-- ✅ база Vulkan Optimization: 29 модов
+- ⛔️ из базы убран `BorderlessVulkan-26.3.jar` (конфликт с Moonlight: подменяет валидацию Identifier)
+- ✅ база Vulkan Optimization: 28 модов
 - ➕ extra-dependency `geckolib` (exact)
 - ➕ extra-dependency `anthology` (exact)
 - ⚠️ extra-dependency `epherolib` недоступна под 26.1.2

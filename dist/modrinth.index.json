@@ -156,21 +156,6 @@
       "fileSize": 313169
     },
     {
-      "downloads": [
-        "https://cdn.modrinth.com/data/HwGFylw6/versions/KRDu25Av/BorderlessVulkan-26.3.jar"
-      ],
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "fileSize": 54452,
-      "hashes": {
-        "sha1": "b6007d5f86237ddc080cb7ab00d93257d5e31151",
-        "sha512": "915cbf11bb7c331b7a77fac694c79497a5e19d516bb91e8feb9b429e51ac7c5005470960937658afb969bf5c453a9981f67bcdf4589d948e50965ac6b0dddd9d"
-      },
-      "path": "mods/BorderlessVulkan-26.3.jar"
-    },
-    {
       "path": "mods/BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar",
       "hashes": {
         "sha1": "68e5532f0d8b6defe12acb8b449dbac1ac104f1f",
