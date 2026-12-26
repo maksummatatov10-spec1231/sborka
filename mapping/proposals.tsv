@@ -111,3 +111,7 @@ opt: Vulkan дополнение	vulkanmod-extra
 dep: epherolib	epherolib
 dep: pckr-engine	pckr-engine
 dep: geckolib	geckolib
+dep2: codecui	?codec ui
+dep2: common-protection-api	?common protection api
+dep2: yumi-mc-core	?yumi
+dep2: worldeditcui	?worldedit cui

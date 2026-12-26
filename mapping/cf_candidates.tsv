@@ -106,3 +106,7 @@ MemoryLeakFix	memoryleakfix
 ImmediatelyFast	immediatelyfast
 Epherolib	epherolib
 PCKR Engine	pckr-engine
+CodecUI	codecui
+Common Protection API	common-protection-api
+Yumi MC Core	yumi-mc-core
+WorldEditCUI	worldeditcui
