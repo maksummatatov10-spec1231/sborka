@@ -65,3 +65,27 @@ try:
     print("moonlight title:", p.get("title"), "updated:", p.get("updated"))
 except Exception as exc:
     print("moonlight project ERROR", repr(exc))
+
+print("\n===== author projects (mehvahdjukaar) =====")
+for user in ("mehvahdjukaar", "MehVahdJukaar"):
+    try:
+        ps = get(f"/user/{user}/projects")
+        print(f"{user}: {len(ps)} projects")
+        for p in ps:
+            print(f"   {p.get('slug'):<34} {p.get('title')}  loaders={p.get('loaders')} updated={str(p.get('updated'))[:10]}")
+        break
+    except Exception as exc:
+        print(f"{user}: ERROR {exc!r}")
+
+print("\n===== description greps (codec / library notes) =====")
+for slug in ("moonlight", "supplementaries", "dummmmmmy", "amendments"):
+    try:
+        p = get(f"/project/{slug}")
+    except Exception as exc:
+        print(f"{slug}: ERROR {exc!r}")
+        continue
+    body = p.get("body") or ""
+    hits = [ln.strip() for ln in body.splitlines() if "codec" in ln.lower() or "librar" in ln.lower()]
+    print(f"\n-- {slug}: title={p.get('title')} loaders={p.get('loaders')} game_versions={p.get('game_versions', [])[-4:]}")
+    for ln in hits[:12]:
+        print("   ", ln[:220])
