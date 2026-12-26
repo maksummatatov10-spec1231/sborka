@@ -3,7 +3,7 @@
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
 - всего модов: **122** (перенесено из Компота: 69, зависимостей: 19, с CurseForge: 5)
-- суммарный вес: 353.0 MB
+- суммарный вес: 353.3 MB
 
 ## Перенесённые моды
 
@@ -94,7 +94,7 @@
 | Herbcraft-BCKS|百草可食 | `1.1.4` |
 | MaLiLib | `0.28.13` |
 | Melody | `1.0.16-26.1.1-fabric` |
-| Moonlight Lib | `26.1.2-4.4.7` |
+| Moonlight Lib | `26.1.2-4.4.5` |
 | oωo (owo-lib) | `0.13.1+26.1` |
 | PneumonoCore | `1.3.1+26.1+A` |
 | Puzzles Lib | `26.1.16` |
@@ -160,11 +160,10 @@
 - ➕ extra-dependency `geckolib` (exact)
 - ➕ extra-dependency `anthology` (exact)
 - ⚠️ extra-dependency `epherolib` недоступна под 26.1.2
-- ⚠️ extra-dependency `pckr-engine` недоступна под 26.1.2
 - ➕ extra-dependency `puzzles-lib` (exact)
-- ⚠️ extra-dependency `codecui` недоступна под 26.1.2
 - ⚠️ extra-dependency `common-protection-api` недоступна под 26.1.2
 - ⚠️ extra-dependency `yumi-mc-core` недоступна под 26.1.2
 - ⚠️ extra-dependency `worldeditcui` недоступна под 26.1.2
+- 📌 `moonlight` запинен на 26.1.2-4.4.5 (pin/26.1.2)
 - 🔗 обязательных зависимостей добавлено: 19
 - 🟠 добавлено с CurseForge: 5

@@ -1161,19 +1161,19 @@
       "path": "mods/modmenu-18.0.2.jar"
     },
     {
-      "path": "mods/moonlight-26.1.2-4.4.7-fabric.jar",
+      "path": "mods/moonlight-26.1.2-4.4.5-fabric.jar",
       "hashes": {
-        "sha1": "697bb2dc3f587900b299255ac5390262e27cc6df",
-        "sha512": "5a65bc8cfc036d1eea53c74e26b6ef4c6e13be114cb12ce0fb3a2c1a3f9c4771c1e4ba09c06f846c0ec854a60bee7e16cac6c2d0f9581ce59503f303ce70b32e"
+        "sha1": "9158c9a3d21ead3a36b35ae7e21c739e817ea7f1",
+        "sha512": "fa5449fdd9769ead908bddde6862febc0d0783b8683abe4170dd837c82b6ce60edd3c81efcd7d5c05fa13775419adb18a9ccd27fa7f8838fd54f4a1ccc59713f"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/twkfQtEc/versions/BdcxYFB7/moonlight-26.1.2-4.4.7-fabric.jar"
+        "https://cdn.modrinth.com/data/twkfQtEc/versions/386IqyOd/moonlight-26.1.2-4.4.5-fabric.jar"
       ],
-      "fileSize": 1986162
+      "fileSize": 2283181
     },
     {
       "downloads": [
