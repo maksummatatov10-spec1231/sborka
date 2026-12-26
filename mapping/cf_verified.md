@@ -1,6 +1,6 @@
 # CurseForge: проверка кандидатов под 26.1.2 / fabric
 
-- проверено: 67, найдено сборок: 9
+- проверено: 85, найдено сборок: 10
 
 | мод Компота | проект на CurseForge | файл | размер |
 |---|---|---|---|
@@ -71,3 +71,21 @@
 | Macaw's Roofs | [Macaw's Roofs](https://www.curseforge.com/minecraft/mc-mods/macaws-roofs) | `mcw-roofs-2.3.2-mc26.1fabric.jar` | 1.9 MB |
 | Macaw's Bridges | [Macaw's Bridges](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges) | `mcw-bridges-3.1.2-mc26.1fabric.jar` | 0.7 MB |
 | Macaw's Fences and Walls | ❌ not_found (`macaws-fences-and-walls`) | — | — |
+| Twilight Forest (вариант 1) | [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest-fabric-26.1.2-4.9.855.jar` | 27.1 MB |
+| Twilight Forest (вариант 2) | ❌ not_found (`the-twilight-forest-mod`) | — | — |
+| Immersive Vehicles (вариант 1) | ❌ not_found (`immersive-vehicles-1-12-2`) | — | — |
+| Immersive Vehicles (вариант 2) | ❌ not_found (`mts-immersive-vehicles`) | — | — |
+| Flan's Mod (вариант 1) | ❌ not_found (`flans-mod-1-12-2`) | — | — |
+| Flan's Mod (вариант 2) | ❌ not_found (`flans-mod-continued`) | — | — |
+| Portal Gun (вариант 1) | ❌ no_target_build (`portal-gun`) | — | — |
+| WebDisplays (вариант 1) | ❌ not_found (`webdisplays-1-12-2`) | — | — |
+| Galacticraft (вариант 1) | ❌ no_target_build (`galacticraft-legacy`) | — | — |
+| Galacticraft (вариант 2) | ❌ not_found (`galacticraft-1-12-2`) | — | — |
+| SRParasites (вариант 1) | ❌ not_found (`srparasites-1-12-2`) | — | — |
+| Simply Conveyors (вариант 1) | ❌ not_found (`simply-conveyors-1-12-2`) | — | — |
+| Macaw's Fences and Walls (вариант 1) | ❌ not_found (`macaws-fences`) | — | — |
+| Handcrafted (вариант 1) | ❌ not_found (`handcrafted-furniture`) | — | — |
+| Chipped (вариант 1) | ❌ not_found (`chipped-1-16`) | — | — |
+| Alex's Mobs (вариант 1) | ❌ not_found (`alexs-mobs`) | — | — |
+| Beautify (вариант 1) | ❌ not_found (`beautify-1-16`) | — | — |
+| Point Blank (вариант 1) | ❌ not_found (`point-blank-1-20`) | — | — |

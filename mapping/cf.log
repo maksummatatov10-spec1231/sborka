@@ -65,5 +65,23 @@ ok               Macaw's Windows                          -> macaws-windows     
 ok               Macaw's Roofs                            -> macaws-roofs                 mcw-roofs-2.3.2-mc26.1fabric.jar
 ok               Macaw's Bridges                          -> macaws-bridges               mcw-bridges-3.1.2-mc26.1fabric.jar
 not_found        Macaw's Fences and Walls                 -> macaws-fences-and-walls
+ok               Twilight Forest (вариант 1)              -> the-twilight-forest          twilightforest-fabric-26.1.2-4.9.855.jar
+not_found        Twilight Forest (вариант 2)              -> the-twilight-forest-mod
+not_found        Immersive Vehicles (вариант 1)           -> immersive-vehicles-1-12-2
+not_found        Immersive Vehicles (вариант 2)           -> mts-immersive-vehicles
+not_found        Flan's Mod (вариант 1)                   -> flans-mod-1-12-2
+not_found        Flan's Mod (вариант 2)                   -> flans-mod-continued
+no_target_build  Portal Gun (вариант 1)                   -> portal-gun
+not_found        WebDisplays (вариант 1)                  -> webdisplays-1-12-2
+no_target_build  Galacticraft (вариант 1)                 -> galacticraft-legacy
+not_found        Galacticraft (вариант 2)                 -> galacticraft-1-12-2
+not_found        SRParasites (вариант 1)                  -> srparasites-1-12-2
+not_found        Simply Conveyors (вариант 1)             -> simply-conveyors-1-12-2
+not_found        Macaw's Fences and Walls (вариант 1)     -> macaws-fences
+not_found        Handcrafted (вариант 1)                  -> handcrafted-furniture
+not_found        Chipped (вариант 1)                      -> chipped-1-16
+not_found        Alex's Mobs (вариант 1)                  -> alexs-mobs
+not_found        Beautify (вариант 1)                     -> beautify-1-16
+not_found        Point Blank (вариант 1)                  -> point-blank-1-20
 
-ok=9 / 67
+ok=10 / 85

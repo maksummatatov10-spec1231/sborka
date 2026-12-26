@@ -556,5 +556,114 @@
     "label": "Macaw's Fences and Walls",
     "slug": "macaws-fences-and-walls",
     "status": "not_found"
+  },
+  "Twilight Forest (вариант 1)": {
+    "label": "Twilight Forest (вариант 1)",
+    "slug": "the-twilight-forest",
+    "title": "The Twilight Forest",
+    "project_id": 227639,
+    "status": "ok",
+    "file_id": 10175045,
+    "filename": "twilightforest-fabric-26.1.2-4.9.855.jar",
+    "display": "Twilight Forest - Fabric - MC 26.1.2 - 4.9.855",
+    "uploaded_at": "2026-12-09T22:36:30.53Z",
+    "size": 27083005,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+      "https://edge.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+      "https://media.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+    "sha1": "c52c25f034f5e89800203b72dccb9787dce605fa",
+    "sha512": "752a29658bd3d79ec35b0839c6c149e1faaff01234b1beea5dba7c4de2c27c170b8531293d61fa5362fa516f41a9cb1a7e0abe75c01c88df2c49d8df79473726"
+  },
+  "Twilight Forest (вариант 2)": {
+    "label": "Twilight Forest (вариант 2)",
+    "slug": "the-twilight-forest-mod",
+    "status": "not_found"
+  },
+  "Immersive Vehicles (вариант 1)": {
+    "label": "Immersive Vehicles (вариант 1)",
+    "slug": "immersive-vehicles-1-12-2",
+    "status": "not_found"
+  },
+  "Immersive Vehicles (вариант 2)": {
+    "label": "Immersive Vehicles (вариант 2)",
+    "slug": "mts-immersive-vehicles",
+    "status": "not_found"
+  },
+  "Flan's Mod (вариант 1)": {
+    "label": "Flan's Mod (вариант 1)",
+    "slug": "flans-mod-1-12-2",
+    "status": "not_found"
+  },
+  "Flan's Mod (вариант 2)": {
+    "label": "Flan's Mod (вариант 2)",
+    "slug": "flans-mod-continued",
+    "status": "not_found"
+  },
+  "Portal Gun (вариант 1)": {
+    "label": "Portal Gun (вариант 1)",
+    "slug": "portal-gun",
+    "title": "Portal Gun",
+    "project_id": 229084,
+    "status": "no_target_build"
+  },
+  "WebDisplays (вариант 1)": {
+    "label": "WebDisplays (вариант 1)",
+    "slug": "webdisplays-1-12-2",
+    "status": "not_found"
+  },
+  "Galacticraft (вариант 1)": {
+    "label": "Galacticraft (вариант 1)",
+    "slug": "galacticraft-legacy",
+    "title": "Galacticraft Legacy",
+    "project_id": 564236,
+    "status": "no_target_build"
+  },
+  "Galacticraft (вариант 2)": {
+    "label": "Galacticraft (вариант 2)",
+    "slug": "galacticraft-1-12-2",
+    "status": "not_found"
+  },
+  "SRParasites (вариант 1)": {
+    "label": "SRParasites (вариант 1)",
+    "slug": "srparasites-1-12-2",
+    "status": "not_found"
+  },
+  "Simply Conveyors (вариант 1)": {
+    "label": "Simply Conveyors (вариант 1)",
+    "slug": "simply-conveyors-1-12-2",
+    "status": "not_found"
+  },
+  "Macaw's Fences and Walls (вариант 1)": {
+    "label": "Macaw's Fences and Walls (вариант 1)",
+    "slug": "macaws-fences",
+    "status": "not_found"
+  },
+  "Handcrafted (вариант 1)": {
+    "label": "Handcrafted (вариант 1)",
+    "slug": "handcrafted-furniture",
+    "status": "not_found"
+  },
+  "Chipped (вариант 1)": {
+    "label": "Chipped (вариант 1)",
+    "slug": "chipped-1-16",
+    "status": "not_found"
+  },
+  "Alex's Mobs (вариант 1)": {
+    "label": "Alex's Mobs (вариант 1)",
+    "slug": "alexs-mobs",
+    "status": "not_found"
+  },
+  "Beautify (вариант 1)": {
+    "label": "Beautify (вариант 1)",
+    "slug": "beautify-1-16",
+    "status": "not_found"
+  },
+  "Point Blank (вариант 1)": {
+    "label": "Point Blank (вариант 1)",
+    "slug": "point-blank-1-20",
+    "status": "not_found"
   }
 }
