@@ -39,6 +39,8 @@ def versions(slug, game="26.1.2"):
         return []
     print(f"\n-- {slug} versions for {game}: {len(vs)}")
     for v in vs[:6]:
+        for fl in v.get("files", []):
+            print(f"     file {fl.get('filename')} primary={fl.get('primary')} size={fl.get('size')} url={fl.get('url','')[:60]}")
         deps = [(d.get("project_id"), d.get("dependency_type"), d.get("version_id")) for d in v.get("dependencies", [])]
         print(f"   {v['version_number']:<28} {v['loaders']} {v['date_published'][:10]} deps={deps[:4]}")
     return vs
@@ -56,6 +58,8 @@ search("codecui")
 search("codec ui moonlight")
 search("yumi")
 search("common protection api")
+search("codec", versions=["26.1.2"])
+search("config lib mehvahdjukaar", versions=["26.1.2"])
 
 print("\n===== moonlight / supplementaries version matrix =====")
 versions("moonlight")

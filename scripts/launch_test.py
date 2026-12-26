@@ -29,6 +29,7 @@ import sys
 import time
 import urllib.request
 import uuid
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import zipfile
 
 UA = {"User-Agent": "sborka-port/1.0"}
@@ -49,6 +50,9 @@ CRASH_MARKERS = [
     "Could not create Vulkan",
     "GLFW error",
 ]
+
+
+WORKERS = int(os.environ.get("LAUNCH_TEST_WORKERS", "12"))
 
 
 def log(msg: str) -> None:
@@ -78,15 +82,44 @@ def prepare_instance(mrpack: str, mc_dir: str) -> dict:
             with z.open(name) as src, open(target, "wb") as dst:
                 shutil.copyfileobj(src, dst)
 
+    # parallel downloads: 353 MB of jars went one-by-one before, now 12 at a time
+    entries = index["files"]
     total = 0
-    for i, entry in enumerate(index["files"], 1):
-        fname = os.path.basename(entry["path"])
-        dest = os.path.join(mc_dir, "mods", fname)
-        download(entry["downloads"][0], dest)
-        total += os.path.getsize(dest)
-        if i % 20 == 0:
-            log(f"mods: {i}/{len(index['files'])} ({total/1e6:.0f} MB)")
-    log(f"mods downloaded: {len(index['files'])} ({total/1e6:.1f} MB)")
+    done = 0
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = {}
+        for entry in entries:
+            fname = os.path.basename(entry["path"])
+            dest = os.path.join(mc_dir, "mods", fname)
+            futures[pool.submit(download, entry["downloads"][0], dest)] = dest
+        for fut in as_completed(futures):
+            dest = futures[fut]
+            try:
+                fut.result()
+            except Exception as exc:      # one bad CDN answer must not kill the run
+                log(f"download failed: {os.path.basename(dest)}: {exc!r}")
+                continue
+            total += os.path.getsize(dest)
+            done += 1
+            if done % 20 == 0:
+                log(f"mods: {done}/{len(entries)} ({total/1e6:.0f} MB)")
+    log(f"mods downloaded: {len(entries)} ({total/1e6:.1f} MB)")
+
+    try:
+        for f in sorted(glob.glob(os.path.join(mc_dir, "mods", "*.jar"))):
+            base = os.path.basename(f)
+            if any(k in base.lower() for k in ("moonlight", "codecui")):
+                log(f"  jar {base}:")
+                with zipfile.ZipFile(f) as z:
+                    inner = [n for n in z.namelist() if "codecui" in n.lower() or n.startswith("META-INF/jars/")]
+                    for n in inner[:20]:
+                        log(f"    {n}")
+                    log(f"    total entries={len(z.namelist())}")
+                    if "fabric.mod.json" in z.namelist():
+                        meta = json.loads(z.read("fabric.mod.json").decode("utf-8", "replace"))
+                        log(f"    id={meta.get('id')} version={meta.get('version')} depends={meta.get('depends')}")
+    except Exception as exc:
+        log(f"  jar introspection failed: {exc!r}")
 
     deps = check_deps(mc_dir)
     index["_deps"] = deps
