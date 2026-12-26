@@ -1491,6 +1491,21 @@
       "fileSize": 245642
     },
     {
+      "path": "mods/twilightforest-fabric-26.1.2-4.9.855.jar",
+      "hashes": {
+        "sha1": "c52c25f034f5e89800203b72dccb9787dce605fa",
+        "sha512": "752a29658bd3d79ec35b0839c6c149e1faaff01234b1beea5dba7c4de2c27c170b8531293d61fa5362fa516f41a9cb1a7e0abe75c01c88df2c49d8df79473726"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar"
+      ],
+      "fileSize": 27083005
+    },
+    {
       "path": "mods/utility-golems-1.4.3-fix.jar",
       "hashes": {
         "sha1": "b939acae5cf3d1c79d211f69af4b66409a6b70ac",

@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v2.mrpack`
-- всего модов: **110** (из них перенесено из Компота: 63, зависимостей: 17, с CurseForge: 1)
-- суммарный вес: 239.9 MB
+- всего модов: **111** (из них перенесено из Компота: 63, зависимостей: 17, с CurseForge: 2)
+- суммарный вес: 267.0 MB
 
 ## Перенесённые моды
 
@@ -100,6 +100,7 @@
 | мод | файл | версия |
 |---|---|---|
 | [MCA Reborn [Fabric/Forge]](https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn) | `mca-fabric-8.2.3-26.1.2.jar` | [Fabric 26.1.2] MCAR - 8.2.3 |
+| [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest-fabric-26.1.2-4.9.855.jar` | Twilight Forest - Fabric - MC 26.1.2 - 4.9.855 |
 
 ## База: Vulkan Optimization 26.1.2-6.2
 
@@ -145,4 +146,4 @@
 
 - ✅ база Vulkan Optimization: 29 модов
 - 🔗 обязательных зависимостей добавлено: 17
-- 🟠 добавлено с CurseForge: 1
+- 🟠 добавлено с CurseForge: 2
