@@ -1,0 +1,60 @@
+name: 04 · Build ported modpack
+
+# Собирает .mrpack: база Vulkan Optimization + моды сборки Компота, которые
+# реально существуют под 26.1.2 Fabric (mapping/curated.json), со всеми
+# обязательными зависимостями, подтянутыми из Modrinth API.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "mapping/curated.json"
+      - "scripts/build_all.py"
+      - ".github/workflows/04-build.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build pack
+        run: |
+          set -o pipefail
+          mkdir -p dist
+          python -u scripts/build_all.py \
+            --base "Vulkan Optimization 26.1.2-6.2.mrpack" \
+            --curated mapping/curated.json \
+            --outdir dist 2>&1 | tee dist/build.log
+
+      - name: Show pack contents
+        if: always()
+        run: |
+          ls -lh dist/
+          head -40 dist/BUILD-REPORT.md || true
+
+      - name: Commit pack
+        if: always()
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f dist
+          if git diff --cached --quiet; then echo "no changes"; else
+            git commit -m "build: assemble 26.1.2 pack"; git push; fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mrpack
+          path: dist
