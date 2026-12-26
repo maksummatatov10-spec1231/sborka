@@ -1,9 +1,9 @@
 === launch round 1/6 ===
-[launch-test] mods: 20/117 (30 MB)
-[launch-test] mods: 40/117 (99 MB)
-[launch-test] mods: 60/117 (122 MB)
-[launch-test] mods: 80/117 (149 MB)
-[launch-test] mods: 100/117 (248 MB)
+[launch-test] mods: 20/117 (25 MB)
+[launch-test] mods: 40/117 (62 MB)
+[launch-test] mods: 60/117 (119 MB)
+[launch-test] mods: 80/117 (138 MB)
+[launch-test] mods: 100/117 (255 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -20,15 +20,15 @@
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=27.6s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=46.0s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 === launch round 2/6 ===
-[launch-test] mods: 20/117 (30 MB)
-[launch-test] mods: 40/117 (64 MB)
+[launch-test] mods: 20/117 (40 MB)
+[launch-test] mods: 40/117 (99 MB)
 [launch-test] mods: 60/117 (132 MB)
-[launch-test] mods: 80/117 (149 MB)
-[launch-test] mods: 100/117 (176 MB)
+[launch-test] mods: 80/117 (166 MB)
+[launch-test] mods: 100/117 (174 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -44,16 +44,20 @@ no actionable culprit, retrying (lavapipe flakiness)
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
-[launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=27.6s
+[launch-test] crash marker found in log
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test]   screenshot attempt 1 failed, retrying
+[launch-test]   xwd error: NameError("name 'min_colours' is not defined")
+[launch-test]   screenshot attempt 2 failed, retrying
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=60.6s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 === launch round 3/6 ===
-[launch-test] mods: 20/117 (42 MB)
-[launch-test] mods: 40/117 (92 MB)
-[launch-test] mods: 60/117 (130 MB)
-[launch-test] mods: 80/117 (152 MB)
-[launch-test] mods: 100/117 (256 MB)
+[launch-test] mods: 20/117 (44 MB)
+[launch-test] mods: 40/117 (55 MB)
+[launch-test] mods: 60/117 (116 MB)
+[launch-test] mods: 80/117 (149 MB)
+[launch-test] mods: 100/117 (271 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -70,15 +74,15 @@ no actionable culprit, retrying (lavapipe flakiness)
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=27.6s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=49.0s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 === launch round 4/6 ===
-[launch-test] mods: 20/117 (34 MB)
-[launch-test] mods: 40/117 (61 MB)
-[launch-test] mods: 60/117 (118 MB)
-[launch-test] mods: 80/117 (149 MB)
-[launch-test] mods: 100/117 (160 MB)
+[launch-test] mods: 20/117 (32 MB)
+[launch-test] mods: 40/117 (97 MB)
+[launch-test] mods: 60/117 (119 MB)
+[launch-test] mods: 80/117 (147 MB)
+[launch-test] mods: 100/117 (245 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -95,15 +99,15 @@ no actionable culprit, retrying (lavapipe flakiness)
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=27.6s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=46.0s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 === launch round 5/6 ===
-[launch-test] mods: 20/117 (26 MB)
-[launch-test] mods: 40/117 (62 MB)
-[launch-test] mods: 60/117 (128 MB)
-[launch-test] mods: 80/117 (149 MB)
-[launch-test] mods: 100/117 (229 MB)
+[launch-test] mods: 20/117 (24 MB)
+[launch-test] mods: 40/117 (100 MB)
+[launch-test] mods: 60/117 (129 MB)
+[launch-test] mods: 80/117 (145 MB)
+[launch-test] mods: 100/117 (174 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -120,15 +124,15 @@ no actionable culprit, retrying (lavapipe flakiness)
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=27.6s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=46.0s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 === launch round 6/6 ===
-[launch-test] mods: 20/117 (38 MB)
-[launch-test] mods: 40/117 (98 MB)
-[launch-test] mods: 60/117 (117 MB)
-[launch-test] mods: 80/117 (164 MB)
-[launch-test] mods: 100/117 (176 MB)
+[launch-test] mods: 20/117 (33 MB)
+[launch-test] mods: 40/117 (99 MB)
+[launch-test] mods: 60/117 (128 MB)
+[launch-test] mods: 80/117 (148 MB)
+[launch-test] mods: 100/117 (181 MB)
 [launch-test] mods downloaded: 117 (307.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
@@ -145,7 +149,7 @@ no actionable culprit, retrying (lavapipe flakiness)
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (39 args)
 [launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=27.6s
+[launch-test] result: reached_menu=False crashed=True mods_loaded=272 duration=46.0s
 verdict: none|no culprit in this round
 no actionable culprit, retrying (lavapipe flakiness)
 gave up after 6 rounds
