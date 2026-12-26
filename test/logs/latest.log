@@ -1,12 +1,12 @@
-[18:33:09] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.20.1
-[18:33:09] [main/INFO]: Mappings not present!
-[18:33:09] [ForkJoinPool-1-worker-3/WARN]: Mod me_friwi_jcef-api uses the version jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'jcef'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
-[18:33:09] [ForkJoinPool-1-worker-3/WARN]: The mod "utility-golems" contains invalid entries in its mod json:
+[18:37:47] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.20.1
+[18:37:47] [main/INFO]: Mappings not present!
+[18:37:47] [ForkJoinPool-1-worker-4/WARN]: The mod "utility-golems" contains invalid entries in its mod json:
 - Unsupported root entry "client" at line 28 column 10
-[18:33:09] [main/WARN]: Warnings were found!
+[18:37:47] [ForkJoinPool-1-worker-2/WARN]: Mod me_friwi_jcef-api uses the version jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'jcef'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[18:37:48] [main/WARN]: Warnings were found!
  - Mod 'Not Enough Vulkan' (not-enough-vulkan) 1.6.2+mc26.1.1 recommends version 0.0.0 or later of bobby, which is missing!
 	 - You should install version 0.0.0 or later of bobby for the optimal experience.
-[18:33:09] [main/INFO]: Loading 275 mods:
+[18:37:48] [main/INFO]: Loading 275 mods:
 	- anthology 1.2.1+26.1-fabric
 	- aperture 1.1.0
 	- architectury 20.2.21
@@ -288,133 +288,133 @@
 	- zfastnoise 1.1.1+26.1
 	   \-- zfastnoise-ocl 1.0.0-beta.1+26.1
 	- zoomify 2.17.0+mc26.1.2
-[18:33:10] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/sborka/sborka/.launch-test/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
-[18:33:10] [main/INFO]: Config version: 6
-[18:33:10] [main/INFO]: BadOptimizations config dump:
-[18:33:10] [main/INFO]: enable_toast_optimizations: true
-[18:33:10] [main/INFO]: ignore_mod_incompatibilities: false
-[18:33:10] [main/INFO]: lightmap_time_change_needed_for_update: 80
-[18:33:10] [main/INFO]: enable_lightmap_caching: true
-[18:33:10] [main/INFO]: enable_particle_manager_optimization: true
-[18:33:10] [main/INFO]: enable_entity_renderer_caching: true
-[18:33:10] [main/INFO]: log_config: true
-[18:33:10] [main/INFO]: enable_remove_redundant_fov_calculations: true
-[18:33:10] [main/INFO]: config_version: 6
-[18:33:10] [main/INFO]: enable_sky_angle_caching_in_worldrenderer: true
-[18:33:10] [main/INFO]: enable_block_entity_renderer_caching: true
-[18:33:10] [main/INFO]: skycolor_time_change_needed_for_update: 3
-[18:33:10] [main/INFO]: enable_entity_flag_caching: true
-[18:33:10] [main/INFO]: ignore_mod_cache_hooks: false
-[18:33:10] [main/INFO]: enable_debug_renderer_disable_if_not_needed: true
-[18:33:10] [main/INFO]: enable_sky_color_caching: true
-[18:33:10] [main/INFO]: enable_remove_tutorial_if_not_demo: true
-[18:33:10] [main/INFO]: show_f3_text: true
-[18:33:10] [main/INFO]: Disabling enable_entity_renderer_caching because mod "twilightforest" is incompatible with it (built-in)
-[18:33:10] [main/WARN]: Reference map 'betterbiomeblend.refmap.json' for betterbiomeblend-sodium.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:10] [main/WARN]: Reference map 'betterbiomeblend.refmap.json' for betterbiomeblend.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:10] [main/INFO]: Initializing com.ishland.c2me.base.mixin
-[18:33:11] [main/INFO]: CPU name: AMD EPYC 7763 64-Core Processor
-[18:33:11] [main/INFO]: Detected 2 available physical CPUs, 4 available logical CPUs
-[18:33:11] [main/INFO]: Detected 2 available physical CPUs, 4 available logical CPUs
-[18:33:11] [main/INFO]: Global Executor Parallelism: 1 configured, 1 evaluated, 1 default evaluated
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.client.uncapvd.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.fixes.chunkio.threading_issues.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.fixes.general.threading_issues.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.fixes.worldgen.threading_issues.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.fixes.worldgen.vanilla_bugs.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.notickvd.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.allocs.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.chunkio.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.dfc.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.math.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.natives_math.mixin
-[18:33:11] [main/INFO]: Attempting to call native library. If your game crashes right after this point, native acceleration may not be available for your system.
-[18:33:11] [main/INFO]: Detected maximum supported ISA target: AVX2
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.scheduling.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.worldgen.general.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.opts.worldgen.vanilla.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunk_serializer.mixin
-[18:33:11] [main/INFO]: Disabling config ioSystem.gcFreeChunkSerializer: Incompatible with architectury@20.2.21 (*) (defined in c2me)
-[18:33:11] [main/INFO]: Disabling com.ishland.c2me.rewrites.chunk_serializer.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunksystem.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunkio.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.server.utils.mixin
-[18:33:11] [main/INFO]: Initializing com.ishland.c2me.threading.lighting.mixin
-[18:33:11] [main/WARN]: Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'creativecore.mixins.refmap.json' for creativecore.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'creativecore.mixins.refmap.json' for creativecore.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'croptopia.refmap.json' for croptopia.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'croptopia.refmap.json' for croptopia.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'entityculling.refmap.mixins.json' for entityculling.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'epherolib.refmap.json' for epherolib.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'epherolib.refmap.json' for epherolib.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'fancymenu.refmap.json' for fancymenu.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'itemphysic.mixin.refmap.json' for itemphysic.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/INFO]: Loaded configuration file for Lithium: 171 options available, 1 override(s) found.
-[18:33:11] [main/INFO]: Loaded configuration file for ModernFix 5.27.19-build.1: 68 options available, 5 override(s) found
-[18:33:11] [main/WARN]: Option 'mixin.perf.release_protochunks' overriden (by mods [c2me]) to 'false'
-[18:33:11] [main/WARN]: Option 'mixin.bugfix.paper_chunk_patches' overriden (by mods [c2me]) to 'false'
-[18:33:11] [main/WARN]: Option 'mixin.perf.cache_strongholds' overriden (by mods [c2me]) to 'false'
-[18:33:11] [main/WARN]: Option 'mixin.bugfix.chunk_deadlock' overriden (by mods [c2me]) to 'false'
-[18:33:11] [main/WARN]: Option 'mixin.perf.dynamic_dfu' overriden (by mods [litematica]) to 'false'
-[18:33:11] [main/INFO]: Applying Nashorn fix
-[18:33:11] [main/INFO]: Configuring Minecraft's max.bg.threads option with 1 threads
-[18:33:11] [main/WARN]: Reference map 'modernfix.refmap.json' for modernfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'modernfix.refmap.json' for modernfix-common.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'nochatreports.refmap.json' for mixins/common/nochatreports.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/INFO]: Loaded configuration file for Sodium Extra: 26 options available, 0 override(s) found
-[18:33:11] [main/WARN]: Mixin option 'mixin.core.enhance_vk_options' cannot be set as overrideable because its parent option 'mixin.core' is not overrideable. The mixin option will be treated as not overrideable.
-[18:33:11] [main/INFO]: Loaded configuration file for Not Enough Vulkan: 6 options available, 0 override(s) found
-[18:33:11] [main/WARN]: Reference map 'particlerain.refmap.json' for particlerain.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'mixins.jgui.refmap.json' for mixins.jgui.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'mixins.nonmmlauncher.replaymod.refmap.json' for mixins.nonmmlauncher.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'secretroomsmod.refmap.json' for secretroomsmod.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'secretroomsmod.refmap.json' for secretroomsmod.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/INFO]: Successfully started async appender with [SysOut, ServerGuiConsole, Tracy, File]
-[18:33:11] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:11] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[18:33:12] [main/WARN]: Error loading class: net/caffeinemc/mods/sodium/client/world/biome/LevelColorCache (java.lang.ClassNotFoundException: net/caffeinemc/mods/sodium/client/world/biome/LevelColorCache)
-[18:33:12] [main/WARN]: @Mixin target net.caffeinemc.mods.sodium.client.world.biome.LevelColorCache was not found betterbiomeblend-sodium.mixins.json:MixinLevelColorCache from mod betterbiomeblend
-[18:33:12] [main/INFO]: Platform detected: Fabric / Quilt
-[18:33:12] [main/INFO]: Disabling mixin 'com.dwarslooper.cactus.client.mixins.render.sodium.SodiumWorldRendererMixin' because it requires 'sodium'
-[18:33:12] [main/WARN]: Error loading class: net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer (java.lang.ClassNotFoundException: net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer)
-[18:33:12] [main/WARN]: @Mixin target net.fabricmc.fabric.impl.gametest.FabricGameTestModInitializer was not found mixins.cyclopscore.json:MixinFabricGameTestModInitializer from mod cyclopscore
-[18:33:13] [main/WARN]: Error loading class: com/mrcrayfish/controllable/client/overlay/ActionHintOverlay (java.lang.ClassNotFoundException: com/mrcrayfish/controllable/client/overlay/ActionHintOverlay)
-[18:33:13] [main/WARN]: Error loading class: eu/midnightdust/midnightcontrols/client/gui/MidnightControlsHud (java.lang.ClassNotFoundException: eu/midnightdust/midnightcontrols/client/gui/MidnightControlsHud)
-[18:33:13] [main/INFO]: Force-enabling mixin 'compat.worldedit.LevelChunkMixin' as rule 'mixin.compat.worldedit' (added by mods [lithium]) enables it
-[18:33:13] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
-[18:33:13] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[18:33:13] [main/WARN]: Error loading class: derp/squake/client/QuakeClientPlayer (java.lang.ClassNotFoundException: derp/squake/client/QuakeClientPlayer)
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.compat.mapwriter.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.compat.shaders.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.core.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.extras.playeroverview.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.recording.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.render.blend.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.render.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.replay.replaymod.json could not be read. If this is a development environment you can ignore this message
-[18:33:14] [c2me-worker-0/WARN]: Error loading class: net/optifine/render/ChunkVisibility (java.lang.ClassNotFoundException: net/optifine/render/ChunkVisibility)
-[18:33:14] [c2me-worker-0/WARN]: Error loading class: shadersmod/client/ShadersRender (java.lang.ClassNotFoundException: shadersmod/client/ShadersRender)
-[18:33:14] [c2me-worker-0/WARN]: Error loading class: net/optifine/shaders/ShadersRender (java.lang.ClassNotFoundException: net/optifine/shaders/ShadersRender)
-[18:33:14] [c2me-worker-0/WARN]: Error loading class: net/irisshaders/iris/uniforms/SystemTimeUniforms$Timer (java.lang.ClassNotFoundException: net/irisshaders/iris/uniforms/SystemTimeUniforms$Timer)
-[18:33:14] [c2me-worker-0/WARN]: Error loading class: net/irisshaders/iris/uniforms/CommonUniforms (java.lang.ClassNotFoundException: net/irisshaders/iris/uniforms/CommonUniforms)
-[18:33:14] [c2me-worker-0/WARN]: Error loading class: net/irisshaders/iris/Iris (java.lang.ClassNotFoundException: net/irisshaders/iris/Iris)
-[18:33:14] [main/INFO]: Removing config entry .threadPoolPriority because it is not used
-[18:33:14] [main/INFO]: Removing config entry .noTickViewDistance.smoothChunkSendingRate because it is not used
-[18:33:14] [main/INFO]: Removing config entry .noTickViewDistance.enabled because it is not used
-[18:33:14] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[18:33:16] [Datafixer Bootstrap/INFO]: 291 Datafixer optimizations took 815 milliseconds
-[18:33:16] [main/INFO]: mixins.core.replaymod.json:BlockableEventLoopAccessor from mod (unknown)->@Accessor[FIELD_GETTER]::getDelayedCrash()Ljava/util/function/Supplier; should be static as its target is
-[18:33:17] [main/INFO]: ModernFix reached bootstrap stage (9.462 s after launch)
-[18:33:17] [main/WARN]: Method overwrite conflict for getOpposite in vulkanmod.mixins.json:chunk.DirectionMixin from mod vulkanmod, previously written by net.caffeinemc.mods.lithium.mixin.math.fast_util.DirectionMixin. Skipping method.
-[18:33:18] [main/WARN]: Static binding violation: PRIVATE @Overwrite method canPassThrough in lithium.mixins.json:block.fluid.flow.FlowingFluidMixin from mod lithium cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
-[18:33:19] [main/WARN]: Method overwrite conflict for getTemperature in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
-[18:33:22] [main/INFO]: Vanilla bootstrap took 4997 milliseconds
-[18:33:23] [Render thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[18:33:23] [Render thread/INFO]: Setting user: TestBot
-[18:33:23] [Download-2/ERROR]: Failed to fetch user properties
+[18:37:48] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/sborka/sborka/.launch-test/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[18:37:48] [main/INFO]: Config version: 6
+[18:37:48] [main/INFO]: BadOptimizations config dump:
+[18:37:48] [main/INFO]: enable_toast_optimizations: true
+[18:37:48] [main/INFO]: ignore_mod_incompatibilities: false
+[18:37:48] [main/INFO]: lightmap_time_change_needed_for_update: 80
+[18:37:48] [main/INFO]: enable_lightmap_caching: true
+[18:37:48] [main/INFO]: enable_particle_manager_optimization: true
+[18:37:48] [main/INFO]: enable_entity_renderer_caching: true
+[18:37:48] [main/INFO]: log_config: true
+[18:37:48] [main/INFO]: enable_remove_redundant_fov_calculations: true
+[18:37:48] [main/INFO]: config_version: 6
+[18:37:48] [main/INFO]: enable_sky_angle_caching_in_worldrenderer: true
+[18:37:48] [main/INFO]: enable_block_entity_renderer_caching: true
+[18:37:48] [main/INFO]: skycolor_time_change_needed_for_update: 3
+[18:37:48] [main/INFO]: enable_entity_flag_caching: true
+[18:37:48] [main/INFO]: ignore_mod_cache_hooks: false
+[18:37:48] [main/INFO]: enable_debug_renderer_disable_if_not_needed: true
+[18:37:48] [main/INFO]: enable_sky_color_caching: true
+[18:37:48] [main/INFO]: enable_remove_tutorial_if_not_demo: true
+[18:37:48] [main/INFO]: show_f3_text: true
+[18:37:48] [main/INFO]: Disabling enable_entity_renderer_caching because mod "twilightforest" is incompatible with it (built-in)
+[18:37:48] [main/WARN]: Reference map 'betterbiomeblend.refmap.json' for betterbiomeblend-sodium.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:48] [main/WARN]: Reference map 'betterbiomeblend.refmap.json' for betterbiomeblend.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:48] [main/INFO]: Initializing com.ishland.c2me.base.mixin
+[18:37:49] [main/INFO]: CPU name: Intel(R) Xeon(R) 6975P-C
+[18:37:49] [main/INFO]: Detected 2 available physical CPUs, 4 available logical CPUs
+[18:37:49] [main/INFO]: Detected 2 available physical CPUs, 4 available logical CPUs
+[18:37:49] [main/INFO]: Global Executor Parallelism: 1 configured, 1 evaluated, 1 default evaluated
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.client.uncapvd.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.fixes.chunkio.threading_issues.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.fixes.general.threading_issues.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.fixes.worldgen.threading_issues.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.fixes.worldgen.vanilla_bugs.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.notickvd.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.allocs.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.chunkio.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.dfc.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.math.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.natives_math.mixin
+[18:37:49] [main/INFO]: Attempting to call native library. If your game crashes right after this point, native acceleration may not be available for your system.
+[18:37:49] [main/INFO]: Detected maximum supported ISA target: AVX2
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.scheduling.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.worldgen.general.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.opts.worldgen.vanilla.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunk_serializer.mixin
+[18:37:49] [main/INFO]: Disabling config ioSystem.gcFreeChunkSerializer: Incompatible with architectury@20.2.21 (*) (defined in c2me)
+[18:37:49] [main/INFO]: Disabling com.ishland.c2me.rewrites.chunk_serializer.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunksystem.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunkio.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.server.utils.mixin
+[18:37:49] [main/INFO]: Initializing com.ishland.c2me.threading.lighting.mixin
+[18:37:49] [main/WARN]: Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'creativecore.mixins.refmap.json' for creativecore.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'creativecore.mixins.refmap.json' for creativecore.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'croptopia.refmap.json' for croptopia.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'croptopia.refmap.json' for croptopia.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'entityculling.refmap.mixins.json' for entityculling.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'epherolib.refmap.json' for epherolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'epherolib.refmap.json' for epherolib.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'fancymenu.refmap.json' for fancymenu.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'itemphysic.mixin.refmap.json' for itemphysic.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/INFO]: Loaded configuration file for Lithium: 171 options available, 1 override(s) found.
+[18:37:49] [main/INFO]: Loaded configuration file for ModernFix 5.27.19-build.1: 68 options available, 5 override(s) found
+[18:37:49] [main/WARN]: Option 'mixin.perf.release_protochunks' overriden (by mods [c2me]) to 'false'
+[18:37:49] [main/WARN]: Option 'mixin.bugfix.paper_chunk_patches' overriden (by mods [c2me]) to 'false'
+[18:37:49] [main/WARN]: Option 'mixin.perf.cache_strongholds' overriden (by mods [c2me]) to 'false'
+[18:37:49] [main/WARN]: Option 'mixin.bugfix.chunk_deadlock' overriden (by mods [c2me]) to 'false'
+[18:37:49] [main/WARN]: Option 'mixin.perf.dynamic_dfu' overriden (by mods [litematica]) to 'false'
+[18:37:49] [main/INFO]: Applying Nashorn fix
+[18:37:49] [main/INFO]: Configuring Minecraft's max.bg.threads option with 1 threads
+[18:37:49] [main/WARN]: Reference map 'modernfix.refmap.json' for modernfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'modernfix.refmap.json' for modernfix-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'nochatreports.refmap.json' for mixins/common/nochatreports.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/INFO]: Loaded configuration file for Sodium Extra: 26 options available, 0 override(s) found
+[18:37:49] [main/WARN]: Mixin option 'mixin.core.enhance_vk_options' cannot be set as overrideable because its parent option 'mixin.core' is not overrideable. The mixin option will be treated as not overrideable.
+[18:37:49] [main/INFO]: Loaded configuration file for Not Enough Vulkan: 6 options available, 0 override(s) found
+[18:37:49] [main/WARN]: Reference map 'particlerain.refmap.json' for particlerain.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'mixins.jgui.refmap.json' for mixins.jgui.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'mixins.nonmmlauncher.replaymod.refmap.json' for mixins.nonmmlauncher.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'secretroomsmod.refmap.json' for secretroomsmod.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'secretroomsmod.refmap.json' for secretroomsmod.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/INFO]: Successfully started async appender with [SysOut, ServerGuiConsole, Tracy, File]
+[18:37:49] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[18:37:49] [main/WARN]: Error loading class: net/caffeinemc/mods/sodium/client/world/biome/LevelColorCache (java.lang.ClassNotFoundException: net/caffeinemc/mods/sodium/client/world/biome/LevelColorCache)
+[18:37:49] [main/WARN]: @Mixin target net.caffeinemc.mods.sodium.client.world.biome.LevelColorCache was not found betterbiomeblend-sodium.mixins.json:MixinLevelColorCache from mod betterbiomeblend
+[18:37:50] [main/INFO]: Platform detected: Fabric / Quilt
+[18:37:50] [main/INFO]: Disabling mixin 'com.dwarslooper.cactus.client.mixins.render.sodium.SodiumWorldRendererMixin' because it requires 'sodium'
+[18:37:50] [main/WARN]: Error loading class: net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer (java.lang.ClassNotFoundException: net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer)
+[18:37:50] [main/WARN]: @Mixin target net.fabricmc.fabric.impl.gametest.FabricGameTestModInitializer was not found mixins.cyclopscore.json:MixinFabricGameTestModInitializer from mod cyclopscore
+[18:37:50] [main/WARN]: Error loading class: com/mrcrayfish/controllable/client/overlay/ActionHintOverlay (java.lang.ClassNotFoundException: com/mrcrayfish/controllable/client/overlay/ActionHintOverlay)
+[18:37:50] [main/WARN]: Error loading class: eu/midnightdust/midnightcontrols/client/gui/MidnightControlsHud (java.lang.ClassNotFoundException: eu/midnightdust/midnightcontrols/client/gui/MidnightControlsHud)
+[18:37:50] [main/INFO]: Force-enabling mixin 'compat.worldedit.LevelChunkMixin' as rule 'mixin.compat.worldedit' (added by mods [lithium]) enables it
+[18:37:50] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[18:37:50] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[18:37:51] [main/WARN]: Error loading class: derp/squake/client/QuakeClientPlayer (java.lang.ClassNotFoundException: derp/squake/client/QuakeClientPlayer)
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.compat.mapwriter.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.compat.shaders.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.core.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.extras.playeroverview.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.recording.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.render.blend.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.render.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Reference map 'mixins.replaymod.refmap.json' for mixins.replay.replaymod.json could not be read. If this is a development environment you can ignore this message
+[18:37:51] [c2me-worker-0/WARN]: Error loading class: net/optifine/render/ChunkVisibility (java.lang.ClassNotFoundException: net/optifine/render/ChunkVisibility)
+[18:37:51] [c2me-worker-0/WARN]: Error loading class: shadersmod/client/ShadersRender (java.lang.ClassNotFoundException: shadersmod/client/ShadersRender)
+[18:37:51] [c2me-worker-0/WARN]: Error loading class: net/optifine/shaders/ShadersRender (java.lang.ClassNotFoundException: net/optifine/shaders/ShadersRender)
+[18:37:51] [c2me-worker-0/WARN]: Error loading class: net/irisshaders/iris/uniforms/SystemTimeUniforms$Timer (java.lang.ClassNotFoundException: net/irisshaders/iris/uniforms/SystemTimeUniforms$Timer)
+[18:37:51] [c2me-worker-0/WARN]: Error loading class: net/irisshaders/iris/uniforms/CommonUniforms (java.lang.ClassNotFoundException: net/irisshaders/iris/uniforms/CommonUniforms)
+[18:37:51] [c2me-worker-0/WARN]: Error loading class: net/irisshaders/iris/Iris (java.lang.ClassNotFoundException: net/irisshaders/iris/Iris)
+[18:37:51] [main/INFO]: Removing config entry .threadPoolPriority because it is not used
+[18:37:51] [main/INFO]: Removing config entry .noTickViewDistance.smoothChunkSendingRate because it is not used
+[18:37:51] [main/INFO]: Removing config entry .noTickViewDistance.enabled because it is not used
+[18:37:51] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[18:37:53] [Datafixer Bootstrap/INFO]: 291 Datafixer optimizations took 525 milliseconds
+[18:37:53] [main/INFO]: mixins.core.replaymod.json:BlockableEventLoopAccessor from mod (unknown)->@Accessor[FIELD_GETTER]::getDelayedCrash()Ljava/util/function/Supplier; should be static as its target is
+[18:37:53] [main/INFO]: ModernFix reached bootstrap stage (6.985 s after launch)
+[18:37:54] [main/WARN]: Method overwrite conflict for getOpposite in vulkanmod.mixins.json:chunk.DirectionMixin from mod vulkanmod, previously written by net.caffeinemc.mods.lithium.mixin.math.fast_util.DirectionMixin. Skipping method.
+[18:37:54] [main/WARN]: Static binding violation: PRIVATE @Overwrite method canPassThrough in lithium.mixins.json:block.fluid.flow.FlowingFluidMixin from mod lithium cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[18:37:55] [main/WARN]: Method overwrite conflict for getTemperature in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[18:37:58] [main/INFO]: Vanilla bootstrap took 4456 milliseconds
+[18:37:58] [Render thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[18:37:58] [Render thread/INFO]: Setting user: TestBot
+[18:37:59] [Download-2/ERROR]: Failed to fetch user properties
 com.mojang.authlib.exceptions.InvalidCredentialsException: Status: 401
 	at knot//com.mojang.authlib.exceptions.MinecraftClientHttpException.toAuthenticationException(MinecraftClientHttpException.java:59)
 	at knot//com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:150)
@@ -428,18 +428,18 @@ Caused by: com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 4
 	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
 	at knot//com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:121)
 	... 5 more
-[18:33:23] [Render thread/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.fabric.platform.compatibility.permissions.internal.FabricPermissionsAPIIntegration@6ef2330f
-[18:33:26] [Render thread/INFO]: Sodium: [N/F], Iris: [N/F]
-[18:33:26] [Render thread/WARN]: Discarding @Unique public method extractBackground in cactus.mixins.json:client.screen.CraftingScreenMixin from mod cactus because it already exists in net.minecraft.client.gui.screens.inventory.CraftingScreen
-[18:33:27] [Render thread/INFO]: BuildCraft Transport initialized
-[18:33:27] [Render thread/INFO]: BuildCraft Factory initialized
-[18:33:27] [Render thread/INFO]: [BCEnergyFluidsClient] Registering the appearance of 30 fluid entries.
-[18:33:27] [Render thread/INFO]: BuildCraft Energy initialized
-[18:33:27] [Render thread/INFO]: BuildCraft Silicon initialized
-[18:33:27] [Render thread/INFO]: BuildCraft Robotics initialized
-[18:33:27] [Render thread/INFO]: [energy.oilgen] Registered the fine_riches oil-biome watcher.
-[18:33:27] [Render thread/INFO]: [silicon.plugs] Registered 6 pluggable definitions
-[18:33:27] [Render thread/ERROR]: Invalid config file at /home/runner/work/sborka/sborka/.launch-test/config/cardinal-components-api.properties, resetting
+[18:37:59] [Render thread/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.fabric.platform.compatibility.permissions.internal.FabricPermissionsAPIIntegration@6b23d1e7
+[18:38:01] [Render thread/INFO]: Sodium: [N/F], Iris: [N/F]
+[18:38:01] [Render thread/WARN]: Discarding @Unique public method extractBackground in cactus.mixins.json:client.screen.CraftingScreenMixin from mod cactus because it already exists in net.minecraft.client.gui.screens.inventory.CraftingScreen
+[18:38:01] [Render thread/INFO]: BuildCraft Transport initialized
+[18:38:01] [Render thread/INFO]: BuildCraft Factory initialized
+[18:38:01] [Render thread/INFO]: [BCEnergyFluidsClient] Registering the appearance of 30 fluid entries.
+[18:38:01] [Render thread/INFO]: BuildCraft Energy initialized
+[18:38:01] [Render thread/INFO]: BuildCraft Silicon initialized
+[18:38:01] [Render thread/INFO]: BuildCraft Robotics initialized
+[18:38:02] [Render thread/INFO]: [energy.oilgen] Registered the fine_riches oil-biome watcher.
+[18:38:02] [Render thread/INFO]: [silicon.plugs] Registered 6 pluggable definitions
+[18:38:02] [Render thread/ERROR]: Invalid config file at /home/runner/work/sborka/sborka/.launch-test/config/cardinal-components-api.properties, resetting
 java.nio.file.NoSuchFileException: /home/runner/work/sborka/sborka/.launch-test/config/cardinal-components-api.properties
 	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
@@ -460,252 +460,266 @@ java.nio.file.NoSuchFileException: /home/runner/work/sborka/sborka/.launch-test/
 	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
 	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
-[18:33:28] [Render thread/INFO]: Enabled 97 bug fixes: [MC-577, MC-4490, MC-7569, MC-8187, MC-30391, MC-35361, MC-44654, MC-46737, MC-46766, MC-57057, MC-79545, MC-80859, MC-82263, MC-84661, MC-88371, MC-89146, MC-90683, MC-93018, MC-93384, MC-94054, MC-100991, MC-105068, MC-115092, MC-116379, MC-118740, MC-119754, MC-121706, MC-121903, MC-122477, MC-122627, MC-123450, MC-127970, MC-129909, MC-131562, MC-132878, MC-133218, MC-134110, MC-136249, MC-139041, MC-143474, MC-147659, MC-153010, MC-155509, MC-158900, MC-159163, MC-159283, MC-160095, MC-165306, MC-165381, MC-168573, MC-170462, MC-176559, MC-176806, MC-177381, MC-179072, MC-183990, MC-187100, MC-188359, MC-197260, MC-200418, MC-201374, MC-202637, MC-206540, MC-206922, MC-210318, MC-211561, MC-215530, MC-215531, MC-217716, MC-221257, MC-223153, MC-224729, MC-226961, MC-227008, MC-227337, MC-231097, MC-231743, MC-232869, MC-237493, MC-242809, MC-245394, MC-251068, MC-259512, MC-263999, MC-264285, MC-264979, MC-267125, MC-267376, MC-268420, MC-268617, MC-271899, MC-272431, MC-280220, MC-297837, MC-298066, MC-298225, MC-298558]
-[18:33:28] [Render thread/INFO]: Successfully Debugify'd your game!
-[18:33:28] [Render thread/INFO]: May your drones assemble without issue!
-[18:33:28] [Render thread/INFO]: Registering S2C receiver with id drones:move
-[18:33:28] [Render thread/INFO]: Registering S2C receiver with id drones:carried_item
-[18:33:28] [Render thread/INFO]: Registering C2S receiver with id drones:assemble
-[18:33:28] [Render thread/INFO]: Loaded config dummmmmmy-common.json
-[18:33:28] [Render thread/WARN]: Lithium detected. MmmMmmMmmMmm scarecrow mode might not work well due to a lithium bug (the mod doesnt have a way to add goals to new entities)
-[18:33:28] [Render thread/INFO]: Loading Fadeless Fabric
-[18:33:28] [Render thread/INFO]: initializing event listener
-[18:33:28] [Render thread/INFO]: Initializing tags
-[18:33:28] [Render thread/INFO]: Registering sounds
-[18:33:28] [Render thread/INFO]: Registering entities
-[18:33:28] [Render thread/INFO]: Registering block entities
-[18:33:28] [Render thread/INFO]: Initializing custom registries
-[18:33:28] [Render thread/INFO]: Registering items
-[18:33:28] [Render thread/INFO]: Registering blocks
-[18:33:28] [Render thread/INFO]: Registering items
-[18:33:28] [Render thread/INFO]: Initializing inventory tabs
-[18:33:28] [Render thread/INFO]: Initializing connection types
-[18:33:28] [Render thread/INFO]: Initializing string types
-[18:33:28] [Render thread/INFO]: FakeName mod initializing...
-[18:33:28] [Render thread/INFO]: [FANCYMENU] Loading v3.11.2 in client-side mode on FABRIC!
-[18:33:28] [Render thread/INFO]: [FANCYMENU] Game launcher: minecraft-launcher-lib 8.0 (a launcher FancyMenu doesn't know)
-[18:33:28] [Render thread/INFO]: [FANCYMENU] Registered FancyMenu's resource reload listener via Fabric API.
-[18:33:28] [Render thread/INFO]: ping & connect fast!
-[18:33:29] [Render thread/INFO]: Registering CTab fvtm:fvtm-default
-[18:33:31] [Render thread/INFO]: [STDERR]: java.util.zip.ZipException: invalid entry size (expected 8 but got 25 bytes)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.readEnd(ZipInputStream.java:634)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.read(ZipInputStream.java:415)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.closeEntry(ZipInputStream.java:176)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.getNextEntry(ZipInputStream.java:154)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.util.ZipUtils.getValuesAt(ZipUtils.java:29)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.util.ZipUtils.getValuesAt(ZipUtils.java:19)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.FvtmResources.searchPacksInFolder(FvtmResources.java:121)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.FvtmResources.init(FvtmResources.java:89)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.FVTM.onInitialize(FVTM.java:199)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.FabricLoaderImpl.invokeEntrypoints(FabricLoaderImpl.java:414)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.Hooks.startClient(Hooks.java:52)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.Minecraft.<init>(Minecraft.java:477)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.main.Main.main(Main.java:232)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
-[18:33:31] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
-[18:33:32] [Render thread/INFO]: Initializing Gravestones
-[18:33:32] [Render thread/INFO]: Config file for mod 'gravestones' does not exist. Creating new one with default values...
-[18:33:32] [Render thread/INFO]: Loaded 7 Herbcraft nutrition effect rules.
-[18:33:32] [Render thread/INFO]: Registered 7 Herbcraft nutrition effects.
-[18:33:32] [Render thread/INFO]: Loaded 96 herb definitions from herbs.json
-[18:33:32] [Render thread/INFO]: Loaded 162 nutrition profiles
-[18:33:32] [Render thread/INFO]: Loaded Herbcraft nutrition correction matrix.
-[18:33:32] [Render thread/INFO]: Loaded 5 special counter rules
-[18:33:32] [Render thread/INFO]: Loaded 5 Herbcraft guide hints from data/herbcraft/guide_hints.json
-[18:33:32] [Render thread/INFO]: Loaded 7 Codex guide entries from data/herbcraft/codex_guides.json
-[18:33:32] [Render thread/INFO]: Loaded 39 ingredient entries from data/herbcraft/ingredients.json
-[18:33:32] [Render thread/INFO]: Loaded 30 Codex loot page injection rules from data/herbcraft/codex_loot_injections.json
-[18:33:32] [Render thread/INFO]: herbcraft loaded: registered 96 edible definitions and the Herbal Codex framework.
-[18:33:32] [Render thread/INFO]: Loaded Herbcraft Cuisine hodgepodge rules.
-[18:33:32] [Render thread/INFO]: Loaded 2 Herbcraft guide hints from data/herbcraft_cuisine/guide_hints.json
-[18:33:32] [Render thread/INFO]: Loaded 7 Codex guide entries from data/herbcraft_cuisine/codex_guides.json
-[18:33:32] [Render thread/INFO]: Loaded 13 Codex loot page injection rules from data/herbcraft_cuisine/codex_loot_injections.json
-[18:33:32] [Render thread/INFO]: Herbcraft: Cuisine loaded. Registered 32 curated dishes and the hodgepodge bowl.
-[18:33:32] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:server_config_sync
-[18:33:32] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:player_options_sync
-[18:33:32] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:player_options_maker_charge_sync
-[18:33:32] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:particle_request
-[18:33:32] [Render thread/INFO]: Registering C2S receiver with id hole_filler_mod:player_to_server_control_key_sync
-[18:33:32] [Render thread/INFO]: Registering C2S receiver with id hole_filler_mod:player_to_server_options
-[18:33:32] [Render thread/INFO]: Registering C2S receiver with id hole_filler_mod:player_to_server_particles
-[18:33:32] [Render thread/INFO]: Init complete
-[18:33:32] [Render thread/INFO]: [KONKRETE] Loading v1.10.2 in client-side mode on FABRIC!
-[18:33:32] [Render thread/INFO]: [KONKRETE] Server-side modules initialized and ready to use!
-[18:33:32] [Render thread/INFO]: Compression will use libdeflate (Linux x86_64), encryption will use OpenSSL 3.x.x (Linux x86_64)
-[18:33:32] [Render thread/INFO]: Ksyxis: Ready to remove unneeded chunks. (platform: fabric, version: 1.4.6, mixin: 0.8.7)
-[18:33:32] [Render thread/INFO]: Voxy: [N/F]
-[18:33:32] [Render thread/INFO]: (1.2.3) magicmirror mod initialized.
-[18:33:33] [Render thread/INFO]: ConfigParser initialized.
-[18:33:33] [Render thread/INFO]: Built-in resourcepack added successfully!
-[18:33:34] [Render thread/INFO]: [MELODY] Loading v1.0.16 on FABRIC...
-[18:33:34] [Render thread/INFO]: Loaded config moonlight-common.json
-[18:33:34] [Render thread/INFO]: Loaded config moonlight-client.json
-[18:33:34] [Render thread/INFO]: Morph 1.3.14 initializing on Fabric
-[18:33:34] [Render thread/INFO]: Loaded 0 NBT Modifier(s)
-[18:33:34] [Render thread/INFO]: Loaded hand overrides for 0 mob(s)
-[18:33:34] [Render thread/INFO]: Constructing components for mutantmonsters:common
-[18:33:34] [Render thread/INFO]: Dispatching loading event for config mutantmonsters-common.toml
-[18:33:35] [Render thread/INFO]: There is a 1% chance that instead of Frog, you get Froge!
-[18:33:35] [Render thread/INFO]: Packet Fixer 3.3.5 Fabric has been initialized!
-[18:33:35] [Render thread/INFO]: Initializing PneumonoCore
-[18:33:35] [Render thread/INFO]: Registered Portal Gun content
-[18:33:35] [Render thread/INFO]: Potion Rings - REFORGED is Charged
-[18:33:35] [Render thread/INFO]: Constructing components for puzzleslib:common
-[18:33:35] [Render thread/INFO]: Rubies loaded.
-[18:33:35] [Render thread/INFO]: Loaded config (experimentalCenteredOneWayGlassPane=false, oneWayGlassFaceToggling=false)
-[18:33:35] [Render thread/INFO]: Initializing Secret Rooms Rehidden on Fabric
-[18:33:35] [Render thread/INFO]: Hello from common init on Fabric (production)
-[18:33:35] [Render thread/INFO]: ==================================================================
-[18:33:35] [Render thread/INFO]:  SecurityCraft (Fabric port by VerkoSK) v0.7.3 initialized
-[18:33:35] [Render thread/INFO]:  Repository: https://github.com/VerkoSK/SecurityCraftFabric
-[18:33:35] [Render thread/INFO]:  Original Forge mod by Geforce, bl4ckscor3, Redstone_Dubstep, ChainmailPickaxe
-[18:33:35] [Render thread/INFO]: ==================================================================
-[18:33:35] [Render thread/INFO]: Registering Mod Data Component Types for simplelocks
-[18:33:35] [Render thread/INFO]: Registering Mod Items for simplelocks
-[18:33:35] [Render thread/INFO]: Registering Mod Entities for simplelocks
-[18:33:35] [Render thread/INFO]: Registering custom recipes for simplelocks
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:reload_state for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:is_aiming for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:sprint_time for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:is_bolting for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: Registered synced data key tacz:throwable_using for minecraft:living_entity
-[18:33:36] [Render thread/INFO]: LRTactical (unofficial 26.1.2 port) initialized
-[18:33:36] [Render thread/INFO]: Registering Mod Items for tastyvanilla
-[18:33:36] [Render thread/INFO]: Registering Mod Blocks for tastyvanilla
-[18:33:36] [Render thread/INFO]: Registering Mod Compostable Items for tastyvanilla
-[18:33:36] [Render thread/INFO]: Register Mod Entities fortastyvanilla
-[18:33:36] [Render thread/INFO]: Registering Mod Loot Table Modifiers for tastyvanilla
-[18:33:36] [Render thread/INFO]: [TRMT] Default config written to /home/runner/work/sborka/sborka/.launch-test/config/trmt.json
-[18:33:36] [Render thread/INFO]: [TRMT] Initialized.
-[18:33:36] [Render thread/INFO]: Initializing modded registries...
-[18:33:39] [Render thread/INFO]: Initializing items...
-[18:33:39] [Render thread/INFO]: Initializing stats...
-[18:33:39] [Render thread/INFO]: Initializing loot...
-[18:33:39] [Render thread/INFO]: Initializing blocks...
-[18:33:39] [Render thread/INFO]: Initializing poi types...
-[18:33:39] [Render thread/INFO]: Initializing sound events...
-[18:33:39] [Render thread/INFO]: Initializing game rules...
-[18:33:39] [Render thread/INFO]: Initializing features...
-[18:33:39] [Render thread/INFO]: Initializing creative tabs...
-[18:33:39] [Render thread/INFO]: Initializing item display types...
-[18:33:39] [Render thread/INFO]: Initializing menu types...
-[18:33:39] [Render thread/INFO]: Initializing recipe types...
-[18:33:39] [Render thread/INFO]: Initializing resource condition types...
-[18:33:39] [Render thread/INFO]: Initializing entity types...
-[18:33:39] [Render thread/INFO]: Initializing attributes...
-[18:33:39] [Render thread/INFO]: Initializing advancements...
-[18:33:39] [Render thread/INFO]: Initializing mob effects...
-[18:33:39] [Render thread/INFO]: Initializing item sub predicates...
-[18:33:39] [Render thread/INFO]: Initializing enforcements...
-[18:33:39] [Render thread/INFO]: Initializing cave carvers...
-[18:33:39] [Render thread/INFO]: Initializing data ..
-[18:33:39] [Render thread/INFO]: Initializing map decoration types...
-[18:33:39] [Render thread/INFO]: Initializing particle types...
-[18:33:39] [Render thread/INFO]: Initializing travellers modifier types...
-[18:33:39] [Render thread/INFO]: Initializing block entities...
-[18:33:39] [Render thread/INFO]: Initializing consume effects...
-[18:33:39] [Render thread/INFO]: Initializing structure types...
-[18:33:39] [Render thread/INFO]: Initializing biome layer types...
-[18:33:39] [Render thread/INFO]: Initializing attachment types...
-[18:33:39] [Render thread/INFO]: Initializing entity data serializers...
-[18:33:39] [Render thread/INFO]: Initializing feature modifiers...
-[18:33:39] [Render thread/INFO]: Initializing enchantment effects...
-[18:33:39] [Render thread/INFO]: Initializing density function types...
-[18:33:39] [Render thread/INFO]: Initializing structure processor types...
-[18:33:39] [Render thread/INFO]: Initializing structure piece types...
-[18:33:39] [Render thread/INFO]: Initializing chunk blanket types...
-[18:33:39] [Render thread/INFO]: Initializing structure placement types...
-[18:33:39] [Render thread/INFO]: Initializing template marker handler types...
-[18:33:39] [Render thread/INFO]: Utility Golems initializing...
-[18:33:39] [Render thread/INFO]: Registering wrench item with ID: utility-golems:wrench
-[18:33:39] [Render thread/INFO]: Utility Golems registered: [JUKEBOX, SPONGE, ANCIENT, HOPPER, CACTUS, DIAMOND, BLAST_FURNACE, EMERALD, MEDIC, BAMBOO, NETHERITE, REDSTONE, DEEPSLATE, SMOKER, FURNACE, LAMP, HONEYCOMB, TINTED_GLASS, LAPIS, NETHER_WART, GOLD, AMETHYST]
-[18:33:40] [Render thread/INFO]: Got request to register class com.sk89q.worldedit.fabric.internal.FabricPlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@72be24d]
-[18:33:40] [Render thread/INFO]: WorldEdit for Fabric (version 7.4.3+7515-78babeb) is loaded
-[18:33:40] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-common.json' does not exist. Creating it with default values.
-[18:33:40] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.CommonConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-common.json'
-[18:33:40] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-server.json' does not exist. Creating it with default values.
-[18:33:40] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.ServerConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-server.json'
-[18:33:40] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/overlaps.json' does not exist. Creating it with default values.
-[18:33:40] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.OverlapConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/overlaps.json'
-[18:33:40] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.OverlapConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/overlaps.json'
-[18:33:40] [Render thread/INFO]: Registering S2C receiver with id architectury:spawn_entity_packet
-[18:33:41] [Render thread/INFO]:  
-[18:33:41] [Render thread/INFO]:      ,*-.
-[18:33:41] [Render thread/INFO]:      |  |       Initializing Cactus
-[18:33:41] [Render thread/INFO]:  ,.  |  |       v 0.16.1
-[18:33:41] [Render thread/INFO]:  | |_|  | ,.    release
-[18:33:41] [Render thread/INFO]:  `---.  |_| |
-[18:33:41] [Render thread/INFO]:      |  .--`
-[18:33:41] [Render thread/INFO]:      |  |       Hello, TestBot
-[18:33:41] [Render thread/INFO]:      |  |
-[18:33:41] [Render thread/INFO]:  
-[18:33:41] [Render thread/INFO]: Loading Addons..
-[18:33:41] [Render thread/INFO]: Loading Configurations..
-[18:33:41] [Render thread/INFO]: Cactus config loaded! (1ms)
-[18:33:41] [Render thread/INFO]: Registered ServerCompat receiver
-[18:33:42] [Render thread/INFO]: Done initializing!
-[18:33:42] [Render thread/INFO]: Trying to read config file...
-[18:33:42] [Render thread/INFO]: No config file found, creating a new one...
-[18:33:42] [Render thread/INFO]: Successfully created default config file.
-[18:33:42] [Render thread/INFO]: Hello from drones client
-[18:33:42] [Render thread/INFO]: Registering S2C receiver with id drones:open_screen
-[18:33:42] [Render thread/INFO]: [Indigo] Different rendering plugin detected; not applying Indigo.
-[18:33:42] [Render thread/INFO]: [FastQuit] Initialized
-[18:33:42] [Render thread/INFO]: Loaded config fzzy_config:keybinds in 263ms
-[18:33:42] [Render thread/INFO]: Processing 6 KiwiModule annotations
-[18:33:43] [Render thread/INFO]: Krypton is now accelerating your Minecraft client's networking stack 🚀
-[18:33:43] [Render thread/INFO]: Note that Krypton is most effective on servers, not the client.
-[18:33:44] [Render thread/INFO]: Checking mod updates...
-[18:33:44] [Render thread/INFO]: Initialized block sets in 29ms
-[18:33:44] [Render thread/INFO]: Initialized color sets in 106ms
-[18:33:44] [Render thread/INFO]: Loaded config dummmmmmy-client.json
-[18:33:44] [Render thread/INFO]: [STDOUT]: [Mouse Tweaks] Main.initialize()
-[18:33:44] [Render thread/INFO]: [STDOUT]: [Mouse Tweaks] Initialized.
-[18:33:44] [Render thread/INFO]: Constructing components for mutantmonsters:client
-[18:33:44] [Render thread/INFO]: Constructing components for puzzleslib:client
-[18:33:44] [Render thread/INFO]: Initializing Secret Rooms client
-[18:33:44] [Render thread/INFO]: Secret model wrapping: mirror swap + mapped door/trapdoor geometry
-[18:33:44] [Render thread/INFO]: [TacZMeshLoader] Registered TACZ gun model type: mesh
-[18:33:45] [Render thread/INFO]: [STDOUT]: [TRender] Initializing Client...
-[18:33:45] [Render thread/INFO]: Initializing tint sources...
-[18:33:45] [Render thread/INFO]: Initializing keybinds...
-[18:33:45] [Render thread/INFO]: == VulkanMod ==
-[18:33:45] [Render thread/INFO]: Selecting Platform: ANDROID
-[18:33:45] [Render thread/INFO]: GLFW: 3.5.0 Wayland X11 GLX Null EGL OSMesa monotonic shared
-[18:33:45] [Download-1/INFO]: Update available for 'cloth-config@26.1.154', (-> 26.1.170+fabric)
-[18:33:45] [Download-1/INFO]: Update available for 'fabric-language-kotlin@1.14.2+kotlin.2.4.21', (-> 1.14.4+kotlin.2.5.0)
-[18:33:45] [Download-1/INFO]: Update available for 'entityculling@1.11.3', (-> 1.12.3)
-[18:33:45] [Download-1/INFO]: Update available for 'moreculling@1.7.3', (-> 1.7.4)
-[18:33:45] [Download-1/INFO]: Update available for 'nochatreports@26.1-v2.19.0', (-> Fabric-MC26.1-v2.19.3)
-[18:33:45] [Download-1/INFO]: Update available for 'moonlight@26.1.2-4.4.5', (-> 26.1.2-4.4.7)
-[18:33:45] [Download-1/INFO]: Update available for 'fastipping@1.0.12', (-> v1.0.13-mc26.1.2)
-[18:33:45] [Download-1/INFO]: Update available for 'modernfix@5.27.19-build.1', (-> 5.29.1-build.2+mc26.1.2)
-[18:33:45] [Download-1/INFO]: Update available for 'zoomify@2.17.0+mc26.1.2', (-> 2.17.2+mc26.1.2)
-[18:33:45] [Download-1/INFO]: Update available for 'badoptimizations@2.4.1', (-> 3.0.2)
-[18:33:45] [Download-1/INFO]: Update available for 'yet_another_config_lib_v3@3.9.7+26.1-fabric', (-> 3.9.12+26.1-fabric)
-[18:33:45] [Download-1/INFO]: Update available for 'fabric-api@0.155.3+26.1.2', (-> 0.155.5+26.1.2)
-[18:33:45] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yacl.json5' does not exist. Creating it with default values.
-[18:33:45] [Render thread/INFO]: Serializing class dev.isxander.yacl3.platform.YACLConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yacl.json5'
-[18:33:45] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-client.json' does not exist. Creating it with default values.
-[18:33:45] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.ClientConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-client.json'
-[18:33:45] [Render thread/INFO]: Initializing mods (entrypoint yumi:init)...
-[18:33:45] [Render thread/ERROR]: Registry 'moonlight:world_saved_data_type' was empty after loading
-[18:33:45] [Render thread/ERROR]: Registry 'moonlight:custom_map_data_types' was empty after loading
-[18:33:46] [Render thread/INFO]: Backend library: LWJGL version 3.4.1-snapshot
-[18:33:46] [Render thread/INFO]: Initializing ImmediatelyFast 1.15.4+26.1 on llvmpipe (LLVM 22.1.2, 256 bits) (Mesa) with Vulkan 1.4.354
-[18:33:46] [Render thread/INFO]: Using optional rendering extensions: 
-[18:33:46] [Render thread/INFO]: Inserting FVTM Packs into Resourcepacks.
-[18:33:46] [Render thread/INFO]: Merging 1 images using mode MIN_AREA_NO_UPSCALE
-[18:33:47] [Render thread/INFO]: Exporting resource pack /assets/tacz/custom/tacz_default_gun to /home/runner/work/sborka/sborka/.launch-test/tacz/tacz_default_gun
-[18:33:48] [Render thread/INFO]: Found 1 possible gunpack(s) in /home/runner/work/sborka/sborka/.launch-test/tacz
-[18:33:48] [Render thread/WARN]: Failed to initialize Linux Narrator. Make sure you have libflite installed!
-[18:33:48] [Download-1/INFO]: Could not authorize you against Realms server: javax.ws.rs.BadRequestException: Invalid session
-[18:33:48] [Download-1/ERROR]: Failed to fetch Realms feature flags
+[18:38:02] [Render thread/INFO]: Enabled 97 bug fixes: [MC-577, MC-4490, MC-7569, MC-8187, MC-30391, MC-35361, MC-44654, MC-46737, MC-46766, MC-57057, MC-79545, MC-80859, MC-82263, MC-84661, MC-88371, MC-89146, MC-90683, MC-93018, MC-93384, MC-94054, MC-100991, MC-105068, MC-115092, MC-116379, MC-118740, MC-119754, MC-121706, MC-121903, MC-122477, MC-122627, MC-123450, MC-127970, MC-129909, MC-131562, MC-132878, MC-133218, MC-134110, MC-136249, MC-139041, MC-143474, MC-147659, MC-153010, MC-155509, MC-158900, MC-159163, MC-159283, MC-160095, MC-165306, MC-165381, MC-168573, MC-170462, MC-176559, MC-176806, MC-177381, MC-179072, MC-183990, MC-187100, MC-188359, MC-197260, MC-200418, MC-201374, MC-202637, MC-206540, MC-206922, MC-210318, MC-211561, MC-215530, MC-215531, MC-217716, MC-221257, MC-223153, MC-224729, MC-226961, MC-227008, MC-227337, MC-231097, MC-231743, MC-232869, MC-237493, MC-242809, MC-245394, MC-251068, MC-259512, MC-263999, MC-264285, MC-264979, MC-267125, MC-267376, MC-268420, MC-268617, MC-271899, MC-272431, MC-280220, MC-297837, MC-298066, MC-298225, MC-298558]
+[18:38:02] [Render thread/INFO]: Successfully Debugify'd your game!
+[18:38:02] [Render thread/INFO]: May your drones assemble without issue!
+[18:38:02] [Render thread/INFO]: Registering S2C receiver with id drones:move
+[18:38:02] [Render thread/INFO]: Registering S2C receiver with id drones:carried_item
+[18:38:02] [Render thread/INFO]: Registering C2S receiver with id drones:assemble
+[18:38:02] [Render thread/INFO]: Loaded config dummmmmmy-common.json
+[18:38:02] [Render thread/WARN]: Lithium detected. MmmMmmMmmMmm scarecrow mode might not work well due to a lithium bug (the mod doesnt have a way to add goals to new entities)
+[18:38:02] [Render thread/INFO]: Loading Fadeless Fabric
+[18:38:02] [Render thread/INFO]: initializing event listener
+[18:38:02] [Render thread/INFO]: Initializing tags
+[18:38:02] [Render thread/INFO]: Registering sounds
+[18:38:02] [Render thread/INFO]: Registering entities
+[18:38:02] [Render thread/INFO]: Registering block entities
+[18:38:02] [Render thread/INFO]: Initializing custom registries
+[18:38:02] [Render thread/INFO]: Registering items
+[18:38:02] [Render thread/INFO]: Registering blocks
+[18:38:02] [Render thread/INFO]: Registering items
+[18:38:02] [Render thread/INFO]: Initializing inventory tabs
+[18:38:02] [Render thread/INFO]: Initializing connection types
+[18:38:02] [Render thread/INFO]: Initializing string types
+[18:38:02] [Render thread/INFO]: FakeName mod initializing...
+[18:38:02] [Render thread/INFO]: [FANCYMENU] Loading v3.11.2 in client-side mode on FABRIC!
+[18:38:02] [Render thread/INFO]: [FANCYMENU] Game launcher: minecraft-launcher-lib 8.0 (a launcher FancyMenu doesn't know)
+[18:38:02] [Render thread/INFO]: [FANCYMENU] Registered FancyMenu's resource reload listener via Fabric API.
+[18:38:02] [Render thread/INFO]: ping & connect fast!
+[18:38:03] [Render thread/INFO]: Registering CTab fvtm:fvtm-default
+[18:38:05] [Render thread/INFO]: [STDERR]: java.util.zip.ZipException: invalid entry size (expected 8 but got 25 bytes)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.readEnd(ZipInputStream.java:634)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.read(ZipInputStream.java:415)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.closeEntry(ZipInputStream.java:176)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at java.base/java.util.zip.ZipInputStream.getNextEntry(ZipInputStream.java:154)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.util.ZipUtils.getValuesAt(ZipUtils.java:29)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.util.ZipUtils.getValuesAt(ZipUtils.java:19)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.FvtmResources.searchPacksInFolder(FvtmResources.java:121)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.FvtmResources.init(FvtmResources.java:89)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.fexcraft.mod.fvtm.FVTM.onInitialize(FVTM.java:199)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.FabricLoaderImpl.invokeEntrypoints(FabricLoaderImpl.java:414)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.Hooks.startClient(Hooks.java:52)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.Minecraft.<init>(Minecraft.java:477)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.main.Main.main(Main.java:232)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+[18:38:05] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[18:38:05] [Render thread/INFO]: Initializing Gravestones
+[18:38:05] [Render thread/INFO]: Config file for mod 'gravestones' does not exist. Creating new one with default values...
+[18:38:05] [Render thread/INFO]: Loaded 7 Herbcraft nutrition effect rules.
+[18:38:05] [Render thread/INFO]: Registered 7 Herbcraft nutrition effects.
+[18:38:05] [Render thread/INFO]: Loaded 96 herb definitions from herbs.json
+[18:38:06] [Render thread/INFO]: Loaded 162 nutrition profiles
+[18:38:06] [Render thread/INFO]: Loaded Herbcraft nutrition correction matrix.
+[18:38:06] [Render thread/INFO]: Loaded 5 special counter rules
+[18:38:06] [Render thread/INFO]: Loaded 5 Herbcraft guide hints from data/herbcraft/guide_hints.json
+[18:38:06] [Render thread/INFO]: Loaded 7 Codex guide entries from data/herbcraft/codex_guides.json
+[18:38:06] [Render thread/INFO]: Loaded 39 ingredient entries from data/herbcraft/ingredients.json
+[18:38:06] [Render thread/INFO]: Loaded 30 Codex loot page injection rules from data/herbcraft/codex_loot_injections.json
+[18:38:06] [Render thread/INFO]: herbcraft loaded: registered 96 edible definitions and the Herbal Codex framework.
+[18:38:06] [Render thread/INFO]: Loaded Herbcraft Cuisine hodgepodge rules.
+[18:38:06] [Render thread/INFO]: Loaded 2 Herbcraft guide hints from data/herbcraft_cuisine/guide_hints.json
+[18:38:06] [Render thread/INFO]: Loaded 7 Codex guide entries from data/herbcraft_cuisine/codex_guides.json
+[18:38:06] [Render thread/INFO]: Loaded 13 Codex loot page injection rules from data/herbcraft_cuisine/codex_loot_injections.json
+[18:38:06] [Render thread/INFO]: Herbcraft: Cuisine loaded. Registered 32 curated dishes and the hodgepodge bowl.
+[18:38:06] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:server_config_sync
+[18:38:06] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:player_options_sync
+[18:38:06] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:player_options_maker_charge_sync
+[18:38:06] [Render thread/INFO]: Registering S2C receiver with id hole_filler_mod:particle_request
+[18:38:06] [Render thread/INFO]: Registering C2S receiver with id hole_filler_mod:player_to_server_control_key_sync
+[18:38:06] [Render thread/INFO]: Registering C2S receiver with id hole_filler_mod:player_to_server_options
+[18:38:06] [Render thread/INFO]: Registering C2S receiver with id hole_filler_mod:player_to_server_particles
+[18:38:06] [Render thread/INFO]: Init complete
+[18:38:06] [Render thread/INFO]: [KONKRETE] Loading v1.10.2 in client-side mode on FABRIC!
+[18:38:06] [Render thread/INFO]: [KONKRETE] Server-side modules initialized and ready to use!
+[18:38:06] [Render thread/INFO]: Compression will use libdeflate (Linux x86_64), encryption will use OpenSSL 3.x.x (Linux x86_64)
+[18:38:06] [Render thread/INFO]: Ksyxis: Ready to remove unneeded chunks. (platform: fabric, version: 1.4.6, mixin: 0.8.7)
+[18:38:06] [Render thread/INFO]: Voxy: [N/F]
+[18:38:06] [Render thread/INFO]: (1.2.3) magicmirror mod initialized.
+[18:38:06] [Render thread/INFO]: ConfigParser initialized.
+[18:38:06] [Render thread/INFO]: Built-in resourcepack added successfully!
+[18:38:07] [Render thread/INFO]: [MELODY] Loading v1.0.16 on FABRIC...
+[18:38:07] [Render thread/INFO]: Loaded config moonlight-common.json
+[18:38:07] [Render thread/INFO]: Loaded config moonlight-client.json
+[18:38:07] [Render thread/INFO]: Morph 1.3.14 initializing on Fabric
+[18:38:07] [Render thread/INFO]: Loaded 0 NBT Modifier(s)
+[18:38:07] [Render thread/INFO]: Loaded hand overrides for 0 mob(s)
+[18:38:07] [Render thread/INFO]: Constructing components for mutantmonsters:common
+[18:38:07] [Render thread/INFO]: Dispatching loading event for config mutantmonsters-common.toml
+[18:38:07] [Render thread/INFO]: forge?
+[18:38:07] [Render thread/INFO]: Packet Fixer 3.3.5 Fabric has been initialized!
+[18:38:08] [Render thread/INFO]: Initializing PneumonoCore
+[18:38:08] [Render thread/INFO]: Registered Portal Gun content
+[18:38:08] [Render thread/INFO]: Potion Rings - REFORGED is Charged
+[18:38:08] [Render thread/INFO]: Constructing components for puzzleslib:common
+[18:38:08] [Render thread/INFO]: Rubies loaded.
+[18:38:08] [Render thread/INFO]: Loaded config (experimentalCenteredOneWayGlassPane=false, oneWayGlassFaceToggling=false)
+[18:38:08] [Render thread/INFO]: Initializing Secret Rooms Rehidden on Fabric
+[18:38:08] [Render thread/INFO]: Hello from common init on Fabric (production)
+[18:38:08] [Render thread/INFO]: ==================================================================
+[18:38:08] [Render thread/INFO]:  SecurityCraft (Fabric port by VerkoSK) v0.7.3 initialized
+[18:38:08] [Render thread/INFO]:  Repository: https://github.com/VerkoSK/SecurityCraftFabric
+[18:38:08] [Render thread/INFO]:  Original Forge mod by Geforce, bl4ckscor3, Redstone_Dubstep, ChainmailPickaxe
+[18:38:08] [Render thread/INFO]: ==================================================================
+[18:38:08] [Render thread/INFO]: Registering Mod Data Component Types for simplelocks
+[18:38:08] [Render thread/INFO]: Registering Mod Items for simplelocks
+[18:38:08] [Render thread/INFO]: Registering Mod Entities for simplelocks
+[18:38:08] [Render thread/INFO]: Registering custom recipes for simplelocks
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:reload_state for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:is_aiming for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:sprint_time for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:is_bolting for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: Registered synced data key tacz:throwable_using for minecraft:living_entity
+[18:38:08] [Render thread/INFO]: LRTactical (unofficial 26.1.2 port) initialized
+[18:38:08] [Render thread/INFO]: Registering Mod Items for tastyvanilla
+[18:38:08] [Render thread/INFO]: Registering Mod Blocks for tastyvanilla
+[18:38:08] [Render thread/INFO]: Registering Mod Compostable Items for tastyvanilla
+[18:38:08] [Render thread/INFO]: Register Mod Entities fortastyvanilla
+[18:38:08] [Render thread/INFO]: Registering Mod Loot Table Modifiers for tastyvanilla
+[18:38:08] [Render thread/INFO]: [TRMT] Default config written to /home/runner/work/sborka/sborka/.launch-test/config/trmt.json
+[18:38:08] [Render thread/INFO]: [TRMT] Initialized.
+[18:38:08] [Render thread/INFO]: Initializing modded registries...
+[18:38:11] [Render thread/INFO]: Initializing items...
+[18:38:11] [Render thread/INFO]: Initializing stats...
+[18:38:11] [Render thread/INFO]: Initializing loot...
+[18:38:11] [Render thread/INFO]: Initializing blocks...
+[18:38:11] [Render thread/INFO]: Initializing poi types...
+[18:38:11] [Render thread/INFO]: Initializing sound events...
+[18:38:11] [Render thread/INFO]: Initializing game rules...
+[18:38:11] [Render thread/INFO]: Initializing features...
+[18:38:11] [Render thread/INFO]: Initializing creative tabs...
+[18:38:11] [Render thread/INFO]: Initializing item display types...
+[18:38:11] [Render thread/INFO]: Initializing menu types...
+[18:38:11] [Render thread/INFO]: Initializing recipe types...
+[18:38:11] [Render thread/INFO]: Initializing resource condition types...
+[18:38:11] [Render thread/INFO]: Initializing entity types...
+[18:38:11] [Render thread/INFO]: Initializing attributes...
+[18:38:11] [Render thread/INFO]: Initializing advancements...
+[18:38:11] [Render thread/INFO]: Initializing mob effects...
+[18:38:11] [Render thread/INFO]: Initializing item sub predicates...
+[18:38:11] [Render thread/INFO]: Initializing enforcements...
+[18:38:11] [Render thread/INFO]: Initializing cave carvers...
+[18:38:11] [Render thread/INFO]: Initializing data ..
+[18:38:11] [Render thread/INFO]: Initializing map decoration types...
+[18:38:11] [Render thread/INFO]: Initializing particle types...
+[18:38:11] [Render thread/INFO]: Initializing travellers modifier types...
+[18:38:11] [Render thread/INFO]: Initializing block entities...
+[18:38:11] [Render thread/INFO]: Initializing consume effects...
+[18:38:11] [Render thread/INFO]: Initializing structure types...
+[18:38:11] [Render thread/INFO]: Initializing biome layer types...
+[18:38:11] [Render thread/INFO]: Initializing attachment types...
+[18:38:11] [Render thread/INFO]: Initializing entity data serializers...
+[18:38:11] [Render thread/INFO]: Initializing feature modifiers...
+[18:38:11] [Render thread/INFO]: Initializing enchantment effects...
+[18:38:11] [Render thread/INFO]: Initializing density function types...
+[18:38:11] [Render thread/INFO]: Initializing structure processor types...
+[18:38:11] [Render thread/INFO]: Initializing structure piece types...
+[18:38:11] [Render thread/INFO]: Initializing chunk blanket types...
+[18:38:11] [Render thread/INFO]: Initializing structure placement types...
+[18:38:11] [Render thread/INFO]: Initializing template marker handler types...
+[18:38:11] [Render thread/INFO]: Utility Golems initializing...
+[18:38:11] [Render thread/INFO]: Registering wrench item with ID: utility-golems:wrench
+[18:38:11] [Render thread/INFO]: Utility Golems registered: [JUKEBOX, SPONGE, ANCIENT, HOPPER, CACTUS, DIAMOND, BLAST_FURNACE, EMERALD, MEDIC, BAMBOO, NETHERITE, REDSTONE, DEEPSLATE, SMOKER, FURNACE, LAMP, HONEYCOMB, TINTED_GLASS, LAPIS, NETHER_WART, GOLD, AMETHYST]
+[18:38:12] [Render thread/INFO]: Got request to register class com.sk89q.worldedit.fabric.internal.FabricPlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@72be24d]
+[18:38:12] [Render thread/INFO]: WorldEdit for Fabric (version 7.4.3+7515-78babeb) is loaded
+[18:38:12] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-common.json' does not exist. Creating it with default values.
+[18:38:12] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.CommonConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-common.json'
+[18:38:12] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-server.json' does not exist. Creating it with default values.
+[18:38:12] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.ServerConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-server.json'
+[18:38:12] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/overlaps.json' does not exist. Creating it with default values.
+[18:38:12] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.OverlapConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/overlaps.json'
+[18:38:12] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.OverlapConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/overlaps.json'
+[18:38:12] [Render thread/INFO]: Registering S2C receiver with id architectury:spawn_entity_packet
+[18:38:12] [Render thread/INFO]:  
+[18:38:12] [Render thread/INFO]:      ,*-.
+[18:38:12] [Render thread/INFO]:      |  |       Initializing Cactus
+[18:38:12] [Render thread/INFO]:  ,.  |  |       v 0.16.1
+[18:38:12] [Render thread/INFO]:  | |_|  | ,.    release
+[18:38:12] [Render thread/INFO]:  `---.  |_| |
+[18:38:12] [Render thread/INFO]:      |  .--`
+[18:38:12] [Render thread/INFO]:      |  |       Hello, TestBot
+[18:38:12] [Render thread/INFO]:      |  |
+[18:38:12] [Render thread/INFO]:  
+[18:38:12] [Render thread/INFO]: Loading Addons..
+[18:38:12] [Render thread/INFO]: Loading Configurations..
+[18:38:12] [Render thread/INFO]: Cactus config loaded! (1ms)
+[18:38:12] [Render thread/INFO]: Registered ServerCompat receiver
+[18:38:13] [Render thread/INFO]: Done initializing!
+[18:38:13] [Render thread/INFO]: Trying to read config file...
+[18:38:13] [Render thread/INFO]: No config file found, creating a new one...
+[18:38:13] [Render thread/INFO]: Successfully created default config file.
+[18:38:13] [Render thread/INFO]: Hello from drones client
+[18:38:13] [Render thread/INFO]: Registering S2C receiver with id drones:open_screen
+[18:38:13] [Render thread/INFO]: [Indigo] Different rendering plugin detected; not applying Indigo.
+[18:38:13] [Render thread/INFO]: [FastQuit] Initialized
+[18:38:14] [Render thread/INFO]: Loaded config fzzy_config:keybinds in 196ms
+[18:38:14] [Render thread/INFO]: Processing 6 KiwiModule annotations
+[18:38:14] [Render thread/INFO]: Krypton is now accelerating your Minecraft client's networking stack 🚀
+[18:38:14] [Render thread/INFO]: Note that Krypton is most effective on servers, not the client.
+[18:38:15] [Render thread/INFO]: Checking mod updates...
+[18:38:15] [Render thread/INFO]: Initialized block sets in 21ms
+[18:38:15] [Render thread/INFO]: Initialized color sets in 55ms
+[18:38:15] [Render thread/INFO]: Loaded config dummmmmmy-client.json
+[18:38:15] [Render thread/INFO]: [STDOUT]: [Mouse Tweaks] Main.initialize()
+[18:38:15] [Render thread/INFO]: [STDOUT]: [Mouse Tweaks] Initialized.
+[18:38:15] [Render thread/INFO]: Constructing components for mutantmonsters:client
+[18:38:15] [Render thread/INFO]: Constructing components for puzzleslib:client
+[18:38:15] [Render thread/INFO]: Initializing Secret Rooms client
+[18:38:15] [Render thread/INFO]: Secret model wrapping: mirror swap + mapped door/trapdoor geometry
+[18:38:15] [Render thread/INFO]: [TacZMeshLoader] Registered TACZ gun model type: mesh
+[18:38:16] [Render thread/INFO]: [STDOUT]: [TRender] Initializing Client...
+[18:38:16] [Render thread/INFO]: Initializing tint sources...
+[18:38:16] [Render thread/INFO]: Initializing keybinds...
+[18:38:16] [Render thread/INFO]: == VulkanMod ==
+[18:38:16] [Render thread/INFO]: Selecting Platform: ANDROID
+[18:38:16] [Render thread/INFO]: GLFW: 3.5.0 Wayland X11 GLX Null EGL OSMesa monotonic shared
+[18:38:16] [Download-2/INFO]: Update available for 'cloth-config@26.1.154', (-> 26.1.170+fabric)
+[18:38:16] [Download-2/INFO]: Update available for 'fabric-language-kotlin@1.14.2+kotlin.2.4.21', (-> 1.14.4+kotlin.2.5.0)
+[18:38:16] [Download-2/INFO]: Update available for 'entityculling@1.11.3', (-> 1.12.3)
+[18:38:16] [Download-2/INFO]: Update available for 'moreculling@1.7.3', (-> 1.7.4)
+[18:38:16] [Download-2/INFO]: Update available for 'nochatreports@26.1-v2.19.0', (-> Fabric-MC26.1-v2.19.3)
+[18:38:16] [Download-2/INFO]: Update available for 'moonlight@26.1.2-4.4.5', (-> 26.1.2-4.4.7)
+[18:38:16] [Download-2/INFO]: Update available for 'fastipping@1.0.12', (-> v1.0.13-mc26.1.2)
+[18:38:16] [Download-2/INFO]: Update available for 'modernfix@5.27.19-build.1', (-> 5.29.1-build.2+mc26.1.2)
+[18:38:16] [Download-2/INFO]: Update available for 'zoomify@2.17.0+mc26.1.2', (-> 2.17.2+mc26.1.2)
+[18:38:16] [Download-2/INFO]: Update available for 'badoptimizations@2.4.1', (-> 3.0.2)
+[18:38:16] [Download-2/INFO]: Update available for 'yet_another_config_lib_v3@3.9.7+26.1-fabric', (-> 3.9.12+26.1-fabric)
+[18:38:16] [Download-2/INFO]: Update available for 'fabric-api@0.155.3+26.1.2', (-> 0.155.5+26.1.2)
+[18:38:16] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yacl.json5' does not exist. Creating it with default values.
+[18:38:16] [Render thread/INFO]: Serializing class dev.isxander.yacl3.platform.YACLConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yacl.json5'
+[18:38:16] [Render thread/INFO]: Config file '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-client.json' does not exist. Creating it with default values.
+[18:38:16] [Render thread/INFO]: Serializing class com.yori3o.yo_hooks.common.config.categories.ClientConfig to '/home/runner/work/sborka/sborka/.launch-test/config/yo_hooks/yo_hooks-client.json'
+[18:38:16] [Render thread/INFO]: Initializing mods (entrypoint yumi:init)...
+[18:38:16] [Render thread/ERROR]: Registry 'moonlight:world_saved_data_type' was empty after loading
+[18:38:16] [Render thread/ERROR]: Registry 'moonlight:custom_map_data_types' was empty after loading
+[18:38:16] [Render thread/INFO]: Backend library: LWJGL version 3.4.1-snapshot
+[18:38:17] [Render thread/INFO]: Initializing ImmediatelyFast 1.15.4+26.1 on llvmpipe (LLVM 22.1.2, 256 bits) (Mesa) with Vulkan 1.4.354
+[18:38:17] [Render thread/INFO]: Using optional rendering extensions: 
+[18:38:17] [Render thread/INFO]: Inserting FVTM Packs into Resourcepacks.
+[18:38:17] [Render thread/INFO]: Merging 1 images using mode MIN_AREA_NO_UPSCALE
+[18:38:17] [Render thread/INFO]: Exporting resource pack /assets/tacz/custom/tacz_default_gun to /home/runner/work/sborka/sborka/.launch-test/tacz/tacz_default_gun
+[18:38:18] [Render thread/INFO]: Found 1 possible gunpack(s) in /home/runner/work/sborka/sborka/.launch-test/tacz
+[18:38:18] [Render thread/WARN]: Failed to initialize Linux Narrator. Make sure you have libflite installed!
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_0.png referenced from cactus:textures/gui/title/background/panorama_0.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_0.png referenced from cactus:textures/gui/title/background/panorama_0.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_1.png referenced from cactus:textures/gui/title/background/panorama_1.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_1.png referenced from cactus:textures/gui/title/background/panorama_1.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_2.png referenced from cactus:textures/gui/title/background/panorama_2.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_2.png referenced from cactus:textures/gui/title/background/panorama_2.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_3.png referenced from cactus:textures/gui/title/background/panorama_3.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_3.png referenced from cactus:textures/gui/title/background/panorama_3.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_4.png referenced from cactus:textures/gui/title/background/panorama_4.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_4.png referenced from cactus:textures/gui/title/background/panorama_4.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_5.png referenced from cactus:textures/gui/title/background/panorama_5.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_5.png referenced from cactus:textures/gui/title/background/panorama_5.png
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama referenced from cactus:textures/gui/title/background/panorama
+[18:38:18] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama referenced from cactus:textures/gui/title/background/panorama
+[18:38:18] [Download-2/INFO]: Could not authorize you against Realms server: javax.ws.rs.BadRequestException: Invalid session
+[18:38:18] [Download-2/ERROR]: Failed to fetch Realms feature flags
 com.mojang.realmsclient.exception.RealmsServiceException: Realms authentication error with message 'javax.ws.rs.BadRequestException: Invalid session'
 	at knot//com.mojang.realmsclient.client.RealmsClient.execute(RealmsClient.java:526)
 	at knot//com.mojang.realmsclient.client.RealmsClient.fetchFeatureFlags(RealmsClient.java:186)
@@ -713,43 +727,29 @@ com.mojang.realmsclient.exception.RealmsServiceException: Realms authentication 
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_0.png referenced from cactus:textures/gui/title/background/panorama_0.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_0.png referenced from cactus:textures/gui/title/background/panorama_0.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_1.png referenced from cactus:textures/gui/title/background/panorama_1.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_1.png referenced from cactus:textures/gui/title/background/panorama_1.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_2.png referenced from cactus:textures/gui/title/background/panorama_2.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_2.png referenced from cactus:textures/gui/title/background/panorama_2.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_3.png referenced from cactus:textures/gui/title/background/panorama_3.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_3.png referenced from cactus:textures/gui/title/background/panorama_3.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_4.png referenced from cactus:textures/gui/title/background/panorama_4.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_4.png referenced from cactus:textures/gui/title/background/panorama_4.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_5.png referenced from cactus:textures/gui/title/background/panorama_5.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama_5.png referenced from cactus:textures/gui/title/background/panorama_5.png
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama referenced from cactus:textures/gui/title/background/panorama
-[18:33:48] [Render thread/WARN]: Missing resource cactus:textures/gui/title/background/panorama referenced from cactus:textures/gui/title/background/panorama
-[18:33:49] [Render thread/INFO]: Reloading ResourceManager: tacz_resources, vanilla, anthology, aperture, badoptimizations, balm, betterbiomeblend, blockus, bookshelf, buildcraftunofficial, c2me, cactus, cameraoverhaul, capes, cardinal-components-base, cardinal-components-block, cardinal-components-entity, carminite-lib, chisel, cloth-config, colossalchests, com_dannyboythomas_hole_filler_mod_common, comforts, conditional-mixin, creativecore, croptopia, cryonicconfig, cyclopscore, debugify, drones, dummmmmmy, dynamic_fps, dynamic_fps_common, entityculling, epherolib, exordium, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, fadeless, fairylights, fancymenu, fastquit, fcl, forgeconfigapiport, fsmm, fsmmshop, fvtm, fzzy_config, gravestones, herbcraft, herbcraft_cuisine, hole_filler_mod, immediatelyfast, immersive_aircraft, ironchest, itemphysic, kiwi, krypton, ksyxis, kuma_api, litematica, lithium, magicmirror, malilib, mca, mcef-modern, mcwbridges, mcwdoors, mcwfences, mcwfurnitures, mcwroofs, mcwstairs, mcwwindows, midnightlib, modernfix, modmenu, moonlight, moreculling, morph, movingelevators, mutantmonsters, nochatreports, not-enough-vulkan, org_apache_commons_commons-math3, owo, particlerain, patchouli, placeholder-api, pneumonocore, portal_gun, potionring, replaymod, rubies, scalablelux, secretroomsmod, securitycraft, shogi, simplelocks, spectrelib, stacksize, storagedrawers, supermartijn642corelib, tacz, tastyvanilla, trender, trinkets_updated, trmt, twilightforest, utility-golems, vmp, vulkanmod, waystones, worldedit, wrnzoom, yet_another_config_lib_v3, yo_hooks, yo_telemetry, zconfig, zfastnoise, zoomify, moonlight:merged_pack, replaymod_lang
-[18:33:49] [Render thread/INFO]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
-[18:33:49] [Worker-ResourceReload-0/INFO]: Resource cache state for CLIENT_RESOURCES: needs regeneration
-[18:33:49] [Worker-ResourceReload-0/INFO]: Starting runtime resource generation for pack type CLIENT_RESOURCES with generators [moonlight:dynamic_resources]
-[18:33:49] [Worker-ResourceReload-0/INFO]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [moonlight:dynamic_resources], requested by strategy REGEN_ON_EVERY_RELOAD
-[18:33:49] [Worker-ResourceReload-0/INFO]: Generated runtime CLIENT_RESOURCES for pack moonlight:dynamic_resources in 6.886 ms
-[18:33:49] [Worker-ResourceReload-0/INFO]: Finished runtime resources generation for 1 packs in a total of 77.24 ms 
-[18:33:49] [Render thread/INFO]: [FANCYMENU] Starting late client initialization phase..
-[18:33:49] [Render thread/ERROR]: ########## GL ERROR ##########
-[18:33:49] [Render thread/ERROR]: @ Post startup
-[18:33:49] [Render thread/ERROR]: 65547: X11: Standard cursor shape unavailable
-[18:33:49] [Render thread/ERROR]: ########## GL ERROR ##########
-[18:33:49] [Render thread/ERROR]: @ Post startup
-[18:33:49] [Render thread/ERROR]: 65547: X11: Standard cursor shape unavailable
-[18:33:49] [Render thread/INFO]: i18nLang#load: File: '/assets/litematica/lang/en_us.json' has been loaded successfully
-[18:33:49] [Render thread/WARN]: i18nOptionManager#buildLanguageOptions(litematica): Detected [15] available options.
-[18:33:49] [Render thread/INFO]: Placement Manager calculated thread limit: [02/02]
-[18:33:49] [Render thread/INFO]: i18nLang#load: File: '/assets/malilib/lang/en_us.json' has been loaded successfully
-[18:33:49] [Render thread/WARN]: i18nOptionManager#buildLanguageOptions(malilib): Detected [13] available options.
-[18:33:49] [Render thread/WARN]: getSchematicsBaseDirectory(): Created schematic directory '/home/runner/work/sborka/sborka/.launch-test/schematics'
-[18:33:49] [Render thread/INFO]: Carpet: [N/F], CarpetTIS: [N/F]
-[18:33:49] [Render thread/INFO]: Cached all modded block culling states
-[18:33:49] [Download-1/ERROR]: Failed to retrieve profile key pair
+[18:38:19] [Render thread/INFO]: Reloading ResourceManager: tacz_resources, vanilla, anthology, aperture, badoptimizations, balm, betterbiomeblend, blockus, bookshelf, buildcraftunofficial, c2me, cactus, cameraoverhaul, capes, cardinal-components-base, cardinal-components-block, cardinal-components-entity, carminite-lib, chisel, cloth-config, colossalchests, com_dannyboythomas_hole_filler_mod_common, comforts, conditional-mixin, creativecore, croptopia, cryonicconfig, cyclopscore, debugify, drones, dummmmmmy, dynamic_fps, dynamic_fps_common, entityculling, epherolib, exordium, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, fadeless, fairylights, fancymenu, fastquit, fcl, forgeconfigapiport, fsmm, fsmmshop, fvtm, fzzy_config, gravestones, herbcraft, herbcraft_cuisine, hole_filler_mod, immediatelyfast, immersive_aircraft, ironchest, itemphysic, kiwi, krypton, ksyxis, kuma_api, litematica, lithium, magicmirror, malilib, mca, mcef-modern, mcwbridges, mcwdoors, mcwfences, mcwfurnitures, mcwroofs, mcwstairs, mcwwindows, midnightlib, modernfix, modmenu, moonlight, moreculling, morph, movingelevators, mutantmonsters, nochatreports, not-enough-vulkan, org_apache_commons_commons-math3, owo, particlerain, patchouli, placeholder-api, pneumonocore, portal_gun, potionring, replaymod, rubies, scalablelux, secretroomsmod, securitycraft, shogi, simplelocks, spectrelib, stacksize, storagedrawers, supermartijn642corelib, tacz, tastyvanilla, trender, trinkets_updated, trmt, twilightforest, utility-golems, vmp, vulkanmod, waystones, worldedit, wrnzoom, yet_another_config_lib_v3, yo_hooks, yo_telemetry, zconfig, zfastnoise, zoomify, moonlight:merged_pack, replaymod_lang
+[18:38:19] [Render thread/INFO]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
+[18:38:19] [Worker-ResourceReload-0/INFO]: Resource cache state for CLIENT_RESOURCES: needs regeneration
+[18:38:19] [Worker-ResourceReload-0/INFO]: Starting runtime resource generation for pack type CLIENT_RESOURCES with generators [moonlight:dynamic_resources]
+[18:38:19] [Worker-ResourceReload-0/INFO]: Regenerating Dynamic CLIENT_RESOURCES Resources Provider [moonlight:dynamic_resources], requested by strategy REGEN_ON_EVERY_RELOAD
+[18:38:19] [Worker-ResourceReload-0/INFO]: Generated runtime CLIENT_RESOURCES for pack moonlight:dynamic_resources in 9.399 ms
+[18:38:19] [Worker-ResourceReload-0/INFO]: Finished runtime resources generation for 1 packs in a total of 51.85 ms 
+[18:38:19] [Render thread/INFO]: [FANCYMENU] Starting late client initialization phase..
+[18:38:19] [Render thread/ERROR]: ########## GL ERROR ##########
+[18:38:19] [Render thread/ERROR]: @ Post startup
+[18:38:19] [Render thread/ERROR]: 65547: X11: Standard cursor shape unavailable
+[18:38:19] [Render thread/ERROR]: ########## GL ERROR ##########
+[18:38:19] [Render thread/ERROR]: @ Post startup
+[18:38:19] [Render thread/ERROR]: 65547: X11: Standard cursor shape unavailable
+[18:38:19] [Render thread/INFO]: i18nLang#load: File: '/assets/litematica/lang/en_us.json' has been loaded successfully
+[18:38:19] [Render thread/WARN]: i18nOptionManager#buildLanguageOptions(litematica): Detected [15] available options.
+[18:38:19] [Render thread/INFO]: Placement Manager calculated thread limit: [02/02]
+[18:38:19] [Render thread/INFO]: i18nLang#load: File: '/assets/malilib/lang/en_us.json' has been loaded successfully
+[18:38:19] [Render thread/WARN]: i18nOptionManager#buildLanguageOptions(malilib): Detected [13] available options.
+[18:38:19] [Render thread/WARN]: getSchematicsBaseDirectory(): Created schematic directory '/home/runner/work/sborka/sborka/.launch-test/schematics'
+[18:38:19] [Render thread/INFO]: Carpet: [N/F], CarpetTIS: [N/F]
+[18:38:19] [Render thread/INFO]: Cached all modded block culling states
+[18:38:19] [Download-2/ERROR]: Failed to retrieve profile key pair
 com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 401
 	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
 	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.post(MinecraftClient.java:64)
@@ -760,631 +760,494 @@ com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 401
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
-[18:33:49] [Render thread/INFO]: Your version is up to date!
-[18:33:49] [IRC Executor/INFO]: Service connecting to /45.10.24.30:1414
-[18:33:50] [Render thread/ERROR]: Invalid path in mod resource-pack ironchest: ironchest:textures/model/crystal_chest (semi-transparent).png, ignoring
-[18:33:50] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.json, ignoring
-[18:33:50] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.fsh, ignoring
-[18:33:50] [Worker-ResourceReload-0/INFO]: Loading config
-[18:33:50] [Worker-ResourceReload-0/INFO]: Creating config file at config/particlerain/config.json
-[18:33:50] [Render thread/ERROR]: Resolution not supported, using first available as fallback
-[18:33:50] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
-[18:33:50] [CNet Handler-1-1/WARN]: CNet authentication rejected for session 'TestBot': ForbiddenOperationException
-[18:33:50] [CNet Handler-1-1/INFO]: Service disconnected
-[18:33:50] [Worker-ResourceReload-1/INFO]: [TRMT] mipmapFix=false: block atlas built without changes
-[18:33:51] [Worker-ResourceReload-0/INFO]: Found unifont_all_no_pua-17.0.01.hex, loading
-[18:33:52] [Worker-ResourceReload-1/WARN]: Texture drones:block/ion_pulse with size 6x6 limits mip level from 4 to 1
-[18:33:52] [Worker-ResourceReload-1/WARN]: minecraft:textures/atlas/blocks.png: dropping miplevel from 4 to 1, because of minimum power of two: 2
-[18:33:52] [Worker-ResourceReload-0/INFO]: Found unifont_jp_patch-17.0.01.hex, loading
-[18:33:52] [Worker-ResourceReload-0/INFO]: Found unifont_pua-17.0.01.hex, loading
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack cactus: cactus:authFinished.html, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack croptopia: croptopia:icon.PNG, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ironchest: ironchest:textures/model/crystal_chest (semi-transparent).png, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/zh_CN.lang, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/tr_TR.lang, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/ru_RU.lang, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/pl_PL.lang, ignoring
-[18:33:52] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/en_US.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack moreculling: moreculling:MoreCulling.png, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack org_apache_commons_commons-math3: org:apache/commons/math3/exception/util/LocalizedFormats_fr.properties, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: viaversion:data/blockNumberToString1.12.json, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: viaversion:data/blockIds1.12to1.13.json, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: viaversion:data/blockConnections.nbt, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/zh_TW.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/zh_CN.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/tr_TR.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/th_TH.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/sv_SE.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/sk_SK.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/ru_RU.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/pt_PT.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/pt_BR.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/pl_PL.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/no_NO.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/nl_NL.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/ko_KR.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/ja_JP.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/it_IT.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/hu_HU.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/he_IL.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/fr_FR.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/fi_FI.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/es_ES.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/en_US.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/en_PT.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/de_DE.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/cy_GB.lang, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/LICENSE, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack tacz: tacz:lang/tr-TR.json, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack tacz: tacz:custom/tacz_default_gun/assets/tacz/lang/tr-TR.json, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack tacz: tacz:custom/tacz_default_gun/README.txt, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.json, ignoring
-[18:33:53] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.fsh, ignoring
-[18:33:53] [Render thread/ERROR]: Element Normal not found in elements [Position, Color, UV0, UV2]
-[18:33:54] [Render thread/WARN]: Missing sound for event: securitycraft:ping
-[18:33:54] [Render thread/WARN]: Missing sound for event: securitycraft:get_item
-[ALSOFT] (EE) Could not query RTKit: No such file or directory (2)
-[18:33:54] [Render thread/INFO]: OpenAL initialized on device No Output
-[18:33:54] [Render thread/INFO]: Sound engine started
-[18:33:54] [Render thread/INFO]: [FANCYMENU] Reloading AudioResourceHandler after Minecraft SoundEngine reload..
-[18:33:54] [Render thread/INFO]: Created: 2048x1024x0 minecraft:textures/atlas/particles.png-atlas
-[18:33:54] [Render thread/INFO]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
-[18:33:54] [Render thread/INFO]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
-[18:33:54] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
-[18:33:54] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
-[18:33:54] [Render thread/INFO]: Created: 4096x2048x1 minecraft:textures/atlas/blocks.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 1024x1024x0 minecraft:textures/atlas/chest.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 512x512x0 twilightforest:textures/atlas/magic_paintings.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 2048x1024x0 minecraft:textures/atlas/items.png-atlas
-[18:33:56] [Render thread/INFO]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
-[18:33:57] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/map_decorations.png-atlas
-[18:33:57] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/signs.png-atlas
-[18:33:57] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
-[18:33:58] [Render thread/INFO]: [FANCYMENU] Sound engine reload detected. Releasing cached audio resources.
-[18:34:01] [Worker-ResourceReload-0/WARN]: Missing block model: minecraft:builtin/entity
-[18:34:02] [Worker-ResourceReload-0/WARN]: Unresolved texture references in minecraft:builtin/generated:
-	#particle-> #layer0
+[18:38:19] [Render thread/INFO]: Your version is up to date!
+[18:38:19] [IRC Executor/INFO]: Service connecting to /45.10.24.30:1414
+[18:38:20] [Render thread/ERROR]: Invalid path in mod resource-pack ironchest: ironchest:textures/model/crystal_chest (semi-transparent).png, ignoring
+[18:38:20] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.json, ignoring
+[18:38:20] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.fsh, ignoring
+[18:38:20] [Render thread/ERROR]: Resolution not supported, using first available as fallback
+[18:38:20] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
+[18:38:20] [Worker-ResourceReload-2/INFO]: Loading config
+[18:38:20] [Worker-ResourceReload-2/INFO]: Creating config file at config/particlerain/config.json
+[18:38:20] [CNet Handler-1-1/WARN]: CNet authentication rejected for session 'TestBot': ForbiddenOperationException
+[18:38:20] [CNet Handler-1-1/INFO]: Service disconnected
+[18:38:20] [Worker-ResourceReload-1/INFO]: [TRMT] mipmapFix=false: block atlas built without changes
+[18:38:21] [Worker-ResourceReload-0/INFO]: Found unifont_all_no_pua-17.0.01.hex, loading
+[18:38:21] [Worker-ResourceReload-1/WARN]: Texture drones:block/ion_pulse with size 6x6 limits mip level from 4 to 1
+[18:38:21] [Worker-ResourceReload-1/WARN]: minecraft:textures/atlas/blocks.png: dropping miplevel from 4 to 1, because of minimum power of two: 2
+[18:38:21] [Worker-ResourceReload-0/INFO]: Found unifont_jp_patch-17.0.01.hex, loading
+[18:38:21] [Render thread/ERROR]: Unreported exception thrown!
+java.lang.IndexOutOfBoundsException: Index 480 out of bounds for length 4
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+	at java.base/java.util.Objects.checkIndex(Objects.java:365)
+	at java.base/java.util.ArrayList.get(ArrayList.java:428)
+	at knot//net.vulkanmod.vulkan.framebuffer.SwapChain.getColorAttachment(SwapChain.java:323)
+	at knot//net.vulkanmod.vulkan.pass.DefaultMainPass.begin(DefaultMainPass.java:90)
+	at knot//net.vulkanmod.vulkan.Renderer.beginMainRenderPass(Renderer.java:308)
+	at knot//net.vulkanmod.vulkan.Renderer.beginFrame(Renderer.java:289)
+	at knot//net.minecraft.client.Minecraft.handler$iia000$vulkanmod$preFrameOps(Minecraft.java:40381)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.mixinextras$bridge$runTick$498(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.wrapOperation$bha000$cactus$onTick(Minecraft.java:10226)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:991)
+	at knot//net.minecraft.client.main.Main.main(Main.java:248)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[18:38:21] [Worker-ResourceReload-0/INFO]: Found unifont_pua-17.0.01.hex, loading
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack cactus: cactus:authFinished.html, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack croptopia: croptopia:icon.PNG, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ironchest: ironchest:textures/model/crystal_chest (semi-transparent).png, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/zh_CN.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/tr_TR.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/ru_RU.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/pl_PL.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack ksyxis: ksyxis:lang/en_US.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack moreculling: moreculling:MoreCulling.png, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack org_apache_commons_commons-math3: org:apache/commons/math3/exception/util/LocalizedFormats_fr.properties, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: viaversion:data/blockNumberToString1.12.json, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: viaversion:data/blockIds1.12to1.13.json, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: viaversion:data/blockConnections.nbt, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/zh_TW.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/zh_CN.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/tr_TR.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/th_TH.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/sv_SE.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/sk_SK.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/ru_RU.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/pt_PT.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/pt_BR.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/pl_PL.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/no_NO.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/nl_NL.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/ko_KR.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/ja_JP.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/it_IT.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/hu_HU.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/he_IL.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/fr_FR.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/fi_FI.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/es_ES.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/en_US.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/en_PT.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/de_DE.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/cy_GB.lang, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack replaymod: replaymod:lang/LICENSE, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack tacz: tacz:lang/tr-TR.json, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack tacz: tacz:custom/tacz_default_gun/assets/tacz/lang/tr-TR.json, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack tacz: tacz:custom/tacz_default_gun/README.txt, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.json, ignoring
+[18:38:22] [Worker-ResourceReload-0/ERROR]: Invalid path in mod resource-pack vulkanmod: vulkanmod:shaders/basic/terrain_earlyZ/terrain_earlyZ.fsh, ignoring
+---- Minecraft Crash Report ----
+// I'm sorry, Dave.
 
-[18:34:02] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_4:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+Time: 2026-12-26 18:38:22
+Description: Unexpected error
 
-[18:34:02] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_9:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+java.lang.IndexOutOfBoundsException: Index 480 out of bounds for length 4
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+	at java.base/java.util.Objects.checkIndex(Objects.java:365)
+	at java.base/java.util.ArrayList.get(ArrayList.java:428)
+	at knot//net.vulkanmod.vulkan.framebuffer.SwapChain.getColorAttachment(SwapChain.java:323)
+	at knot//net.vulkanmod.vulkan.pass.DefaultMainPass.begin(DefaultMainPass.java:90)
+	at knot//net.vulkanmod.vulkan.Renderer.beginMainRenderPass(Renderer.java:308)
+	at knot//net.vulkanmod.vulkan.Renderer.beginFrame(Renderer.java:289)
+	at knot//net.minecraft.client.Minecraft.handler$iia000$vulkanmod$preFrameOps(Minecraft.java:40381)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.mixinextras$bridge$runTick$498(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.wrapOperation$bha000$cactus$onTick(Minecraft.java:10226)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:991)
+	at knot//net.minecraft.client.main.Main.main(Main.java:248)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
 
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:dark_oak_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fsmm:block/atm:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
 
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:pale_oak_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:spruce_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:cherry_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_0:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
 
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:pale_oak_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:block/asphalt_11:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+	at java.base/java.util.Objects.checkIndex(Objects.java:365)
+	at java.base/java.util.ArrayList.get(ArrayList.java:428)
+	at knot//net.vulkanmod.vulkan.framebuffer.SwapChain.getColorAttachment(SwapChain.java:323)
+	at knot//net.vulkanmod.vulkan.pass.DefaultMainPass.begin(DefaultMainPass.java:90)
+	at knot//net.vulkanmod.vulkan.Renderer.beginMainRenderPass(Renderer.java:308)
+	at knot//net.vulkanmod.vulkan.Renderer.beginFrame(Renderer.java:289)
+	at knot//net.minecraft.client.Minecraft.handler$iia000$vulkanmod$preFrameOps(Minecraft.java:40381)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java)
 
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:spruce_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:acacia_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:jungle_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:birch_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_8:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+-- Uptime --
+Details:
+	JVM uptime: 35.442s
+	Wall uptime: 23.776s
+	High-res time: 6.011s
+	Client ticks: 10 ticks / 0.500s
+Stacktrace:
+	at knot//net.minecraft.client.Minecraft.fillReport(Minecraft.java:2529)
+	at knot//net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:1047)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:1015)
+	at knot//net.minecraft.client.main.Main.main(Main.java:248)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
 
-[18:34:03] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:mangrove_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:jungle_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:warped_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:oak_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:03] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:spruce_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:birch_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:cherry_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:block/asphalt_13:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: No
+	Packs: tacz_resources, vanilla, anthology, aperture, badoptimizations, balm, betterbiomeblend, blockus, bookshelf, buildcraftunofficial, c2me, cactus, cameraoverhaul, capes, cardinal-components-base, cardinal-components-block, cardinal-components-entity, carminite-lib, chisel, cloth-config, colossalchests, com_dannyboythomas_hole_filler_mod_common, comforts, conditional-mixin, creativecore, croptopia, cryonicconfig, cyclopscore, debugify, drones, dummmmmmy, dynamic_fps, dynamic_fps_common, entityculling, epherolib, exordium, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, fadeless, fairylights, fancymenu, fastquit, fcl, forgeconfigapiport, fsmm, fsmmshop, fvtm, fzzy_config, gravestones, herbcraft, herbcraft_cuisine, hole_filler_mod, immediatelyfast, immersive_aircraft, ironchest, itemphysic, kiwi, krypton, ksyxis, kuma_api, litematica, lithium, magicmirror, malilib, mca, mcef-modern, mcwbridges, mcwdoors, mcwfences, mcwfurnitures, mcwroofs, mcwstairs, mcwwindows, midnightlib, modernfix, modmenu, moonlight, moreculling, morph, movingelevators, mutantmonsters, nochatreports, not-enough-vulkan, org_apache_commons_commons-math3, owo, particlerain, patchouli, placeholder-api, pneumonocore, portal_gun, potionring, replaymod, rubies, scalablelux, secretroomsmod, securitycraft, shogi, simplelocks, spectrelib, stacksize, storagedrawers, supermartijn642corelib, tacz, tastyvanilla, trender, trinkets_updated, trmt, twilightforest, utility-golems, vmp, vulkanmod, waystones, worldedit, wrnzoom, yet_another_config_lib_v3, yo_hooks, yo_telemetry, zconfig, zfastnoise, zoomify, moonlight:merged_pack, replaymod_lang
 
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_15:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+-- System Details --
+Details:
+	Minecraft Version: 26.1.2
+	Minecraft Version ID: 26.1.2
+	Operating System: Linux (amd64) version 7.0.0-1021-aws
+	Java Version: 25.0.5.1, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 292329368 bytes (278 MiB) / 1365245952 bytes (1302 MiB) up to 4294967296 bytes (4096 MiB)
+	Memory (heap): init: 246MiB, used: 1020MiB, committed: 1302MiB, max: 4096MiB
+	Memory (non-head): init: 007MiB, used: 341MiB, committed: 345MiB, max: 000MiB
+	CPUs: 4
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Xeon(R) 6975P-C
+	Identifier: Intel64 Family 6 Model 173 Stepping 1
+	Microarchitecture: unknown
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 2
+	Number of logical CPUs: 4
+	Graphics card #0 name: 82371AB/EB/MB PIIX4 ACPI
+	Graphics card #0 vendor: Intel Corporation (0x8086)
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: 0x7113
+	Graphics card #0 versionInfo: unknown
+	Graphics card #1 name: Device
+	Graphics card #1 vendor: Amazon.com, Inc. (0x1d0f)
+	Graphics card #1 VRAM (MiB): 4.00
+	Graphics card #1 deviceId: 0x1111
+	Graphics card #1 versionInfo: unknown
+	Virtual memory max (MiB): 10922.34
+	Virtual memory used (MiB): 3719.98
+	Swap memory total (MiB): 3072.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): available: 90077.29, total: 147813.48
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): available: 90077.29, total: 147813.48
+	Space in storage for io.netty.native.workdir (MiB): available: 90077.29, total: 147813.48
+	Space in storage for java.io.tmpdir (MiB): available: 90077.29, total: 147813.48
+	Space in storage for workdir (MiB): available: 90077.29, total: 147813.48
+	JVM Flags: 5 total; -Xmx4G -XX:+UseG1GC -XX:-CreateCoredumpOnCrash -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics
+	Debug Flags: 0 total; 
+	Fabric Mods: 
+		anthology: Anthology 1.2.1+26.1-fabric
+		aperture: Aperture 1.1.0
+		architectury: Architectury 20.2.21
+		athena: Athena 4.7.3
+		badoptimizations: BadOptimizations 2.4.1
+		balm: Balm 26.1.2.16
+			kuma_api: KumaAPI 26.1.2.4
+		betterbiomeblend: Better Biome Blend 1.4.2
+		blockus: Blockus 2.16.10+26.1.2
+		bookshelf: Bookshelf 26.1.2.15
+		buildcraftunofficial: BuildCraft Redux 2026.5.1
+			common-protection-api: Common Protection API 2.0.0
+		c2me: Concurrent Chunk Management Engine 0.4.0-alpha.0.65+26.1.2
+			c2me-base: Concurrent Chunk Management Engine (Base) 0.4.0-alpha.0.65+26.1.2
+			c2me-client-uncapvd: Concurrent Chunk Management Engine (Client/Uncap View Distance) 0.4.0-alpha.0.65+26.1.2
+			c2me-fixes-chunkio-threading-issues: Concurrent Chunk Management Engine (Fixes/Chunk IO/Threading Issues) 0.4.0-alpha.0.65+26.1.2
+			c2me-fixes-general-threading-issues: Concurrent Chunk Management Engine (Fixes/General/Threading Issues) 0.4.0-alpha.0.65+26.1.2
+			c2me-fixes-worldgen-threading-issues: Concurrent Chunk Management Engine (Fixes/WorldGen/Threading Issues) 0.4.0-alpha.0.65+26.1.2
+			c2me-fixes-worldgen-vanilla-bugs: Concurrent Chunk Management Engine (Fixes/WorldGen/Vanilla Bugs) 0.4.0-alpha.0.65+26.1.2
+			c2me-notickvd: Concurrent Chunk Management Engine (No Tick View Distance) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-allocs: Concurrent Chunk Management Engine (Optimizations/Memory Allocations) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-chunkio: Concurrent Chunk Management Engine (Optimizations/Chunk IO) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-dfc: Concurrent Chunk Management Engine (Optimizations/Density Function Compiler) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-math: Concurrent Chunk Management Engine (Optimizations/Math) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-natives-math: Concurrent Chunk Management Engine (Optimizations/Natives Math) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-scheduling: Concurrent Chunk Management Engine (Optimizations/Scheduling) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-worldgen-general: Concurrent Chunk Management Engine (Optimizations/General WorldGen) 0.4.0-alpha.0.65+26.1.2
+			c2me-opts-worldgen-vanilla: Concurrent Chunk Management Engine (Optimizations/Vanilla WorldGen) 0.4.0-alpha.0.65+26.1.2
+			c2me-rewrites-chunk-serializer: Concurrent Chunk Management Engine (Rewrites/Chunk Serializer) 0.4.0-alpha.0.65+26.1.2
+			c2me-rewrites-chunk-system: Concurrent Chunk Management Engine (Rewrites/Chunk System) 0.4.0-alpha.0.65+26.1.2
+			c2me-rewrites-chunkio: Concurrent Chunk Management Engine (Rewrites/Chunk IO) 0.4.0-alpha.0.65+26.1.2
+			c2me-server-utils: Concurrent Chunk Management Engine (Server Utils) 0.4.0-alpha.0.65+26.1.2
+			c2me-threading-lighting: Concurrent Chunk Management Engine (Threading/Lighting) 0.4.0-alpha.0.65+26.1.2
+			com_github_ben-manes_caffeine_caffeine: caffeine 3.2.1
+			com_ibm_async_asyncutil: asyncutil 0.1.0
+			io_reactivex_rxjava3_rxjava: rxjava 3.1.12
+			net_objecthunter_exp4j: exp4j 0.4.8
+			org_jctools_jctools-core: jctools-core 4.0.5
+			org_reactivestreams_reactive-streams: reactive-streams 1.0.4
+		cactus: Cactus 0.16.1
+			com_ibasco_gifreader_gif-reader: gif-reader 1.1.0
+			org_java-websocket_java-websocket: Java-WebSocket 1.5.5
+		cameraoverhaul: CameraOverhaul 2.1.2-fabric+mc.26.1-26.1.2
+		capes: Capes 1.5.11+26.1
+		chisel: Chisel Refabricated 2.3.0+mc26.1.2
+		cloth-config: Cloth Config v26.1 26.1.154
+			cloth-basic-math: cloth-basic-math 0.6.1
+		clumps: Clumps 26.1.2.1
+		colossalchests: ColossalChests 1.9.1-626
+		comforts: Comforts 15.0.0+26.1.2
+			spectrelib: SpectreLib 0.21.0+26.1.2
+				com_electronwill_night-config_core: core 3.8.4
+				com_electronwill_night-config_toml: toml 3.8.4
+		creativecore: CreativeCore 2.14.16
+			net_neoforged_bus: bus 7.2.0
+		croptopia: Croptopia 4.4.0
+		cryonicconfig: Cryonic Config 1.0.1+mc26.1.2
+		cyclopscore: Cyclops Core 1.32.0
+		debugify: Debugify 26.1.2.3
+		drones: Modular Drones 1.3.2
+		dummmmmmy: MmmMmmMmmMmm 26.1.2-3.0.1
+		dynamic_fps: Dynamic FPS 3.11.7
+			dynamic_fps_common: Dynamic FPS Common 3.11.7
+			net_lostluma_battery: battery 2.1.0
+		entityculling: EntityCulling 1.11.3
+			transition: TRansition 1.0.26
+			trender: TRender 1.0.17
+		epherolib: EpheroLib 1.3.0
+		exordium: Exordium 2.1.1
+		fabric-api: Fabric API 0.155.3+26.1.2
+			fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 2.0.12+d5a053b64c
+			fabric-biome-api-v1: Fabric Biome API (v1) 18.0.5+2fa62b4e4c
+			fabric-block-api-v1: Fabric Block API (v1) 3.0.2+ec56b6014c
+			fabric-block-getter-api-v2: Fabric BlockGetter API (v2) 2.0.6+ec56b6014c
+			fabric-command-api-v2: Fabric Command API (v2) 3.0.5+e2bdee784c
+			fabric-content-registries-v0: Fabric Content Registries (v0) 11.3.1+af8a297c4c
+			fabric-convention-tags-v2: Fabric Convention Tags (v2) 4.6.2+4f11f7994c
+			fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 1.0.3+9f78a5a84c
+			fabric-creative-tab-api-v1: Fabric Creative Tab API (v1) 5.0.12+a981f2874c
+			fabric-data-attachment-api-v1: Fabric Data Attachment API (v1) 2.2.10+44a0bd1d4c
+			fabric-data-generation-api-v1: Fabric Data Generation API (v1) 24.3.4+cda368334c
+			fabric-debug-api-v1: Fabric Debug API (v1) 1.0.1+c792624d4c
+			fabric-dimensions-v1: Fabric Dimensions API (v1) 5.1.7+ad343a8d4c
+			fabric-entity-events-v1: Fabric Entity Events (v1) 5.0.2+e2bdee784c
+			fabric-events-interaction-v0: Fabric Events Interaction (v0) 5.2.3+07b380be4c
+			fabric-game-rule-api-v1: Fabric Game Rule API (v1) 4.0.5+d871b99e4c
+			fabric-item-api-v1: Fabric Item API (v1) 14.3.0+6d1aaa724c
+			fabric-key-mapping-api-v1: Fabric Key Mapping API (v1) 2.0.4+e2bdee784c
+			fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 4.1.1+df84eb3d4c
+			fabric-loot-api-v3: Fabric Loot API (v3) 3.0.12+00a1fba64c
+			fabric-menu-api-v1: Fabric Menu API (v1) 2.0.15+d871b99e4c
+			fabric-message-api-v1: Fabric Message API (v1) 7.0.5+dae8ce3e4c
+			fabric-model-loading-api-v1: Fabric Model Loading API (v1) 8.0.11+c80601bb4c
+			fabric-networking-api-v1: Fabric Networking API (v1) 6.3.2+a217cccf4c
+			fabric-object-builder-api-v1: Fabric Object Builder API (v1) 23.1.1+abb459f14c
+			fabric-particles-v1: Fabric Particles (v1) 5.0.16+b61fef434c
+			fabric-permission-api-v1: Fabric Permission API (v1) 1.0.3+5730ecca4c
+			fabric-recipe-api-v1: Fabric Recipe API (v1) 9.0.17+be4b75ae4c
+			fabric-registry-sync-v0: Fabric Registry Sync (v0) 7.1.1+2fa62b4e4c
+			fabric-renderer-api-v1: Fabric Renderer API (v1) 13.0.8+c80601bb4c
+			fabric-renderer-indigo: Fabric Renderer - Indigo 8.1.5+1403e82c4c
+			fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 6.0.1+d871b99e4c
+			fabric-rendering-v1: Fabric Rendering (v1) 23.3.1+e9207d814c
+			fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 6.1.0+83dd0ba34c
+			fabric-resource-loader-v1: Fabric Resource Loader (v1) 2.0.10+7c44c7324c
+			fabric-screen-api-v1: Fabric Screen API (v1) 5.1.0+981dd9b24c
+			fabric-serialization-api-v1: Fabric Serialization API (v1) 2.0.3+11a26f314c
+			fabric-sound-api-v1: Fabric Sound API (v1) 2.0.4+11a26f314c
+			fabric-tag-api-v1: Fabric Tag API (v1) 2.1.1+371cf5db4c
+			fabric-transfer-api-v1: Fabric Transfer API (v1) 8.0.6+357ea7334c
+			fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 8.1.3+3ff549fb4c
+		fabric-language-kotlin: Fabric Language Kotlin 1.14.2+kotlin.2.4.21
+			org_jetbrains_kotlin_kotlin-reflect: kotlin-reflect 2.4.21
+			org_jetbrains_kotlin_kotlin-stdlib: kotlin-stdlib 2.4.21
+			org_jetbrains_kotlin_kotlin-stdlib-jdk7: kotlin-stdlib-jdk7 2.4.21
+			org_jetbrains_kotlin_kotlin-stdlib-jdk8: kotlin-stdlib-jdk8 2.4.21
+			org_jetbrains_kotlinx_atomicfu-jvm: atomicfu-jvm 0.33.0
+			org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm: kotlinx-coroutines-core-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-coroutines-jdk8: kotlinx-coroutines-jdk8 1.11.0
+			org_jetbrains_kotlinx_kotlinx-datetime-jvm: kotlinx-datetime-jvm 0.8.0
+			org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm: kotlinx-io-bytestring-jvm 0.9.1
+			org_jetbrains_kotlinx_kotlinx-io-core-jvm: kotlinx-io-core-jvm 0.9.1
+			org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm: kotlinx-serialization-cbor-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-serialization-core-jvm: kotlinx-serialization-core-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-serialization-json-jvm: kotlinx-serialization-json-jvm 1.11.0
+		fabricloader: Fabric Loader 0.20.1
+			mixinextras: MixinExtras 0.5.5
+		fadeless: Fadeless 2.0.8-26.1
+			midnightlib: MidnightLib 1.9.2
+		fairylights: Fairy Lights 1.2.5
+			cardinal-components-base: Cardinal Components API (base) 8.0.1
+			cardinal-components-block: Cardinal Components API (blocks) 8.0.1
+			cardinal-components-entity: Cardinal Components API (entities) 8.0.1
+		fakename: Fakename 1.6
+		fancymenu: FancyMenu 3.11.2
+		fastipping: Fast IP Ping 1.0.12
+		fastquit: FastQuit 3.1.4+mc26.1.x
+		fcl: Fexcraft Common Library 26.1.13
+		ferritecore: FerriteCore 9.0.0
+		forgeconfigapiport: Forge Config API Port 26.1.5
+		fsmm: Fex's Small Money Mod 3.2.1
+		fsmmshop: FSMM Shop Block 2.2.0
+		fvtm: Fex's Vehicle & Transportation Mod 4.26.1.14
+		fzzy_config: Fzzy Config 0.7.7+26.1
+			blue_endless_jankson: jankson 1.2.3
+			fabric-permissions-api-v0: fabric-permissions-api 0.7.0
+			net_peanuuutz_tomlkt_tomlkt-jvm: tomlkt-jvm 0.3.7
+		geckolib: GeckoLib 5 5.5.3
+		gravestones: Gravestones 1.4.3
+		herbcraft: Herbcraft | 百草可食 1.1.4
+		herbcraft_cuisine: Herbcraft: Cuisine | 百草可食：膳房分册 1.1.3
+		hole_filler_mod: Hole Filler Mod 1.3.4
+			com_dannyboythomas_hole_filler_mod_common: common 1.3.4
+		immediatelyfast: ImmediatelyFast 1.15.4+26.1
+			net_lenni0451_reflect: Reflect 1.6.2
+		immersive_aircraft: Immersive Aircraft 1.7.0+26.1.2
+			org_mariuszgromada_math_mathparser_org-mxparser: MathParser.org-mXparser 5.2.1
+		ironchest: Iron Chests 2.0.6
+		itemphysic: ItemPhysic 1.8.15
+		java: OpenJDK 64-Bit Server VM 25
+		kiwi: Kiwi Library 26.0.22+fabric
+		konkrete: Konkrete 1.10.2
+		krypton: Krypton 0.3.0
+			com_velocitypowered_velocity-native: velocity-native 3.4.0-SNAPSHOT
+		ksyxis: Ksyxis 1.4.6
+		litematica: Litematica 0.27.15
+			conditional-mixin: conditional mixin 0.6.4
+		lithium: Lithium 0.24.7+mc26.1.2
+		magicmirror: MagicMirror 1.2.3
+		malilib: MaLiLib 0.28.13
+		mca: Minecraft Comes Alive 8.2.3+26.1.2
+		mcef-modern: MCEF Modern 0.3.2+mc26.1.jcef143.0.14
+			me_friwi_jcef-api: jcef-api jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193
+			me_friwi_jcefmaven: jcefmaven 143.0.14
+		mcwbridges: Macaw's Bridges 3.1.2
+		mcwdoors: Macaw's Doors 1.1.5
+		mcwfences: Macaw's Fences and Walls 1.2.1
+		mcwfurnitures: Macaw's Furniture 3.4.2
+		mcwroofs: Macaw's Roofs 2.3.2
+		mcwstairs: Macaw's Stairs and Balconies 1.0.2
+		mcwwindows: Macaw's Windows 2.4.2
+		melody: Melody 1.0.16
+		minecraft: Minecraft 26.1.2
+		modernfix: ModernFix 5.27.19-build.1
+		modmenu: Mod Menu 18.0.2
+		moonlight: Moonlight Lib 26.1.2-4.4.5
+			codecui: CodecUI 26.1.2-1.4.7
+			dev_ryanhcode_sable-companion_sable-companion-common-1_21_1: sable-companion-common-1.21.1 1.6.0
+		moreculling: More Culling 1.7.3
+		morph: Morph 1.3.14
+		mousetweaks: Mouse Tweaks 2.31
+		movingelevators: Moving Elevators 1.4.14
+		mutantmonsters: Mutant Monsters 26.1.5
+		nochatreports: No Chat Reports 26.1-v2.19.0
+		not-enough-vulkan: Not Enough Vulkan 1.6.2+mc26.1.1
+			mixinsquared: MixinSquared 0.3.7-beta.2
+		owo: oωo 0.13.1+26.1
+			com_github_kdl-org_kdl4j: kdl4j 1.0.1
+			io_wispforest_endec: endec 0.1.12
+			io_wispforest_endec_gson: gson 0.1.7
+			io_wispforest_endec_jankson: jankson 0.1.7
+			io_wispforest_endec_netty: netty 0.1.6
+		packetfixer: Packet Fixer 3.3.5
+		particlerain: Particle Rain 4.0.5
+		patchouli: Patchouli 26.1-94
+			fiber: fiber 0.23.0-2
+		placeholder-api: Placeholder API 3.0.0+26.1
+		pneumonocore: PneumonoCore 1.3.1
+		portal_gun: Portal Gun 1.0.2
+		potionring: Potion Ring 26.1-2.0
+		puzzleslib: Puzzles Lib 26.1.16
+		replaymod: Replay Mod 26.1-2.6.28
+		rubies: Rubies 1.0.0
+		scalablelux: ScalableLux 0.3.0-alpha.0.2+26.1.2
+		secretroomsmod: Secret Rooms Rehidden 1.0.1
+		securitycraft: SecurityCraft 0.7.3
+		shogi: Shogi 26.1.2.12
+			shogi_api: Shogi API 26.1.2.12
+		simplelocks: Simple Locks 1.0.0
+		stacksize: StackSize 1.4.1
+		storagedrawers: Storage Drawers 26.1.0.2
+		supermartijn642configlib: SuperMartijn642's Config Library 1.1.8+a
+		supermartijn642corelib: SuperMartijn642's Core Lib 1.1.30
+		tacz: [UNOFFICIAL] TaCZ Refabricated (26.1.2 R1) 1.2.0+fabric.26.1.2.R1
+			com_github_figuramc_luaj_luaj-core: luaj-core 3.0.8-figura
+			com_github_figuramc_luaj_luaj-jse: luaj-jse 3.0.8-figura
+			com_maydaymemory_mae: mae 1.1.1
+			org_apache_bcel_bcel: bcel 6.6.1
+			org_apache_commons_commons-math3: commons-math3 3.6.1
+		tastyvanilla: TastyVanilla 2.2
+		trinkets_updated: Trinkets Updated 4.0.1+26.1
+			yumi_mc_core: Yumi Minecraft Libraries: Foundation 1.0.1+26.1
+				yumi_commons_collections: Yumi Commons: Collections 2.0.0
+				yumi_commons_core: Yumi Commons: Core 2.0.0
+				yumi_commons_event: Yumi Commons: Event 2.0.0
+		trmt: TRMT 0.6-26.1.x-fabric
+		twilightforest: The Twilight Forest 4.9.855
+			carminite-lib: Carminite Lib 4.9.855
+		utility-golems: Utility Golems 1.4.3-fix
+		vmp: Very Many Players 0.2.0+beta.7.234+26.1.2
+		vulkanmod: VulkanMod 0.6.8+26.1.2
+			fabric-api-base: Fabric API Base 2.0.3+ece063234c
+			fabric-resource-loader-v0: Fabric Resource Loader (v0) 3.3.17+4fc5413f4c
+			org_lwjgl_lwjgl-shaderc: lwjgl-shaderc 3.4.1
+			org_lwjgl_lwjgl-shaderc_natives-linux: lwjgl-shaderc 3.4.1
+			org_lwjgl_lwjgl-shaderc_natives-macos: lwjgl-shaderc 3.4.1
+			org_lwjgl_lwjgl-shaderc_natives-macos-arm64: lwjgl-shaderc 3.4.1
+			org_lwjgl_lwjgl-shaderc_natives-windows: lwjgl-shaderc 3.4.1
+			org_lwjgl_lwjgl-vma: lwjgl-vma 3.4.1
+			org_lwjgl_lwjgl-vma_natives-linux: lwjgl-vma 3.4.1
+			org_lwjgl_lwjgl-vma_natives-macos: lwjgl-vma 3.4.1
+			org_lwjgl_lwjgl-vma_natives-macos-arm64: lwjgl-vma 3.4.1
+			org_lwjgl_lwjgl-vma_natives-windows: lwjgl-vma 3.4.1
+			org_lwjgl_lwjgl-vulkan: lwjgl-vulkan 3.4.1
+			org_lwjgl_lwjgl-vulkan_natives-macos: lwjgl-vulkan 3.4.1
+			org_lwjgl_lwjgl-vulkan_natives-macos-arm64: lwjgl-vulkan 3.4.1
+		waystones: Waystones 26.1.2.19
+		worldedit: WorldEdit 7.4.3+7515-78babeb
+			worldeditcui_protocol: WorldEditCUI Protocol (Fabric) 4.0.3
+		wrnzoom: wrnzoom 1.0-SNAPSHOT
+		yet_another_config_lib_v3: YetAnotherConfigLib 3.9.7+26.1-fabric
+			com_twelvemonkeys_common_common-image: common-image 3.12.0
+			com_twelvemonkeys_common_common-io: common-io 3.12.0
+			com_twelvemonkeys_common_common-lang: common-lang 3.12.0
+			com_twelvemonkeys_imageio_imageio-core: imageio-core 3.12.0
+			com_twelvemonkeys_imageio_imageio-metadata: imageio-metadata 3.12.0
+			com_twelvemonkeys_imageio_imageio-webp: imageio-webp 3.12.0
+			org_quiltmc_parsers_gson: gson 0.2.1
+			org_quiltmc_parsers_json: json 0.2.1
+		yo_hooks: Yori3o's Grappling Hooks 5.5.0
+			yo_telemetry: Yori3o's Telemetry 1.0.0
+		zconfig: ZConfig 1.0.0+26.x
+		zfastnoise: Fast Noise 1.1.1+26.1
+			zfastnoise-ocl: Fast Noise Ocl Integration 1.0.0-beta.1+26.1
+		zoomify: Zoomify 2.17.0+mc26.1.2
+	Yumi MC Core: 1.0.1+26.1
+	Launched Version: fabric-loader-0.20.1-26.1.2
+	Launcher name: minecraft-launcher-lib
+	Backend library: LWJGL version 3.4.1-snapshot
+	Backend API: Vulkan 1.4.354, Mesa
+	Window size: 854x480
+	GFLW Platform: x11
+	Render Extensions: 
+	GL debug messages: <debugging unavailable>
+	Is Modded: Definitely; Client brand changed to 'cactus-0.16.1:26.1.2'
+	Universe: 400921fb54442d18
+	Type: Client
+	Transparency: regular
+	Render Distance: 12/12 chunks
+	Resource Packs: tacz_resources, vanilla, anthology, aperture, badoptimizations, balm (incompatible), betterbiomeblend (incompatible), blockus, bookshelf, buildcraftunofficial, c2me, cactus, cameraoverhaul, capes, cardinal-components-base, cardinal-components-block, cardinal-components-entity, carminite-lib, chisel, cloth-config, colossalchests (incompatible), com_dannyboythomas_hole_filler_mod_common, comforts (incompatible), conditional-mixin, creativecore, croptopia (incompatible), cryonicconfig, cyclopscore (incompatible), debugify, drones, dummmmmmy, dynamic_fps, dynamic_fps_common, entityculling, epherolib (incompatible), exordium, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, fadeless, fairylights, fancymenu (incompatible), fastquit, fcl, forgeconfigapiport (incompatible), fsmm, fsmmshop (incompatible), fvtm, fzzy_config, gravestones, herbcraft, herbcraft_cuisine, hole_filler_mod, immediatelyfast, immersive_aircraft, ironchest, itemphysic, kiwi (incompatible), krypton, ksyxis (incompatible), kuma_api (incompatible), litematica, lithium, magicmirror, malilib, mca (incompatible), mcef-modern, mcwbridges (incompatible), mcwdoors (incompatible), mcwfences (incompatible), mcwfurnitures (incompatible), mcwroofs (incompatible), mcwstairs (incompatible), mcwwindows (incompatible), midnightlib, modernfix (incompatible), modmenu, moonlight, moreculling, morph (incompatible), movingelevators, mutantmonsters (incompatible), nochatreports, not-enough-vulkan, org_apache_commons_commons-math3, owo, particlerain (incompatible), patchouli (incompatible), placeholder-api, pneumonocore, portal_gun, potionring, replaymod (incompatible), rubies, scalablelux, secretroomsmod, securitycraft, shogi (incompatible), simplelocks, spectrelib (incompatible), stacksize, storagedrawers, supermartijn642corelib, tacz, tastyvanilla, trender, trinkets_updated, trmt, twilightforest, utility-golems, vmp, vulkanmod, waystones (incompatible), worldedit (incompatible), wrnzoom, yet_another_config_lib_v3 (incompatible), yo_hooks, yo_telemetry, zconfig, zfastnoise, zoomify, moonlight:merged_pack
+	Sound Cache: 0 bytes in 0 buffers
+	Current Language: en_us
+	Locale: en
+	System encoding: UTF-8
+	File encoding: UTF-8
+	CPU: 4x Intel(R) Xeon(R) 6975P-C
 
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:acacia_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:dark_oak_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:acacia_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:block/asphalt_14:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
+ -- VulkanMod Device Report --
+	Device: llvmpipe (LLVM 22.1.2, 256 bits)
+		Vulkan Version: 1.4.354
+		All required extensions are supported
 
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:block/asphalt_12:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:cherry_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:crimson_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:spruce_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:oak_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:crimson_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:cherry_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:crimson_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:block/asphalt_5:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:mangrove_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:block/asphalt_1:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:block/asphalt_2:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:birch_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:jungle_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:warped_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:block/asphalt_6:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:mangrove_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_3:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:pale_oak_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:jungle_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:oak_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:mangrove_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:warped_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:birch_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:dark_oak_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=false,north=true,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_10:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:pale_oak_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:acacia_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:crimson_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:04] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:warped_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:oak_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=false,north=false,south=false,west=true]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unable to bake model: 'Block{mcwfurnitures:dark_oak_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=true,north=false,south=false,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-0/WARN]: Unresolved texture references in fvtm:block/asphalt_7:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-0/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unable to bake model: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=false,north=false,south=true,west=false]': java.lang.IllegalArgumentException: Cannot compute translucency out of bounds: [0, 5, 7, 17] in 16x16 image
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fsmm:item/atm:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_0:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_6:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_5:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_8:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_7:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_2:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_1:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_4:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_3:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-2/WARN]: Unresolved texture references in fvtm:item/asphalt_9:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:item/asphalt_10:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:item/asphalt_11:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:item/asphalt_12:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:item/asphalt_13:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:item/asphalt_14:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:05] [Worker-ResourceReload-1/WARN]: Unresolved texture references in fvtm:item/asphalt_15:
-	#west-> #all
-	#up-> #all
-	#north-> #all
-	#east-> #all
-	#south-> #all
-	#down-> #all
-
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing textures in model mcwwindows:item/window_bar:
-    mcwwindows:item/window_bar
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing textures in model securitycraft:block/reinforced_chain:
-    minecraft:block/chain
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing textures in model securitycraft:item/reinforced_chain:
-    minecraft:item/chain
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:item/reinforced_bamboo_fence:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_bamboo_fence_side_west:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_empty_slot_top_mid:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_empty_slot_bottom_left:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_occupied_slot_bottom_right:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_bamboo_fence_side_north:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_occupied_slot_top_right:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_occupied_slot_top_left:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_empty_slot_bottom_mid:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model storagedrawers:block/full_drawers_hopper:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_empty_slot_top_right:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_bamboo_fence_side_east:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model mcwwindows:block/gothic/iron_bars:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_occupied_slot_bottom_left:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_bamboo_fence_side_south:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model minecraft:builtin/generated:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_empty_slot_top_left:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_empty_slot_bottom_right:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_occupied_slot_top_mid:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing texture references in model securitycraft:block/reinforced_chiseled_bookshelf_occupied_slot_bottom_mid:
-    particle
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{anthology:turning_slab_collision}[orphaned=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{anthology:turning_slab_collision}[orphaned=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fcl:crafting}[facing=north]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fcl:crafting}[facing=east]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fcl:crafting}[facing=south]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fcl:crafting}[facing=west]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:constructor}[facing=north]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:constructor}[facing=east]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:constructor}[facing=south]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:constructor}[facing=west]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:fuel_filler}[facing=north]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:fuel_filler}[facing=east]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:fuel_filler}[facing=south]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{fvtm:fuel_filler}[facing=west]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:oak_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:oak_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:oak_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:oak_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:birch_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:birch_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:birch_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:birch_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:spruce_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:spruce_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:spruce_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:spruce_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:jungle_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:jungle_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:jungle_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:jungle_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:acacia_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:acacia_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:acacia_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:acacia_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:dark_oak_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:dark_oak_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:dark_oak_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:dark_oak_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:crimson_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:crimson_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:crimson_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:crimson_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:warped_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:warped_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:warped_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:warped_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:mangrove_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:mangrove_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:mangrove_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:mangrove_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_oak_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_birch_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_spruce_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_jungle_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_acacia_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_dark_oak_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_crimson_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_warped_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_mangrove_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:cherry_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:cherry_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:cherry_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:cherry_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_cherry_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:pale_oak_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:pale_oak_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:pale_oak_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:pale_oak_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=true,north=false,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=false,north=true,south=false,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=false,north=false,south=true,west=false]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{mcwfurnitures:stripped_pale_oak_glass_table}[east=false,north=false,south=false,west=true]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=0]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=1]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=2]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=3]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=4]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=5]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=6]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=7]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=8]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=9]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=10]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=11]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=12]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=13]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=14]'
-[18:34:06] [Worker-ResourceReload-1/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=15]'
-[18:34:06] [Render thread/INFO]: Loaded hand overrides for 10 mob(s)
-[18:34:07] [Render thread/INFO]: 332581 cache(s) were cleared!
-[18:34:09] [Render thread/INFO]: [FANCYMENU] Reloading resources..
-[18:34:09] [Render thread/INFO]: [FANCYMENU] Pre-loading resources..
-[18:34:09] [Render thread/INFO]: Loaded 1 models and 1 animations from resources
-[18:34:09] [Render thread/INFO]: Skipping loading custom particles because no file exists at: config/particlerain/particles.json
-[18:34:09] [Render thread/INFO]: Loaded 16 particles
-[18:34:09] [Render thread/INFO]: BookContentResourceListenerLoader preloaded 1145 jsons
-[18:34:10] [Render thread/INFO]: Loaded codex theme from herbcraft:ui/codex_theme.json
-[18:34:10] [Render thread/INFO]: Loaded nutrition theme from herbcraft:ui/nutrition_theme.json
-[18:34:10] [Render thread/INFO]: [FANCYMENU] Minecraft resource reload: FINISHED
-[18:34:10] [Render thread/INFO]: Canceling Microsoft telemetry
-[18:34:10] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: confirm_screen
-[18:34:10] [Render thread/INFO]: BlockModelCacheSchematic: refreshing model cache
-[18:34:10] [Render thread/WARN]: Game took 62.276 seconds to start
-[18:34:17] [Render thread/INFO]: [CHAT] §7Screenshot saved as 2026-12-26_18.34.17.png!\n§a(Open File) §a(Upload) §a(Copy) §a(View)
+#@!@# Game crashed! Crash report saved to: #@!@# /home/runner/work/sborka/sborka/.launch-test/crash-reports/crash-2026-12-26_18.38.22-client.txt
