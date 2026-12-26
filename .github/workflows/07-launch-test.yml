@@ -117,13 +117,13 @@ jobs:
           git add -A -f test 2>/dev/null || true
           if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
           git commit -m "test(launch): headless launch result + main menu screenshot" || true
-          for i in 1 2 3 4; do
-            git fetch -q origin "$GITHUB_REF_NAME"
-            git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin "$GITHUB_REF_NAME" || true
+            git rebase -q --autostash "origin/$GITHUB_REF_NAME" || git rebase --abort || true
             if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
-            echo "push retry $i"; sleep 6
+            echo "push retry $i"; sleep 10
           done
-          exit 1
+          echo "push failed after retries (artifacts stay in the run artifact)"; exit 0
 
       - uses: actions/upload-artifact@v4
         if: always()

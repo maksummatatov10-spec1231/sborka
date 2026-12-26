@@ -541,12 +541,15 @@ def main() -> int:
             result["reached_menu"] = menu_at is not None
             log(f"screenshot saved: {shot} ({os.path.getsize(shot)} bytes)")
 
-    if proc.poll() is None:
-        proc.terminate()
-        try:
-            proc.wait(timeout=30)
-        except subprocess.TimeoutExpired:
-            proc.kill()
+    try:
+        if proc.poll() is None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=30)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+    except Exception as exc:
+        log(f"shutdown issue: {exc!r}")
 
     # log analysis: how many mods loaded, any incompatibilities
     try:
