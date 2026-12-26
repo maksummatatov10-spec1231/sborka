@@ -1,6 +1,6 @@
 # Проверка кандидатов для 26.1.2/fabric
 
-- проверено: 80, найдено сборок: 30
+- проверено: 104, найдено сборок: 39
 
 | исходный мод | проект | версия |
 |---|---|---|
@@ -75,7 +75,7 @@
 | `content: блоки Chipped` | ❌ no_target_build (`chipped`) | — |
 | `content: декор Beautify` | ❌ no_target_build (`beautify`) | — |
 | `content: еда Farmer's Delight` | ❌ no_target_build (`farmers-delight`) | — |
-| `content: оружие Techguns/Flan's` | ❌ not_found (`point-blank`) | — |
+| `content: оружие Techguns/Flan's` | [[UNOFFICIAL]TaCZ Refabricated](https://modrinth.com/mod/unofficial-tacz-refabricated) | `1.1.8+fabric.26.1.2.R3-hotfix2` |
 | `content: мобы/существа` | ❌ no_target_build (`alexs-mobs`) | — |
 | `content: техника IC2/BuildCraft` | ❌ no_target_build (`create`) | — |
 | `content: кровати/отдых` | ❌ not_found (`console`) | — |
@@ -84,3 +84,27 @@
 | `content: Twilight Forest (поиск)` | [Twilight Forest - Dungeons & Villages](https://modrinth.com/mod/the-twilight-forest-dungeons-villages) | `for-ft-4.9.768-alpha` |
 | `content: мебель Macaw's (проверка)` | [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture) | `3.4.2` |
 | `content: ящики/склад` | ❌ not_found (`Toms Storage`) | — |
+| `content: оружие TaCZ` | ❌ not_found (`tacz`) | — |
+| `content: техника IC2/IE` | ❌ no_target_build (`modern-industrialization`) | — |
+| `content: техника IC2` | ❌ not_found (`tech-reborn`) | — |
+| `content: космос Galacticraft` | ❌ no_target_build (`ad-astra`) | — |
+| `content: еда Pam's/Cuisine` | ❌ not_found (`croptopia`) | — |
+| `content: кемпинг TheCampingMod` | [Comforts](https://modrinth.com/mod/comforts) | `15.0.0+26.1.2` |
+| `content: мобы Mowzie's/NPC` | ❌ no_target_build (`naturalist`) | — |
+| `content: декор блоки Chisel/BlocksAlpha` | [Blockus](https://modrinth.com/mod/blockus) | `2.16.10+26.1.2` |
+| `content: декор блоки` | ❌ not_found (`chipped-blocks`) | — |
+| `content: склад MultiStorage` | ❌ not_found (`expanded-storage`) | — |
+| `content: транспорт SimplePlanes` | [Immersive Aircraft](https://modrinth.com/mod/immersive-aircraft) | `1.7.0+26.1.2` |
+| `content: деревни NPC` | ❌ no_target_build (`guard-villagers`) | — |
+| `opt: потоковая загрузка` | ❌ no_target_build (`threadtweak`) | — |
+| `opt: быстрая загрузка` | ❌ no_target_build (`fastload`) | — |
+| `opt: отложенная загрузка` | ❌ not_found (`lazy-dfu`) | — |
+| `opt: исправление багов` | [Debugify](https://modrinth.com/mod/debugify) | `26.1.2.3` |
+| `opt: утечки памяти` | ❌ no_target_build (`memoryleakfix`) | — |
+| `opt: быстрый выход` | [FastQuit](https://modrinth.com/mod/fastquit) | `3.1.4+mc26.1.x` |
+| `opt: листья` | ❌ no_target_build (`cull-less-leaves`) | — |
+| `opt: блочные сущности` | ❌ not_found (`enhanced-block-entities`) | — |
+| `opt: мгновенный рендер` | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | `1.15.4+26.1-fabric` |
+| `opt: чанки` | [Ksyxis](https://modrinth.com/mod/ksyxis) | `1.4.6` |
+| `opt: рендер` | [Exordium](https://modrinth.com/mod/exordium) | `2.1.1` |
+| `opt: Vulkan дополнение` | ❌ no_target_build (`vulkanmod-extra`) | — |

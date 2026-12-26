@@ -78,5 +78,31 @@ not_found        content: Twilight Forest                     -> twilight-forest
 ok               content: Twilight Forest (поиск)             -> ?twilight forest             for-ft-4.9.768-alpha
 ok               content: мебель Macaw's (проверка)           -> macaws-furniture             3.4.2
 not_found        content: ящики/склад                         -> Toms Storage                 
+ok               content: оружие Techguns/Flan's              -> unofficial-tacz-refabricated 1.1.8+fabric.26.1.2.R3-hotfix2
+not_found        content: оружие TaCZ                         -> tacz                         
+no_target_build  content: техника IC2/IE                      -> modern-industrialization     
+not_found        content: техника IC2                         -> tech-reborn                  
+no_target_build  content: космос Galacticraft                 -> ad-astra                     
+not_found        content: еда Pam's/Cuisine                   -> croptopia                    
+ok               content: кемпинг TheCampingMod               -> comforts                     15.0.0+26.1.2
+no_target_build  content: мобы Mowzie's/NPC                   -> naturalist                   
+ok               content: декор блоки Chisel/BlocksAlpha      -> blockus                      2.16.10+26.1.2
+not_found        content: декор блоки                         -> chipped-blocks               
+not_found        content: склад MultiStorage                  -> expanded-storage             
+ok               content: транспорт SimplePlanes              -> immersive-aircraft           1.7.0+26.1.2
+no_target_build  content: деревни NPC                         -> guard-villagers              
+no_target_build  opt: потоковая загрузка                      -> threadtweak                  
+no_target_build  opt: быстрая загрузка                        -> fastload                     
+not_found        opt: отложенная загрузка                     -> lazy-dfu                     
+ok               opt: исправление багов                       -> debugify                     26.1.2.3
+no_target_build  opt: утечки памяти                           -> memoryleakfix                
+ok               opt: быстрый выход                           -> fastquit                     3.1.4+mc26.1.x
+no_target_build  opt: листья                                  -> cull-less-leaves             
+not_found        opt: блочные сущности                        -> enhanced-block-entities      
+ok               opt: мгновенный рендер                       -> immediatelyfast              1.15.4+26.1-fabric
+ok               opt: чанки                                   -> ksyxis                       1.4.6
+ok               opt: рендер                                  -> exordium                     2.1.1
+ok               opt: Vulkan дополнение                       -> not-enough-vulkan            1.6.2+26.1.1
+no_target_build  opt: Vulkan дополнение                       -> vulkanmod-extra              
 
-ok=30 / 80
+ok=39 / 104

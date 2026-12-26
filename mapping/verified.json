@@ -709,9 +709,20 @@
       "title": "Farmer's Delight"
     },
     "content: оружие Techguns/Flan's": {
-      "spec": "point-blank",
-      "status": "not_found",
-      "query": "point-blank"
+      "spec": "unofficial-tacz-refabricated",
+      "status": "ok",
+      "slug": "unofficial-tacz-refabricated",
+      "title": "[UNOFFICIAL]TaCZ Refabricated",
+      "version_number": "1.1.8+fabric.26.1.2.R3-hotfix2",
+      "filename": "TACZ-Refabricated-26.1.2-1.1.8+fabric.26.1.2.R3-hotfix2.jar",
+      "url": "https://cdn.modrinth.com/data/e2r3OptJ/versions/O8ehoIkL/TACZ-Refabricated-26.1.2-1.1.8%2Bfabric.26.1.2.R3-hotfix2.jar",
+      "size": 58065059,
+      "sha1": "7ebf3d53781db656c6de4ad14576a174fd89c3d1",
+      "sha512": "1d8039521c928abc77308ef6f79d3bdf49613b93c9f731e7e32d0bda0724ffb1c14b4f94b9e942c38f4090c82045892090c0258d188011abf046fb4f8aa3a5b0",
+      "published": "2026-09-14T08:07:55.666372Z",
+      "loaders": [
+        "fabric"
+      ]
     },
     "content: мобы/существа": {
       "spec": "alexs-mobs",
@@ -787,6 +798,229 @@
       "spec": "Toms Storage",
       "status": "not_found",
       "query": "Toms Storage"
+    },
+    "content: оружие TaCZ": {
+      "spec": "tacz",
+      "status": "not_found",
+      "query": "tacz"
+    },
+    "content: техника IC2/IE": {
+      "spec": "modern-industrialization",
+      "status": "no_target_build",
+      "slug": "modern-industrialization",
+      "title": "Modern Industrialization"
+    },
+    "content: техника IC2": {
+      "spec": "tech-reborn",
+      "status": "not_found",
+      "query": "tech-reborn"
+    },
+    "content: космос Galacticraft": {
+      "spec": "ad-astra",
+      "status": "no_target_build",
+      "slug": "ad-astra",
+      "title": "Ad Astra"
+    },
+    "content: еда Pam's/Cuisine": {
+      "spec": "croptopia",
+      "status": "not_found",
+      "query": "croptopia"
+    },
+    "content: кемпинг TheCampingMod": {
+      "spec": "comforts",
+      "status": "ok",
+      "slug": "comforts",
+      "title": "Comforts",
+      "version_number": "15.0.0+26.1.2",
+      "filename": "comforts-fabric-15.0.0+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/51cteKda/comforts-fabric-15.0.0%2B26.1.2.jar",
+      "size": 961535,
+      "sha1": "f9bd0875fede3cd84b4369d859647c6e299e1f6f",
+      "sha512": "c1988a7085b66ebc96fb19bd10b7906e769930efbcd1ae5d02a123653d7b4af20dd68121500db476cdc64d77944c54a96a2c43869df4422b6df6517108893ccf",
+      "published": "2026-06-22T01:57:38.204733Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мобы Mowzie's/NPC": {
+      "spec": "naturalist",
+      "status": "no_target_build",
+      "slug": "naturalist",
+      "title": "Naturalist"
+    },
+    "content: декор блоки Chisel/BlocksAlpha": {
+      "spec": "blockus",
+      "status": "ok",
+      "slug": "blockus",
+      "title": "Blockus",
+      "version_number": "2.16.10+26.1.2",
+      "filename": "blockus-2.16.10+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/mYopywSY/blockus-2.16.10%2B26.1.2.jar",
+      "size": 7230475,
+      "sha1": "dbb37c0ed8fbc739d5638d037911047179422512",
+      "sha512": "abeb36db9b3dd401e305dc5a054027736d1eb290622dc6638d9fd936f5f8c093191070a5aef2143f103d333890dda6e71542fd019d051cd40a67a126358ce937",
+      "published": "2026-12-08T17:20:17.097662Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: декор блоки": {
+      "spec": "chipped-blocks",
+      "status": "not_found",
+      "query": "chipped-blocks"
+    },
+    "content: склад MultiStorage": {
+      "spec": "expanded-storage",
+      "status": "not_found",
+      "query": "expanded-storage"
+    },
+    "content: транспорт SimplePlanes": {
+      "spec": "immersive-aircraft",
+      "status": "ok",
+      "slug": "immersive-aircraft",
+      "title": "Immersive Aircraft",
+      "version_number": "1.7.0+26.1.2",
+      "filename": "immersive_aircraft-fabric-1.7.0+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/9nlykvbr/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+      "size": 2566033,
+      "sha1": "719030872a824640a5c3b1da2e4108c2a55dc041",
+      "sha512": "0beeb0c56166f10eeb97740879a520bac358087affdf66a13876fe22450abffd593e2eccf424d2712b75c9beecd21e3ca176fbcf25b58d50a3a16908107de35f",
+      "published": "2026-10-18T19:27:55.629417Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: деревни NPC": {
+      "spec": "guard-villagers",
+      "status": "no_target_build",
+      "slug": "guard-villagers",
+      "title": "Guard Villagers"
+    },
+    "opt: потоковая загрузка": {
+      "spec": "threadtweak",
+      "status": "no_target_build",
+      "slug": "threadtweak",
+      "title": "ThreadTweak"
+    },
+    "opt: быстрая загрузка": {
+      "spec": "fastload",
+      "status": "no_target_build",
+      "slug": "fastload",
+      "title": "Fastload"
+    },
+    "opt: отложенная загрузка": {
+      "spec": "lazy-dfu",
+      "status": "not_found",
+      "query": "lazy-dfu"
+    },
+    "opt: исправление багов": {
+      "spec": "debugify",
+      "status": "ok",
+      "slug": "debugify",
+      "title": "Debugify",
+      "version_number": "26.1.2.3",
+      "filename": "debugify-26.1.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/XhYY56c0/debugify-26.1.2.3.jar",
+      "size": 367957,
+      "sha1": "ff796bbd70e0538debe80a2e013487b7fefbbf43",
+      "sha512": "14a451a3a14133f6211ed562426571f3f9a804b8b38da0ece0f8cfa513894b7467ec8640c3381e266920206fecc07ea1328d2b6d69237c0102aa45739108f2ca",
+      "published": "2026-09-28T13:01:08.316783Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "opt: утечки памяти": {
+      "spec": "memoryleakfix",
+      "status": "no_target_build",
+      "slug": "memoryleakfix",
+      "title": "Memory Leak Fix"
+    },
+    "opt: быстрый выход": {
+      "spec": "fastquit",
+      "status": "ok",
+      "slug": "fastquit",
+      "title": "FastQuit",
+      "version_number": "3.1.4+mc26.1.x",
+      "filename": "fastquit-3.1.4+mc26.1.x.jar",
+      "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/ly8rADfr/fastquit-3.1.4%2Bmc26.1.x.jar",
+      "size": 61514,
+      "sha1": "51efa22cfe15e4068167cc96da430496afa3ab7e",
+      "sha512": "f56f4a1bd0bdd39ac62f731848d148f8b187da19e70e9b694783af69192b846754b9b3223dd32756f1b69483d573b2a8d3b07c6d6b23ca7d1f42d0411285fbb0",
+      "published": "2026-05-24T06:06:59.815485Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "opt: листья": {
+      "spec": "cull-less-leaves",
+      "status": "no_target_build",
+      "slug": "cull-less-leaves",
+      "title": "Cull Less Leaves"
+    },
+    "opt: блочные сущности": {
+      "spec": "enhanced-block-entities",
+      "status": "not_found",
+      "query": "enhanced-block-entities"
+    },
+    "opt: мгновенный рендер": {
+      "spec": "immediatelyfast",
+      "status": "ok",
+      "slug": "immediatelyfast",
+      "title": "ImmediatelyFast",
+      "version_number": "1.15.4+26.1-fabric",
+      "filename": "ImmediatelyFast-Fabric-1.15.4+26.1.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/5zROBArX/ImmediatelyFast-Fabric-1.15.4%2B26.1.jar",
+      "size": 316342,
+      "sha1": "87bbbd24853f863bcb08cf0424daeb3485797430",
+      "sha512": "8f386e2297e2191810f86b4e36e3ce9e52e8dcf731ea9092d9c543d929950f03bbdfd1035f8d5d2cce4fa7891d0491a48731e9ae509b89e2934989c8e34557a9",
+      "published": "2026-12-14T18:46:53.196228Z",
+      "loaders": [
+        "fabric",
+        "quilt"
+      ]
+    },
+    "opt: чанки": {
+      "spec": "ksyxis",
+      "status": "ok",
+      "slug": "ksyxis",
+      "title": "Ksyxis",
+      "version_number": "1.4.6",
+      "filename": "Ksyxis-1.4.6.jar",
+      "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+      "size": 23873,
+      "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+      "sha512": "1571cd9b15b6733002dd164beab4ad1022fab2c904414b39db6fb609a41c48cca394f1751e5634ebc555795d9bd9dba48c2c280c152d9e0f570795d47a91c1d5",
+      "published": "2026-10-08T21:00:44.344597Z",
+      "loaders": [
+        "fabric",
+        "forge",
+        "legacy-fabric",
+        "neoforge",
+        "ornithe",
+        "quilt"
+      ]
+    },
+    "opt: рендер": {
+      "spec": "exordium",
+      "status": "ok",
+      "slug": "exordium",
+      "title": "Exordium",
+      "version_number": "2.1.1",
+      "filename": "exordium-fabric-2.1.1-mc26.1.jar",
+      "url": "https://cdn.modrinth.com/data/DynYZEae/versions/IK5p5vrB/exordium-fabric-2.1.1-mc26.1.jar",
+      "size": 1585013,
+      "sha1": "d2b6e6e1ed180836780feb7481cf38160f872da6",
+      "sha512": "644356755a91978d6b1ba8ef3d7a533939bb21066f7323a55ae3b42d61e72e11384268da6e6bb01fecb23308c8786905c81ef967a1d134327a9278414f108d61",
+      "published": "2026-04-20T15:02:01.019793Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "opt: Vulkan дополнение": {
+      "spec": "vulkanmod-extra",
+      "status": "no_target_build",
+      "slug": "vulkanmod-extra",
+      "title": "VulkanMod Extra"
     }
   }
 }
