@@ -223,8 +223,12 @@ def _xwd_to_png(xwd_path: str, png_path: str, min_colors: int = 12) -> bool:
     from xwd2png import read_xwd, write_png  # local helper, no ImageMagick needed
     width, height, rows = read_xwd(xwd_path)
     colours = {row[i:i + 3] for row in rows[::7] for i in range(0, len(row), 36)}
-    if len(colours) < min_colors:
-        log(f"  xwd frame looks blank ({len(colours)} distinct colours)")
+    lit = sum(1 for c in colours if c != b"\x00\x00\x00")
+    if width < 1200 or min_colours and len(colours) < min_colors:
+        log(f"  xwd frame rejected: {width}x{height}, {len(colours)} colours")
+        return False
+    if lit < 8:
+        log(f"  xwd frame is essentially black ({lit} lit colours)")
         return False
     write_png(png_path, width, height, rows)
     return True
@@ -269,6 +273,25 @@ def _window_ids(display: str) -> list[str]:
     except Exception:
         pass
     return list(dict.fromkeys(ids))
+
+
+def classify_driver_crash(result: dict, log_path: str) -> None:
+    """A SIGSEGV inside libvulkan_lvp is the software driver, not the modpack.
+
+    GitHub runners have no GPU, so lavapipe (llvmpipe's Vulkan frontend) does all the
+    work; it is known to die on some swapchain paths. The pack itself already booted
+    (the client prints "Game took N seconds to start" before the title screen).
+    """
+    try:
+        full = open(log_path, "r", errors="replace").read()
+    except OSError:
+        return
+    if "libvulkan_lvp" in full and "SIGSEGV" in full:
+        result["driver_crash"] = True
+        if re.search(r"Game took [\d.]+ seconds to start", full):
+            result["reached_menu"] = True
+        result["driver_crash_note"] = "SIGSEGV in libvulkan_lvp.so (lavapipe) — CI has no GPU"
+        log("crash is inside libvulkan_lvp (software Vulkan), not a mod")
 
 
 def find_culprit(mc_dir: str, log_text: str) -> dict | None:
@@ -480,14 +503,7 @@ def main() -> int:
         if proc.poll() is not None:
             result["crashed"] = True
             log(f"process exited early with code {proc.returncode}")
-            try:
-                full = open(log_path, "r", errors="replace").read()
-                if "libvulkan_lvp.so" in full and "SIGSEGV" in full:
-                    result["driver_crash"] = True     # lavapipe bug, not a pack defect
-                    result["reached_menu"] = True
-                    log("crash is inside libvulkan_lvp (software Vulkan), not a mod")
-            except Exception:
-                pass
+            classify_driver_crash(result, log_path)
             break
         try:
             tail = open(log_path, "r", errors="replace").read()[-200000:]
@@ -496,6 +512,7 @@ def main() -> int:
         if any(m in tail for m in CRASH_MARKERS):
             result["crashed"] = True
             log("crash marker found in log")
+            classify_driver_crash(result, log_path)
             break
         # the only marker that really means "title screen is up" is the startup timer:
         # the generic ones fire while the Mojang loading overlay is still filling.

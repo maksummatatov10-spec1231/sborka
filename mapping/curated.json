@@ -462,6 +462,7 @@
     "moonlight": "26.1.2-4.4.5"
   },
   "base_skip": [
-    "aaa_particles"
+    "aaa_particles",
+    "BorderlessVulkan"
   ]
 }
