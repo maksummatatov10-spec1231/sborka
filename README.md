@@ -1,106 +1,134 @@
 # sborka — сборка Компота на Minecraft 26.1.2 (Fabric + Vulkan)
 
-Репозиторий переносит неофициальную сборку модов Компота на актуальную версию игры
-**26.1.2** с Fabric-загрузчиком и **Vulkan-рендером**, за основу оптимизации взят модпак
+Перенос неофициальной сборки модов Компота на актуальную версию игры **26.1.2**
+с Fabric-загрузчиком и **Vulkan-рендером**. База оптимизации — модпак
 [Vulkan Optimization 26.1.2-6.2](https://modrinth.com/modpack/vulkan-optimization).
 
-**Готовый пакет:** [`dist/kompot-9.3-26.1.2-v1.mrpack`](dist/kompot-9.3-26.1.2-v1.mrpack) — импортировать в Modrinth App / Prism / ATLauncher.
-
-**Полный разбор переноса:** [`PORTING-REPORT.md`](PORTING-REPORT.md) — что перенесено, что нельзя
-перенести и почему, плюс таблица по каждому из 266 модов исходной сборки.
+| | |
+|---|---|
+| **Готовый пакет** | [`dist/kompot-9.3-26.1.2-v2.mrpack`](dist/kompot-9.3-26.1.2-v2.mrpack) — 110 модов, ≈240 MB |
+| **Полный разбор** | [`PORTING-REPORT.md`](PORTING-REPORT.md) — 26.1.2, анализ исходника, таблица по всем 266 модам, проверка CurseForge |
+| **Гайд по контенту** | [`docs/CONTENT-GUIDE.md`](docs/CONTENT-GUIDE.md) — как добавлять/менять моды и обновлять сборку |
 
 ---
 
 ## Главное, что нужно знать
 
-1. **Присланный архив — это Forge 1.12.2, а не 1.21.2.** В `mods/` лежат 266 jar-ов с
-   метаданными `mcmod.info` (так подписывались моды до 1.13), и версия игры в них —
-   `1.12.2`. Проверяется одной командой: `unzip -p <jar> mcmod.info`.
-2. **Прямого порта «1.12.2 → 26.1.2» не существует.** Между версиями сменились загрузчик
-   (Forge → Fabric), Java (8 → **25**), рендер-пайплайн, реестры и маппинги. Мод переносится
-   только если его автор выпустил порт, либо заменяется современным аналогом.
-3. **Перенесено 56 модов** (официальные порты + аналоги), итого в пакете **100 модов**
-   с базой и зависимостями. **209 модов остались на 1.12.2** — у них нет сборок под 26.1.2.
-4. **26.1.2 требует Java 25.** На Java 21 игра не запустится — это первое, что выстрелит
-   при попытке открыть старый профиль.
+1. **Присланный архив — Forge 1.12.2, а не 1.21.2.** 266 jar-ов с метаданными `mcmod.info`,
+   версия игры в них `1.12.2`. Проверяется в одну команду: `unzip -p <jar> mcmod.info`.
+2. **Прямого порта «1.12.2 → 26.1.2» не существует.** Сменились загрузчик (Forge → Fabric),
+   Java (8 → **25**), рендер-пайплайн, реестры и маппинги. Мод переносится только если
+   автор выпустил порт, иначе заменяется аналогом.
+3. **Статус переноса:** 64 мода перенесены (порты + аналоги), 1 добавлен с CurseForge,
+   17 зависимостей подтянуты автоматически → **110 модов в пакете**.
+   **205 модов остаются на 1.12.2** — проверено и на Modrinth, и на CurseForge.
+4. **26.1.2 требует Java 25.** На Java 21 игра не запустится — это первое, что выстрелит.
 
-## Что такое Minecraft 26.1.2
+## Minecraft 26.1.2 — что это
 
 | | |
 |---|---|
 | Выход | 9 апреля 2026, хотфикс к дропу 26.1 «Tiny Takeover» |
-| Нумерация | с 2026 года `YY.D.H` — год, дроп, хотфикс (1.21.11 была последней из старой схемы) |
+| Нумерация | с 2026 года `YY.D.H` — год, дроп, хотфикс (1.21.11 — последняя из старой схемы) |
 | Java | **Java SE 25** минимум |
 | Protocol / Data | 775 / 4790 |
 | Pack format | ресурспаки 84.0, датапаки 101.1 |
 | Совместимость | серверы 26.1, 26.1.1, 26.1.2 |
 
-Модовая экосистема 26.1.2 = экосистема 26.1 (это хотфикс: чекбоксы интерфейса и закрытие
-эксплойта со спектаторами).
+Это хотфикс (правки чекбоксов UI + закрытие эксплойта со спектаторами), поэтому
+модовая экосистема 26.1.2 = экосистема 26.1.
 
 ## Состав пакета
 
-- **База — Vulkan Optimization 26.1.2-6.2** (29 модов): VulkanMod 0.6.8, c2me, lithium,
-  krypton, ferritecore, modernfix, moreculling, entityculling, badoptimizations, ScalableLux,
-  particle core, dynamic FPS, VMP, zoomify и др. Это и есть «максимальная оптимизация».
-- **+56 модов Компота** — порты (Decocraft, Chisel Reborn, SecurityCraft, BuildCraft Redux,
-  Aperture, Secret Rooms Rehidden, Fairy Lights, Colossal Chests, Storage Drawers,
-  Moving Elevators, Modular Drones, Fex's Vehicle & Transportation…) и аналоги
-  (Macaw's Furniture/Stairs, Mutant Monsters, Litematica, Athena/CTM, Tasty Vanilla,
-  Illager Invasion, Grappling Hooks и т.д.).
-- **+15 зависимостей**, автоматически разрешённых по графу Modrinth.
+**База — Vulkan Optimization 26.1.2-6.2, 29 модов:** VulkanMod 0.6.8, c2me, lithium, krypton,
+ferritecore, modernfix, moreculling, entityculling, badoptimizations, ScalableLux, particle core,
+dynamic FPS, VMP, zoomify, fabric-api, cloth-config и др.
 
-Список модов задаётся в [`mapping/curated.json`](mapping/curated.json) — его можно править
-и пересобирать пакет.
+**+ порты Компота:** Decocraft, Twilight Forest, Chisel Reborn, SecurityCraft, BuildCraft Redux,
+Aperture, Secret Rooms: Rehidden, Fairy Lights, Colossal Chests, Storage Drawers, Moving Elevators,
+Modular Drones, Iron Chests, Fex's Vehicle & Transportation, WorldEdit, Patchouli, ItemPhysic,
+ReplayMod, CreativeCore, Kiwi, Bookshelf, Gravestone, Magic Mirror, Cactus Mod, Modern Portal Gun,
+Better Biome Blend, Clumps, StackSize, Ruby, MCEF Modern, Fakename, MmmMmmMmmMmm, Hole Filler,
+Simple Locks, Better Biome Blend…
+
+**+ контентные аналоги (вместо непортируемой мебели/декора/еды):** Macaw's Furniture / Doors /
+Windows / Roofs / Bridges / Fences and Walls, Supplementaries, Waystones, Mutant Monsters,
+Macaw's Stairs, Athena (CTM), Tasty Vanilla, Herbcraft Cuisine, Utility Golems, Modern Morph,
+Litematica, Camera Overhaul, Dynamic Flashlight, FancyMenu, Konkrete, SimpleZoomX, AAA Particles,
+Particle Rain, Capes, Grappling Hooks, Potion Rings, Illager Invasion, FSMM Shop Block,
+Vanilla+ Armor, The Roads More Travelled.
+
+**+ CurseForge:** Minecraft Comes Alive (MCA 8.2.3, Fabric 26.1.2) — живой аналог CustomNPCs.
+
+Список редактируется в [`mapping/curated.json`](mapping/curated.json) (Modrinth) и
+[`mapping/cf_candidates.tsv`](mapping/cf_candidates.tsv) (CurseForge).
 
 ## Установка
 
-1. Скачать `dist/kompot-9.3-26.1.2-v1.mrpack`.
+1. Скачать `dist/kompot-9.3-26.1.2-v2.mrpack`.
 2. Modrinth App / Prism Launcher / ATLauncher → **Import** → выбрать файл.
-3. Лаунчер скачает моды с Modrinth CDN, поставит Fabric 0.20.1 и Minecraft 26.1.2.
-4. В настройках инстанса убедиться, что выбран **Java 25+**, память 4–8 GB, `-XX:+UseG1GC`.
-5. Запуск.
+3. Лаунчер скачает моды (Modrinth CDN + CurseForge CDN) и поставит Fabric 0.20.1 + 26.1.2.
+4. В настройках инстанса: **Java 25+**, память 4–8 GB, аргумент `-XX:+UseG1GC`.
+5. Драйвер GPU должен поддерживать **Vulkan 1.2+**, иначе VulkanMod не стартует.
 
-Драйвер видеокарты должен поддерживать Vulkan 1.2+ — иначе VulkanMod не стартует.
+## Почему FPS высокий
+
+| Мод | Что даёт |
+|---|---|
+| VulkanMod | Vulkan вместо OpenGL: убирает узкое место драйвера OpenGL, на слабых GPU прирост кратный |
+| c2me | параллельная генерация/загрузка чанков |
+| lithium / krypton / ferritecore / modernfix | серверная логика, сеть, память, скорость загрузки |
+| moreculling / entityculling / particle core | отсечение невидимой геометрии и частиц |
+| ScalableLux / noisium / VMP | освещение, шум, много сущностей |
+| dynamic FPS / badoptimizations | троттлинг в фоне, дешёвые микро-оптимизации |
+
+Чего нет и почему: **OptiFine** (несовместим с VulkanMod), **Sodium/Iris/Embeddium**
+(заменяют тот же рендер-слой — вместе с VulkanMod не работают), шейдеры Iris (в VulkanMod
+свой путь рендера).
 
 ## Пайплайн (GitHub Actions)
 
-Песочница агента не имеет доступа в интернет, кроме GitHub, поэтому вся работа с Modrinth
-и Google Drive идёт на раннерах GitHub Actions; результаты коммитятся обратно в репозиторий.
+У песочницы агента нет доступа к Modrinth/CurseForge/Google Drive, поэтому вся сеть идёт на
+раннерах GitHub Actions, а результаты коммитятся обратно в репозиторий.
 
 | Воркфлоу | Что делает | Артефакты |
 |---|---|---|
-| `01 · Inventory Kompot build` | скачивает исходную сборку (Google Drive ID `1AfnUJ1OaxJ…`), разбирает 266 jar-ов: id мода, имя, версия, зависимости | `inventory/` |
-| `02 · Resolve mods for 26.1.2` | ищет каждый мод на Modrinth с фильтром `versions:26.1.2` + `fabric`, скорит совпадения, тянет URL+хэши | `mapping/candidates.json`, `mapping/report.md` |
+| `01 · Inventory Kompot build` | скачивает исходник с Google Drive, разбирает 266 jar-ов (id, имя, версия, зависимости) | `inventory/` |
+| `02 · Resolve mods for 26.1.2` | ищет каждый мод на Modrinth с фильтром `versions:26.1.2`+`fabric`, скорит совпадения, тянет URL и хэши | `mapping/candidates.json` |
 | `03 · Verify candidate mods` | проверяет вручную предложенные аналоги из `mapping/proposals.tsv` | `mapping/verified.json` |
-| `04 · Build ported modpack` | собирает `.mrpack`: база + курируемый список + рекурсивный резолв зависимостей + отсечение конфликтов с VulkanMod | `dist/*.mrpack` |
-| `05 · Update pack` | по расписанию (еженедельно) пересобирает пакет на свежие версии модов | `dist/` |
+| `04 · Build ported modpack` | собирает `.mrpack`: база + курируемый список + рекурсивный резолв зависимостей + отсечение конфликтов с VulkanMod + CurseForge-дополнения | `dist/` |
+| `05 · Update pack` | еженедельно пересобирает пакет на свежие версии модов | `dist/` |
+| `06 · Resolve on CurseForge` | проверяет кандидатов через `api.cfwidget.com`, скачивает jar-ы и считает sha1/sha512 | `mapping/cf_verified.json` |
+| `00 · Probe …` | диагностика доступности источников с раннера | `probe/` |
 
 ## Локальный запуск
 
 ```bash
-python3 scripts/inventory.py "путь/к/Сборка Компота 9.2.zip" -o inventory   # инвентарь
-python3 scripts/resolve.py --inventory inventory/mods.json --out mapping    # нужен доступ к api.modrinth.com
+python3 scripts/inventory.py "Сборка Компота 9.2.zip" -o inventory     # инвентарь исходника
+python3 scripts/resolve.py --inventory inventory/mods.json --out mapping # нужен api.modrinth.com
 python3 scripts/verify_slugs.py --file mapping/proposals.tsv --out mapping
+python3 scripts/cf_resolve.py --candidates mapping/cf_candidates.tsv --out mapping
 python3 scripts/build_all.py --base "Vulkan Optimization 26.1.2-6.2.mrpack" --outdir dist
-python3 scripts/make_report.py                                              # PORTING-REPORT.md
+python3 scripts/make_report.py                                          # PORTING-REPORT.md
 ```
 
 ## Структура
 
 ```
-inventory/    инвентарь исходной сборки (mods.json, mods.txt, report.md, structure.json)
-mapping/      сопоставление с Modrinth: candidates.json, verified.json, curated.json, proposals.tsv
-dist/         готовый .mrpack + BUILD-REPORT.md
-scripts/      inventory.py, resolve.py, verify_slugs.py, build_all.py, make_report.py
+inventory/   инвентарь исходной сборки (mods.json, mods.txt, report.md, structure.json)
+mapping/     сопоставление: candidates.json, verified.json, curated.json, proposals.tsv,
+             cf_candidates.tsv, cf_verified.json, report.md, verified.md
+dist/        готовый .mrpack + BUILD-REPORT.md
+scripts/     inventory.py, resolve.py, verify_slugs.py, cf_resolve.py, build_all.py, make_report.py
+docs/        CONTENT-GUIDE.md — как добавлять моды и обновлять сборку
 ```
 
-## Ограничения и честные оговорки
+## Оговорки
 
-- Контент, вырезанный «компот-эдишн» (правленые автором сборки jar-ы: CustomNPCs, Decocraft
-  с кастомным контентом, Flan's-паки), восстановить в новой версии невозможно — этих
-  правок не существует в публичных репозиториях.
-- Контент-паки Immersive Vehicles / Flan's (Titan, Modern Warfare, Mecha Parts, Apocalypse…)
-  остаются на 1.12.2: у Immersive Vehicles для 26.1.2 пока нет сборки.
-- Если сервер, на котором вы играете, всё ещё на 1.12.2 — клиент 26.1.2 к нему не подключится
-  вообще. Версия клиента должна совпадать с сервером.
+- «Компот-эдишн»-правки (кастомный контент в CustomNPCs, Decocraft, Flan's-паках) восстановить
+  нельзя: этих изменений нет в публичных репозиториях.
+- Контент-паки Flan's / Immersive Vehicles (Titan, Modern Warfare, Simple Parts, Mecha Parts,
+  Apocalypse, Zombie) остаются на 1.12.2 — у Immersive Vehicles нет сборки под 26.1.2.
+- Часть модов взята с CurseForge по прямой ссылке на их CDN: это нормально для личной сборки,
+  но не для публичного распространения пакета без разрешения авторов.
+- Если сервер всё ещё на 1.12.2 — клиент 26.1.2 к нему не подключится: версии должны совпадать.

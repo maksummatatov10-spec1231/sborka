@@ -22,6 +22,7 @@ def main() -> int:
     verified = load("mapping/verified.json", {"results": {}})
     curated = load("mapping/curated.json", {"include": [], "exclude_auto_matches": []})
     index = load("dist/modrinth.index.json", {"files": [], "dependencies": {}})
+    cf = load("mapping/cf_verified.json", {})
 
     by_source = {r["source_file"]: r for r in candidates["results"]}
     included = {i["from"]: i for i in curated["include"]}
@@ -87,7 +88,7 @@ def main() -> int:
         "| | количество |",
         "|---|---|",
         f"| модов в исходной сборке | {total} |",
-        f"| перенесено на 26.1.2 Fabric | {len(curated['include']) - 1} (порты и аналоги) |",
+        f"| перенесено на 26.1.2 Fabric | {len(curated['include'])} (порты и аналоги) |",
         f"| модов в готовом пакете (с базой и зависимостями) | {pack_mods} |",
         f"| перенести нельзя | {len(rows_none)} |",
         "",
@@ -139,6 +140,40 @@ def main() -> int:
     ]
     for n, (src, note) in enumerate(sorted(rows_none), 1):
         lines.append(f"| {n} | `{src}` | {note} |")
+
+    # --- CurseForge -------------------------------------------------------
+    if cf:
+        ok_cf = {k: v for k, v in cf.items() if v.get("status") == "ok"}
+        nt_cf = {k: v for k, v in cf.items() if v.get("status") == "no_target_build"}
+        nf_cf = {k: v for k, v in cf.items() if v.get("status") == "not_found"}
+        curated_slugs = {i["slug"] for i in curated["include"]}
+        new_cf = {k: v for k, v in ok_cf.items() if v.get("slug") not in curated_slugs}
+        lines += [
+            "",
+            "## 5b. Проверка на CurseForge",
+            "",
+            "CurseForge не отдаёт поиск без ключа API, поэтому проверка шла через публичный",
+            "`api.cfwidget.com`: для каждого кандидата берётся полный список файлов проекта с",
+            "тегами версии и загрузчика. Хэши jar-ов считаются скачиванием на раннере.",
+            "",
+            f"- кандидатов проверено: **{len(cf)}**",
+            f"- есть файл с тегами `26.1.2` + `Fabric`: **{len(ok_cf)}**",
+            f"- проект есть, но сборки под 26.1.2 нет: **{len(nt_cf)}**",
+            f"- проект не найден по слагу: **{len(nf_cf)}**",
+            f"- из них реально новых для пакета: **{len(new_cf)}**",
+            "",
+            "| мод Компота | CurseForge | итог |",
+            "|---|---|---|",
+        ]
+        for k, v in cf.items():
+            title = v.get("title") or "—"
+            slug = v.get("slug")
+            link = f"[{title}](https://www.curseforge.com/minecraft/mc-mods/{slug})" if slug else title
+            status = {"ok": "✅ файл под 26.1.2 Fabric есть", "no_target_build": "❌ только другие версии/загрузчики",
+                      "not_found": "❌ проект не найден по слагу"}.get(v.get("status"), v.get("status"))
+            if v.get("status") == "ok" and slug in curated_slugs:
+                status += " (уже взят с Modrinth)"
+            lines.append(f"| {k} | {link} | {status} |")
 
     lines += [
         "",
