@@ -15,7 +15,6 @@ on:
         default: "0.72"
   push:
     paths:
-      - ".github/workflows/02-resolve.yml"
       - "scripts/resolve.py"
       - "scripts/inventory.py"
 

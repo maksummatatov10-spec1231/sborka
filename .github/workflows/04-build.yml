@@ -10,7 +10,6 @@ on:
     paths:
       - "mapping/curated.json"
       - "scripts/build_all.py"
-      - ".github/workflows/04-build.yml"
 
 permissions:
   contents: write

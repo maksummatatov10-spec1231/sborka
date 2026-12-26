@@ -6,7 +6,6 @@ on:
     paths:
       - "mapping/proposals.tsv"
       - "scripts/verify_slugs.py"
-      - ".github/workflows/03-verify.yml"
 
 permissions:
   contents: write

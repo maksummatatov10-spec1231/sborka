@@ -14,7 +14,6 @@ on:
     paths:
       - "mapping/cf_candidates.tsv"
       - "scripts/cf_resolve.py"
-      - ".github/workflows/06-curseforge.yml"
 
 permissions:
   contents: write
