@@ -1,0 +1,40 @@
+===== library hunt =====
+project codecui: ERROR <HTTPError 404: 'Not Found'>
+project codec-ui: ERROR <HTTPError 404: 'Not Found'>
+project codecui-lib: ERROR <HTTPError 404: 'Not Found'>
+
+-- search 'codecui' (any) -> 0 hits
+
+-- search 'codec ui moonlight' (any) -> 0 hits
+
+-- search 'yumi' (any) -> 13 hits
+   yumi-earth-smp-modpack           Yumi Earth SMP Modpack                     loaders=['challenging', 'forge', 'multiplayer', 'technology'] versions=1.20.1
+   pink-mode                        Pink Mode                                  loaders=['gui', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.19,1.19.2,1.20,1.20.1
+   mine-mine-no-mi-black-blades     Mine Mine No Mi Black Blades               loaders=['adventure', 'equipment', 'forge'] versions=1.20.3,1.20.4,1.20.5,1.20.6
+   purple-mode                      Purple Mode                                loaders=['gui', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.20,1.20.1
+   pink-dolphin                     Pink Dolphin                               loaders=['decoration', 'entities', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.19,1.19.1,1.19.2
+   enderrat                         EnderRat                                   loaders=['decoration', 'entities', 'minecraft', 'models', 'simplistic', 'vanilla-like'] versions=1.19,1.19.1,1.19.2
+   brown-mode                       Brown Mode                                 loaders=['gui', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.12,1.12.1,1.12.2
+   xiaoxiang-cultivation-world-pt-br Xiaoxiang Cultivation World PT-BR          loaders=['locale', 'minecraft', 'utility'] versions=1.20,1.20.1
+
+-- search 'common protection api' (any) -> 1 hits
+   common-spawn-protection          Common Protection API: Spawn Protection    loaders=['fabric', 'management'] versions=1.21.1,1.21.4,1.21.5,1.21.8
+
+===== moonlight / supplementaries version matrix =====
+
+-- moonlight versions for 26.1.2: 37
+   26.1.2-4.4.7                 ['fabric'] 2026-12-19 deps=[]
+   26.1.2-4.4.5                 ['neoforge'] 2026-12-12 deps=[]
+   26.1.2-4.4.5                 ['fabric'] 2026-12-12 deps=[]
+   26.1.2-4.4.4                 ['neoforge'] 2026-12-09 deps=[]
+   26.1.2-4.4.4                 ['fabric'] 2026-12-09 deps=[]
+   26.1.2-4.4.3                 ['neoforge'] 2026-12-08 deps=[]
+
+-- supplementaries versions for 26.1.2: 10
+   26.1.2-4.0.4                 ['neoforge'] 2026-12-08 deps=[('twkfQtEc', 'required', None)]
+   26.1.2-4.0.4                 ['fabric'] 2026-12-08 deps=[('twkfQtEc', 'required', None)]
+   26.1.2-4.0.3                 ['neoforge'] 2026-12-03 deps=[('twkfQtEc', 'required', None)]
+   26.1.2-4.0.3                 ['fabric'] 2026-12-03 deps=[('twkfQtEc', 'required', None)]
+   26.1.2-4.0.2                 ['fabric'] 2026-11-29 deps=[('twkfQtEc', 'required', None)]
+   26.1.2-4.0.2                 ['neoforge'] 2026-11-29 deps=[('twkfQtEc', 'required', None)]
+moonlight title: Moonlight Lib updated: 2026-12-26T06:04:10.078602Z
