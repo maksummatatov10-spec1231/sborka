@@ -383,8 +383,10 @@ def dismiss_popups(display: str, width: int, height: int) -> None:
         subprocess.run(["xdotool", "key", "--clearmodifiers", "Escape"], env=env,
                        capture_output=True, timeout=20)
         time.sleep(1)
-        subprocess.run(["xdotool", "mousemove", str(int(width * 0.68)), str(int(height * 0.68)),
-                        "click", "1"], env=env, capture_output=True, timeout=20)
+        for fx in (0.32, 0.68):      # "Yes" then "No": one of them always exists
+            subprocess.run(["xdotool", "mousemove", str(int(width * fx)), str(int(height * 0.68)),
+                            "click", "1"], env=env, capture_output=True, timeout=20)
+            time.sleep(0.6)
         time.sleep(1)
         subprocess.run(["xdotool", "key", "--clearmodifiers", "Escape"], env=env,
                        capture_output=True, timeout=20)

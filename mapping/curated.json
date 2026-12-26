@@ -377,7 +377,9 @@
     {
       "slug": "exordium",
       "kind": "analogue",
-      "from": "BetterFPS-1.4.8.jar"
+      "from": "BetterFPS-1.4.8.jar",
+      "skip": true,
+      "skip_reason": "Мод сам предупреждает при старте, что не поддерживается и вызывает визуальные конфликты; его модальное окно висит поверх главного меню. Убран: выигрыш по FPS не стоит риска."
     },
     {
       "slug": "dynamic-flashlight",
