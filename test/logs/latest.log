@@ -1,21 +1,23 @@
-[16:58:44] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.20.1
-[16:58:44] [main/INFO]: Mappings not present!
-[16:58:44] [ForkJoinPool-1-worker-4/WARN]: The mod "utility-golems" contains invalid entries in its mod json:
+[17:03:04] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.20.1
+[17:03:04] [main/INFO]: Mappings not present!
+[17:03:04] [ForkJoinPool-1-worker-4/WARN]: Mod me_friwi_jcef-api uses the version jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'jcef'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[17:03:04] [ForkJoinPool-1-worker-1/WARN]: The mod "utility-golems" contains invalid entries in its mod json:
 - Unsupported root entry "client" at line 28 column 10
-[16:58:44] [ForkJoinPool-1-worker-3/WARN]: Mod me_friwi_jcef-api uses the version jcef-cffac27+cef-143.0.14+gdd46a37+chromium-143.0.7499.193 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'jcef'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
-[16:58:44] [main/WARN]: Mod resolution failed
-[16:58:44] [main/INFO]: Immediate reason: [HARD_DEP_INCOMPATIBLE_PRESELECTED flashlight 3.0.0-beta.1-fabric-26.1 {depends minecraft @ [26.1]}, ROOT_FORCELOAD_SINGLE flashlight 3.0.0-beta.1-fabric-26.1]
-[16:58:44] [main/INFO]: Reason: [HARD_DEP flashlight 3.0.0-beta.1-fabric-26.1 {depends minecraft @ [26.1]}, HARD_DEP pckr_vanilla_plus_armor 0.1.0 {depends pckr_engine @ [*]}, HARD_DEP portal_gun 1.0.2 {depends anthology @ [>=1.0.0]}, HARD_DEP portal_gun 1.0.2 {depends geckolib @ [*]}]
-[16:58:44] [main/INFO]: Fix: add [add:pckr_engine 1 ([(-∞,∞)]), add:anthology 1.0.0 ([[1.0.0,∞)]), add:geckolib 1 ([(-∞,∞)])], remove [], replace [[flashlight 3.0.0-beta.1-fabric-26.1] -> add:flashlight 1 ([(-∞,∞)])]
-[16:58:44] [main/ERROR]: Incompatible mods found!
+[17:03:05] [main/WARN]: Mod resolution failed
+[17:03:05] [main/INFO]: Immediate reason: [HARD_DEP_NO_CANDIDATE croptopia 4.4.0 {depends epherolib @ [*]}, ROOT_FORCELOAD_SINGLE croptopia 4.4.0]
+[17:03:05] [main/INFO]: Reason: [HARD_DEP croptopia 4.4.0 {depends epherolib @ [*]}, HARD_DEP flashlight 3.0.0-beta.1-fabric-26.1 {depends minecraft @ [26.1]}, HARD_DEP pckr_vanilla_plus_armor 0.1.0 {depends pckr_engine @ [*]}, HARD_DEP portal_gun 1.0.2 {depends anthology @ [>=1.0.0]}, HARD_DEP portal_gun 1.0.2 {depends geckolib @ [*]}]
+[17:03:05] [main/INFO]: Fix: add [add:epherolib 1 ([(-∞,∞)]), add:pckr_engine 1 ([(-∞,∞)]), add:anthology 1.0.0 ([[1.0.0,∞)]), add:geckolib 1 ([(-∞,∞)])], remove [], replace [[flashlight 3.0.0-beta.1-fabric-26.1] -> add:flashlight 1 ([(-∞,∞)])]
+[17:03:05] [main/ERROR]: Incompatible mods found!
 net.fabricmc.loader.impl.FormattedException: Some of your mods are incompatible with the game or each other!
 A potential solution has been determined, this may resolve your problem:
+	 - Install epherolib, any version.
 	 - Install pckr_engine, any version.
 	 - Install anthology, version 1.0.0 or later.
 	 - Install geckolib, any version.
 	 - Replace mod 'Flashlight' (flashlight) 3.0.0-beta.1-fabric-26.1 with any version that is compatible with:
 		 - minecraft 26.1.2
 More details:
+	 - Mod 'Croptopia' (croptopia) 4.4.0 requires any version of epherolib, which is missing!
 	 - Mod 'Flashlight' (flashlight) 3.0.0-beta.1-fabric-26.1 requires version 26.1 of 'Minecraft' (minecraft), but only the wrong version is present: 26.1.2!
 	 - Mod 'Vanilla+ Armor' (pckr_vanilla_plus_armor) 0.1.0 requires any version of pckr_engine, which is missing!
 	 - Mod 'Portal Gun' (portal_gun) 1.0.2 requires version 1.0.0 or later of anthology, which is missing!
