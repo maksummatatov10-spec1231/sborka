@@ -468,7 +468,13 @@
     "moonlight": "26.1.2-4.4.5"
   },
   "base_skip": [
-    "aaa_particles",
-    "BorderlessVulkan"
+    {
+      "file": "aaa_particles",
+      "reason": "AAA Particles подменяет Identifier.isValidNamespace — Moonlight (4.1+) на этом отказывается стартовать"
+    },
+    {
+      "file": "BorderlessVulkan",
+      "reason": "мод 26.3-сборки в пакете под 26.1.2, переключает режим окна и заставляет VulkanMod пересоздавать swapchain — источник падений IndexOutOfBounds в getColorAttachment"
+    }
   ]
 }
