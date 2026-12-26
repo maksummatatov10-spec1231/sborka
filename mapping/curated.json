@@ -377,6 +377,13 @@
       "from": "flashlight-1.1.2.jar",
       "skip": true,
       "skip_reason": "сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2"
+    },
+    {
+      "slug": "vanilla-plus-armor",
+      "kind": "analogue",
+      "from": "g-armorplus-1.12.2-11.27.0.68-compot-edition.jar",
+      "skip": true,
+      "skip_reason": "зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается"
     }
   ],
   "exclude_auto_matches": [

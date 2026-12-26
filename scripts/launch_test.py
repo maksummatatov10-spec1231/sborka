@@ -86,7 +86,49 @@ def prepare_instance(mrpack: str, mc_dir: str) -> dict:
         if i % 20 == 0:
             log(f"mods: {i}/{len(index['files'])} ({total/1e6:.0f} MB)")
     log(f"mods downloaded: {len(index['files'])} ({total/1e6:.1f} MB)")
+
+    deps = check_deps(mc_dir)
+    index["_deps"] = deps
+    if deps["missing"]:
+        log(f"static dependency check: {len(deps['missing'])} missing requirement(s)")
+        for m in deps["missing"][:30]:
+            log(f"   - {m['mod']} needs '{m['needs']}' (file {m['file']})")
+    else:
+        log(f"static dependency check: OK ({deps['provided']} mods scanned)")
     return index
+
+
+PROVIDED_BY_LOADER = {"minecraft", "java", "fabricloader", "fabric-loader", "fabric_loader"}
+
+
+def check_deps(mc_dir: str) -> dict:
+    """Static check: read every jar's fabric.mod.json and report required deps that
+    no jar in the pack provides. Catches HARD_DEP_NO_CANDIDATE before launch."""
+    mods_dir = os.path.join(mc_dir, "mods")
+    provided: dict[str, str] = {}
+    requires: list[tuple[str, str, str]] = []  # (mod id, dep id, file)
+    for path in sorted(glob.glob(os.path.join(mods_dir, "*.jar"))):
+        name = os.path.basename(path)
+        try:
+            with zipfile.ZipFile(path) as jar:
+                if "fabric.mod.json" not in jar.namelist():
+                    continue
+                meta = json.loads(jar.read("fabric.mod.json").decode("utf-8", "replace"))
+        except Exception:
+            continue
+        mid = meta.get("id")
+        if mid:
+            provided[mid] = name
+        deps = meta.get("depends") or {}
+        if isinstance(deps, dict):
+            for dep_id in deps:
+                requires.append((mid or name, dep_id, name))
+    missing = []
+    for mid, dep_id, fname in requires:
+        if dep_id in provided or dep_id in PROVIDED_BY_LOADER:
+            continue
+        missing.append({"mod": mid, "needs": dep_id, "file": fname})
+    return {"provided": len(provided), "missing": missing}
 
 
 def find_fabric_version(mc_dir: str) -> str:
@@ -130,6 +172,7 @@ def main() -> int:
     os.makedirs(os.path.join(args.out, "screenshots"), exist_ok=True)
 
     index = prepare_instance(args.mrpack, mc_dir)
+    deps = index.pop("_deps", {"missing": []})
     mc_version = index["dependencies"]["minecraft"]
     loader_version = index["dependencies"].get("fabric-loader", "0.20.1")
 
@@ -166,6 +209,7 @@ def main() -> int:
         proc = subprocess.Popen(cmd, cwd=mc_dir, env=env, stdout=logf, stderr=subprocess.STDOUT)
 
     result = {"mrpack": os.path.basename(args.mrpack), "minecraft": mc_version,
+              "missing_deps": deps.get("missing", []),
               "fabric_loader": loader_version, "mods": len(index["files"]),
               "reached_menu": False, "crashed": False, "screenshot": None,
               "duration_s": None, "menu_wait_s": None, "log_markers": {}}
