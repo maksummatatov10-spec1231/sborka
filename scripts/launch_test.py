@@ -406,7 +406,7 @@ def _ingame_screenshot(display: str, mc_dir: str, path: str) -> bool:
                            capture_output=True, timeout=20)
         subprocess.run(["xdotool", "key", "--clearmodifiers", "F2"], env=env,
                        capture_output=True, timeout=20)
-        for _ in range(12):
+        for _ in range(6):
             time.sleep(1)
             new = set(glob.glob(os.path.join(shot_dir, "*.png"))) - before
             if new:
@@ -436,7 +436,7 @@ def screenshot(display: str, path: str, mc_dir: str | None = None) -> bool:
 
     # 2) the game window itself (root capture on Xvfb is black)
     candidates = _big_windows(display) + _window_ids(display)
-    for wid in list(dict.fromkeys(candidates))[:4]:
+    for wid in list(dict.fromkeys(candidates))[:2]:
         try:
             r = subprocess.run(["xwd", "-display", display, "-id", wid, "-silent", "-out", xwd_path],
                                env=env, capture_output=True, timeout=60)
@@ -568,7 +568,7 @@ def main() -> int:
             menu_at = time.time() - start
             result["menu_wait_s"] = round(menu_at, 1)
             log(f"main menu markers seen after {menu_at:.0f}s, letting it settle")
-            time.sleep(6)  # let the title screen finish drawing
+            time.sleep(2)  # the title screen only survives a few seconds on lavapipe
             break
         time.sleep(3)
     else:
@@ -577,17 +577,17 @@ def main() -> int:
     shot = os.path.join(args.out, "screenshots", "main-menu.png")
     if menu_at is not None or proc.poll() is None:
         ok = False
-        for attempt in range(1, 4):          # a few tries: dynamic-fps may need focus first
+        for attempt in range(1, 3):          # a few tries: dynamic-fps may need focus first
             if screenshot(args.display, shot, mc_dir):
                 ok = True
                 break
             log(f"  screenshot attempt {attempt} failed, retrying")
-            time.sleep(5)
+            time.sleep(2)
         if ok:
             # second pass: close any first-run modal, then shoot the clean title screen
             os.rename(shot, shot + ".dialog.png")
             dismiss_popups(args.display, int(args.width), int(args.height))
-            time.sleep(3)
+            time.sleep(2)
             if screenshot(args.display, shot, mc_dir):
                 os.remove(shot + ".dialog.png")
             else:
