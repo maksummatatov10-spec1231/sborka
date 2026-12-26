@@ -162,5 +162,9 @@
 - ⚠️ extra-dependency `epherolib` недоступна под 26.1.2
 - ⚠️ extra-dependency `pckr-engine` недоступна под 26.1.2
 - ➕ extra-dependency `puzzles-lib` (exact)
+- ⚠️ extra-dependency `codecui` недоступна под 26.1.2
+- ⚠️ extra-dependency `common-protection-api` недоступна под 26.1.2
+- ⚠️ extra-dependency `yumi-mc-core` недоступна под 26.1.2
+- ⚠️ extra-dependency `worldeditcui` недоступна под 26.1.2
 - 🔗 обязательных зависимостей добавлено: 19
 - 🟠 добавлено с CurseForge: 5
