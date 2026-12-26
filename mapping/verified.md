@@ -1,6 +1,6 @@
 # Проверка кандидатов для 26.1.2/fabric
 
-- проверено: 104, найдено сборок: 39
+- проверено: 107, найдено сборок: 40
 
 | исходный мод | проект | версия |
 |---|---|---|
@@ -108,3 +108,6 @@
 | `opt: чанки` | [Ksyxis](https://modrinth.com/mod/ksyxis) | `1.4.6` |
 | `opt: рендер` | [Exordium](https://modrinth.com/mod/exordium) | `2.1.1` |
 | `opt: Vulkan дополнение` | ❌ no_target_build (`vulkanmod-extra`) | — |
+| `dep: epherolib` | ❌ no_target_build (`epherolib`) | — |
+| `dep: pckr-engine` | ❌ not_found (`pckr-engine`) | — |
+| `dep: geckolib` | [Geckolib](https://modrinth.com/mod/geckolib) | `5.5.3` |

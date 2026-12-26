@@ -104,5 +104,8 @@ ok               opt: чанки                                   -> ksyxis    
 ok               opt: рендер                                  -> exordium                     2.1.1
 ok               opt: Vulkan дополнение                       -> not-enough-vulkan            1.6.2+26.1.1
 no_target_build  opt: Vulkan дополнение                       -> vulkanmod-extra              
+no_target_build  dep: epherolib                               -> epherolib                    
+not_found        dep: pckr-engine                             -> pckr-engine                  
+ok               dep: geckolib                                -> geckolib                     5.5.3
 
-ok=39 / 104
+ok=40 / 107

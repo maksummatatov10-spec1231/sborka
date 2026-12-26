@@ -1021,6 +1021,33 @@
       "status": "no_target_build",
       "slug": "vulkanmod-extra",
       "title": "VulkanMod Extra"
+    },
+    "dep: epherolib": {
+      "spec": "epherolib",
+      "status": "no_target_build",
+      "slug": "epherolib",
+      "title": "EpheroLib"
+    },
+    "dep: pckr-engine": {
+      "spec": "pckr-engine",
+      "status": "not_found",
+      "query": "pckr-engine"
+    },
+    "dep: geckolib": {
+      "spec": "geckolib",
+      "status": "ok",
+      "slug": "geckolib",
+      "title": "Geckolib",
+      "version_number": "5.5.3",
+      "filename": "geckolib-fabric-26.1.2-5.5.3.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rZnYqWVd/geckolib-fabric-26.1.2-5.5.3.jar",
+      "size": 695575,
+      "sha1": "9fdedaea3b8b3ffe2761b9746bc8a41df9ab0f48",
+      "sha512": "3ef5829a878bc576da0f6ed02e7ce48f71ad9074b1d602bfe8da5716e2455e5cfc1365ca27cdade8b3bc648dd4582957ef3770a0a924cddc896f843bad8379b1",
+      "published": "2026-11-23T09:46:45.335056Z",
+      "loaders": [
+        "fabric"
+      ]
     }
   }
 }
