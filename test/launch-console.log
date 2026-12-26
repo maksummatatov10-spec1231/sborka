@@ -1,0 +1,12 @@
+[launch-test] mods: 20/111 (44 MB)
+[launch-test] mods: 40/111 (119 MB)
+[launch-test] mods: 60/111 (151 MB)
+[launch-test] mods: 80/111 (169 MB)
+[launch-test] mods: 100/111 (233 MB)
+[launch-test] mods downloaded: 111 (267.0 MB)
+[launch-test] installing Minecraft 26.1.2 ...
+[launch-test] installing Fabric 0.20.1 ...
+[launch-test] version id: fabric-loader-0.20.1-26.1.2
+[launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
+[launch-test] process exited early with code 1
+[launch-test] result: reached_menu=False crashed=True mods_loaded=None duration=3.0s
