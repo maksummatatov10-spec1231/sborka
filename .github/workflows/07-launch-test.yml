@@ -80,6 +80,8 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
+          ulimit -c 0          # no core dumps: the JVM would write 4 GB and fill the disk
+          rm -f .launch-test/core.* .launch-test/hs_err_pid*.log
           MYPACK="${{ github.event.inputs.mrpack }}"
           [ -z "$MYPACK" ] && MYPACK="dist/kompot-9.3-26.1.2-v3.mrpack"
           echo "testing $MYPACK"

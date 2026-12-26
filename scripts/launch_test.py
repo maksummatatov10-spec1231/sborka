@@ -482,7 +482,10 @@ def main() -> int:
         "username": "TestBot",
         "uuid": str(uuid.uuid4()),
         "token": "",
-        "jvmArguments": [f"-Xmx{args.ram}", "-XX:+UseG1GC", "-Dorg.lwjgl.util.Debug=false"],
+        "jvmArguments": [f"-Xmx{args.ram}", "-XX:+UseG1GC",
+                         "-Dorg.lwjgl.util.Debug=false",
+                         # a 4 GB core dump fills the runner's disk and kills the job
+                         "-XX:-CreateCoredumpOnCrash"],
         "launchOptions": {"width": int(args.width), "height": int(args.height)},
     }
     cmd = mll.command.get_minecraft_command(version_id, mc_dir, options)
@@ -507,9 +510,22 @@ def main() -> int:
               "reached_menu": False, "crashed": False, "screenshot": None,
               "duration_s": None, "menu_wait_s": None, "log_markers": {}}
 
+    def dump_state(**kw) -> None:
+        try:
+            os.makedirs(args.out, exist_ok=True)
+            json.dump({**result, **kw, "updated_at": time.strftime("%H:%M:%S")},
+                      open(os.path.join(args.out, "result.json"), "w"), indent=2)
+        except Exception:
+            pass
+
+    dump_state(state="game starting")
     menu_at = None
     tail = ""
+    last_note = 0.0
     while time.time() - start < args.timeout:
+        if time.time() - last_note > 15:
+            last_note = time.time()
+            dump_state(state="waiting for the main menu")
         if proc.poll() is not None:
             result["crashed"] = True
             log(f"process exited early with code {proc.returncode}")
