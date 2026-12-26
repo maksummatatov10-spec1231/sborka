@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "kompot-9.3-26.1.2-v1",
+  "versionId": "kompot-9.3-26.1.2-v2",
   "name": "Компот 9.3 → Vulkan 26.1.2",
   "summary": "Сборка Компота, перенесённая на Minecraft 26.1.2 (Fabric) с Vulkan-рендером",
   "files": [
