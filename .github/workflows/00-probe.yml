@@ -1,0 +1,52 @@
+name: 00 · Probe network access
+
+# Проверяет, какие источники данных доступны раннеру: CurseForge API, cfwidget,
+# сайт CurseForge, CDN forgecdn, FTB, GitHub. Нужно, чтобы понять, откуда тянуть
+# моды, которых нет на Modrinth.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/00-probe.yml"
+
+permissions:
+  contents: write
+
+jobs: 
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        run: |
+          mkdir -p probe
+          probe() {
+            name="$1"; url="$2"
+            code=$(curl -s -o /tmp/out -w "%{http_code}" -m 25 -A "Mozilla/5.0" "$url" || echo "ERR")
+            size=$(wc -c < /tmp/out 2>/dev/null || echo 0)
+            echo "### $name -> HTTP $code (${size}B) :: $url" >> probe/probe.md
+            head -c 700 /tmp/out >> probe/probe.md 2>/dev/null || true
+            echo "" >> probe/probe.md
+            echo "" >> probe/probe.md
+            echo "$name -> $code (${size}B)"
+          }
+          : > probe/probe.md
+          probe "cfwidget project"   "https://api.cfwidget.com/minecraft/mc-mods/jei"
+          probe "cfwidget search"    "https://api.cfwidget.com/search?q=techguns"
+          probe "cfwidget mc search" "https://api.cfwidget.com/minecraft/mc-mods/search?q=techguns"
+          probe "cf web api"         "https://www.curseforge.com/api/v1/mods/search?gameId=432&index=0&pageSize=5&searchFilter=techguns&classId=6"
+          probe "cf api v1 (no key)" "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=techguns"
+          probe "cf mod page"        "https://www.curseforge.com/minecraft/mc-mods/jei"
+          probe "forgecdn"           "https://mediafilez.forgecdn.net/files/5000/1/test.jar"
+          probe "ftb api"            "https://api.modpacks.ch/public/modpack/search/8?term=techguns"
+          probe "modrinth api"       "https://api.modrinth.com/v2/search?query=techguns&limit=2"
+      - name: Commit probe
+        if: always()
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f probe
+          if git diff --cached --quiet; then echo "no changes"; else
+            git commit -m "chore(probe): network access report"; git push; fi
