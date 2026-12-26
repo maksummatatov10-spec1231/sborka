@@ -13,7 +13,9 @@
     {
       "slug": "decocraft",
       "kind": "port",
-      "from": "!Decocraft-2.6.3_1.12.2-compot-edition.jar"
+      "from": "!Decocraft-2.6.3_1.12.2-compot-edition.jar",
+      "skip": true,
+      "skip_reason": "Decocraft зовёт сырой OpenGL (glGenTextures в DecoPages.upload): под VulkanMod это FATAL ERROR/abort при загрузке атласов. Несовместим с Vulkan, порта нет."
     },
     {
       "slug": "chisel-reborn",

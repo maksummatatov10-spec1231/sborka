@@ -45,6 +45,7 @@ MENU_MARKERS = [
     "Created: ",
 ]
 CRASH_MARKERS = [
+    "FATAL ERROR in native method",
     "---- Minecraft Crash Report ----",
     "A fatal error has been detected by the Java Runtime Environment",
     "Incompatible mod set!",
@@ -339,9 +340,18 @@ def find_culprit(mc_dir: str, log_text: str) -> dict | None:
             return {"jar": os.path.basename(j), "namespace": ns,
                     "reason": f"падение entrypoint {cls}"}
 
-    fatal = re.search(r"FATAL ERROR in native method:.*?\n((?:\s+at [^\n]+\n)+)", log_text, re.S)
+    # a mixin handler in the stack names its owner outright: handler$c0c000$decocraft$x
+    m = re.search(r"(?:handler|wrapOperation|redirect|modify)\$[0-9a-f]{4,}\$([a-z0-9_]+)", log_text)
+    if m:
+        ns = m.group(1)
+        j = jar_for_ns(ns)
+        if j:
+            return {"jar": os.path.basename(j), "namespace": ns,
+                    "reason": f"mixin {ns} в упавшем стеке"}
+
+    fatal = re.search(r"FATAL ERROR in native method:.*?(?=\n\n|\Z)", log_text, re.S)
     if fatal:
-        frames = re.findall(r"at ([\w.$]+)\(", fatal.group(1))
+        frames = re.findall(r"at ([\w.$]+)\(", fatal.group(0))
         vanilla = ("net.minecraft.", "java.", "jdk.", "org.lwjgl.", "net.fabricmc.", "com.mojang.")
         for cls in frames:
             if cls.startswith(vanilla):
