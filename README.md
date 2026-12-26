@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **Готовый пакет** | [`dist/kompot-9.3-26.1.2-v2.mrpack`](dist/kompot-9.3-26.1.2-v2.mrpack) — 110 модов, ≈240 MB |
+| **Готовый пакет** | [`dist/kompot-9.3-26.1.2-v2.mrpack`](dist/kompot-9.3-26.1.2-v2.mrpack) — 111 модов, ≈267 MB |
 | **Полный разбор** | [`PORTING-REPORT.md`](PORTING-REPORT.md) — 26.1.2, анализ исходника, таблица по всем 266 модам, проверка CurseForge |
 | **Гайд по контенту** | [`docs/CONTENT-GUIDE.md`](docs/CONTENT-GUIDE.md) — как добавлять/менять моды и обновлять сборку |
 
@@ -19,9 +19,10 @@
 2. **Прямого порта «1.12.2 → 26.1.2» не существует.** Сменились загрузчик (Forge → Fabric),
    Java (8 → **25**), рендер-пайплайн, реестры и маппинги. Мод переносится только если
    автор выпустил порт, иначе заменяется аналогом.
-3. **Статус переноса:** 64 мода перенесены (порты + аналоги), 1 добавлен с CurseForge,
-   17 зависимостей подтянуты автоматически → **110 модов в пакете**.
-   **205 модов остаются на 1.12.2** — проверено и на Modrinth, и на CurseForge.
+3. **Статус переноса:** 65 проектов перенесены (63 с Modrinth + 2 с CurseForge:
+   Twilight Forest и Minecraft Comes Alive), 17 зависимостей подтянуты автоматически,
+   плюс база из 29 модов → **111 модов в пакете**. **200 модов остаются на 1.12.2** —
+   проверено и на Modrinth, и на CurseForge.
 4. **26.1.2 требует Java 25.** На Java 21 игра не запустится — это первое, что выстрелит.
 
 ## Minecraft 26.1.2 — что это
@@ -58,7 +59,8 @@ Litematica, Camera Overhaul, Dynamic Flashlight, FancyMenu, Konkrete, SimpleZoom
 Particle Rain, Capes, Grappling Hooks, Potion Rings, Illager Invasion, FSMM Shop Block,
 Vanilla+ Armor, The Roads More Travelled.
 
-**+ CurseForge:** Minecraft Comes Alive (MCA 8.2.3, Fabric 26.1.2) — живой аналог CustomNPCs.
+**+ CurseForge:** Twilight Forest (`twilightforest-fabric-26.1.2-4.9.855`, на Modrinth сборки
+под 26.1.2 нет) и Minecraft Comes Alive (`mca-fabric-8.2.3-26.1.2`) — живой аналог CustomNPCs.
 
 Список редактируется в [`mapping/curated.json`](mapping/curated.json) (Modrinth) и
 [`mapping/cf_candidates.tsv`](mapping/cf_candidates.tsv) (CurseForge).

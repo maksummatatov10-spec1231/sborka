@@ -30,6 +30,11 @@ def main() -> int:
 
     total = inventory.get("mod_count") or len(inventory["mods"])
     pack_mods = len(index.get("files", []))
+    curated_slugs_all = {i["slug"] for i in curated["include"]}
+    cf_new = {
+        k: v for k, v in (cf or {}).items()
+        if v.get("status") == "ok" and v.get("slug") not in curated_slugs_all
+    }
 
     rows_ok, rows_none = [], []
     for mod in inventory["mods"]:
@@ -88,9 +93,11 @@ def main() -> int:
         "| | количество |",
         "|---|---|",
         f"| модов в исходной сборке | {total} |",
-        f"| перенесено на 26.1.2 Fabric | {len(curated['include'])} (порты и аналоги) |",
+        f"| перенесено на 26.1.2 Fabric | {len({i['slug'] for i in curated['include']}) + len(cf_new)} проектов"
+        f" ({len({i['slug'] for i in curated['include']})} с Modrinth + {len(cf_new)} с CurseForge),"
+        f" покрывают {len(rows_ok)} jar-ов исходника |",
         f"| модов в готовом пакете (с базой и зависимостями) | {pack_mods} |",
-        f"| перенести нельзя | {len(rows_none)} |",
+        f"| перенести нельзя | {total - len(rows_ok) - len(cf_new)} |",
         "",
         "### Почему нельзя перенести всё",
         "",

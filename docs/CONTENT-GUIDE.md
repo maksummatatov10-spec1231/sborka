@@ -88,7 +88,8 @@
 |---|---|
 | Immersive Vehicles (MTS) + контент-паки Titan / Modern Warfare / Simple Parts / Mecha Parts / Apocalypse / Zombie | проект есть, сборки под 26.1.2 нет |
 | Techguns, Galacticraft, HBM Nuclear Tech, IndustrialCraft 2, Immersive Engineering | только Forge / старые версии |
-| CustomNPCs | заменён на MCA с CurseForge |
+| CustomNPCs | заменён на MCA (CurseForge) |
+| Twilight Forest | **взят** с CurseForge (`the-twilight-forest`), на Modrinth сборки под 26.1.2 нет |
 | Mowzie's Mobs, Doggy Talents, Alex's Mobs | нет сборки под 26.1.2 Fabric |
 | Create, Farmer's Delight, Chipped, Beautify, Handcrafted, Another Furniture | нет сборки под 26.1.2 (проверено) |
 | LittleTiles, Chisels & Bits, Blockcraftery, ArchitectureCraft, BiblioCraft | нет сборки под 26.1.2 |

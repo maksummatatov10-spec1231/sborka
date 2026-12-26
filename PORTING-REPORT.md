@@ -35,9 +35,9 @@
 | | количество |
 |---|---|
 | модов в исходной сборке | 266 |
-| перенесено на 26.1.2 Fabric | 65 (порты и аналоги) |
-| модов в готовом пакете (с базой и зависимостями) | 110 |
-| перенести нельзя | 201 |
+| перенесено на 26.1.2 Fabric | 65 проектов (63 с Modrinth + 2 с CurseForge), покрывают 64 jar-ов исходника |
+| модов в готовом пакете (с базой и зависимостями) | 111 |
+| перенести нельзя | 200 |
 
 ### Почему нельзя перенести всё
 
@@ -126,12 +126,11 @@
 | 57 | `simplezoom-1.12.2-1.3.2-universal.jar` | [simplezoomx](https://modrinth.com/mod/simplezoomx) | аналог |
 | 58 | `stacksize-1.12.2-1.0.jar` | [stacksize](https://modrinth.com/mod/stacksize) | порт |
 | 59 | `tlskincape_1.12.2-1.4.jar` | [capes](https://modrinth.com/mod/capes) | аналог |
-| 60 | `twilightforest-1.12.2-3.11.1021-universal.jar` | [twilightforest](https://modrinth.com/mod/twilightforest) | порт |
-| 61 | `vending-1.12.2-3.0.0.0.jar` | [fsmm-shop-block](https://modrinth.com/mod/fsmm-shop-block) | аналог |
-| 62 | `worldedit-forge-mc1.12-6.1.8-dist.jar` | [worldedit](https://modrinth.com/mod/worldedit) | порт |
-| 63 | `xpteleporters-1.12.2-2.0.2.jar` | [waystones](https://modrinth.com/mod/waystones) | аналог |
-| 64 | `y-Fureniku's Roads-1.0-compot-edition.jar` | [the-roads-more-travelled](https://modrinth.com/mod/the-roads-more-travelled) | аналог |
-| 65 | `y-The Cactus Mod-1.2.1-compot-edition.jar` | [cactus](https://modrinth.com/mod/cactus) | порт |
+| 60 | `vending-1.12.2-3.0.0.0.jar` | [fsmm-shop-block](https://modrinth.com/mod/fsmm-shop-block) | аналог |
+| 61 | `worldedit-forge-mc1.12-6.1.8-dist.jar` | [worldedit](https://modrinth.com/mod/worldedit) | порт |
+| 62 | `xpteleporters-1.12.2-2.0.2.jar` | [waystones](https://modrinth.com/mod/waystones) | аналог |
+| 63 | `y-Fureniku's Roads-1.0-compot-edition.jar` | [the-roads-more-travelled](https://modrinth.com/mod/the-roads-more-travelled) | аналог |
+| 64 | `y-The Cactus Mod-1.2.1-compot-edition.jar` | [cactus](https://modrinth.com/mod/cactus) | порт |
 
 ### ❌ Перенести нельзя
 
@@ -330,14 +329,15 @@
 | 191 | `thedragonlib-1.12.2-5.3.0.jar` | нет сборки под 26.1.2 на Modrinth |
 | 192 | `tschipplib-1.12.2-1.1.6.jar` | нет сборки под 26.1.2 на Modrinth |
 | 193 | `tweakergui-1.12.2-0.5-beta.jar` | нет сборки под 26.1.2 на Modrinth |
-| 194 | `wallpapercraft-1.0.1-alpha.jar` | нет сборки под 26.1.2 на Modrinth |
-| 195 | `webdisplays-1.12.2-1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 196 | `wildlyeat-1.6.jar` | нет сборки под 26.1.2 на Modrinth |
-| 197 | `y-PaintingMod-MC1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 198 | `y-SRParasites-1.12.2v1.9.5-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 199 | `y-SimplyConveyors-4.0.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 200 | `y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 201 | `z-hbm-1.8.4a-G.jar` | нет сборки под 26.1.2 на Modrinth |
+| 194 | `twilightforest-1.12.2-3.11.1021-universal.jar` | нет сборки под 26.1.2 на Modrinth |
+| 195 | `wallpapercraft-1.0.1-alpha.jar` | нет сборки под 26.1.2 на Modrinth |
+| 196 | `webdisplays-1.12.2-1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 197 | `wildlyeat-1.6.jar` | нет сборки под 26.1.2 на Modrinth |
+| 198 | `y-PaintingMod-MC1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 199 | `y-SRParasites-1.12.2v1.9.5-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 200 | `y-SimplyConveyors-4.0.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 201 | `y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 202 | `z-hbm-1.8.4a-G.jar` | нет сборки под 26.1.2 на Modrinth |
 
 ## 5b. Проверка на CurseForge
 
@@ -345,11 +345,11 @@ CurseForge не отдаёт поиск без ключа API, поэтому п
 `api.cfwidget.com`: для каждого кандидата берётся полный список файлов проекта с
 тегами версии и загрузчика. Хэши jar-ов считаются скачиванием на раннере.
 
-- кандидатов проверено: **67**
-- есть файл с тегами `26.1.2` + `Fabric`: **9**
-- проект есть, но сборки под 26.1.2 нет: **44**
-- проект не найден по слагу: **14**
-- из них реально новых для пакета: **1**
+- кандидатов проверено: **85**
+- есть файл с тегами `26.1.2` + `Fabric`: **10**
+- проект есть, но сборки под 26.1.2 нет: **46**
+- проект не найден по слагу: **29**
+- из них реально новых для пакета: **2**
 
 | мод Компота | CurseForge | итог |
 |---|---|---|
@@ -420,6 +420,24 @@ CurseForge не отдаёт поиск без ключа API, поэтому п
 | Macaw's Roofs | [Macaw's Roofs](https://www.curseforge.com/minecraft/mc-mods/macaws-roofs) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
 | Macaw's Bridges | [Macaw's Bridges](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
 | Macaw's Fences and Walls | [—](https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls) | ❌ проект не найден по слагу |
+| Twilight Forest (вариант 1) | [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | ✅ файл под 26.1.2 Fabric есть |
+| Twilight Forest (вариант 2) | [—](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest-mod) | ❌ проект не найден по слагу |
+| Immersive Vehicles (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/immersive-vehicles-1-12-2) | ❌ проект не найден по слагу |
+| Immersive Vehicles (вариант 2) | [—](https://www.curseforge.com/minecraft/mc-mods/mts-immersive-vehicles) | ❌ проект не найден по слагу |
+| Flan's Mod (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/flans-mod-1-12-2) | ❌ проект не найден по слагу |
+| Flan's Mod (вариант 2) | [—](https://www.curseforge.com/minecraft/mc-mods/flans-mod-continued) | ❌ проект не найден по слагу |
+| Portal Gun (вариант 1) | [Portal Gun](https://www.curseforge.com/minecraft/mc-mods/portal-gun) | ❌ только другие версии/загрузчики |
+| WebDisplays (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/webdisplays-1-12-2) | ❌ проект не найден по слагу |
+| Galacticraft (вариант 1) | [Galacticraft Legacy](https://www.curseforge.com/minecraft/mc-mods/galacticraft-legacy) | ❌ только другие версии/загрузчики |
+| Galacticraft (вариант 2) | [—](https://www.curseforge.com/minecraft/mc-mods/galacticraft-1-12-2) | ❌ проект не найден по слагу |
+| SRParasites (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/srparasites-1-12-2) | ❌ проект не найден по слагу |
+| Simply Conveyors (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/simply-conveyors-1-12-2) | ❌ проект не найден по слагу |
+| Macaw's Fences and Walls (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/macaws-fences) | ❌ проект не найден по слагу |
+| Handcrafted (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/handcrafted-furniture) | ❌ проект не найден по слагу |
+| Chipped (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/chipped-1-16) | ❌ проект не найден по слагу |
+| Alex's Mobs (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) | ❌ проект не найден по слагу |
+| Beautify (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/beautify-1-16) | ❌ проект не найден по слагу |
+| Point Blank (вариант 1) | [—](https://www.curseforge.com/minecraft/mc-mods/point-blank-1-20) | ❌ проект не найден по слагу |
 
 ## 6. Производительность
 
