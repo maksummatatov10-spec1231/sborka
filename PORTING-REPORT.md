@@ -35,9 +35,9 @@
 | | количество |
 |---|---|
 | модов в исходной сборке | 266 |
-| перенесено на 26.1.2 Fabric | 56 (порты и аналоги) |
-| модов в готовом пакете (с базой и зависимостями) | 100 |
-| перенести нельзя | 209 |
+| перенесено на 26.1.2 Fabric | 65 (порты и аналоги) |
+| модов в готовом пакете (с базой и зависимостями) | 110 |
+| перенести нельзя | 201 |
 
 ### Почему нельзя перенести всё
 
@@ -69,61 +69,69 @@
 |---|---|---|---|
 | 1 | `!Decocraft-2.6.3_1.12.2-compot-edition.jar` | [decocraft](https://modrinth.com/mod/decocraft) | порт |
 | 2 | `-secretroomsmod-1.12.2-5.6.4.jar` | [secret-rooms-rehidden](https://modrinth.com/mod/secret-rooms-rehidden) | порт |
-| 3 | `;MutantBeasts-1.12.2-1.0.2-compot-edition.jar` | [mutant-monsters](https://modrinth.com/mod/mutant-monsters) | аналог |
-| 4 | `Bookshelf-1.12.2-2.3.590.jar` | [bookshelf-lib](https://modrinth.com/mod/bookshelf-lib) | порт |
-| 5 | `CTM-MC1.12.2-1.0.2.31.jar` | [athena-ctm](https://modrinth.com/mod/athena-ctm) | аналог |
-| 6 | `Chisel-MC1.12.2-1.0.2.45.jar` | [chisel-reborn](https://modrinth.com/mod/chisel-reborn) | порт |
-| 7 | `Clumps-3.1.2.jar` | [clumps](https://modrinth.com/mod/clumps) | порт |
-| 8 | `CreativeCore_v1.10.71_mc1.12.2.jar` | [creativecore](https://modrinth.com/mod/creativecore) | порт |
-| 9 | `Cuisine-0.5.22-build929-compot-edition.jar` | [herbcraft_cuisine](https://modrinth.com/mod/herbcraft_cuisine) | аналог |
-| 10 | `Drones-0.3.1.jar` | [modular-drones](https://modrinth.com/mod/modular-drones) | порт |
-| 11 | `ExtraGolems-1.12-7.1.9.jar` | [utility-golems](https://modrinth.com/mod/utility-golems) | аналог |
-| 12 | `Fakename+MC1.12.2+v1.1.jar` | [saros-fakename-port](https://modrinth.com/mod/saros-fakename-port) | порт |
-| 13 | `Fexcraft Common Library-1.12.57-compot-edition.jar` | [fcl](https://modrinth.com/mod/fcl) | порт |
-| 14 | `ItemPhysic_Full_1.4.34_mc1.12.2.jar` | [itemphysic](https://modrinth.com/mod/itemphysic) | порт |
-| 15 | `Kiwi-1.12.2-0.5.3.32.jar` | [kiwi](https://modrinth.com/mod/kiwi) | порт |
-| 16 | `MmmMmmMmmMmm-1.12-1.14.jar` | [mmmmmmmmmmmm](https://modrinth.com/mod/mmmmmmmmmmmm) | порт |
-| 17 | `Morph-1.12.2-7.2.0.jar` | [modern-morph](https://modrinth.com/mod/modern-morph) | аналог |
-| 18 | `Particle1.12.2-1.0.0.jar` | [particle-rain](https://modrinth.com/mod/particle-rain) | аналог |
-| 19 | `Particlesv.1.0.0for1.12.2-compot-edition.jar` | [aaa-particles](https://modrinth.com/mod/aaa-particles) | аналог |
-| 20 | `Patchouli-1.0-20.jar` | [patchouli](https://modrinth.com/mod/patchouli) | порт |
-| 21 | `PortalGun-1.12.2-7.1.0.jar` | [modern-portal-gun](https://modrinth.com/mod/modern-portal-gun) | порт |
-| 22 | `PotionFingers-r1.0-7.jar` | [potion-ring-reforged](https://modrinth.com/mod/potion-ring-reforged) | аналог |
-| 23 | `Schematica-1.12.2-1.8.0.169-universal.jar` | [litematica](https://modrinth.com/mod/litematica) | аналог |
-| 24 | `Stairs-1.12.2-b18.jar` | [macaws-stairs](https://modrinth.com/mod/macaws-stairs) | аналог |
-| 25 | `]-XL_Food_Mod_1.12.2_1.9.2.jar` | [tasty-vanilla](https://modrinth.com/mod/tasty-vanilla) | аналог |
-| 26 | `^-vehicle-mod-0.44.1-1.12.2.jar` | [fvtm](https://modrinth.com/mod/fvtm) | порт |
-| 27 | `aperture-1.8.2-1.12.2.jar` | [aperture-ce](https://modrinth.com/mod/aperture-ce) | порт |
-| 28 | `betterbiomeblend-1.12.2-1.1.7-forge.jar` | [better-biome-blend](https://modrinth.com/mod/better-biome-blend) | порт |
-| 29 | `buildcraft-core-7.99.24.8.jar` | [buildcraft-unofficial](https://modrinth.com/mod/buildcraft-unofficial) | порт |
-| 30 | `c-locks-2.5-compot-edition.jar` | [simple-locks](https://modrinth.com/mod/simple-locks) | аналог |
-| 31 | `camera-1.0.11.jar` | [cameraoverhaul](https://modrinth.com/mod/cameraoverhaul) | аналог |
-| 32 | `f-ColossalChests-1.12.2-1.7.3.jar` | [colossal-chests](https://modrinth.com/mod/colossal-chests) | порт |
-| 33 | `fairylights-2.1.10-1.12.2.jar` | [fairy-lights-fabric](https://modrinth.com/mod/fairy-lights-fabric) | порт |
-| 34 | `fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar` | [fancymenu](https://modrinth.com/mod/fancymenu) | аналог |
-| 35 | `flashlight-1.1.2.jar` | [dynamic-flashlight](https://modrinth.com/mod/dynamic-flashlight) | аналог |
-| 36 | `furniture-6.3.2-1.12.2-compot-edition.jar` | [macaws-furniture](https://modrinth.com/mod/macaws-furniture) | аналог |
-| 37 | `g-armorplus-1.12.2-11.27.0.68-compot-edition.jar` | [vanilla-plus-armor](https://modrinth.com/mod/vanilla-plus-armor) | аналог |
-| 38 | `grapplemod-1.12.2-v12.3-compot-edition.jar` | [yori3os-grappling-hooks](https://modrinth.com/mod/yori3os-grappling-hooks) | аналог |
-| 39 | `gravestone-1.10.3.jar` | [pneumono_gravestones](https://modrinth.com/mod/pneumono_gravestones) | порт |
-| 40 | `hole_filler_mod-1.2.4.1-mc_1.12.2-forge-compot-edition.jar` | [hole-filler-mod](https://modrinth.com/mod/hole-filler-mod) | порт |
-| 41 | `ironchest-1.12.2-7.0.67.844-compot-edition.jar` | [ironchest](https://modrinth.com/mod/ironchest) | порт |
-| 42 | `konkrete_forge_1.6.1_MC_1.12-1.12.2.jar` | [konkrete](https://modrinth.com/mod/konkrete) | аналог |
-| 43 | `magic-mirror-1.12.2-0.0.4.0.jar` | [qds-magic-mirror](https://modrinth.com/mod/qds-magic-mirror) | порт |
-| 44 | `mcef-1.12.2-1.11b.jar` | [mcef-modern](https://modrinth.com/mod/mcef-modern) | порт |
-| 45 | `movingelevators-1.4.12-forge-mc1.12.jar` | [moving-elevators](https://modrinth.com/mod/moving-elevators) | порт |
-| 46 | `n-multistorage_1.12.0_1.4.11.jar` | [storagedrawers](https://modrinth.com/mod/storagedrawers) | порт |
-| 47 | `replaymod-1.12.2-2.6.12.jar` | [replaymod](https://modrinth.com/mod/replaymod) | порт |
-| 48 | `ruby-2.1.jar` | [ruby-blocks-items](https://modrinth.com/mod/ruby-blocks-items) | порт |
-| 49 | `sdrones-1.3.1.jar` | [modular-drones](https://modrinth.com/mod/modular-drones) | порт |
-| 50 | `securitycraft-v1.9.6-compot-edition.jar` | [securitycraft-fabric](https://modrinth.com/mod/securitycraft-fabric) | порт |
-| 51 | `simplezoom-1.12.2-1.3.2-universal.jar` | [simplezoomx](https://modrinth.com/mod/simplezoomx) | аналог |
-| 52 | `stacksize-1.12.2-1.0.jar` | [stacksize](https://modrinth.com/mod/stacksize) | порт |
-| 53 | `tlskincape_1.12.2-1.4.jar` | [capes](https://modrinth.com/mod/capes) | аналог |
-| 54 | `vending-1.12.2-3.0.0.0.jar` | [fsmm-shop-block](https://modrinth.com/mod/fsmm-shop-block) | аналог |
-| 55 | `worldedit-forge-mc1.12-6.1.8-dist.jar` | [worldedit](https://modrinth.com/mod/worldedit) | порт |
-| 56 | `y-Fureniku's Roads-1.0-compot-edition.jar` | [the-roads-more-travelled](https://modrinth.com/mod/the-roads-more-travelled) | аналог |
-| 57 | `y-The Cactus Mod-1.2.1-compot-edition.jar` | [cactus](https://modrinth.com/mod/cactus) | порт |
+| 3 | `;-malisisdoors-1.12.2-7.3.0.jar` | [macaws-doors](https://modrinth.com/mod/macaws-doors) | аналог |
+| 4 | `;MutantBeasts-1.12.2-1.0.2-compot-edition.jar` | [mutant-monsters](https://modrinth.com/mod/mutant-monsters) | аналог |
+| 5 | `A+Little+Extra+Tiles-1.0.20-1.jar` | [supplementaries](https://modrinth.com/mod/supplementaries) | аналог |
+| 6 | `Bookshelf-1.12.2-2.3.590.jar` | [bookshelf-lib](https://modrinth.com/mod/bookshelf-lib) | порт |
+| 7 | `CTM-MC1.12.2-1.0.2.31.jar` | [athena-ctm](https://modrinth.com/mod/athena-ctm) | аналог |
+| 8 | `Chisel-MC1.12.2-1.0.2.45.jar` | [chisel-reborn](https://modrinth.com/mod/chisel-reborn) | порт |
+| 9 | `Clumps-3.1.2.jar` | [clumps](https://modrinth.com/mod/clumps) | порт |
+| 10 | `CreativeCore_v1.10.71_mc1.12.2.jar` | [creativecore](https://modrinth.com/mod/creativecore) | порт |
+| 11 | `Cuisine-0.5.22-build929-compot-edition.jar` | [herbcraft_cuisine](https://modrinth.com/mod/herbcraft_cuisine) | аналог |
+| 12 | `Drones-0.3.1.jar` | [modular-drones](https://modrinth.com/mod/modular-drones) | порт |
+| 13 | `ExtraGolems-1.12-7.1.9.jar` | [utility-golems](https://modrinth.com/mod/utility-golems) | аналог |
+| 14 | `Fakename+MC1.12.2+v1.1.jar` | [saros-fakename-port](https://modrinth.com/mod/saros-fakename-port) | порт |
+| 15 | `Fexcraft Common Library-1.12.57-compot-edition.jar` | [fcl](https://modrinth.com/mod/fcl) | порт |
+| 16 | `Furenikus_Cities-1.0.0-beta-2-compot-edition.jar` | [macaws-bridges](https://modrinth.com/mod/macaws-bridges) | аналог |
+| 17 | `ItemPhysic_Full_1.4.34_mc1.12.2.jar` | [itemphysic](https://modrinth.com/mod/itemphysic) | порт |
+| 18 | `Kiwi-1.12.2-0.5.3.32.jar` | [kiwi](https://modrinth.com/mod/kiwi) | порт |
+| 19 | `MmmMmmMmmMmm-1.12-1.14.jar` | [mmmmmmmmmmmm](https://modrinth.com/mod/mmmmmmmmmmmm) | порт |
+| 20 | `Morph-1.12.2-7.2.0.jar` | [modern-morph](https://modrinth.com/mod/modern-morph) | аналог |
+| 21 | `Particle1.12.2-1.0.0.jar` | [particle-rain](https://modrinth.com/mod/particle-rain) | аналог |
+| 22 | `Particlesv.1.0.0for1.12.2-compot-edition.jar` | [aaa-particles](https://modrinth.com/mod/aaa-particles) | аналог |
+| 23 | `Patchouli-1.0-20.jar` | [patchouli](https://modrinth.com/mod/patchouli) | порт |
+| 24 | `PortalGun-1.12.2-7.1.0.jar` | [modern-portal-gun](https://modrinth.com/mod/modern-portal-gun) | порт |
+| 25 | `PotionFingers-r1.0-7.jar` | [potion-ring-reforged](https://modrinth.com/mod/potion-ring-reforged) | аналог |
+| 26 | `Schematica-1.12.2-1.8.0.169-universal.jar` | [litematica](https://modrinth.com/mod/litematica) | аналог |
+| 27 | `Stairs-1.12.2-b18.jar` | [macaws-stairs](https://modrinth.com/mod/macaws-stairs) | аналог |
+| 28 | `Trin Decor Pack-1.12.2-2.1.0.jar` | [macaws-roofs](https://modrinth.com/mod/macaws-roofs) | аналог |
+| 29 | `]-XL_Food_Mod_1.12.2_1.9.2.jar` | [tasty-vanilla](https://modrinth.com/mod/tasty-vanilla) | аналог |
+| 30 | `^-vehicle-mod-0.44.1-1.12.2.jar` | [fvtm](https://modrinth.com/mod/fvtm) | порт |
+| 31 | `a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar` | [macaws-fences-and-walls](https://modrinth.com/mod/macaws-fences-and-walls) | аналог |
+| 32 | `aperture-1.8.2-1.12.2.jar` | [aperture-ce](https://modrinth.com/mod/aperture-ce) | порт |
+| 33 | `betterbiomeblend-1.12.2-1.1.7-forge.jar` | [better-biome-blend](https://modrinth.com/mod/better-biome-blend) | порт |
+| 34 | `buildcraft-core-7.99.24.8.jar` | [buildcraft-unofficial](https://modrinth.com/mod/buildcraft-unofficial) | порт |
+| 35 | `c-locks-2.5-compot-edition.jar` | [simple-locks](https://modrinth.com/mod/simple-locks) | аналог |
+| 36 | `camera-1.0.11.jar` | [cameraoverhaul](https://modrinth.com/mod/cameraoverhaul) | аналог |
+| 37 | `d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar` | [macaws-windows](https://modrinth.com/mod/macaws-windows) | аналог |
+| 38 | `f-ColossalChests-1.12.2-1.7.3.jar` | [colossal-chests](https://modrinth.com/mod/colossal-chests) | порт |
+| 39 | `fairylights-2.1.10-1.12.2.jar` | [fairy-lights-fabric](https://modrinth.com/mod/fairy-lights-fabric) | порт |
+| 40 | `fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar` | [fancymenu](https://modrinth.com/mod/fancymenu) | аналог |
+| 41 | `flashlight-1.1.2.jar` | [dynamic-flashlight](https://modrinth.com/mod/dynamic-flashlight) | аналог |
+| 42 | `furniture-6.3.2-1.12.2-compot-edition.jar` | [macaws-furniture](https://modrinth.com/mod/macaws-furniture) | аналог |
+| 43 | `g-armorplus-1.12.2-11.27.0.68-compot-edition.jar` | [vanilla-plus-armor](https://modrinth.com/mod/vanilla-plus-armor) | аналог |
+| 44 | `grapplemod-1.12.2-v12.3-compot-edition.jar` | [yori3os-grappling-hooks](https://modrinth.com/mod/yori3os-grappling-hooks) | аналог |
+| 45 | `gravestone-1.10.3.jar` | [pneumono_gravestones](https://modrinth.com/mod/pneumono_gravestones) | порт |
+| 46 | `hole_filler_mod-1.2.4.1-mc_1.12.2-forge-compot-edition.jar` | [hole-filler-mod](https://modrinth.com/mod/hole-filler-mod) | порт |
+| 47 | `ironchest-1.12.2-7.0.67.844-compot-edition.jar` | [ironchest](https://modrinth.com/mod/ironchest) | порт |
+| 48 | `konkrete_forge_1.6.1_MC_1.12-1.12.2.jar` | [konkrete](https://modrinth.com/mod/konkrete) | аналог |
+| 49 | `magic-mirror-1.12.2-0.0.4.0.jar` | [qds-magic-mirror](https://modrinth.com/mod/qds-magic-mirror) | порт |
+| 50 | `mcef-1.12.2-1.11b.jar` | [mcef-modern](https://modrinth.com/mod/mcef-modern) | порт |
+| 51 | `movingelevators-1.4.12-forge-mc1.12.jar` | [moving-elevators](https://modrinth.com/mod/moving-elevators) | порт |
+| 52 | `n-multistorage_1.12.0_1.4.11.jar` | [storagedrawers](https://modrinth.com/mod/storagedrawers) | порт |
+| 53 | `replaymod-1.12.2-2.6.12.jar` | [replaymod](https://modrinth.com/mod/replaymod) | порт |
+| 54 | `ruby-2.1.jar` | [ruby-blocks-items](https://modrinth.com/mod/ruby-blocks-items) | порт |
+| 55 | `sdrones-1.3.1.jar` | [modular-drones](https://modrinth.com/mod/modular-drones) | порт |
+| 56 | `securitycraft-v1.9.6-compot-edition.jar` | [securitycraft-fabric](https://modrinth.com/mod/securitycraft-fabric) | порт |
+| 57 | `simplezoom-1.12.2-1.3.2-universal.jar` | [simplezoomx](https://modrinth.com/mod/simplezoomx) | аналог |
+| 58 | `stacksize-1.12.2-1.0.jar` | [stacksize](https://modrinth.com/mod/stacksize) | порт |
+| 59 | `tlskincape_1.12.2-1.4.jar` | [capes](https://modrinth.com/mod/capes) | аналог |
+| 60 | `twilightforest-1.12.2-3.11.1021-universal.jar` | [twilightforest](https://modrinth.com/mod/twilightforest) | порт |
+| 61 | `vending-1.12.2-3.0.0.0.jar` | [fsmm-shop-block](https://modrinth.com/mod/fsmm-shop-block) | аналог |
+| 62 | `worldedit-forge-mc1.12-6.1.8-dist.jar` | [worldedit](https://modrinth.com/mod/worldedit) | порт |
+| 63 | `xpteleporters-1.12.2-2.0.2.jar` | [waystones](https://modrinth.com/mod/waystones) | аналог |
+| 64 | `y-Fureniku's Roads-1.0-compot-edition.jar` | [the-roads-more-travelled](https://modrinth.com/mod/the-roads-more-travelled) | аналог |
+| 65 | `y-The Cactus Mod-1.2.1-compot-edition.jar` | [cactus](https://modrinth.com/mod/cactus) | порт |
 
 ### ❌ Перенести нельзя
 
@@ -139,205 +147,279 @@
 | 8 | `-TabSorterFlansMod.jar` | нет сборки под 26.1.2 на Modrinth |
 | 9 | `.-Decocraft-2.6.3_1.12.2-tech-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
 | 10 | `;-Decocraft-2.6.3_1.12.2-dungeon-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 11 | `;-malisisdoors-1.12.2-7.3.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 12 | `A+Little+Extra+Tiles-1.0.20-1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 13 | `Apocalypse-Content Pack-1.12.2-5.10.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 14 | `Aquaculture-1.12.2-1.6.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 15 | `AutoRegLib-1.3-32.jar` | нет сборки под 26.1.2 на Modrinth |
-| 16 | `AwesomeDiamondTools1.12.2-3.3.jar` | нет сборки под 26.1.2 на Modrinth |
-| 17 | `Baubles-1.12-1.5.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 18 | `BearGryllsFanaticUpdate1.12.21.0.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 19 | `BedrockMiner-1.12.2-(v.1.0.5).jar` | нет сборки под 26.1.2 на Modrinth |
-| 20 | `BiblioCraft[v2.4.5][MC1.12.2].jar` | нет сборки под 26.1.2 на Modrinth |
-| 21 | `BlackHoleStorage-1.12.2-12.3.35.jar` | нет сборки под 26.1.2 на Modrinth |
-| 22 | `BlocksAlpha-V1.8-1.12.2.jar` | отброшено: ложное совпадение: BlocksAlpha — это набор блоков, а не мод на тропинки |
-| 23 | `CMDCam_v1.4.12_mc1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 24 | `CasinoCraft_1.12.2_v09.jar` | нет сборки под 26.1.2 на Modrinth |
-| 25 | `Chameleon-1.12-4.1.3.jar` | отброшено: ложное совпадение: Chameleon — библиотека McJty |
-| 26 | `Cheaty-Tools-1.5.jar` | нет сборки под 26.1.2 на Modrinth |
-| 27 | `CoffeeSpawner-1.12-1.0.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 28 | `ColorUtility-universal-1.0.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 29 | `ColorfulLamps_1.12.2_1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 30 | `Costume-1.12.2-1.0.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 31 | `CraftTweaker2-1.12-4.1.20.jar` | нет сборки под 26.1.2 на Modrinth |
-| 32 | `Cucumber-1.12.2-1.1.3.jar` | нет сборки под 26.1.2 на Modrinth |
-| 33 | `CyclopsCore-1.12.2-1.5.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 34 | `DoggyTalents-1.12.2-1.15.1.6.jar` | нет сборки под 26.1.2 на Modrinth |
-| 35 | `ElectroblobsWizardry-4.3.4-MC1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 36 | `ElementalCreepers_1.12_v4.3.3.jar` | нет сборки под 26.1.2 на Modrinth |
-| 37 | `Emeralds-1.12.2-b2.jar` | отброшено: ложное совпадение: Emeralds — броня/инструменты из изумрудов |
-| 38 | `EvenMoreTNT-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 39 | `FastWorkbench-1.12.2-1.7.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 40 | `Flan's Mod-1.12.2-5.10.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 41 | `Forgelin-1.8.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 42 | `Fortit-decoration-school-furniture-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 43 | `Furenikus_Cities-1.0.0-beta-2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 44 | `FutureVersions v1.3.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 45 | `Galacticraft-Planets-1.12.2-4.0.2.281.jar` | нет сборки под 26.1.2 на Modrinth |
-| 46 | `GalacticraftCore-1.12.2-4.0.2.281.jar` | нет сборки под 26.1.2 на Modrinth |
-| 47 | `GamemodeKeybind.jar` | нет сборки под 26.1.2 на Modrinth |
-| 48 | `GeneralMod.jar` | нет сборки под 26.1.2 на Modrinth |
-| 49 | `GiacomosExperienceSeedling-1.12.2-1.2.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 50 | `Globe-1.12.2-0.0.1.jar` | отброшено: ложное совпадение: Globe 1.12.2 — декоративный глобус, Big Globe — генератор мира |
-| 51 | `HarbourMania_1.12.2_1.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 52 | `Home_Security_Mod_1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 53 | `Immersive Vehicles Vanity-1.12.2-pre-2.4.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 54 | `Immersive Vehicles-1.12.2-22.18.0-pre.jar` | нет сборки под 26.1.2 на Modrinth |
-| 55 | `ImmersiveEngineering-0.12-98-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 56 | `IndustrialRenewal_1.12.2-0.13.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 57 | `JumpPlates_1.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 58 | `JustMoreCakes-2.0_MC1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 59 | `JustSandwich_1.12.2_1.2.1.jar.jar` | нет сборки под 26.1.2 на Modrinth |
-| 60 | `LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 61 | `LivingExpMod1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 62 | `LosV0.1.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 63 | `Lots-of-Things-V1.4.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 64 | `LunatriusCore-1.12.2-1.2.0.42-universal.jar` | нет сборки под 26.1.2 на Modrinth |
-| 65 | `M.D.VideoGameConsolesMod1.12.21.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 66 | `MCMultiPart-2.5.3.jar` | нет сборки под 26.1.2 на Modrinth |
-| 67 | `MTS_Heavy_Industrial_by_AdamRK_1.9.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 68 | `MTS_Official_Pack_V23.jar` | нет сборки под 26.1.2 на Modrinth |
-| 69 | `Mecha+Parts-Content+Pack-1.12.2-5.7.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 70 | `MoarSigns-1.12.2-6.0.0.11.jar` | нет сборки под 26.1.2 на Modrinth |
-| 71 | `Modern+Warfare-Content+Pack-1.12.2-5.8.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 72 | `MorePlayerModels_1.12.2-(05Dec19)-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 73 | `MultiColoredBlocks-1.12.2-1.9.jar` | нет сборки под 26.1.2 на Modrinth |
-| 74 | `NefsMedievalPub+v0.9(1.12.2).jar` | нет сборки под 26.1.2 на Modrinth |
-| 75 | `NotEnoughIDs-1.5.4.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 76 | `OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 77 | `Ore+Canes+Mod+(v.1.4.2).jar` | нет сборки под 26.1.2 на Modrinth |
-| 78 | `PKC-FD-1.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 79 | `Painting-Selection-Gui-Revamped-Mod-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 80 | `Pam's HarvestCraft 1.12.2zg.jar` | нет сборки под 26.1.2 на Modrinth |
-| 81 | `PickleTweaks-1.12.2-2.1.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 82 | `Potato-vehicle-Industries-V5.jar` | нет сборки под 26.1.2 на Modrinth |
-| 83 | `RailsOfWar_1.12.2_2006_1o1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 84 | `RedstoneFlux-1.12-2.1.0.6-universal.jar` | нет сборки под 26.1.2 на Modrinth |
-| 85 | `Reeves'sFurnitureMod-3.1.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 86 | `Resynth-1.3.9_Minecraft-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 87 | `RikMuldsCore_1.3.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 88 | `SCM-v1.12.2-1.0.04a-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 89 | `SandyOres1.12.21.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 90 | `Simple+Parts-Content+Pack-1.12.2-5.7.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 91 | `Slab_Machines-1.0.7.jar` | нет сборки под 26.1.2 на Modrinth |
-| 92 | `SubLib-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 93 | `SuperTNT_1.12.2_1.0.1_2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 94 | `Surge-1.12.2-2.0.79.jar` | отброшено: ложное совпадение: Surge в сборке — оптимизатор, а не зачарование |
-| 95 | `TexFix+V-1.12-4.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 96 | `TheCampingMod_2.4.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 97 | `TheColoredBlocks.jar` | нет сборки под 26.1.2 на Modrinth |
-| 98 | `Titan-Content+Pack-1.12.2-5.7.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 99 | `Trapcraft_1.12_v2.4.3a_universal.jar` | нет сборки под 26.1.2 на Modrinth |
-| 100 | `Trin Decor Pack-1.12.2-2.1.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 101 | `Useful_Glasses_Mod_1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 102 | `VanillaFix-1.0.10-150.jar` | нет сборки под 26.1.2 на Modrinth |
-| 103 | `VariedCommodities_1.12.2(21nov19).jar` | нет сборки под 26.1.2 на Modrinth |
-| 104 | `XpHolder-1.0.1-mc1.12.x.jar` | нет сборки под 26.1.2 на Modrinth |
-| 105 | `Zombie-Content+Pack-1.12.2-5.8.5.jar` | нет сборки под 26.1.2 на Modrinth |
-| 106 | `[InstantMassiveStructuresMod-compot-edition].jar` | нет сборки под 26.1.2 на Modrinth |
-| 107 | `]-Soviet-Era-0.4-b26-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 108 | `]-Stupid Things-1.12.2-1.1.6-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 109 | `]-chiseled-me-1.12-3.0.0.0-git-7c6a1ba.jar` | нет сборки под 26.1.2 на Modrinth |
-| 110 | `_MixinBootstrap-1.1.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 111 | `_supermartijn642corelib-1.1.20a-forge-mc1.12.jar` | нет сборки под 26.1.2 на Modrinth |
-| 112 | `a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 113 | `a-PTRLib-1.0.5.jar` | нет сборки под 26.1.2 на Modrinth |
-| 114 | `acid.jar` | отброшено: не подтверждено, что это тот же acid.jar |
-| 115 | `alwayseat-1.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 116 | `any_dimension_mod_v1.3.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 117 | `architecturecraft-1.12-3.95-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 118 | `asgardmod2.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 119 | `astikorcarts-1.12.2-0.1.2.7.jar` | нет сборки под 26.1.2 на Modrinth |
-| 120 | `b-Decocraft-2.6.3_1.12.2-architecture-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 121 | `b-ExtraBitManipulation-1.12.2-3.4.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 122 | `b-spectrite-1.6.6-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 123 | `blockbuster-2.7.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 124 | `blockcraftery-1.12.2-1.3.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 125 | `bookworm+-+2.2.0+(1.12.2).jar` | нет сборки под 26.1.2 на Modrinth |
-| 126 | `buildcraft-builders-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 127 | `buildcraft-compat-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 128 | `buildcraft-energy-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 129 | `buildcraft-factory-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 130 | `buildcraft-robotics-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 131 | `buildcraft-silicon-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 132 | `buildcraft-transport-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 133 | `c-extraons-5.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 134 | `c-gemmod-1.0.5.jar` | нет сборки под 26.1.2 на Modrinth |
-| 135 | `cactus_vehicle_pack_v5.1_1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 136 | `carryon-1.12.2-1.12.7.23.jar` | отброшено: другой мод, Carry On не портирован |
-| 137 | `clientfixer-1.12.2-1.9.jar` | нет сборки под 26.1.2 на Modrinth |
-| 138 | `compactxpbottles-1.12.2-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 139 | `crackedzombiemod-1.12.2-3.8.1-95.jar` | нет сборки под 26.1.2 на Modrinth |
-| 140 | `creativefirework-1.0.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 141 | `ctrades-1.3.3.jar` | нет сборки под 26.1.2 на Modrinth |
-| 142 | `culinaryconstruct-1.3.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 143 | `d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 144 | `davincisvessels-1.12-6.340-full-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 145 | `df-roads-1.4-mc1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 146 | `dynamictransport-1.0.2-alpha.jar` | нет сборки под 26.1.2 на Modrinth |
-| 147 | `experienceore-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 148 | `extendedIllagers-1.0.3.jar` | нет сборки под 26.1.2 на Modrinth |
-| 149 | `extraanvils-0.9-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 150 | `foamfix-0.10.15-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 151 | `foamflower-1.12.2-1.0.0.0-beta1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 152 | `forgottenitems-1.12.2-1.2.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 153 | `g-ChanceCubes-1.12.2-5.0.2.345-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 154 | `g-ExtraGems+1.12.2++(v.1.2.4)-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 155 | `g-HammerLib-1.12.2-2.0.6.37-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 156 | `g-bedrocktools2-1.2.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 157 | `g-chiselsandbits-14.32.jar` | нет сборки под 26.1.2 на Modrinth |
-| 158 | `g-device-mod-0.4.1-1.12.2-compot-edition.jar` | отброшено: ложное совпадение с g-device-mod |
-| 159 | `g-engineersdecor-1.12.2-1.1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 160 | `g-extraalchemy-forge-1.12-build11-0.5.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 161 | `g-industrialcraft-2-2.8.221-ex112-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 162 | `g-soggytransportation+-+AB-1.0+(1.12.2)-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 163 | `iChunUtil-1.12.2-7.2.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 164 | `immersive_Pokers_Garage_1.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 165 | `jewellery-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 166 | `kidnapmod-1.12.2-1.1.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 167 | `kjlib-1.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 168 | `leckmv-1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 169 | `lightning_bolt-1.12-1.0-compot-edition.jar` | отброшено: не подтверждено соответствие lightning_bolt |
-| 170 | `literalascension-1.12.2-2.0.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 171 | `llibrary-1.7.19-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 172 | `loadmyresources_forge_1.0.4_MC_1.12-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 173 | `lucky-block-forge-1.12.2-2.0.jar` | отброшено: Lucky Block Reborn — датапак-переосмысление, не тот же мод |
-| 174 | `malisiscore-1.12.2-6.5.1.jar` | нет сборки под 26.1.2 на Modrinth |
-| 175 | `mclib-2.4.3-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 176 | `mcpaint-1.2.3.jar` | отброшено: ложное совпадение: mcpaint — мод на картины |
-| 177 | `metamorph-1.4-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 178 | `micdoodlecore-1.12.2-4.0.2.281.jar` | нет сборки под 26.1.2 на Modrinth |
-| 179 | `minerva-library-1.0.13.jar` | нет сборки под 26.1.2 на Modrinth |
-| 180 | `more_experience_[1.12.2]_v.1.9.0-BETA.jar` | отброшено: ложное совпадение с more_experience |
-| 181 | `movingworld_1.12_6.342.jar` | нет сборки под 26.1.2 на Modrinth |
-| 182 | `mowziesmobs-1.5.8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 183 | `mysticallib-1.12.2-1.2.0.jar` | отброшено: ложное совпадение: mysticallib — библиотека Mystical World |
-| 184 | `n-MoreRoadV3.0.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 185 | `obfuscate-0.4.2-1.12.2.jar` | отброшено: ложное совпадение: Obfuscate — мод на сидение/лестницы |
-| 186 | `phosphor-1.12.2-0.2.6+build50-universal.jar` | нет сборки под 26.1.2 на Modrinth |
-| 187 | `plonk-1.12.2-10.0.4.jar` | нет сборки под 26.1.2 на Modrinth |
-| 188 | `rainbowemeralds-1.0.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 189 | `rainbowitems-1.12.2-1.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 190 | `rainbowmods1.12.2vat_armour.jar` | нет сборки под 26.1.2 на Modrinth |
-| 191 | `redstonepaste_mc1.12_1.7.5.jar` | нет сборки под 26.1.2 на Modrinth |
-| 192 | `safesafes-1.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 193 | `shetiphiancore_1.12.0_3.5.9.jar` | нет сборки под 26.1.2 на Modrinth |
-| 194 | `speedyladders-1.12.2-8.jar` | нет сборки под 26.1.2 на Modrinth |
-| 195 | `stonechests-1.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 196 | `supermartijn642configlib-1.1.8-forge-mc1.12.jar` | нет сборки под 26.1.2 на Modrinth |
-| 197 | `thedragonlib-1.12.2-5.3.0.jar` | нет сборки под 26.1.2 на Modrinth |
-| 198 | `tschipplib-1.12.2-1.1.6.jar` | нет сборки под 26.1.2 на Modrinth |
-| 199 | `tweakergui-1.12.2-0.5-beta.jar` | нет сборки под 26.1.2 на Modrinth |
-| 200 | `twilightforest-1.12.2-3.11.1021-universal.jar` | нет сборки под 26.1.2 на Modrinth |
-| 201 | `wallpapercraft-1.0.1-alpha.jar` | нет сборки под 26.1.2 на Modrinth |
-| 202 | `webdisplays-1.12.2-1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 203 | `wildlyeat-1.6.jar` | нет сборки под 26.1.2 на Modrinth |
-| 204 | `xpteleporters-1.12.2-2.0.2.jar` | нет сборки под 26.1.2 на Modrinth |
-| 205 | `y-PaintingMod-MC1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 206 | `y-SRParasites-1.12.2v1.9.5-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 207 | `y-SimplyConveyors-4.0.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 208 | `y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
-| 209 | `z-hbm-1.8.4a-G.jar` | нет сборки под 26.1.2 на Modrinth |
+| 11 | `Apocalypse-Content Pack-1.12.2-5.10.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 12 | `Aquaculture-1.12.2-1.6.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 13 | `AutoRegLib-1.3-32.jar` | нет сборки под 26.1.2 на Modrinth |
+| 14 | `AwesomeDiamondTools1.12.2-3.3.jar` | нет сборки под 26.1.2 на Modrinth |
+| 15 | `Baubles-1.12-1.5.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 16 | `BearGryllsFanaticUpdate1.12.21.0.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 17 | `BedrockMiner-1.12.2-(v.1.0.5).jar` | нет сборки под 26.1.2 на Modrinth |
+| 18 | `BiblioCraft[v2.4.5][MC1.12.2].jar` | нет сборки под 26.1.2 на Modrinth |
+| 19 | `BlackHoleStorage-1.12.2-12.3.35.jar` | нет сборки под 26.1.2 на Modrinth |
+| 20 | `BlocksAlpha-V1.8-1.12.2.jar` | отброшено: ложное совпадение: BlocksAlpha — это набор блоков, а не мод на тропинки |
+| 21 | `CMDCam_v1.4.12_mc1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 22 | `CasinoCraft_1.12.2_v09.jar` | нет сборки под 26.1.2 на Modrinth |
+| 23 | `Chameleon-1.12-4.1.3.jar` | отброшено: ложное совпадение: Chameleon — библиотека McJty |
+| 24 | `Cheaty-Tools-1.5.jar` | нет сборки под 26.1.2 на Modrinth |
+| 25 | `CoffeeSpawner-1.12-1.0.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 26 | `ColorUtility-universal-1.0.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 27 | `ColorfulLamps_1.12.2_1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 28 | `Costume-1.12.2-1.0.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 29 | `CraftTweaker2-1.12-4.1.20.jar` | нет сборки под 26.1.2 на Modrinth |
+| 30 | `Cucumber-1.12.2-1.1.3.jar` | нет сборки под 26.1.2 на Modrinth |
+| 31 | `CyclopsCore-1.12.2-1.5.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 32 | `DoggyTalents-1.12.2-1.15.1.6.jar` | нет сборки под 26.1.2 на Modrinth |
+| 33 | `ElectroblobsWizardry-4.3.4-MC1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 34 | `ElementalCreepers_1.12_v4.3.3.jar` | нет сборки под 26.1.2 на Modrinth |
+| 35 | `Emeralds-1.12.2-b2.jar` | отброшено: ложное совпадение: Emeralds — броня/инструменты из изумрудов |
+| 36 | `EvenMoreTNT-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 37 | `FastWorkbench-1.12.2-1.7.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 38 | `Flan's Mod-1.12.2-5.10.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 39 | `Forgelin-1.8.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 40 | `Fortit-decoration-school-furniture-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 41 | `FutureVersions v1.3.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 42 | `Galacticraft-Planets-1.12.2-4.0.2.281.jar` | нет сборки под 26.1.2 на Modrinth |
+| 43 | `GalacticraftCore-1.12.2-4.0.2.281.jar` | нет сборки под 26.1.2 на Modrinth |
+| 44 | `GamemodeKeybind.jar` | нет сборки под 26.1.2 на Modrinth |
+| 45 | `GeneralMod.jar` | нет сборки под 26.1.2 на Modrinth |
+| 46 | `GiacomosExperienceSeedling-1.12.2-1.2.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 47 | `Globe-1.12.2-0.0.1.jar` | отброшено: ложное совпадение: Globe 1.12.2 — декоративный глобус, Big Globe — генератор мира |
+| 48 | `HarbourMania_1.12.2_1.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 49 | `Home_Security_Mod_1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 50 | `Immersive Vehicles Vanity-1.12.2-pre-2.4.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 51 | `Immersive Vehicles-1.12.2-22.18.0-pre.jar` | нет сборки под 26.1.2 на Modrinth |
+| 52 | `ImmersiveEngineering-0.12-98-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 53 | `IndustrialRenewal_1.12.2-0.13.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 54 | `JumpPlates_1.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 55 | `JustMoreCakes-2.0_MC1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 56 | `JustSandwich_1.12.2_1.2.1.jar.jar` | нет сборки под 26.1.2 на Modrinth |
+| 57 | `LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 58 | `LivingExpMod1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 59 | `LosV0.1.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 60 | `Lots-of-Things-V1.4.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 61 | `LunatriusCore-1.12.2-1.2.0.42-universal.jar` | нет сборки под 26.1.2 на Modrinth |
+| 62 | `M.D.VideoGameConsolesMod1.12.21.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 63 | `MCMultiPart-2.5.3.jar` | нет сборки под 26.1.2 на Modrinth |
+| 64 | `MTS_Heavy_Industrial_by_AdamRK_1.9.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 65 | `MTS_Official_Pack_V23.jar` | нет сборки под 26.1.2 на Modrinth |
+| 66 | `Mecha+Parts-Content+Pack-1.12.2-5.7.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 67 | `MoarSigns-1.12.2-6.0.0.11.jar` | нет сборки под 26.1.2 на Modrinth |
+| 68 | `Modern+Warfare-Content+Pack-1.12.2-5.8.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 69 | `MorePlayerModels_1.12.2-(05Dec19)-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 70 | `MultiColoredBlocks-1.12.2-1.9.jar` | нет сборки под 26.1.2 на Modrinth |
+| 71 | `NefsMedievalPub+v0.9(1.12.2).jar` | нет сборки под 26.1.2 на Modrinth |
+| 72 | `NotEnoughIDs-1.5.4.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 73 | `OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 74 | `Ore+Canes+Mod+(v.1.4.2).jar` | нет сборки под 26.1.2 на Modrinth |
+| 75 | `PKC-FD-1.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 76 | `Painting-Selection-Gui-Revamped-Mod-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 77 | `Pam's HarvestCraft 1.12.2zg.jar` | нет сборки под 26.1.2 на Modrinth |
+| 78 | `PickleTweaks-1.12.2-2.1.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 79 | `Potato-vehicle-Industries-V5.jar` | нет сборки под 26.1.2 на Modrinth |
+| 80 | `RailsOfWar_1.12.2_2006_1o1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 81 | `RedstoneFlux-1.12-2.1.0.6-universal.jar` | нет сборки под 26.1.2 на Modrinth |
+| 82 | `Reeves'sFurnitureMod-3.1.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 83 | `Resynth-1.3.9_Minecraft-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 84 | `RikMuldsCore_1.3.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 85 | `SCM-v1.12.2-1.0.04a-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 86 | `SandyOres1.12.21.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 87 | `Simple+Parts-Content+Pack-1.12.2-5.7.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 88 | `Slab_Machines-1.0.7.jar` | нет сборки под 26.1.2 на Modrinth |
+| 89 | `SubLib-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 90 | `SuperTNT_1.12.2_1.0.1_2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 91 | `Surge-1.12.2-2.0.79.jar` | отброшено: ложное совпадение: Surge в сборке — оптимизатор, а не зачарование |
+| 92 | `TexFix+V-1.12-4.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 93 | `TheCampingMod_2.4.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 94 | `TheColoredBlocks.jar` | нет сборки под 26.1.2 на Modrinth |
+| 95 | `Titan-Content+Pack-1.12.2-5.7.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 96 | `Trapcraft_1.12_v2.4.3a_universal.jar` | нет сборки под 26.1.2 на Modrinth |
+| 97 | `Useful_Glasses_Mod_1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 98 | `VanillaFix-1.0.10-150.jar` | нет сборки под 26.1.2 на Modrinth |
+| 99 | `VariedCommodities_1.12.2(21nov19).jar` | нет сборки под 26.1.2 на Modrinth |
+| 100 | `XpHolder-1.0.1-mc1.12.x.jar` | нет сборки под 26.1.2 на Modrinth |
+| 101 | `Zombie-Content+Pack-1.12.2-5.8.5.jar` | нет сборки под 26.1.2 на Modrinth |
+| 102 | `[InstantMassiveStructuresMod-compot-edition].jar` | нет сборки под 26.1.2 на Modrinth |
+| 103 | `]-Soviet-Era-0.4-b26-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 104 | `]-Stupid Things-1.12.2-1.1.6-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 105 | `]-chiseled-me-1.12-3.0.0.0-git-7c6a1ba.jar` | нет сборки под 26.1.2 на Modrinth |
+| 106 | `_MixinBootstrap-1.1.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 107 | `_supermartijn642corelib-1.1.20a-forge-mc1.12.jar` | нет сборки под 26.1.2 на Modrinth |
+| 108 | `a-PTRLib-1.0.5.jar` | нет сборки под 26.1.2 на Modrinth |
+| 109 | `acid.jar` | отброшено: не подтверждено, что это тот же acid.jar |
+| 110 | `alwayseat-1.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 111 | `any_dimension_mod_v1.3.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 112 | `architecturecraft-1.12-3.95-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 113 | `asgardmod2.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 114 | `astikorcarts-1.12.2-0.1.2.7.jar` | нет сборки под 26.1.2 на Modrinth |
+| 115 | `b-Decocraft-2.6.3_1.12.2-architecture-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 116 | `b-ExtraBitManipulation-1.12.2-3.4.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 117 | `b-spectrite-1.6.6-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 118 | `blockbuster-2.7.1-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 119 | `blockcraftery-1.12.2-1.3.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 120 | `bookworm+-+2.2.0+(1.12.2).jar` | нет сборки под 26.1.2 на Modrinth |
+| 121 | `buildcraft-builders-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 122 | `buildcraft-compat-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 123 | `buildcraft-energy-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 124 | `buildcraft-factory-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 125 | `buildcraft-robotics-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 126 | `buildcraft-silicon-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 127 | `buildcraft-transport-7.99.24.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 128 | `c-extraons-5.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 129 | `c-gemmod-1.0.5.jar` | нет сборки под 26.1.2 на Modrinth |
+| 130 | `cactus_vehicle_pack_v5.1_1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 131 | `carryon-1.12.2-1.12.7.23.jar` | отброшено: другой мод, Carry On не портирован |
+| 132 | `clientfixer-1.12.2-1.9.jar` | нет сборки под 26.1.2 на Modrinth |
+| 133 | `compactxpbottles-1.12.2-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 134 | `crackedzombiemod-1.12.2-3.8.1-95.jar` | нет сборки под 26.1.2 на Modrinth |
+| 135 | `creativefirework-1.0.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 136 | `ctrades-1.3.3.jar` | нет сборки под 26.1.2 на Modrinth |
+| 137 | `culinaryconstruct-1.3.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 138 | `davincisvessels-1.12-6.340-full-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 139 | `df-roads-1.4-mc1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 140 | `dynamictransport-1.0.2-alpha.jar` | нет сборки под 26.1.2 на Modrinth |
+| 141 | `experienceore-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 142 | `extendedIllagers-1.0.3.jar` | нет сборки под 26.1.2 на Modrinth |
+| 143 | `extraanvils-0.9-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 144 | `foamfix-0.10.15-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 145 | `foamflower-1.12.2-1.0.0.0-beta1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 146 | `forgottenitems-1.12.2-1.2.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 147 | `g-ChanceCubes-1.12.2-5.0.2.345-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 148 | `g-ExtraGems+1.12.2++(v.1.2.4)-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 149 | `g-HammerLib-1.12.2-2.0.6.37-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 150 | `g-bedrocktools2-1.2.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 151 | `g-chiselsandbits-14.32.jar` | нет сборки под 26.1.2 на Modrinth |
+| 152 | `g-device-mod-0.4.1-1.12.2-compot-edition.jar` | отброшено: ложное совпадение с g-device-mod |
+| 153 | `g-engineersdecor-1.12.2-1.1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 154 | `g-extraalchemy-forge-1.12-build11-0.5.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 155 | `g-industrialcraft-2-2.8.221-ex112-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 156 | `g-soggytransportation+-+AB-1.0+(1.12.2)-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 157 | `iChunUtil-1.12.2-7.2.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 158 | `immersive_Pokers_Garage_1.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 159 | `jewellery-1.0.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 160 | `kidnapmod-1.12.2-1.1.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 161 | `kjlib-1.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 162 | `leckmv-1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 163 | `lightning_bolt-1.12-1.0-compot-edition.jar` | отброшено: не подтверждено соответствие lightning_bolt |
+| 164 | `literalascension-1.12.2-2.0.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 165 | `llibrary-1.7.19-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 166 | `loadmyresources_forge_1.0.4_MC_1.12-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 167 | `lucky-block-forge-1.12.2-2.0.jar` | отброшено: Lucky Block Reborn — датапак-переосмысление, не тот же мод |
+| 168 | `malisiscore-1.12.2-6.5.1.jar` | нет сборки под 26.1.2 на Modrinth |
+| 169 | `mclib-2.4.3-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 170 | `mcpaint-1.2.3.jar` | отброшено: ложное совпадение: mcpaint — мод на картины |
+| 171 | `metamorph-1.4-1.12.2.jar` | нет сборки под 26.1.2 на Modrinth |
+| 172 | `micdoodlecore-1.12.2-4.0.2.281.jar` | нет сборки под 26.1.2 на Modrinth |
+| 173 | `minerva-library-1.0.13.jar` | нет сборки под 26.1.2 на Modrinth |
+| 174 | `more_experience_[1.12.2]_v.1.9.0-BETA.jar` | отброшено: ложное совпадение с more_experience |
+| 175 | `movingworld_1.12_6.342.jar` | нет сборки под 26.1.2 на Modrinth |
+| 176 | `mowziesmobs-1.5.8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 177 | `mysticallib-1.12.2-1.2.0.jar` | отброшено: ложное совпадение: mysticallib — библиотека Mystical World |
+| 178 | `n-MoreRoadV3.0.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 179 | `obfuscate-0.4.2-1.12.2.jar` | отброшено: ложное совпадение: Obfuscate — мод на сидение/лестницы |
+| 180 | `phosphor-1.12.2-0.2.6+build50-universal.jar` | нет сборки под 26.1.2 на Modrinth |
+| 181 | `plonk-1.12.2-10.0.4.jar` | нет сборки под 26.1.2 на Modrinth |
+| 182 | `rainbowemeralds-1.0.0-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 183 | `rainbowitems-1.12.2-1.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 184 | `rainbowmods1.12.2vat_armour.jar` | нет сборки под 26.1.2 на Modrinth |
+| 185 | `redstonepaste_mc1.12_1.7.5.jar` | нет сборки под 26.1.2 на Modrinth |
+| 186 | `safesafes-1.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 187 | `shetiphiancore_1.12.0_3.5.9.jar` | нет сборки под 26.1.2 на Modrinth |
+| 188 | `speedyladders-1.12.2-8.jar` | нет сборки под 26.1.2 на Modrinth |
+| 189 | `stonechests-1.0.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 190 | `supermartijn642configlib-1.1.8-forge-mc1.12.jar` | нет сборки под 26.1.2 на Modrinth |
+| 191 | `thedragonlib-1.12.2-5.3.0.jar` | нет сборки под 26.1.2 на Modrinth |
+| 192 | `tschipplib-1.12.2-1.1.6.jar` | нет сборки под 26.1.2 на Modrinth |
+| 193 | `tweakergui-1.12.2-0.5-beta.jar` | нет сборки под 26.1.2 на Modrinth |
+| 194 | `wallpapercraft-1.0.1-alpha.jar` | нет сборки под 26.1.2 на Modrinth |
+| 195 | `webdisplays-1.12.2-1.1-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 196 | `wildlyeat-1.6.jar` | нет сборки под 26.1.2 на Modrinth |
+| 197 | `y-PaintingMod-MC1.12.2-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 198 | `y-SRParasites-1.12.2v1.9.5-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 199 | `y-SimplyConveyors-4.0.4-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 200 | `y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar` | нет сборки под 26.1.2 на Modrinth |
+| 201 | `z-hbm-1.8.4a-G.jar` | нет сборки под 26.1.2 на Modrinth |
+
+## 5b. Проверка на CurseForge
+
+CurseForge не отдаёт поиск без ключа API, поэтому проверка шла через публичный
+`api.cfwidget.com`: для каждого кандидата берётся полный список файлов проекта с
+тегами версии и загрузчика. Хэши jar-ов считаются скачиванием на раннере.
+
+- кандидатов проверено: **67**
+- есть файл с тегами `26.1.2` + `Fabric`: **9**
+- проект есть, но сборки под 26.1.2 нет: **44**
+- проект не найден по слагу: **14**
+- из них реально новых для пакета: **1**
+
+| мод Компота | CurseForge | итог |
+|---|---|---|
+| Techguns | [Techguns](https://www.curseforge.com/minecraft/mc-mods/techguns) | ❌ только другие версии/загрузчики |
+| CustomNPCs | [Custom NPCs](https://www.curseforge.com/minecraft/mc-mods/custom-npcs) | ❌ только другие версии/загрузчики |
+| Flan's Mod | [—](https://www.curseforge.com/minecraft/mc-mods/flans-mod) | ❌ проект не найден по слагу |
+| Immersive Vehicles | [—](https://www.curseforge.com/minecraft/mc-mods/immersive-vehicles) | ❌ проект не найден по слагу |
+| Galacticraft | [—](https://www.curseforge.com/minecraft/mc-mods/galacticraft) | ❌ проект не найден по слагу |
+| Mowzie's Mobs | [Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs) | ❌ только другие версии/загрузчики |
+| Doggy Talents | [Doggy Talents](https://www.curseforge.com/minecraft/mc-mods/doggy-talents) | ❌ только другие версии/загрузчики |
+| LittleTiles | [LittleTiles](https://www.curseforge.com/minecraft/mc-mods/littletiles) | ❌ только другие версии/загрузчики |
+| Chisels & Bits | [Chisels & Bits - For Forge](https://www.curseforge.com/minecraft/mc-mods/chisels-bits) | ❌ только другие версии/загрузчики |
+| Blockcraftery | [Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery) | ❌ только другие версии/загрузчики |
+| ArchitectureCraft | [ArchitectureCraft](https://www.curseforge.com/minecraft/mc-mods/architecturecraft) | ❌ только другие версии/загрузчики |
+| AstikorCarts | [AstikorCarts [Horse Carts]](https://www.curseforge.com/minecraft/mc-mods/astikorcarts) | ❌ только другие версии/загрузчики |
+| SimplePlanes | [Simple Planes (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/simple-planes) | ❌ только другие версии/загрузчики |
+| Portal Gun | [—](https://www.curseforge.com/minecraft/mc-mods/portalgun) | ❌ проект не найден по слагу |
+| Pam's HarvestCraft | [Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft) | ❌ только другие версии/загрузчики |
+| Aquaculture | [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) | ❌ только другие версии/загрузчики |
+| Trapcraft | [Trapcraft](https://www.curseforge.com/minecraft/mc-mods/trapcraft) | ❌ только другие версии/загрузчики |
+| Secret Rooms | [SecretRoomsMod](https://www.curseforge.com/minecraft/mc-mods/secretroomsmod) | ❌ только другие версии/загрузчики |
+| Black Hole Storage | [Black Hole Storage](https://www.curseforge.com/minecraft/mc-mods/black-hole-storage) | ❌ только другие версии/загрузчики |
+| Immersive Engineering | [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering) | ❌ только другие версии/загрузчики |
+| BiblioCraft | [BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft) | ❌ только другие версии/загрузчики |
+| MalisisDoors | [MalisisDoors](https://www.curseforge.com/minecraft/mc-mods/malisisdoors) | ❌ только другие версии/загрузчики |
+| WebDisplays | [—](https://www.curseforge.com/minecraft/mc-mods/webdisplays) | ❌ проект не найден по слагу |
+| WallpaperCraft | [project-253697](https://www.curseforge.com/minecraft/mc-mods/wallpapercraft) | ❌ только другие версии/загрузчики |
+| Schematica | [Schematica](https://www.curseforge.com/minecraft/mc-mods/schematica) | ❌ только другие версии/загрузчики |
+| Simply Conveyors | [—](https://www.curseforge.com/minecraft/mc-mods/simply-conveyors) | ❌ проект не найден по слагу |
+| SRParasites | [—](https://www.curseforge.com/minecraft/mc-mods/srparasites) | ❌ проект не найден по слагу |
+| Resynth | [project-303846](https://www.curseforge.com/minecraft/mc-mods/resynth) | ❌ только другие версии/загрузчики |
+| Culinary Construct | [Culinary Construct (Forge/Fabric/Quilt)](https://www.curseforge.com/minecraft/mc-mods/culinary-construct) | ❌ только другие версии/загрузчики |
+| CraftTweaker | [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) | ❌ только другие версии/загрузчики |
+| IndustrialCraft 2 | [Industrial Craft](https://www.curseforge.com/minecraft/mc-mods/industrial-craft) | ❌ только другие версии/загрузчики |
+| Chance Cubes | [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes) | ❌ только другие версии/загрузчики |
+| ArmorPlus | [ArmorPlus](https://www.curseforge.com/minecraft/mc-mods/armorplus) | ❌ только другие версии/загрузчики |
+| Redstone Paste | [Redstone Paste](https://www.curseforge.com/minecraft/mc-mods/redstone-paste) | ❌ только другие версии/загрузчики |
+| Potion Fingers | [Potion Fingers](https://www.curseforge.com/minecraft/mc-mods/potion-fingers) | ❌ только другие версии/загрузчики |
+| The Camping Mod | [The Camping Mod](https://www.curseforge.com/minecraft/mc-mods/the-camping-mod) | ❌ только другие версии/загрузчики |
+| Vending Block | [Vending block](https://www.curseforge.com/minecraft/mc-mods/vending-block) | ❌ только другие версии/загрузчики |
+| Moar Signs | [MoarSigns](https://www.curseforge.com/minecraft/mc-mods/moarsigns) | ❌ только другие версии/загрузчики |
+| Dragon Mounts | [Dragon Mounts](https://www.curseforge.com/minecraft/mc-mods/dragon-mounts) | ❌ только другие версии/загрузчики |
+| HBM Nuclear Tech | [Hbm's Nuclear Tech Mod](https://www.curseforge.com/minecraft/mc-mods/hbms-nuclear-tech-mod) | ❌ только другие версии/загрузчики |
+| Vic's Modern Warfare | [—](https://www.curseforge.com/minecraft/mc-mods/vics-modern-warfare) | ❌ проект не найден по слагу |
+| Elemental Creepers | [Elemental Creepers](https://www.curseforge.com/minecraft/mc-mods/elemental-creepers) | ❌ только другие версии/загрузчики |
+| Extra Golems | [Extra Golems](https://www.curseforge.com/minecraft/mc-mods/extra-golems) | ❌ только другие версии/загрузчики |
+| Blockbuster | [Blockbuster](https://www.curseforge.com/minecraft/mc-mods/blockbuster) | ❌ только другие версии/загрузчики |
+| Aperture | [Aperture](https://www.curseforge.com/minecraft/mc-mods/aperture) | ❌ только другие версии/загрузчики |
+| Decocraft | [Decocraft](https://www.curseforge.com/minecraft/mc-mods/decocraft) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| NotEnoughIDs | [NotEnoughIDs](https://www.curseforge.com/minecraft/mc-mods/notenoughids) | ❌ только другие версии/загрузчики |
+| FastWorkbench | [FastWorkbench](https://www.curseforge.com/minecraft/mc-mods/fastworkbench) | ❌ только другие версии/загрузчики |
+| Tom's Storage | [Tom's Simple Storage Mod](https://www.curseforge.com/minecraft/mc-mods/toms-storage) | ❌ только другие версии/загрузчики |
+| Handcrafted | [Handcrafted](https://www.curseforge.com/minecraft/mc-mods/handcrafted) | ❌ только другие версии/загрузчики |
+| Another Furniture | [Another Furniture](https://www.curseforge.com/minecraft/mc-mods/another-furniture) | ❌ только другие версии/загрузчики |
+| Chipped | [—](https://www.curseforge.com/minecraft/mc-mods/chipped) | ❌ проект не найден по слагу |
+| Farmer's Delight | [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | ❌ только другие версии/загрузчики |
+| Beautify | [—](https://www.curseforge.com/minecraft/mc-mods/beautify) | ❌ проект не найден по слагу |
+| Create | [Create](https://www.curseforge.com/minecraft/mc-mods/create) | ❌ только другие версии/загрузчики |
+| Alex's Mobs | [—](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) | ❌ проект не найден по слагу |
+| Point Blank | [—](https://www.curseforge.com/minecraft/mc-mods/point-blank) | ❌ проект не найден по слагу |
+| Twilight Forest | [—](https://www.curseforge.com/minecraft/mc-mods/twilight-forest) | ❌ проект не найден по слагу |
+| Minecraft Comes Alive | [MCA Reborn [Fabric/Forge]](https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn) | ✅ файл под 26.1.2 Fabric есть |
+| Supplementaries | [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Waystones | [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Macaw's Furniture | [Macaw's Furniture](https://www.curseforge.com/minecraft/mc-mods/macaws-furniture) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Macaw's Doors | [Macaw's Doors](https://www.curseforge.com/minecraft/mc-mods/macaws-doors) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Macaw's Windows | [Macaw's Windows](https://www.curseforge.com/minecraft/mc-mods/macaws-windows) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Macaw's Roofs | [Macaw's Roofs](https://www.curseforge.com/minecraft/mc-mods/macaws-roofs) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Macaw's Bridges | [Macaw's Bridges](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges) | ✅ файл под 26.1.2 Fabric есть (уже взят с Modrinth) |
+| Macaw's Fences and Walls | [—](https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls) | ❌ проект не найден по слагу |
 
 ## 6. Производительность
 

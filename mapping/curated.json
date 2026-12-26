@@ -309,7 +309,7 @@
     {
       "slug": "macaws-windows",
       "kind": "analogue",
-      "from": "Blockcraftery/стеклянный декор"
+      "from": "d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar"
     },
     {
       "slug": "macaws-roofs",
@@ -319,12 +319,12 @@
     {
       "slug": "macaws-bridges",
       "kind": "analogue",
-      "from": "Furenikus Cities / мосты"
+      "from": "Furenikus_Cities-1.0.0-beta-2-compot-edition.jar"
     },
     {
       "slug": "macaws-fences-and-walls",
       "kind": "analogue",
-      "from": "Trin Decor Pack-1.12.2-2.1.0.jar"
+      "from": "a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar"
     },
     {
       "slug": "supplementaries",
