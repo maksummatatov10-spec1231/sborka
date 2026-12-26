@@ -371,6 +371,27 @@ def find_culprit(mc_dir: str, log_text: str) -> dict | None:
     return None
 
 
+def dismiss_popups(display: str, width: int, height: int) -> None:
+    """First launch throws modal "are you sure" screens (Exordium & co).
+
+    They sit on top of the title screen, so the screenshot would show the dialog
+    instead of the main menu. Escape closes them; a click on the right-hand button
+    covers the screens that only listen to the mouse.
+    """
+    env = {**os.environ, "DISPLAY": display}
+    try:
+        subprocess.run(["xdotool", "key", "--clearmodifiers", "Escape"], env=env,
+                       capture_output=True, timeout=20)
+        time.sleep(1)
+        subprocess.run(["xdotool", "mousemove", str(int(width * 0.68)), str(int(height * 0.68)),
+                        "click", "1"], env=env, capture_output=True, timeout=20)
+        time.sleep(1)
+        subprocess.run(["xdotool", "key", "--clearmodifiers", "Escape"], env=env,
+                       capture_output=True, timeout=20)
+    except Exception as exc:
+        log(f"popup dismissal failed: {exc!r}")
+
+
 def _ingame_screenshot(display: str, mc_dir: str, path: str) -> bool:
     """Press F2 in the client; it writes a PNG of the real framebuffer."""
     env = {**os.environ, "DISPLAY": display}
@@ -562,6 +583,15 @@ def main() -> int:
                 break
             log(f"  screenshot attempt {attempt} failed, retrying")
             time.sleep(5)
+        if ok:
+            # second pass: close any first-run modal, then shoot the clean title screen
+            os.rename(shot, shot + ".dialog.png")
+            dismiss_popups(args.display, int(args.width), int(args.height))
+            time.sleep(3)
+            if screenshot(args.display, shot, mc_dir):
+                os.remove(shot + ".dialog.png")
+            else:
+                os.rename(shot + ".dialog.png", shot)
         if ok:
             result["screenshot"] = shot
             result["reached_menu"] = menu_at is not None
