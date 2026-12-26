@@ -151,6 +151,42 @@ def read_jar(data: bytes) -> dict:
             info["minecraft"] = parsed["minecraft"]
             return info
 
+    # --- legacy Forge (1.7.10 – 1.12.2): mcmod.info -------------------------
+    if "mcmod.info" in names:
+        info["loader"] = "forge-legacy"
+        raw = jar.read("mcmod.info").decode("utf-8", "replace")
+        try:
+            parsed = json.loads(raw)
+        except Exception:
+            try:  # some old jars wrap the JSON in an array with trailing commas
+                parsed = json.loads(re.sub(r",\s*([\]}])", r"\1", raw))
+            except Exception as exc:
+                info["error"] = f"bad mcmod.info: {exc}"
+                return info
+        if isinstance(parsed, dict):
+            parsed = parsed.get("modList") or parsed.get("modlist") or [parsed]
+        for entry in parsed or []:
+            if not isinstance(entry, dict):
+                continue
+            mid = entry.get("modid") or entry.get("modId")
+            if not mid:
+                continue
+            info["mods"].append(
+                {
+                    "id": mid,
+                    "name": entry.get("name") or mid,
+                    "version": entry.get("version") or "unknown",
+                    "authors": [entry.get("authorList")] if entry.get("authorList") else [],
+                    "environment": None,
+                    "depends": list(entry.get("requiredMods") or []),
+                }
+            )
+            if entry.get("mcversion"):
+                info["minecraft"].append(entry["mcversion"])
+        if not info["mods"]:
+            info["error"] = "mcmod.info without usable entries"
+        return info
+
     info["loader"] = "unknown"
     return info
 
