@@ -5,38 +5,15 @@
 [launch-test] mods: 100/122 (205 MB)
 [launch-test] mods: 120/122 (352 MB)
 [launch-test] mods downloaded: 122 (353.0 MB)
-[launch-test] static dependency check: 26 missing requirement(s)
+[launch-test] static dependency check: 5 missing requirement(s)
 [launch-test]    - borderless_windowed_vulkan_bundle needs 'borderless_windowed_vulkan' (file BorderlessVulkan-26.3.jar)
 [launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
-[launch-test]    - cameraoverhaul needs 'cloth-config2' (file CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar)
 [launch-test]    - c2me needs 'c2me-base' (file c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar)
-[launch-test]    - debugify needs 'fabric-resource-loader-v0' (file debugify-26.1.2.3.jar)
-[launch-test]    - dynamic_fps needs 'fabric-resource-loader-v0' (file dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar)
-[launch-test]    - dynamic_fps needs 'fabric-lifecycle-events-v1' (file dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar)
-[launch-test]    - fastquit needs 'fabric-resource-loader-v0' (file fastquit-3.1.4+mc26.1.x.jar)
-[launch-test]    - malilib needs 'fabric-networking-api-v1' (file malilib-fabric-26.1.2-0.28.13.jar)
-[launch-test]    - malilib needs 'fabric-resource-loader-v1' (file malilib-fabric-26.1.2-0.28.13.jar)
-[launch-test]    - modmenu needs 'fabric-resource-loader-v1' (file modmenu-18.0.2.jar)
-[launch-test]    - modmenu needs 'fabric-screen-api-v1' (file modmenu-18.0.2.jar)
-[launch-test]    - modmenu needs 'fabric-key-mapping-api-v1' (file modmenu-18.0.2.jar)
-[launch-test]    - modmenu needs 'fabric-lifecycle-events-v1' (file modmenu-18.0.2.jar)
-[launch-test]    - potionring needs 'trinkets' (file potionring-26.1-2.0.jar)
-[launch-test]    - replaymod needs 'fabric-networking-api-v1' (file replaymod-26.1-2.6.28.jar)
-[launch-test]    - replaymod needs 'fabric-key-mapping-api-v1' (file replaymod-26.1-2.6.28.jar)
-[launch-test]    - replaymod needs 'fabric-resource-loader-v0' (file replaymod-26.1-2.6.28.jar)
 [launch-test]    - trinkets_updated needs 'yumi_mc_core' (file trinkets-4.0.1+26.1.jar)
 [launch-test]    - worldedit needs 'worldeditcui_protocol' (file worldedit-mod-7.4.3.jar)
-[launch-test]    - worldedit needs 'fabric-api-base' (file worldedit-mod-7.4.3.jar)
-[launch-test]    - worldedit needs 'fabric-command-api-v2' (file worldedit-mod-7.4.3.jar)
-[launch-test]    - worldedit needs 'fabric-lifecycle-events-v1' (file worldedit-mod-7.4.3.jar)
-[launch-test]    - worldedit needs 'fabric-events-interaction-v0' (file worldedit-mod-7.4.3.jar)
-[launch-test]    - worldedit needs 'fabric-networking-api-v1' (file worldedit-mod-7.4.3.jar)
-[launch-test]    - yet_another_config_lib_v3 needs 'fabric-resource-loader-v1' (file yet_another_config_lib_v3-3.9.7+26.1-fabric.jar)
 [launch-test] installing Minecraft 26.1.2 ...
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] crash marker found in log
-[launch-test] screenshot failed (import): 
-[launch-test] screenshot error (xwd): FileNotFoundError(2, 'No such file or directory')
-[launch-test] result: reached_menu=False crashed=True mods_loaded=280 duration=24.2s
+[launch-test] process exited early with code 255
+[launch-test] result: reached_menu=False crashed=True mods_loaded=280 duration=27.0s

@@ -13,84 +13,9 @@
       "file": "BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar"
     },
     {
-      "mod": "cameraoverhaul",
-      "needs": "cloth-config2",
-      "file": "CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar"
-    },
-    {
       "mod": "c2me",
       "needs": "c2me-base",
       "file": "c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar"
-    },
-    {
-      "mod": "debugify",
-      "needs": "fabric-resource-loader-v0",
-      "file": "debugify-26.1.2.3.jar"
-    },
-    {
-      "mod": "dynamic_fps",
-      "needs": "fabric-resource-loader-v0",
-      "file": "dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar"
-    },
-    {
-      "mod": "dynamic_fps",
-      "needs": "fabric-lifecycle-events-v1",
-      "file": "dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar"
-    },
-    {
-      "mod": "fastquit",
-      "needs": "fabric-resource-loader-v0",
-      "file": "fastquit-3.1.4+mc26.1.x.jar"
-    },
-    {
-      "mod": "malilib",
-      "needs": "fabric-networking-api-v1",
-      "file": "malilib-fabric-26.1.2-0.28.13.jar"
-    },
-    {
-      "mod": "malilib",
-      "needs": "fabric-resource-loader-v1",
-      "file": "malilib-fabric-26.1.2-0.28.13.jar"
-    },
-    {
-      "mod": "modmenu",
-      "needs": "fabric-resource-loader-v1",
-      "file": "modmenu-18.0.2.jar"
-    },
-    {
-      "mod": "modmenu",
-      "needs": "fabric-screen-api-v1",
-      "file": "modmenu-18.0.2.jar"
-    },
-    {
-      "mod": "modmenu",
-      "needs": "fabric-key-mapping-api-v1",
-      "file": "modmenu-18.0.2.jar"
-    },
-    {
-      "mod": "modmenu",
-      "needs": "fabric-lifecycle-events-v1",
-      "file": "modmenu-18.0.2.jar"
-    },
-    {
-      "mod": "potionring",
-      "needs": "trinkets",
-      "file": "potionring-26.1-2.0.jar"
-    },
-    {
-      "mod": "replaymod",
-      "needs": "fabric-networking-api-v1",
-      "file": "replaymod-26.1-2.6.28.jar"
-    },
-    {
-      "mod": "replaymod",
-      "needs": "fabric-key-mapping-api-v1",
-      "file": "replaymod-26.1-2.6.28.jar"
-    },
-    {
-      "mod": "replaymod",
-      "needs": "fabric-resource-loader-v0",
-      "file": "replaymod-26.1-2.6.28.jar"
     },
     {
       "mod": "trinkets_updated",
@@ -101,36 +26,6 @@
       "mod": "worldedit",
       "needs": "worldeditcui_protocol",
       "file": "worldedit-mod-7.4.3.jar"
-    },
-    {
-      "mod": "worldedit",
-      "needs": "fabric-api-base",
-      "file": "worldedit-mod-7.4.3.jar"
-    },
-    {
-      "mod": "worldedit",
-      "needs": "fabric-command-api-v2",
-      "file": "worldedit-mod-7.4.3.jar"
-    },
-    {
-      "mod": "worldedit",
-      "needs": "fabric-lifecycle-events-v1",
-      "file": "worldedit-mod-7.4.3.jar"
-    },
-    {
-      "mod": "worldedit",
-      "needs": "fabric-events-interaction-v0",
-      "file": "worldedit-mod-7.4.3.jar"
-    },
-    {
-      "mod": "worldedit",
-      "needs": "fabric-networking-api-v1",
-      "file": "worldedit-mod-7.4.3.jar"
-    },
-    {
-      "mod": "yet_another_config_lib_v3",
-      "needs": "fabric-resource-loader-v1",
-      "file": "yet_another_config_lib_v3-3.9.7+26.1-fabric.jar"
     }
   ],
   "fabric_loader": "0.20.1",
@@ -138,7 +33,7 @@
   "reached_menu": false,
   "crashed": true,
   "screenshot": null,
-  "duration_s": 24.2,
+  "duration_s": 27.0,
   "menu_wait_s": null,
   "log_markers": {
     "vulkanmod": true,
@@ -148,5 +43,5 @@
     "exceptions": 0
   },
   "mods_loaded": 280,
-  "log_tail": "\t\t\torg_lwjgl_lwjgl-vulkan_natives-macos: lwjgl-vulkan 3.4.1\n\t\t\torg_lwjgl_lwjgl-vulkan_natives-macos-arm64: lwjgl-vulkan 3.4.1\n\t\twaystones: Waystones 26.1.2.19\n\t\tworldedit: WorldEdit 7.4.3+7515-78babeb\n\t\t\tworldeditcui_protocol: WorldEditCUI Protocol (Fabric) 4.0.3\n\t\twrnzoom: wrnzoom 1.0-SNAPSHOT\n\t\tyet_another_config_lib_v3: YetAnotherConfigLib 3.9.7+26.1-fabric\n\t\t\tcom_twelvemonkeys_common_common-image: common-image 3.12.0\n\t\t\tcom_twelvemonkeys_common_common-io: common-io 3.12.0\n\t\t\tcom_twelvemonkeys_common_common-lang: common-lang 3.12.0\n\t\t\tcom_twelvemonkeys_imageio_imageio-core: imageio-core 3.12.0\n\t\t\tcom_twelvemonkeys_imageio_imageio-metadata: imageio-metadata 3.12.0\n\t\t\tcom_twelvemonkeys_imageio_imageio-webp: imageio-webp 3.12.0\n\t\t\torg_quiltmc_parsers_gson: gson 0.2.1\n\t\t\torg_quiltmc_parsers_json: json 0.2.1\n\t\tyo_hooks: Yori3o's Grappling Hooks 5.5.0\n\t\t\tyo_telemetry: Yori3o's Telemetry 1.0.0\n\t\tzconfig: ZConfig 1.0.0+26.x\n\t\tzfastnoise: Fast Noise 1.1.1+26.1\n\t\t\tzfastnoise-ocl: Fast Noise Ocl Integration 1.0.0-beta.1+26.1\n\t\tzoomify: Zoomify 2.17.0+mc26.1.2\n\tLaunched Version: fabric-loader-0.20.1-26.1.2\n\tLauncher name: minecraft-launcher-lib\n\tBackend library: LWJGL version 3.4.1-snapshot\n\tBackend API: Unknown\n\tWindow size: <not initialized>\n\tGFLW Platform: <error>\n\tRender Extensions: ERR\n\tGL debug messages: <no renderer available>\n\tIs Modded: Definitely; Client brand changed to 'fabric'\n\tUniverse: 404\n\tType: Client\n\tLocale: en\n\tSystem encoding: UTF-8\n\tFile encoding: UTF-8\n\tCPU: 4x AMD EPYC 9V45 96-Core Processor\n\n -- VulkanMod Device Report --\n\tDevice Manager not initialized\n#@!@# Game crashed! Crash report saved to: #@!@# /home/runner/work/sborka/sborka/.launch-test/crash-reports/crash-2026-12-26_17.12.35-client.txt"
+  "log_tail": "\t\t\torg_lwjgl_lwjgl-vulkan_natives-macos: lwjgl-vulkan 3.4.1\n\t\t\torg_lwjgl_lwjgl-vulkan_natives-macos-arm64: lwjgl-vulkan 3.4.1\n\t\twaystones: Waystones 26.1.2.19\n\t\tworldedit: WorldEdit 7.4.3+7515-78babeb\n\t\t\tworldeditcui_protocol: WorldEditCUI Protocol (Fabric) 4.0.3\n\t\twrnzoom: wrnzoom 1.0-SNAPSHOT\n\t\tyet_another_config_lib_v3: YetAnotherConfigLib 3.9.7+26.1-fabric\n\t\t\tcom_twelvemonkeys_common_common-image: common-image 3.12.0\n\t\t\tcom_twelvemonkeys_common_common-io: common-io 3.12.0\n\t\t\tcom_twelvemonkeys_common_common-lang: common-lang 3.12.0\n\t\t\tcom_twelvemonkeys_imageio_imageio-core: imageio-core 3.12.0\n\t\t\tcom_twelvemonkeys_imageio_imageio-metadata: imageio-metadata 3.12.0\n\t\t\tcom_twelvemonkeys_imageio_imageio-webp: imageio-webp 3.12.0\n\t\t\torg_quiltmc_parsers_gson: gson 0.2.1\n\t\t\torg_quiltmc_parsers_json: json 0.2.1\n\t\tyo_hooks: Yori3o's Grappling Hooks 5.5.0\n\t\t\tyo_telemetry: Yori3o's Telemetry 1.0.0\n\t\tzconfig: ZConfig 1.0.0+26.x\n\t\tzfastnoise: Fast Noise 1.1.1+26.1\n\t\t\tzfastnoise-ocl: Fast Noise Ocl Integration 1.0.0-beta.1+26.1\n\t\tzoomify: Zoomify 2.17.0+mc26.1.2\n\tLaunched Version: fabric-loader-0.20.1-26.1.2\n\tLauncher name: minecraft-launcher-lib\n\tBackend library: LWJGL version 3.4.1-snapshot\n\tBackend API: Unknown\n\tWindow size: <not initialized>\n\tGFLW Platform: <error>\n\tRender Extensions: ERR\n\tGL debug messages: <no renderer available>\n\tIs Modded: Definitely; Client brand changed to 'fabric'\n\tUniverse: 404\n\tType: Client\n\tLocale: en\n\tSystem encoding: UTF-8\n\tFile encoding: UTF-8\n\tCPU: 4x Intel(R) Xeon(R) 6975P-C\n\n -- VulkanMod Device Report --\n\tDevice Manager not initialized\n#@!@# Game crashed! Crash report saved to: #@!@# /home/runner/work/sborka/sborka/.launch-test/crash-reports/crash-2026-12-26_17.15.11-client.txt"
 }
