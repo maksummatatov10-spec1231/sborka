@@ -162,6 +162,7 @@ def main() -> int:
 
     # --- recursive required dependencies -----------------------------------
     resolved_dep_slugs: set[str] = set()
+    dep_added: list[dict] = []
 
     def resolve_deps(version: dict, depth: int = 0):
         if depth > 4:
