@@ -1,8 +1,8 @@
-[launch-test] mods: 20/121 (47 MB)
-[launch-test] mods: 40/121 (123 MB)
-[launch-test] mods: 60/121 (152 MB)
-[launch-test] mods: 80/121 (174 MB)
-[launch-test] mods: 100/121 (201 MB)
+[launch-test] mods: 20/121 (45 MB)
+[launch-test] mods: 40/121 (87 MB)
+[launch-test] mods: 60/121 (142 MB)
+[launch-test] mods: 80/121 (172 MB)
+[launch-test] mods: 100/121 (199 MB)
 [launch-test] mods: 120/121 (347 MB)
 [launch-test] mods downloaded: 121 (347.6 MB)
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
@@ -20,9 +20,3 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] main menu markers seen after 39s, letting it settle
-[launch-test]   grabbed window 0x600007
-[launch-test]   xwd frame looks blank (1 distinct colours)
-[launch-test]   in-game F2 screenshot: 2026-12-26_17.54.46.png
-[launch-test] screenshot saved: test/screenshots/main-menu.png (36970 bytes)
-[launch-test] result: reached_menu=True crashed=False mods_loaded=280 duration=53.6s
