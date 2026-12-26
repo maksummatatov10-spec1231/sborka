@@ -10,6 +10,9 @@ on:
       mrpack:
         description: "Путь к .mrpack в репозитории"
         default: "dist/kompot-9.3-26.1.2-v3.mrpack"
+      rounds:
+        description: "Сколько раз перезапускать, убирая по одному виновнику"
+        default: "6"
   push:
     paths:
       - "scripts/launch_test.py"
@@ -88,8 +91,8 @@ jobs:
           # what makes the client window focused/mapped, otherwise dynamic-fps clamps
           # the frame rate to 0 and every screenshot comes out black
           xvfb-run -a -s "-screen 0 1280x720x24 -ac +extension GLX +extension RANDR +render" \
-            bash -c 'openbox --sm-disable >/dev/null 2>&1 & sleep 2; python -u scripts/launch_test.py "$@"' -- \
-            --mrpack "$MYPACK" --workdir .launch-test --out test 2>&1 | tee test-launch.log
+            bash -c 'openbox --sm-disable >/dev/null 2>&1 & sleep 2; bash scripts/auto_launch.sh "$@"' -- \
+            "$MYPACK" "${{ inputs.rounds || 6 }}" 2>&1 | tee test-launch.log
 
       - name: Show result
         if: always()
@@ -106,7 +109,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p test
           cp test-launch.log test/launch-console.log 2>/dev/null || true
-          git add -A -f test dist 2>/dev/null || git add -A -f test
+          git add -A -f test 2>/dev/null || true
           if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
           git commit -m "test(launch): headless launch result + main menu screenshot" || true
           for i in 1 2 3 4; do

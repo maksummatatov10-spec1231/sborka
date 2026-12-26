@@ -85,6 +85,21 @@ def prepare_instance(mrpack: str, mc_dir: str) -> dict:
             with z.open(name) as src, open(target, "wb") as dst:
                 shutil.copyfileobj(src, dst)
 
+    # jars the auto-launch loop took out of the pack after a crash
+    skip_dir = os.path.join(os.path.dirname(os.path.abspath(mc_dir)), "skipped")
+    dropped = []
+    if os.path.isdir(skip_dir):
+        allowed = []
+        for entry in index["files"]:
+            fname = os.path.basename(entry["path"])
+            if os.path.exists(os.path.join(skip_dir, fname)):
+                dropped.append(fname)
+            else:
+                allowed.append(entry)
+        if dropped:
+            log(f"mods excluded by the crash loop: {dropped}")
+        index["files"] = allowed
+
     # parallel downloads: 353 MB of jars went one-by-one before, now 12 at a time
     entries = index["files"]
     total = 0
@@ -236,6 +251,73 @@ def _window_ids(display: str) -> list[str]:
     except Exception:
         pass
     return list(dict.fromkeys(ids))
+
+
+def find_culprit(mc_dir: str, log_text: str) -> dict | None:
+    """Which mod killed the run? Returns {"jar", "namespace", "reason"}.
+
+    Three signals are used, in order of reliability:
+      1. Fabric's "provided by '<modid>' at '<class>'" in an entrypoint failure;
+      2. a native/OpenGL fatal error -> the top stack frame class, looked up inside the jars;
+      3. "Caused by: java.lang.ClassNotFoundException: <pkg>" -> the package owner.
+    """
+    jars = sorted(glob.glob(os.path.join(mc_dir, "mods", "*.jar")))
+    meta_cache: dict[str, dict] = {}
+    for f in jars:
+        try:
+            with zipfile.ZipFile(f) as z:
+                if "fabric.mod.json" in z.namelist():
+                    meta_cache[f] = json.loads(z.read("fabric.mod.json").decode("utf-8", "replace"))
+        except Exception:
+            continue
+
+    def jar_for_ns(ns: str) -> str | None:
+        for f, meta in meta_cache.items():
+            if meta.get("id") == ns:
+                return f
+        return None
+
+    def jar_for_class(cls: str) -> tuple[str | None, str | None]:
+        path = cls.replace(".", "/") + ".class"
+        for f in jars:
+            try:
+                with zipfile.ZipFile(f) as z:
+                    names = z.namelist()
+            except Exception:
+                continue
+            if path in names:
+                meta = meta_cache.get(f) or {}
+                return f, meta.get("id")
+        return None, None
+
+    m = re.search(r"provided by '([\w\-]+)' at '([\w.$]+)'", log_text)
+    if m:
+        ns, cls = m.group(1), m.group(2)
+        j = jar_for_ns(ns) or jar_for_class(cls)[0]
+        if j:
+            return {"jar": os.path.basename(j), "namespace": ns,
+                    "reason": f"падение entrypoint {cls}"}
+
+    fatal = re.search(r"FATAL ERROR in native method:.*?\n((?:\s+at [^\n]+\n)+)", log_text, re.S)
+    if fatal:
+        frames = re.findall(r"at ([\w.$]+)\(", fatal.group(1))
+        vanilla = ("net.minecraft.", "java.", "jdk.", "org.lwjgl.", "net.fabricmc.", "com.mojang.")
+        for cls in frames:
+            if cls.startswith(vanilla):
+                continue
+            j, ns = jar_for_class(cls)
+            if j:
+                return {"jar": os.path.basename(j), "namespace": ns,
+                        "reason": f"нативный/GL-вызов вне Vulkan-контекста ({cls})"}
+
+    m = re.search(r"ClassNotFoundException: ([\w.]+)", log_text)
+    if m:
+        cls = m.group(1)
+        j, ns = jar_for_class(cls)
+        if j:
+            return {"jar": os.path.basename(j), "namespace": ns,
+                    "reason": f"нет класса {cls}"}
+    return None
 
 
 def screenshot(display: str, path: str, mc_dir: str | None = None) -> bool:
@@ -460,6 +542,15 @@ def main() -> int:
             log(f"broken Vulkan pipelines: {broken} -> {owners}")
     except Exception as exc:
         log(f"pipeline check failed: {exc!r}")
+
+    if result.get("crashed"):
+        try:
+            culprit = find_culprit(mc_dir, open(log_path, "r", errors="replace").read())
+            if culprit:
+                result["culprit"] = culprit
+                log(f"culprit: {culprit['jar']} — {culprit['reason']}")
+        except Exception as exc:
+            log(f"culprit detection failed: {exc!r}")
 
     result["duration_s"] = round(time.time() - start, 1)
     result["log_tail"] = "\n".join(full.splitlines()[-40:])
