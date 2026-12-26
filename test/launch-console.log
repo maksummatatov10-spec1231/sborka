@@ -1,18 +1,16 @@
 === launch round 1/6 ===
-[launch-test] mods: 20/120 (43 MB)
-[launch-test] mods: 40/120 (125 MB)
-[launch-test] mods: 60/120 (140 MB)
-[launch-test] mods: 80/120 (169 MB)
-[launch-test] mods: 100/120 (199 MB)
-[launch-test] mods: 120/120 (334 MB)
-[launch-test] mods downloaded: 120 (333.6 MB); stale removed: 0
+[launch-test] mods: 20/119 (23 MB)
+[launch-test] mods: 40/119 (66 MB)
+[launch-test] mods: 60/119 (86 MB)
+[launch-test] mods: 80/119 (133 MB)
+[launch-test] mods: 100/119 (147 MB)
+[launch-test] mods downloaded: 119 (333.6 MB); stale removed: 0
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
 [launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
 [launch-test]     total entries=1147
 [launch-test]     id=moonlight version=26.1.2-4.4.5 depends={'fabric-api': '>=0.155.2+26.1.2', 'fabricloader': '>=0.19.3', 'minecraft': '=26.1.2'}
-[launch-test] static dependency check: 5 missing requirement(s)
-[launch-test]    - borderless_windowed_vulkan_bundle needs 'borderless_windowed_vulkan' (file BorderlessVulkan-26.3.jar)
+[launch-test] static dependency check: 4 missing requirement(s)
 [launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
 [launch-test]    - c2me needs 'c2me-base' (file c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar)
 [launch-test]    - trinkets_updated needs 'yumi_mc_core' (file trinkets-4.0.1+26.1.jar)
@@ -21,5 +19,7 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] crash marker found in log
-[launch-test] crash is inside libvulkan_lvp (software Vulkan), not a mod
+[launch-test] process exited early with code -6
+[launch-test] result: reached_menu=False crashed=True mods_loaded=277 duration=63.9s
+verdict: none|no culprit in this round
+no actionable culprit, stopping
