@@ -1,10 +1,10 @@
-[launch-test] mods: 20/122 (21 MB)
-[launch-test] mods: 40/122 (65 MB)
-[launch-test] mods: 60/122 (84 MB)
-[launch-test] mods: 80/122 (120 MB)
-[launch-test] mods: 100/122 (152 MB)
-[launch-test] mods: 120/122 (261 MB)
-[launch-test] mods downloaded: 122 (353.3 MB)
+[launch-test] mods: 20/121 (14 MB)
+[launch-test] mods: 40/121 (59 MB)
+[launch-test] mods: 60/121 (85 MB)
+[launch-test] mods: 80/121 (132 MB)
+[launch-test] mods: 100/121 (144 MB)
+[launch-test] mods: 120/121 (324 MB)
+[launch-test] mods downloaded: 121 (347.6 MB)
 [launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
 [launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
 [launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
@@ -20,5 +20,7 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] process exited early with code 255
-[launch-test] result: reached_menu=False crashed=True mods_loaded=282 duration=39.0s
+[launch-test] timeout waiting for the main menu
+[launch-test] screenshot failed (import): 
+[launch-test] screenshot failed (xwd): 
+[launch-test] result: reached_menu=False crashed=False mods_loaded=280 duration=601.0s
