@@ -106,7 +106,16 @@ def prepare_instance(mrpack: str, mc_dir: str) -> dict:
             done += 1
             if done % 20 == 0:
                 log(f"mods: {done}/{len(entries)} ({total/1e6:.0f} MB)")
-    log(f"mods downloaded: {len(entries)} ({total/1e6:.1f} MB)")
+    wanted = {os.path.basename(e["path"]) for e in entries}
+    stale = [f for f in glob.glob(os.path.join(mc_dir, "mods", "*.jar"))
+             if os.path.basename(f) not in wanted]
+    for f in stale:
+        try:
+            os.remove(f)
+            log(f"removed stale mod from cache: {os.path.basename(f)}")
+        except OSError:
+            pass
+    log(f"mods downloaded: {len(entries)} ({total/1e6:.1f} MB); stale removed: {len(stale)}")
 
     try:
         for f in sorted(glob.glob(os.path.join(mc_dir, "mods", "*.jar"))):
@@ -465,4 +474,21 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except SystemExit:
+        raise
+    except BaseException as exc:            # keep partial evidence for the run
+        import traceback
+        traceback.print_exc()
+        out = "test"
+        for i, a in enumerate(sys.argv):
+            if a == "--out" and i + 1 < len(sys.argv):
+                out = sys.argv[i + 1]
+        try:
+            os.makedirs(out, exist_ok=True)
+            json.dump({"error": repr(exc), "reached_menu": False, "crashed": True},
+                      open(os.path.join(out, "result.json"), "w"), indent=2)
+        except Exception:
+            pass
+        sys.exit(1)

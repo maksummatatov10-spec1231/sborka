@@ -74,6 +74,7 @@ jobs:
           key: mods-${{ hashFiles('dist/*.mrpack') }}
 
       - name: Launch and screenshot
+        continue-on-error: true
         run: |
           set -o pipefail
           MYPACK="${{ github.event.inputs.mrpack }}"
@@ -105,9 +106,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p test
           cp test-launch.log test/launch-console.log 2>/dev/null || true
-          git add -f test
+          git add -A -f test dist 2>/dev/null || git add -A -f test
           if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
-          git commit -m "test(launch): headless launch result + main menu screenshot"
+          git commit -m "test(launch): headless launch result + main menu screenshot" || true
           for i in 1 2 3 4; do
             git fetch -q origin "$GITHUB_REF_NAME"
             git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
