@@ -1,13 +1,15 @@
-[launch-test] mods: 20/122 (27 MB)
-[launch-test] mods: 40/122 (73 MB)
+[launch-test] mods: 20/122 (21 MB)
+[launch-test] mods: 40/122 (70 MB)
 [launch-test] mods: 60/122 (89 MB)
-[launch-test] mods: 80/122 (120 MB)
+[launch-test] mods: 80/122 (135 MB)
 [launch-test] mods: 100/122 (151 MB)
-[launch-test] mods: 120/122 (291 MB)
-[launch-test] mods downloaded: 122 (353.0 MB)
-[launch-test]   jar moonlight-26.1.2-4.4.7-fabric.jar:
-[launch-test]     total entries=1145
-[launch-test]     id=moonlight version=26.1.2-4.4.7 depends={'fabric-api': '>=0.155.2+26.1.2', 'fabricloader': '>=0.19.3', 'minecraft': '=26.1.2'}
+[launch-test] mods: 120/122 (261 MB)
+[launch-test] mods downloaded: 122 (353.3 MB)
+[launch-test]   jar moonlight-26.1.2-4.4.5-fabric.jar:
+[launch-test]     META-INF/jars/codecui-fabric-26.1.2-1.4.7.jar
+[launch-test]     META-INF/jars/sable-companion-common-1.21.1-1.6.0.jar
+[launch-test]     total entries=1147
+[launch-test]     id=moonlight version=26.1.2-4.4.5 depends={'fabric-api': '>=0.155.2+26.1.2', 'fabricloader': '>=0.19.3', 'minecraft': '=26.1.2'}
 [launch-test] static dependency check: 5 missing requirement(s)
 [launch-test]    - borderless_windowed_vulkan_bundle needs 'borderless_windowed_vulkan' (file BorderlessVulkan-26.3.jar)
 [launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
@@ -18,7 +20,5 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] crash marker found in log
-[launch-test] screenshot failed (import): 
-[launch-test] screenshot failed (xwd): 
-[launch-test] result: reached_menu=False crashed=True mods_loaded=280 duration=27.2s
+[launch-test] process exited early with code 255
+[launch-test] result: reached_menu=False crashed=True mods_loaded=282 duration=24.0s
