@@ -178,6 +178,7 @@ def main() -> int:
     skipped: list[dict] = []
     versions_cache: dict[str, dict] = {}
 
+    pin_map: dict[str, str] = curated.get("dep_pins", {}) or {}
     skip_map: dict[str, str] = {}
     for item in curated["include"]:
         if item.get("skip"):
@@ -247,7 +248,14 @@ def main() -> int:
             if pid in seen_projects:
                 continue
             dep_version = None
-            if vid:
+            if pin_map:
+                pre = http_json(f"{API}/project/{pid}") or {}
+                pin = pin_map.get(pre.get("slug") or "")
+                if pin:
+                    dep_version, how_pin = pick_version(pid, mc, loader, pin)
+                    if dep_version:
+                        log.append(f"- 📌 `{pre.get('slug')}` запинен на {dep_version.get('version_number')} ({how_pin})")
+            if not dep_version and vid:
                 dep_version = http_json(f"{API}/version/{vid}")
             if not dep_version:
                 dep_version, _how = pick_version(pid, mc, loader)
@@ -282,10 +290,15 @@ def main() -> int:
             if pid:
                 unresolved_ids.add(pid)
 
-    for slug in curated.get("extra_deps", []):
-        if slug in seen_curated:
+    for dep_item in curated.get("extra_deps", []):
+        if isinstance(dep_item, dict):
+            slug = dep_item.get("slug")
+            dep_pin = dep_item.get("pin")
+        else:
+            slug, dep_pin = dep_item, None
+        if not slug or slug in seen_curated:
             continue
-        version, how = pick_version(slug, mc, loader)
+        version, how = pick_version(slug, mc, loader, dep_pin)
         if not version:
             log.append(f"- ⚠️ extra-dependency `{slug}` недоступна под {mc}")
             continue
