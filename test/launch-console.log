@@ -1,16 +1,15 @@
 [launch-test] mods: 20/122 (50 MB)
 [launch-test] mods: 40/122 (129 MB)
-[launch-test] mods: 60/122 (144 MB)
-[launch-test] mods: 80/122 (178 MB)
-[launch-test] mods: 100/122 (204 MB)
+[launch-test] mods: 60/122 (145 MB)
+[launch-test] mods: 80/122 (179 MB)
+[launch-test] mods: 100/122 (205 MB)
 [launch-test] mods: 120/122 (352 MB)
-[launch-test] mods downloaded: 122 (352.2 MB)
-[launch-test] static dependency check: 28 missing requirement(s)
+[launch-test] mods downloaded: 122 (353.0 MB)
+[launch-test] static dependency check: 26 missing requirement(s)
 [launch-test]    - borderless_windowed_vulkan_bundle needs 'borderless_windowed_vulkan' (file BorderlessVulkan-26.3.jar)
 [launch-test]    - buildcraftunofficial needs 'common-protection-api' (file BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar)
 [launch-test]    - cameraoverhaul needs 'cloth-config2' (file CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar)
 [launch-test]    - c2me needs 'c2me-base' (file c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar)
-[launch-test]    - croptopia needs 'epherolib' (file croptopia-fabric-26.1.2-4.4.0.jar)
 [launch-test]    - debugify needs 'fabric-resource-loader-v0' (file debugify-26.1.2.3.jar)
 [launch-test]    - dynamic_fps needs 'fabric-resource-loader-v0' (file dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar)
 [launch-test]    - dynamic_fps needs 'fabric-lifecycle-events-v1' (file dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar)
@@ -21,7 +20,6 @@
 [launch-test]    - modmenu needs 'fabric-screen-api-v1' (file modmenu-18.0.2.jar)
 [launch-test]    - modmenu needs 'fabric-key-mapping-api-v1' (file modmenu-18.0.2.jar)
 [launch-test]    - modmenu needs 'fabric-lifecycle-events-v1' (file modmenu-18.0.2.jar)
-[launch-test]    - pckr_vanilla_plus_armor needs 'pckr_engine' (file pckr-vanilla-plus-armor-0.1.0.jar)
 [launch-test]    - potionring needs 'trinkets' (file potionring-26.1-2.0.jar)
 [launch-test]    - replaymod needs 'fabric-networking-api-v1' (file replaymod-26.1-2.6.28.jar)
 [launch-test]    - replaymod needs 'fabric-key-mapping-api-v1' (file replaymod-26.1-2.6.28.jar)
@@ -38,5 +36,7 @@
 [launch-test] installing Fabric 0.20.1 ...
 [launch-test] version id: fabric-loader-0.20.1-26.1.2
 [launch-test] java command: /home/runner/work/sborka/sborka/.launch-test/runtime/java-runtime-epsilon/linux/java-runtime-epsilon/bin/java -Xmx4G -XX:+UseG1GC ... (38 args)
-[launch-test] process exited early with code 1
-[launch-test] result: reached_menu=False crashed=True mods_loaded=None duration=3.0s
+[launch-test] crash marker found in log
+[launch-test] screenshot failed (import): 
+[launch-test] screenshot error (xwd): FileNotFoundError(2, 'No such file or directory')
+[launch-test] result: reached_menu=False crashed=True mods_loaded=280 duration=24.2s
