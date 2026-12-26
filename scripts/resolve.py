@@ -14,6 +14,7 @@ threshold, pull the newest compatible version (url + hashes) for the pack.
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import os
 import re
@@ -167,15 +168,24 @@ def project_versions(slug: str, mc: str, loader: str) -> list[dict]:
     return data or []
 
 
+def compact(text: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
 def score(hit: dict, tokens: list[str], query: str) -> float:
+    """Blend token overlap (handles 'Journey Map' vs 'journeymap') with a
+    compact character similarity (handles 'Twilight Forest' vs 'twilightforest')."""
     title_tokens = set(norm_tokens(hit.get("title", "")))
     slug_tokens = set(re.split(r"[-_ ]", hit.get("slug", "").lower()))
     want = set(tokens)
-    if not want:
-        return 0.0
-    overlap = len(want & (title_tokens | slug_tokens)) / len(want)
+    overlap = len(want & (title_tokens | slug_tokens)) / len(want) if want else 0.0
+
+    want_c = compact(" ".join(tokens) or query)
+    q_c = compact(query)
+    sim_title = difflib.SequenceMatcher(None, want_c, compact(hit.get("title", ""))).ratio()
+    sim_slug = difflib.SequenceMatcher(None, q_c, compact(hit.get("slug", ""))).ratio()
     exact = 1.0 if hit.get("slug", "").lower() == query.lower() else 0.0
-    return round(overlap + 0.35 * exact, 3)
+    return round(max(overlap, sim_title, sim_slug) + 0.25 * exact, 3)
 
 
 def resolve_one(mod: dict, mc: str, loader: str, min_score: float = 0.6) -> dict:
@@ -194,6 +204,7 @@ def resolve_one(mod: dict, mc: str, loader: str, min_score: float = 0.6) -> dict
         queries.append(ALIASES[head])
 
     seen, tried = set(), []
+    alts: list[dict] = []
     best = None
     for query in queries:
         if not query or query in seen:
@@ -203,6 +214,7 @@ def resolve_one(mod: dict, mc: str, loader: str, min_score: float = 0.6) -> dict
         tried.append(query)
         for hit in hits:
             s = score(hit, file_tokens or query.split(), query)
+            alts.append({"score": s, "slug": hit.get("slug"), "title": hit.get("title")})
             if s < min_score:
                 continue
             if best is None or s > best[0]:
@@ -218,6 +230,9 @@ def resolve_one(mod: dict, mc: str, loader: str, min_score: float = 0.6) -> dict
         "queries": tried,
         "status": "missing",
         "match": None,
+        "alternatives": sorted(
+            {a["slug"]: a for a in alts if a["slug"]}.values(), key=lambda a: -a["score"]
+        )[:3],
     }
     if best:
         s, hit, query = best
@@ -267,7 +282,7 @@ def main() -> int:
     ap.add_argument("--mc", default="26.1.2")
     ap.add_argument("--loader", default="fabric")
     ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--min-score", type=float, default=0.6)
+    ap.add_argument("--min-score", type=float, default=0.72)
     args = ap.parse_args()
 
     inv = json.load(open(args.inventory))
@@ -319,9 +334,16 @@ def main() -> int:
     for r in partial:
         m = r["match"]
         lines.append(f"| `{r['source_file']}` | [{m['title']}](https://modrinth.com/mod/{m['slug']}) |")
-    lines += ["", "## Нет даже аналога (порт невозможен)", "", "| исходный jar |", "|---|"]
+    lines += [
+        "",
+        "## Не найдено автоматически (нужна ручная проверка)",
+        "",
+        "| исходный jar | близкие результаты поиска |",
+        "|---|---|",
+    ]
     for r in missing:
-        lines.append(f"| `{r['source_file']}` |")
+        alts = ", ".join(f"[{a['title']}](https://modrinth.com/mod/{a['slug']}) ({a['score']})" for a in r.get("alternatives", []))
+        lines.append(f"| `{r['source_file']}` | {alts or '—'} |")
     if errors:
         lines += ["", "## Ошибки", ""]
         for r in errors:
