@@ -119,6 +119,8 @@ def check_deps(mc_dir: str) -> dict:
         mid = meta.get("id")
         if mid:
             provided[mid] = name
+        for prov in meta.get("provides") or []:
+            provided[prov] = name
         deps = meta.get("depends") or {}
         if isinstance(deps, dict):
             for dep_id in deps:
@@ -127,6 +129,8 @@ def check_deps(mc_dir: str) -> dict:
     for mid, dep_id, fname in requires:
         if dep_id in provided or dep_id in PROVIDED_BY_LOADER:
             continue
+        if dep_id.startswith("fabric-") and "fabric-api" in provided:
+            continue  # modules are shipped inside fabric-api
         missing.append({"mod": mid, "needs": dep_id, "file": fname})
     return {"provided": len(provided), "missing": missing}
 

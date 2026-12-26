@@ -41,15 +41,14 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends \
-            xvfb mesa-vulkan-drivers libgl1-mesa-dri mesa-utils imagemagick libopenal1
+            xvfb x11-apps mesa-vulkan-drivers libgl1-mesa-dri mesa-utils imagemagick libopenal1
           ls /usr/share/vulkan/icd.d/ || true
           vulkaninfo --summary 2>/dev/null | head -20 || true
 
-      - name: Start Xvfb
+      - name: Vulkan sanity check
         run: |
-          Xvfb :99 -screen 0 1280x720x24 -nolisten tcp &
-          sleep 2
-          DISPLAY=:99 glxinfo -B 2>/dev/null | head -8 || echo "glxinfo n/a"
+          ls -la /usr/share/vulkan/icd.d/ || true
+          vulkaninfo --summary 2>&1 | head -25 || echo "vulkaninfo failed"
 
       - name: Install launcher lib
         run: pip install --quiet minecraft-launcher-lib
@@ -64,14 +63,18 @@ jobs:
           key: mc-26.1.2-fabric-0.20.1
 
       - name: Launch and screenshot
-        env:
-          DISPLAY: ":99"
         run: |
           set -o pipefail
           MYPACK="${{ github.event.inputs.mrpack }}"
           [ -z "$MYPACK" ] && MYPACK="dist/kompot-9.3-26.1.2-v3.mrpack"
           echo "testing $MYPACK"
-          python -u scripts/launch_test.py --mrpack "$MYPACK" --workdir .launch-test --out test 2>&1 | tee test-launch.log
+          # lavapipe (software Vulkan) is the only ICD on a runner
+          ICD=$(ls /usr/share/vulkan/icd.d/*lvp*.json 2>/dev/null | head -1)
+          echo "ICD: ${ICD:-<none, letting the loader pick>}"
+          if [ -n "$ICD" ]; then export VK_ICD_FILENAMES="$ICD"; fi
+          # xvfb-run keeps the X server alive for the whole game process
+          xvfb-run -a -s "-screen 0 1280x720x24 -ac +extension GLX +extension RANDR +render" \
+            python -u scripts/launch_test.py --mrpack "$MYPACK" --workdir .launch-test --out test 2>&1 | tee test-launch.log
 
       - name: Show result
         if: always()
