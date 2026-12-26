@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v1.mrpack`
-- всего модов: **100** (из них перенесено из Компота: 56, зависимостей: 15)
-- суммарный вес: 204.3 MB
+- всего модов: **110** (из них перенесено из Компота: 63, зависимостей: 17, с CurseForge: 1)
+- суммарный вес: 239.9 MB
 
 ## Перенесённые моды
 
@@ -37,8 +37,13 @@
 | [Kiwi 🥝](https://modrinth.com/mod/kiwi) | `26.0.22+fabric` | порт | `Kiwi-1.12.2-0.5.3.32.jar` |
 | [Konkrete](https://modrinth.com/mod/konkrete) | `1.10.2-26.1.1-fabric` | аналог | `konkrete_forge_1.6.1_MC_1.12-1.12.2.jar` |
 | [Litematica](https://modrinth.com/mod/litematica) | `0.27.15` | аналог | `Schematica-1.12.2-1.8.0.169-universal.jar` |
+| [Macaw's Bridges](https://modrinth.com/mod/macaws-bridges) | `3.1.2` | аналог | `Furenikus Cities / мосты` |
+| [Macaw's Doors](https://modrinth.com/mod/macaws-doors) | `1.1.5` | аналог | `;-malisisdoors-1.12.2-7.3.0.jar` |
+| [Macaw's Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls) | `1.2.1` | аналог | `Trin Decor Pack-1.12.2-2.1.0.jar` |
 | [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture) | `3.4.2` | аналог | `furniture-6.3.2-1.12.2-compot-edition.jar` |
+| [Macaw's Roofs](https://modrinth.com/mod/macaws-roofs) | `2.3.2` | аналог | `Trin Decor Pack-1.12.2-2.1.0.jar` |
 | [Macaw's Stairs](https://modrinth.com/mod/macaws-stairs) | `1.0.2` | аналог | `Stairs-1.12.2-b18.jar` |
+| [Macaw's Windows](https://modrinth.com/mod/macaws-windows) | `2.4.2` | аналог | `Blockcraftery/стеклянный декор` |
 | [Magic Mirror](https://modrinth.com/mod/qds-magic-mirror) | `1.2.3` | порт | `magic-mirror-1.12.2-0.0.4.0.jar` |
 | [MCEF Modern](https://modrinth.com/mod/mcef-modern) | `0.3.2+mc26.1.jcef143.0.14` | порт | `mcef-1.12.2-1.11b.jar` |
 | [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm) | `26.1.2-3.0.1` | порт | `MmmMmmMmmMmm-1.12-1.14.jar` |
@@ -59,10 +64,12 @@
 | [Simple ZOOM X](https://modrinth.com/mod/simplezoomx) | `1.0` | аналог | `simplezoom-1.12.2-1.3.2-universal.jar` |
 | [StackSize](https://modrinth.com/mod/stacksize) | `v1.4.1` | порт | `stacksize-1.12.2-1.0.jar` |
 | [Storage Drawers](https://modrinth.com/mod/storagedrawers) | `26.1.0.2+fabric` | порт | `n-multistorage_1.12.0_1.4.11.jar` |
+| [Supplementaries](https://modrinth.com/mod/supplementaries) | `26.1.2-4.0.4` | аналог | `A+Little+Extra+Tiles-1.0.20-1.jar` |
 | [Tasty Vanilla | Food Mod](https://modrinth.com/mod/tasty-vanilla) | `2.2-26.1.2` | аналог | `]-XL_Food_Mod_1.12.2_1.9.2.jar` |
 | [The Roads More Travelled [TRMT]](https://modrinth.com/mod/the-roads-more-travelled) | `0.6-26.1.x-fabric` | аналог | `y-Fureniku's Roads-1.0-compot-edition.jar` |
 | [Utility Golems](https://modrinth.com/mod/utility-golems) | `1.4.3-fix` | аналог | `ExtraGolems-1.12-7.1.9.jar` |
 | [Vanilla+ Armor](https://modrinth.com/mod/vanilla-plus-armor) | `0.1.0` | аналог | `g-armorplus-1.12.2-11.27.0.68-compot-edition.jar` |
+| [Waystones](https://modrinth.com/mod/waystones) | `26.1.2.19+fabric-26.1.2` | аналог | `xpteleporters-1.12.2-2.0.2.jar` |
 | [WorldEdit](https://modrinth.com/mod/worldedit) | `7.4.3` | порт | `worldedit-forge-mc1.12-6.1.8-dist.jar` |
 | [Yori3o's Grappling Hooks](https://modrinth.com/mod/yori3os-grappling-hooks) | `5.5.0` | аналог | `grapplemod-1.12.2-v12.3-compot-edition.jar` |
 
@@ -71,6 +78,7 @@
 | мод | версия |
 |---|---|
 | Architectury API | `20.2.21+fabric` |
+| Balm | `26.1.2.16+fabric-26.1.2` |
 | Cryonic Config | `fabric-26.1.2-1.0.1` |
 | Cyclops Core | `26.1.2-1.32.0` |
 | Forge Config API Port | `26.1.5` |
@@ -82,9 +90,16 @@
 | oωo (owo-lib) | `0.13.1+26.1` |
 | PneumonoCore | `1.3.1+26.1+A` |
 | Puzzles Lib | `26.1.16` |
+| Shogi | `26.1.2.12+fabric-26.1.2` |
 | SuperMartijn642's Config Lib | `1.1.8a-fabric-mc26.1` |
 | SuperMartijn642's Core Lib | `1.1.30-fabric-mc26.1` |
 | Trinkets Updated | `4.0.1+26.1` |
+
+## Добавлено с CurseForge
+
+| мод | файл | версия |
+|---|---|---|
+| [MCA Reborn [Fabric/Forge]](https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn) | `mca-fabric-8.2.3-26.1.2.jar` | [Fabric 26.1.2] MCAR - 8.2.3 |
 
 ## База: Vulkan Optimization 26.1.2-6.2
 
@@ -125,8 +140,11 @@
 | проект | причина |
 |---|---|
 | `modular-drones` | дубликат |
+| `twilightforest` | нет сборки под целевую версию |
 
 ## Лог
 
 - ✅ база Vulkan Optimization: 29 модов
-- 🔗 обязательных зависимостей добавлено: 15
+- ⚠️ `twilightforest` — сборки под 26.1.2 fabric больше нет, пропущен
+- 🔗 обязательных зависимостей добавлено: 17
+- 🟠 добавлено с CurseForge: 1
