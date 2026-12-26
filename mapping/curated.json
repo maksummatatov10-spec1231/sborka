@@ -330,6 +330,53 @@
       "slug": "waystones",
       "kind": "analogue",
       "from": "xpteleporters-1.12.2-2.0.2.jar"
+    },
+    {
+      "slug": "comforts",
+      "kind": "analogue",
+      "from": "TheCampingMod_2.4.2-compot-edition.jar"
+    },
+    {
+      "slug": "blockus",
+      "kind": "analogue",
+      "from": "BlocksAlpha-V1.8-1.12.2.jar"
+    },
+    {
+      "slug": "immersive-aircraft",
+      "kind": "analogue",
+      "from": "y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar"
+    },
+    {
+      "slug": "debugify",
+      "kind": "analogue",
+      "from": "VanillaFix-1.0.10-150.jar"
+    },
+    {
+      "slug": "immediatelyfast",
+      "kind": "analogue",
+      "from": "Surge-1.12.2-2.0.79.jar"
+    },
+    {
+      "slug": "ksyxis",
+      "kind": "analogue",
+      "from": "FoamFix/ChunkPregenerator"
+    },
+    {
+      "slug": "fastquit",
+      "kind": "analogue",
+      "from": "FastWorkbench-1.12.2-1.7.4.jar"
+    },
+    {
+      "slug": "exordium",
+      "kind": "analogue",
+      "from": "BetterFPS-1.4.8.jar"
+    },
+    {
+      "slug": "dynamic-flashlight",
+      "kind": "analogue",
+      "from": "flashlight-1.1.2.jar",
+      "skip": true,
+      "skip_reason": "сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2"
     }
   ],
   "exclude_auto_matches": [

@@ -9,7 +9,7 @@ on:
     inputs:
       mrpack:
         description: "Путь к .mrpack в репозитории"
-        default: "dist/kompot-9.3-26.1.2-v2.mrpack"
+        default: "dist/kompot-9.3-26.1.2-v3.mrpack"
   push:
     paths:
       - "scripts/launch_test.py"
@@ -69,7 +69,7 @@ jobs:
         run: |
           set -o pipefail
           MYPACK="${{ github.event.inputs.mrpack }}"
-          [ -z "$MYPACK" ] && MYPACK="dist/kompot-9.3-26.1.2-v2.mrpack"
+          [ -z "$MYPACK" ] && MYPACK="dist/kompot-9.3-26.1.2-v3.mrpack"
           echo "testing $MYPACK"
           python -u scripts/launch_test.py --mrpack "$MYPACK" --workdir .launch-test --out test 2>&1 | tee test-launch.log
 

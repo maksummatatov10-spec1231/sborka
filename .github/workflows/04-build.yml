@@ -36,7 +36,7 @@ jobs:
             --base "Vulkan Optimization 26.1.2-6.2.mrpack" \
             --curated mapping/curated.json \
             --outdir dist \
-            --version-id kompot-9.3-26.1.2-v2 2>&1 | tee dist/build.log
+            --version-id kompot-9.3-26.1.2-v3 2>&1 | tee dist/build.log
 
       - name: Show pack contents
         if: always()
