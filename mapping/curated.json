@@ -326,7 +326,9 @@
     {
       "slug": "supplementaries",
       "kind": "analogue",
-      "from": "A+Little+Extra+Tiles-1.0.20-1.jar"
+      "from": "A+Little+Extra+Tiles-1.0.20-1.jar",
+      "skip": true,
+      "skip_reason": "VulkanMod 0.6.8 не компилирует кастомный пайплайн supplementaries:pipeline/static_noise (GLSLParser.parseAttribute -> IllegalStateException): игра стартует, но весь кадр чёрный. Проверено headless-раном."
     },
     {
       "slug": "waystones",

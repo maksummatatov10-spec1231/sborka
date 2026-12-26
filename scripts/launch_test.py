@@ -428,6 +428,30 @@ def main() -> int:
     except Exception as exc:
         log(f"crash report copy failed: {exc!r}")
 
+    # VulkanMod cannot compile some mod-provided custom pipelines; a single failure
+    # leaves the whole frame intact-but-unshaded, i.e. a black screen with no crash.
+    try:
+        full = open(log_path, "r", errors="replace").read()
+        broken = sorted(set(re.findall(r"Caught exception compiling pipeline: ([\w\-]+):", full)))
+        if broken:
+            owners = {}
+            for f in sorted(glob.glob(os.path.join(mc_dir, "mods", "*.jar"))):
+                try:
+                    with zipfile.ZipFile(f) as z:
+                        if "fabric.mod.json" not in z.namelist():
+                            continue
+                        meta = json.loads(z.read("fabric.mod.json").decode("utf-8", "replace"))
+                    for ns in broken:
+                        if meta.get("id") == ns:
+                            owners[ns] = os.path.basename(f)
+                except Exception:
+                    continue
+            result["broken_pipelines"] = broken
+            result["broken_pipeline_jars"] = owners
+            log(f"broken Vulkan pipelines: {broken} -> {owners}")
+    except Exception as exc:
+        log(f"pipeline check failed: {exc!r}")
+
     result["duration_s"] = round(time.time() - start, 1)
     result["log_tail"] = "\n".join(full.splitlines()[-40:])
 
