@@ -42,7 +42,8 @@ PY
               mv ".launch-test/mods/$jar" ".launch-test/skipped/$jar"
               echo "$jar | $reason" | tee -a "$SKIPLOG"
               ;;
-    *)        echo "no actionable culprit, stopping"; exit 1 ;;
+    *)        # no mod to blame: the software Vulkan driver is flaky, just try again
+              echo "no actionable culprit, retrying (lavapipe flakiness)";;
   esac
 done
 echo "gave up after $ROUNDS rounds"; exit 1

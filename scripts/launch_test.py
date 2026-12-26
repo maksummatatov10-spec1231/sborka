@@ -406,8 +406,8 @@ def _ingame_screenshot(display: str, mc_dir: str, path: str) -> bool:
                            capture_output=True, timeout=20)
         subprocess.run(["xdotool", "key", "--clearmodifiers", "F2"], env=env,
                        capture_output=True, timeout=20)
-        for _ in range(6):
-            time.sleep(1)
+        for _ in range(14):
+            time.sleep(0.3)
             new = set(glob.glob(os.path.join(shot_dir, "*.png"))) - before
             if new:
                 newest = sorted(new)[-1]
