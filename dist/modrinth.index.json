@@ -1566,21 +1566,6 @@
       "fileSize": 725597
     },
     {
-      "path": "mods/supplementaries-26.1.2-4.0.4-fabric.jar",
-      "hashes": {
-        "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7",
-        "sha512": "eb47dd14a5f55b411681b59b1d3e1e1e2352458ce44d1baab0a59f1e85b1a03b31957409b00deb5cbafd685817d7305d45bef48b9ec08086c6c563c04a21bdd1"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/fFEIiSDQ/versions/5xWXxCzH/supplementaries-26.1.2-4.0.4-fabric.jar"
-      ],
-      "fileSize": 13944350
-    },
-    {
       "path": "mods/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
       "hashes": {
         "sha1": "3323e6c5a2050c31965dd71d545c0f3aff41a3ec",

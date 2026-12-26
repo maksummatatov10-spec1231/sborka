@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **121** (перенесено из Компота: 68, зависимостей: 19, с CurseForge: 5)
-- суммарный вес: 347.6 MB
+- всего модов: **120** (перенесено из Компота: 67, зависимостей: 19, с CurseForge: 5)
+- суммарный вес: 333.6 MB
 
 ## Перенесённые моды
 
@@ -70,7 +70,6 @@
 | [Simple ZOOM X](https://modrinth.com/mod/simplezoomx) | `1.0` | аналог | exact | `simplezoom-1.12.2-1.3.2-universal.jar` |
 | [StackSize](https://modrinth.com/mod/stacksize) | `v1.4.1` | порт | exact | `stacksize-1.12.2-1.0.jar` |
 | [Storage Drawers](https://modrinth.com/mod/storagedrawers) | `26.1.0.2+fabric` | порт | exact | `n-multistorage_1.12.0_1.4.11.jar` |
-| [Supplementaries](https://modrinth.com/mod/supplementaries) | `26.1.2-4.0.4` | аналог | exact | `A+Little+Extra+Tiles-1.0.20-1.jar` |
 | [Tasty Vanilla | Food Mod](https://modrinth.com/mod/tasty-vanilla) | `2.2-26.1.2` | аналог | exact | `]-XL_Food_Mod_1.12.2_1.9.2.jar` |
 | [The Roads More Travelled [TRMT]](https://modrinth.com/mod/the-roads-more-travelled) | `0.6-26.1.x-fabric` | аналог | exact | `y-Fureniku's Roads-1.0-compot-edition.jar` |
 | [Utility Golems](https://modrinth.com/mod/utility-golems) | `1.4.3-fix` | аналог | exact | `ExtraGolems-1.12-7.1.9.jar` |
@@ -153,6 +152,7 @@
 | `dynamic-flashlight` | сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2 |
 | `aaa-particles` | AAA Particles 2.2.3 @Overwrite'ит Identifier.isValidNamespace, из-за чего Moonlight (4.1+) отказывается стартовать: sanity-check на '#invalid:ResourceLocation'. Фикса под 26.1.2 нет. |
 | `vanilla-plus-armor` | зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается |
+| `supplementaries` | VulkanMod 0.6.8 не компилирует кастомный пайплайн supplementaries:pipeline/static_noise (GLSLParser.parseAttribute -> IllegalStateException): игра стартует, но весь кадр чёрный. Проверено headless-раном. |
 
 ## Лог
 
