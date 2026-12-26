@@ -13,7 +13,8 @@ mkdir -p "$OUT" .launch-test/skipped
 
 for round in $(seq 1 "$ROUNDS"); do
   echo "=== launch round $round/$ROUNDS ==="
-  python -u scripts/launch_test.py --mrpack "$MYPACK" --workdir .launch-test --out "$OUT"
+  python -u scripts/launch_test.py --mrpack "$MYPACK" --workdir .launch-test --out "$OUT" \
+    ${LAUNCH_EXTRA_ARGS:-}
   status=$?
 
   verdict=$(python - "$OUT/result.json" <<'PY'

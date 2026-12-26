@@ -483,8 +483,11 @@ def main() -> int:
     ap.add_argument("--display", default=os.environ.get("DISPLAY", ":99"))
     ap.add_argument("--timeout", type=int, default=420, help="seconds to wait for the main menu")
     ap.add_argument("--ram", default="4G")
-    ap.add_argument("--width", default="1280")
-    ap.add_argument("--height", default="720")
+    # VulkanMod 0.6.8 crashes in SwapChain.getColorAttachment when the window is
+    # resized right after start (the stale default size 854x480 shows up as the bad
+    # index), so the client is launched at exactly its default size on purpose.
+    ap.add_argument("--width", default="854")
+    ap.add_argument("--height", default="480")
     args = ap.parse_args()
 
     mc_dir = os.path.abspath(args.workdir)
