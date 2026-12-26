@@ -186,21 +186,6 @@
       "path": "mods/c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar"
     },
     {
-      "path": "mods/cactus-0.16.1.jar",
-      "hashes": {
-        "sha1": "097fc148d06e4194e5c89a92090e7dd255c66882",
-        "sha512": "d7fd5c7502b923805aa2996c9e07dc273a467034717edcb130c97ec4a866aaf91002ca4d45262ed7f56f0e1d24c35afd14727d61d9924c4ef7e280dce9fb0169"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/NV8eFz7D/versions/utbgJbKW/cactus-0.16.1.jar"
-      ],
-      "fileSize": 7729818
-    },
-    {
       "path": "mods/CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar",
       "hashes": {
         "sha1": "efc9c9a0692e0a94312c03cb1996ebc7a7e23295",

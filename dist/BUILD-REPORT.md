@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **118** (перенесено из Компота: 66, зависимостей: 19, с CurseForge: 5)
-- суммарный вес: 315.3 MB
+- всего модов: **117** (перенесено из Компота: 65, зависимостей: 19, с CurseForge: 5)
+- суммарный вес: 307.6 MB
 
 ## Перенесённые моды
 
@@ -15,7 +15,6 @@
 | [Blockus](https://modrinth.com/mod/blockus) | `2.16.10+26.1.2` | аналог | exact | `BlocksAlpha-V1.8-1.12.2.jar` |
 | [Bookshelf](https://modrinth.com/mod/bookshelf-lib) | `26.1.2.15` | порт | exact | `Bookshelf-1.12.2-2.3.590.jar` |
 | [BuildCraft Redux](https://modrinth.com/mod/buildcraft-unofficial) | `2026.5.1+mc26.1.2-fabric` | порт | exact | `buildcraft-core-7.99.24.8.jar` |
-| [Cactus Mod](https://modrinth.com/mod/cactus) | `0.16.1` | порт | exact | `y-The Cactus Mod-1.2.1-compot-edition.jar` |
 | [Camera Overhaul](https://modrinth.com/mod/cameraoverhaul) | `2.1.2-fabric+mc.26.1-26.1.2` | аналог | exact | `camera-1.0.11.jar` |
 | [Capes](https://modrinth.com/mod/capes) | `1.5.11+26.1` | аналог | exact | `tlskincape_1.12.2-1.4.jar` |
 | [Chisel Reborn](https://modrinth.com/mod/chisel-reborn) | `fabric-26.1.2-2.3.0` | порт | exact | `Chisel-MC1.12.2-1.0.2.45.jar` |
@@ -148,6 +147,7 @@
 | проект | причина |
 |---|---|
 | `decocraft` | Decocraft зовёт сырой OpenGL (glGenTextures в DecoPages.upload): под VulkanMod это FATAL ERROR/abort при загрузке атласов. Несовместим с Vulkan, порта нет. |
+| `cactus` | The Cactus Mod открывает своё AWT-окно и оборачивает Minecraft.runTick; под VulkanMod 0.6.8 это даёт IndexOutOfBoundsException в SwapChain.getColorAttachment через 30-90 с после старта (воспроизведено 3 раза). |
 | `dynamic-flashlight` | сборка 3.0.0-beta.1 требует Minecraft ровно 26.1 — Fabric Loader отклоняет её на 26.1.2 |
 | `aaa-particles` | AAA Particles 2.2.3 @Overwrite'ит Identifier.isValidNamespace, из-за чего Moonlight (4.1+) отказывается стартовать: sanity-check на '#invalid:ResourceLocation'. Фикса под 26.1.2 нет. |
 | `vanilla-plus-armor` | зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается |
