@@ -411,9 +411,16 @@ def _ingame_screenshot(display: str, mc_dir: str, path: str) -> bool:
             new = set(glob.glob(os.path.join(shot_dir, "*.png"))) - before
             if new:
                 newest = sorted(new)[-1]
-                shutil.copy(newest, path)
-                log(f"  in-game F2 screenshot: {os.path.basename(newest)}")
-                return True
+                # the client creates the file first and writes it moments later
+                for _ in range(10):
+                    if os.path.exists(newest) and os.path.getsize(newest) > 5000:
+                        break
+                    time.sleep(0.3)
+                if os.path.getsize(newest) > 5000:
+                    shutil.copy(newest, path)
+                    log(f"  in-game F2 screenshot: {os.path.basename(newest)} "
+                        f"({os.path.getsize(newest)} bytes)")
+                    return True
     except Exception as exc:
         log(f"  F2 screenshot failed: {exc!r}")
     return False
