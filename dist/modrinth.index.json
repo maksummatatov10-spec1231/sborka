@@ -441,21 +441,6 @@
       "fileSize": 744094
     },
     {
-      "path": "mods/exordium-fabric-2.1.1-mc26.1.jar",
-      "hashes": {
-        "sha1": "d2b6e6e1ed180836780feb7481cf38160f872da6",
-        "sha512": "644356755a91978d6b1ba8ef3d7a533939bb21066f7323a55ae3b42d61e72e11384268da6e6bb01fecb23308c8786905c81ef967a1d134327a9278414f108d61"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/DynYZEae/versions/IK5p5vrB/exordium-fabric-2.1.1-mc26.1.jar"
-      ],
-      "fileSize": 1585013
-    },
-    {
       "downloads": [
         "https://cdn.modrinth.com/data/P7dR8mSH/versions/3dM0X6ou/fabric-api-0.155.3%2B26.1.2.jar"
       ],

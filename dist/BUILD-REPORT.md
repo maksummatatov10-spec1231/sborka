@@ -2,8 +2,8 @@
 
 - Minecraft **26.1.2**, Fabric, fabric-loader `0.20.1`
 - файл: `dist/kompot-9.3-26.1.2-v3.mrpack`
-- всего модов: **117** (перенесено из Компота: 65, зависимостей: 19, с CurseForge: 5)
-- суммарный вес: 307.6 MB
+- всего модов: **116** (перенесено из Компота: 64, зависимостей: 19, с CurseForge: 5)
+- суммарный вес: 306.0 MB
 
 ## Перенесённые моды
 
@@ -23,7 +23,6 @@
 | [Comforts](https://modrinth.com/mod/comforts) | `15.0.0+26.1.2` | аналог | exact | `TheCampingMod_2.4.2-compot-edition.jar` |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | `2.14.16` | порт | exact | `CreativeCore_v1.10.71_mc1.12.2.jar` |
 | [Debugify](https://modrinth.com/mod/debugify) | `26.1.2.3` | аналог | exact | `VanillaFix-1.0.10-150.jar` |
-| [Exordium](https://modrinth.com/mod/exordium) | `2.1.1` | аналог | exact | `BetterFPS-1.4.8.jar` |
 | [Fairy Lights](https://modrinth.com/mod/fairy-lights-fabric) | `1.2.5+26.1.2_fabric` | порт | exact | `fairylights-2.1.10-1.12.2.jar` |
 | [FancyMenu](https://modrinth.com/mod/fancymenu) | `3.11.2-26.1.2-fabric` | аналог | exact | `fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar` |
 | [FastQuit](https://modrinth.com/mod/fastquit) | `3.1.4+mc26.1.x` | аналог | exact | `FastWorkbench-1.12.2-1.7.4.jar` |
@@ -152,6 +151,7 @@
 | `aaa-particles` | AAA Particles 2.2.3 @Overwrite'ит Identifier.isValidNamespace, из-за чего Moonlight (4.1+) отказывается стартовать: sanity-check на '#invalid:ResourceLocation'. Фикса под 26.1.2 нет. |
 | `vanilla-plus-armor` | зависимость pckr_engine не существует ни на Modrinth, ни на CurseForge — мод не запускается |
 | `supplementaries` | VulkanMod 0.6.8 не компилирует кастомный пайплайн supplementaries:pipeline/static_noise (GLSLParser.parseAttribute -> IllegalStateException): игра стартует, но весь кадр чёрный. Проверено headless-раном. |
+| `exordium` | Мод сам предупреждает при старте, что не поддерживается и вызывает визуальные конфликты; его модальное окно висит поверх главного меню. Убран: выигрыш по FPS не стоит риска. |
 
 ## Лог
 
