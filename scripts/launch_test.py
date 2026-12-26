@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""
+Launch the built modpack for real, on a headless GitHub runner, and take a
+screenshot of the main menu.
+
+Stack that makes this work on a runner without a GPU:
+
+  Xvfb              virtual X display
+  mesa-vulkan-drivers  lavapipe = software Vulkan 1.3 ICD (VK_KHR_surface works
+                       under Xvfb, so VulkanMod can actually create its device)
+  minecraft-launcher-lib  installs 26.1.2 + Fabric loader and gives us the exact
+                       java command line (offline user, no auth needed)
+  ImageMagick       `import -window root` grabs the X display as PNG
+
+Result: test/result.json, test/logs/latest.log, test/screenshots/*.png
+Exit code 0 only if the main menu was actually reached and the process stayed alive.
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import urllib.request
+import uuid
+import zipfile
+
+UA = {"User-Agent": "sborka-port/1.0"}
+
+MENU_MARKERS = [
+    "Sound engine started",
+    "OpenAL initialized",
+    "Narrator library",
+    "Backend library: LWJGL",
+    "Created: ",
+]
+CRASH_MARKERS = [
+    "---- Minecraft Crash Report ----",
+    "A fatal error has been detected by the Java Runtime Environment",
+    "Incompatible mod set!",
+    "Failed to create window",
+    "Exception in thread \"main\"",
+    "Could not create Vulkan",
+    "GLFW error",
+]
+
+
+def log(msg: str) -> None:
+    print(f"[launch-test] {msg}", flush=True)
+
+
+def download(url: str, dest: str) -> None:
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    if os.path.exists(dest) and os.path.getsize(dest) > 0:
+        return
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as fh:
+        shutil.copyfileobj(r, fh)
+
+
+def prepare_instance(mrpack: str, mc_dir: str) -> dict:
+    """Unpack the .mrpack into a real game directory."""
+    z = zipfile.ZipFile(mrpack)
+    index = json.loads(z.read("modrinth.index.json"))
+    os.makedirs(os.path.join(mc_dir, "mods"), exist_ok=True)
+
+    # overrides (configs, options.txt) first
+    for name in z.namelist():
+        if name.startswith("overrides/") and not name.endswith("/"):
+            target = os.path.join(mc_dir, name[len("overrides/"):])
+            os.makedirs(os.path.dirname(target), exist_ok=True)
+            with z.open(name) as src, open(target, "wb") as dst:
+                shutil.copyfileobj(src, dst)
+
+    total = 0
+    for i, entry in enumerate(index["files"], 1):
+        fname = os.path.basename(entry["path"])
+        dest = os.path.join(mc_dir, "mods", fname)
+        download(entry["downloads"][0], dest)
+        total += os.path.getsize(dest)
+        if i % 20 == 0:
+            log(f"mods: {i}/{len(index['files'])} ({total/1e6:.0f} MB)")
+    log(f"mods downloaded: {len(index['files'])} ({total/1e6:.1f} MB)")
+    return index
+
+
+def find_fabric_version(mc_dir: str) -> str:
+    versions = [os.path.basename(p) for p in glob.glob(os.path.join(mc_dir, "versions", "*"))]
+    fabric = [v for v in versions if v.startswith("fabric-loader-")]
+    if not fabric:
+        raise RuntimeError(f"fabric version not installed, have: {versions}")
+    return sorted(fabric)[-1]
+
+
+def screenshot(display: str, path: str) -> bool:
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    env = {**os.environ, "DISPLAY": display}
+    for cmd in (["import", "-display", display, "-window", "root", path],
+                ["xwd", "-display", display, "-root", "-out", path + ".xwd"]):
+        try:
+            r = subprocess.run(cmd, env=env, capture_output=True, timeout=60)
+            if r.returncode == 0 and os.path.exists(path) and os.path.getsize(path) > 1000:
+                return True
+            log(f"screenshot failed ({cmd[0]}): {r.stderr.decode()[:200]}")
+        except Exception as exc:
+            log(f"screenshot error ({cmd[0]}): {exc!r}")
+    return False
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mrpack", required=True)
+    ap.add_argument("--workdir", default=".launch-test")
+    ap.add_argument("--out", default="test")
+    ap.add_argument("--display", default=os.environ.get("DISPLAY", ":99"))
+    ap.add_argument("--timeout", type=int, default=600, help="seconds to wait for the main menu")
+    ap.add_argument("--ram", default="4G")
+    ap.add_argument("--width", default="1280")
+    ap.add_argument("--height", default="720")
+    args = ap.parse_args()
+
+    mc_dir = os.path.abspath(args.workdir)
+    os.makedirs(mc_dir, exist_ok=True)
+    os.makedirs(os.path.join(args.out, "logs"), exist_ok=True)
+    os.makedirs(os.path.join(args.out, "screenshots"), exist_ok=True)
+
+    index = prepare_instance(args.mrpack, mc_dir)
+    mc_version = index["dependencies"]["minecraft"]
+    loader_version = index["dependencies"].get("fabric-loader", "0.20.1")
+
+    import minecraft_launcher_lib as mll  # imported here so --help works without the dep
+
+    log(f"installing Minecraft {mc_version} ...")
+    mll.install.install_minecraft_version(mc_version, mc_dir)
+    log(f"installing Fabric {loader_version} ...")
+    mll.fabric.install_fabric(mc_version, mc_dir, loader_version=loader_version)
+    version_id = find_fabric_version(mc_dir)
+    log(f"version id: {version_id}")
+
+    options = {
+        "username": "TestBot",
+        "uuid": str(uuid.uuid4()),
+        "token": "",
+        "jvmArguments": [f"-Xmx{args.ram}", "-XX:+UseG1GC", "-Dorg.lwjgl.util.Debug=false"],
+        "launchOptions": {"width": int(args.width), "height": int(args.height)},
+    }
+    cmd = mll.command.get_minecraft_command(version_id, mc_dir, options)
+    log("java command: " + " ".join(cmd[:3]) + f" ... ({len(cmd)} args)")
+
+    log_path = os.path.join(args.out, "logs", "latest.log")
+    env = {
+        **os.environ,
+        "DISPLAY": args.display,
+        "LIBGL_ALWAYS_SOFTWARE": "1",
+        "ALSOFT_DRIVERS": "null",
+        "LP_NUM_THREADS": str(max(1, (os.cpu_count() or 2))),
+        "MESA_VK_DEVICE_SELECT": "",
+    }
+    start = time.time()
+    with open(log_path, "wb") as logf:
+        proc = subprocess.Popen(cmd, cwd=mc_dir, env=env, stdout=logf, stderr=subprocess.STDOUT)
+
+    result = {"mrpack": os.path.basename(args.mrpack), "minecraft": mc_version,
+              "fabric_loader": loader_version, "mods": len(index["files"]),
+              "reached_menu": False, "crashed": False, "screenshot": None,
+              "duration_s": None, "menu_wait_s": None, "log_markers": {}}
+
+    menu_at = None
+    tail = ""
+    while time.time() - start < args.timeout:
+        if proc.poll() is not None:
+            result["crashed"] = True
+            log(f"process exited early with code {proc.returncode}")
+            break
+        try:
+            tail = open(log_path, "r", errors="replace").read()[-200000:]
+        except FileNotFoundError:
+            tail = ""
+        if any(m in tail for m in CRASH_MARKERS):
+            result["crashed"] = True
+            log("crash marker found in log")
+            break
+        if menu_at is None and sum(1 for m in MENU_MARKERS if m in tail) >= 2:
+            menu_at = time.time() - start
+            result["menu_wait_s"] = round(menu_at, 1)
+            log(f"main menu markers seen after {menu_at:.0f}s, letting it settle")
+            time.sleep(12)  # let the title screen finish drawing
+            break
+        time.sleep(3)
+    else:
+        log("timeout waiting for the main menu")
+
+    shot = os.path.join(args.out, "screenshots", "main-menu.png")
+    if menu_at is not None or proc.poll() is None:
+        if screenshot(args.display, shot):
+            result["screenshot"] = shot
+            result["reached_menu"] = menu_at is not None
+            log(f"screenshot saved: {shot} ({os.path.getsize(shot)} bytes)")
+
+    if proc.poll() is None:
+        proc.terminate()
+        try:
+            proc.wait(timeout=30)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+
+    # log analysis: how many mods loaded, any incompatibilities
+    try:
+        full = open(log_path, "r", errors="replace").read()
+    except FileNotFoundError:
+        full = ""
+    m = re.search(r"Loading (\d+) mods", full)
+    loaded = int(m.group(1)) if m else None
+    result["mods_loaded"] = loaded
+    result["log_markers"] = {
+        "vulkanmod": "VulkanMod" in full,
+        "lavapipe": "llvmpipe" in full or "lavapipe" in full,
+        "incompatible": "Incompatible mod set" in full,
+        "mixin_errors": len(re.findall(r"Mixin apply failed|mixin.*failed", full, re.I)),
+        "exceptions": len(re.findall(r"^\s*Exception", full, re.M)),
+    }
+    result["duration_s"] = round(time.time() - start, 1)
+    result["log_tail"] = "\n".join(full.splitlines()[-40:])
+
+    os.makedirs(args.out, exist_ok=True)
+    json.dump(result, open(os.path.join(args.out, "result.json"), "w"), indent=2, ensure_ascii=False)
+    log(f"result: reached_menu={result['reached_menu']} crashed={result['crashed']} "
+        f"mods_loaded={loaded} duration={result['duration_s']}s")
+
+    ok = result["reached_menu"] and not result["crashed"]
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
