@@ -1,0 +1,56 @@
+name: 03 · Verify candidate mods
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "mapping/proposals.tsv"
+      - "scripts/verify_slugs.py"
+      - "scripts/probe_libs.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Library probe (codecui / moonlight / yumi)
+        if: always()
+        run: python -u scripts/probe_libs.py 2>&1 | tee mapping/lib-probe.txt || true
+      - name: Verify
+        run: |
+          set -o pipefail
+          python -u scripts/verify_slugs.py --file mapping/proposals.tsv --out mapping 2>&1 | tee mapping/verify.log
+      - name: Summary
+        if: always()
+        run: cat mapping/verified.md || true
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f mapping
+          if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
+          git commit -m "chore(verify): check candidate mods for 26.1.2 fabric"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
+            echo "push retry $i"; sleep 6
+          done
+          echo "push failed after retries"; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified
+          path: mapping

@@ -1,0 +1,106 @@
+name: 02 · Resolve mods for 26.1.2
+
+# Runs on a GitHub runner (the runner can reach Modrinth, the agent sandbox
+# cannot): rebuilds the inventory of the source build and resolves every mod
+# against the Modrinth API for Minecraft 26.1.2 / Fabric.
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Resolve only the first N mods (0 = all)"
+        default: "0"
+      min_score:
+        description: "Minimum match score 0..1"
+        default: "0.72"
+  push:
+    paths:
+      - "scripts/resolve.py"
+      - "scripts/inventory.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resolve-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DRIVE_ID: 1AfnUJ1OaxJ_NO2ut9yh7be69L_1dOKFG
+  ARCHIVE: /tmp/source-build.zip
+  MC: "26.1.2"
+  LOADER: "fabric"
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache source archive
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/source-build.zip
+          key: source-build-${{ env.DRIVE_ID }}
+
+      - name: Download source build from Google Drive
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          python -m pip install --quiet gdown
+          gdown --fuzzy "https://drive.google.com/uc?id=$DRIVE_ID" -O "$ARCHIVE" || gdown "$DRIVE_ID" -O "$ARCHIVE"
+          ls -lh "$ARCHIVE"
+
+      - name: Inventory
+        run: python scripts/inventory.py "$ARCHIVE" -o inventory
+
+      - name: Resolve against Modrinth
+        env:
+          INPUT_LIMIT: ${{ github.event.inputs.limit }}
+          INPUT_MIN_SCORE: ${{ github.event.inputs.min_score }}
+        run: |
+          set -o pipefail
+          mkdir -p mapping
+          LIMIT="${INPUT_LIMIT:-0}"
+          MIN_SCORE="${INPUT_MIN_SCORE:-0.72}"
+          echo "limit=$LIMIT min_score=$MIN_SCORE mc=$MC loader=$LOADER"
+          python -u scripts/resolve.py \
+            --inventory inventory/mods.json \
+            --out mapping \
+            --mc "$MC" --loader "$LOADER" \
+            --limit "$LIMIT" --min-score "$MIN_SCORE" 2>&1 | tee mapping/run.log
+
+      - name: Summary
+        if: always()
+        run: |
+          head -30 mapping/report.md || true
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f inventory mapping
+          if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
+          git commit -m "chore(resolve): map source mods to $MC/$LOADER"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
+            echo "push retry $i"; sleep 6
+          done
+          echo "push failed after retries"; exit 1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mapping
+          path: |
+            inventory
+            mapping
+          retention-days: 30

@@ -1,0 +1,102 @@
+name: 01 · Inventory Kompot build
+
+# Downloads the source build (Google Drive, 730 MB) on a GitHub runner — the
+# runner has full internet access, the agent sandbox does not — and produces a
+# machine readable inventory of every mod, config and asset in it.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/inventory.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inventory-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DRIVE_ID: 1AfnUJ1OaxJ_NO2ut9yh7be69L_1dOKFG
+  ARCHIVE: /tmp/source-build.zip
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Networking probe
+        run: |
+          set -x
+          curl -s -o /dev/null -w "drive:%{http_code}\n" -m 20 "https://drive.google.com/uc?id=$DRIVE_ID&export=download" || true
+          curl -s -o /dev/null -w "modrinth:%{http_code}\n" -m 20 "https://api.modrinth.com/v2/project/vulkanmod" || true
+          curl -s -o /dev/null -w "cdn:%{http_code}\n" -m 20 "https://cdn.modrinth.com/" || true
+          df -h /tmp | tail -1
+
+      - name: Cache source archive
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/source-build.zip
+          key: source-build-${{ env.DRIVE_ID }}
+
+      - name: Download source build from Google Drive
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          python -m pip install --quiet gdown
+          gdown --fuzzy "https://drive.google.com/uc?id=$DRIVE_ID" -O "$ARCHIVE" \
+            || gdown "$DRIVE_ID" -O "$ARCHIVE"
+          ls -lh "$ARCHIVE"
+
+      - name: Verify archive
+        run: |
+          ls -lh "$ARCHIVE"
+          python - <<'PY'
+          import zipfile, os
+          p = "/tmp/source-build.zip"
+          print("size", os.path.getsize(p))
+          z = zipfile.ZipFile(p)
+          bad = z.testzip()
+          print("testzip", bad)
+          names = z.namelist()
+          print("entries", len(names))
+          print("\n".join(names[:25]))
+          PY
+
+      - name: Build inventory
+        run: python scripts/inventory.py "$ARCHIVE" -o inventory
+
+      - name: Show summary
+        run: |
+          head -60 inventory/report.md || true
+          echo "-----"
+          cat inventory/mods.txt | head -80
+
+      - name: Commit inventory
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add inventory
+          if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
+          git commit -m "chore(inventory): refresh inventory of source build"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
+            echo "push retry $i"; sleep 6
+          done
+          echo "push failed after retries"; exit 1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inventory
+          path: inventory
+          retention-days: 30

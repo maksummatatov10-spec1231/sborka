@@ -1,0 +1,60 @@
+name: 05 · Update pack
+
+# Пересобирает пакет на актуальные версии модов (еженедельно + вручную).
+# Моды, у которых появилась новая сборка под 26.1.2, подтянутся автоматически.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"   # каждый понедельник, 06:00 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-pack
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild pack against latest mod versions
+        run: |
+          set -o pipefail
+          mkdir -p dist
+          python -u scripts/build_all.py \
+            --base "Vulkan Optimization 26.1.2-6.2.mrpack" \
+            --curated mapping/curated.json \
+            --outdir dist \
+            --version-id "kompot-9.3-26.1.2-$(date -u +%Y%m%d)" 2>&1 | tee dist/build.log
+
+      - name: Regenerate porting report
+        run: python scripts/make_report.py || true
+
+      - name: Commit
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f dist PORTING-REPORT.md
+          if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
+          git commit -m "build: weekly refresh of the 26.1.2 pack"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
+            echo "push retry $i"; sleep 6
+          done
+          echo "push failed after retries"; exit 1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mrpack-update
+          path: dist

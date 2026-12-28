@@ -1,0 +1,44 @@
+{
+  "mrpack": "kompot-9.3-26.1.2-v3.mrpack",
+  "minecraft": "26.1.2",
+  "missing_deps": [
+    {
+      "mod": "buildcraftunofficial",
+      "needs": "common-protection-api",
+      "file": "BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar"
+    },
+    {
+      "mod": "c2me",
+      "needs": "c2me-base",
+      "file": "c2me-fabric-mc26.1.2-0.4.0-alpha.0.65.jar"
+    },
+    {
+      "mod": "trinkets_updated",
+      "needs": "yumi_mc_core",
+      "file": "trinkets-4.0.1+26.1.jar"
+    },
+    {
+      "mod": "worldedit",
+      "needs": "worldeditcui_protocol",
+      "file": "worldedit-mod-7.4.3.jar"
+    }
+  ],
+  "fabric_loader": "0.20.1",
+  "mods": 116,
+  "reached_menu": true,
+  "crashed": false,
+  "screenshot": "test/screenshots/main-menu.png",
+  "duration_s": 69.2,
+  "menu_wait_s": 60.0,
+  "log_markers": {
+    "vulkanmod": true,
+    "lavapipe": true,
+    "incompatible": false,
+    "mixin_errors": 0,
+    "exceptions": 0
+  },
+  "mods_loaded": 271,
+  "crash_report": "---- Minecraft Crash Report ----\n// Hi. I'm Minecraft, and I'm a crashaholic.\n\nTime: 2026-12-26 19:22:02\nDescription: Unexpected error\n\njava.lang.RuntimeException: Exception while compiling pipeline minecraft:pipeline/fancymenu_gui_smooth_rect\n\tat knot//net.vulkanmod.render.engine.VkGpuDevice.compilePipeline(VkGpuDevice.java:414)\n\tat knot//net.vulkanmod.render.engine.VkGpuDevice.compilePipeline(VkGpuDevice.java:336)\n\tat knot//net.vulkanmod.render.engine.VkRenderPass.setPipeline(VkRenderPass.java:87)\n\tat knot//com.mojang.blaze3d.systems.RenderPass.setPipeline(RenderPass.java:50)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.executeDraw(GuiRenderer.java:481)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.executeDrawRange$mixinextras$wrapped$103(GuiRenderer.java:275)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.mixinextras$bridge$executeDrawRange$mixinextras$wrapped$103$104(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.wrapMethod$dmm000$fancymenu$wrap_executeDrawRange_FancyMenu(GuiRenderer.java:2288)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.executeDrawRange(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.draw$mixinextras$wrapped$101(GuiRenderer.java:255)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.mixinextras$bridge$draw$mixinextras$wrapped$101$102(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.wrapMethod$dmm000$fancymenu$wrap_draw_FancyMenu(GuiRenderer.java:2252)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.draw(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.render(GuiRenderer.java:168)\n\tat knot//net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:465)\n\tat knot//net.minecraft.client.Minecraft.renderFrame$mixinextras$wrapped$479(Minecraft.java:1433)\n\tat knot//net.minecraft.client.Minecraft.mixinextras$bridge$renderFrame$mixinextras$wrapped$479$480(Minecraft.java)\n\tat knot//net.minecraft.client.Minecraft.wrapMethod$cgc000$dynamic_fps_common$renderFrame(Minecraft.java:12187)\n\tat knot//net.minecraft.client.Minecraft.renderFrame(Minecraft.java)\n\tat knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1378)\n\tat knot//net.minecraft.client.Minecraft.run(Minecraft.java:991)\n\tat knot//net.minecraft.client.main.Main.main(Main.java:248)\n\tat net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)\n\tat net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)\n\tat net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)\n\n\nA detailed walkthrough of the error, its code path and all known details is as follows:\n---------------------------------------------------------------------------------------\n\n-- Head --\nThread: Render thread\nStacktrace:\n\tat knot//net.vulkanmod.render.engine.VkGpuDevice.compilePipeline(VkGpuDevice.java:414)\n\tat knot//net.vulkanmod.render.engine.VkGpuDevice.compilePipeline(VkGpuDevice.java:336)\n\tat knot//net.vulkanmod.render.engine.VkRenderPass.setPipeline(VkRenderPass.java:87)\n\tat knot//com.mojang.blaze3d.systems.RenderPass.setPipeline(RenderPass.java:50)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.executeDraw(GuiRenderer.java:481)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.executeDrawRange$mixinextras$wrapped$103(GuiRenderer.java:275)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.mixinextras$bridge$executeDrawRange$mixinextras$wrapped$103$104(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.wrapMethod$dmm000$fancymenu$wrap_executeDrawRange_FancyMenu(GuiRenderer.java:2288)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.executeDrawRange(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.draw$mixinextras$wrapped$101(GuiRenderer.java:255)\n\tat knot//net.minecraft.client.gui.render.GuiRenderer.mixinextras$bridge$draw$mixinextras$wrapped$101$102(GuiRenderer.java)\n\tat knot//net.minecraft.client.gui.render.GuiRende",
+  "crash_report_file": "crash-2026-12-26_19.22.02-client.txt",
+  "log_tail": "[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=7]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=8]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=9]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=10]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=11]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=12]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=13]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=14]'\n[19:23:20] [Worker-ResourceReload-0/WARN]: Missing model for variant: 'Block{utility-golems:light_block}[level=15]'\n[19:23:20] [Render thread/INFO]: Loaded hand overrides for 10 mob(s)\n[19:23:22] [Render thread/INFO]: 332581 cache(s) were cleared!\n[19:23:25] [Render thread/INFO]: [FANCYMENU] Reloading resources..\n[19:23:25] [Render thread/INFO]: [FANCYMENU] Pre-loading resources..\n[19:23:25] [Render thread/INFO]: Loaded 1 models and 1 animations from resources\n[19:23:25] [Render thread/INFO]: Skipping loading custom particles because no file exists at: config/particlerain/particles.json\n[19:23:25] [Render thread/INFO]: Loaded 16 particles\n[19:23:25] [Render thread/INFO]: BookContentResourceListenerLoader preloaded 1145 jsons\n[19:23:25] [Render thread/INFO]: Loaded codex theme from herbcraft:ui/codex_theme.json\n[19:23:25] [Render thread/INFO]: Loaded nutrition theme from herbcraft:ui/nutrition_theme.json\n[19:23:25] [Render thread/INFO]: [FANCYMENU] Minecraft resource reload: FINISHED\n[19:23:25] [Render thread/INFO]: Canceling Microsoft telemetry\n[19:23:25] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: title_screen\n[19:23:25] [Render thread/INFO]: BlockModelCacheSchematic: refreshing model cache\n[19:23:25] [IO-Worker-1/INFO]: Could not authorize you against Realms server: javax.ws.rs.BadRequestException: Invalid session\n[19:23:25] [IO-Worker-1/ERROR]: Couldn't connect to realms\ncom.mojang.realmsclient.exception.RealmsServiceException: Realms authentication error with message 'javax.ws.rs.BadRequestException: Invalid session'\n\tat knot//com.mojang.realmsclient.client.RealmsClient.execute(RealmsClient.java:526)\n\tat knot//com.mojang.realmsclient.client.RealmsClient.clientCompatible(RealmsClient.java:307)\n\tat knot//com.mojang.realmsclient.RealmsAvailability.lambda$check$0(RealmsAvailability.java:48)\n\tat java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\n\tat java.base/java.lang.Thread.run(Thread.java:1474)\n[19:23:26] [Render thread/WARN]: Game took 59.946 seconds to start\n[19:23:26] [Render thread/ERROR]: ########## GL ERROR ##########\n[19:23:26] [Render thread/ERROR]: @ Render\n[19:23:26] [Render thread/ERROR]: 65547: X11: Standard cursor shape unavailable\n[19:23:28] [Render thread/INFO]: [CHAT] Saved screenshot as 2026-12-26_19.23.28.png\n[19:23:30] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: com.aizistral.nochatreports.common.gui.RealmsWarningScreen\n[19:23:34] [Render thread/INFO]: [CHAT] Saved screenshot as 2026-12-26_19.23.34.png"
+}

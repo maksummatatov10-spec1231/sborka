@@ -1,0 +1,64 @@
+name: 06 · Resolve on CurseForge
+
+# CurseForge отдаёт файлы только по ключу API, но api.cfwidget.com публично
+# возвращает полный список файлов проекта с тегами версии и лоадера.
+# Здесь мы проверяем кандидатов и считаем хэши (mrpack требует sha1+sha512).
+
+on:
+  workflow_dispatch:
+    inputs:
+      no_hash:
+        description: "1 = не скачивать jar-ы (быстрая проверка)"
+        default: "0"
+  push:
+    paths:
+      - "mapping/cf_candidates.tsv"
+      - "scripts/cf_resolve.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curseforge
+  cancel-in-progress: true
+
+jobs:
+  cf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Resolve
+        env:
+          NO_HASH: ${{ github.event.inputs.no_hash }}
+        run: |
+          set -o pipefail
+          FLAG=""
+          if [ "${NO_HASH:-0}" = "1" ]; then FLAG="--no-hash"; fi
+          python -u scripts/cf_resolve.py --candidates mapping/cf_candidates.tsv --out mapping $FLAG 2>&1 | tee mapping/cf.log
+      - name: Summary
+        if: always()
+        run: cat mapping/cf_verified.md || true
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f mapping
+          if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
+          git commit -m "chore(cf): resolved CurseForge candidates"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -q "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
+            echo "push retry $i"; sleep 6
+          done
+          echo "push failed after retries"; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cf-verified
+          path: mapping

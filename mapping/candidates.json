@@ -1,0 +1,5607 @@
+{
+  "target": {
+    "minecraft": "26.1.2",
+    "loader": "fabric"
+  },
+  "results": [
+    {
+      "source_file": "!CustomNPCs_1.12.2-(05Jul20)-compot-edition.jar",
+      "source_ids": [
+        "customnpcs"
+      ],
+      "size": 9935909,
+      "queries": [
+        "customnpcs"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "!Decocraft-2.6.3_1.12.2-compot-edition.jar",
+      "source_ids": [
+        "props"
+      ],
+      "size": 16738118,
+      "queries": [
+        "props",
+        "decocraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "decocraft",
+        "title": "Decocraft",
+        "description": "Decocraft adds in over 3000 decorations for your Minecraft World. This mod will definitely give you a lot more variety when decorating your builds. Many of the items are actually functional as well!",
+        "downloads": 1544542,
+        "project_id": "IZJSgKZe",
+        "version_id": "AvTZ1exr",
+        "version_number": "decocraft-4.0.5-26.1.x-fabric",
+        "published": "2026-12-18T07:30:34.212646Z",
+        "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "size": 18267073,
+        "sha1": "440893935f545859ced65294d503fff5053f6264",
+        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 1.0,
+          "slug": "decocraft-complete-collection",
+          "title": "Decocraft Complete Collection"
+        },
+        {
+          "score": 1.0,
+          "slug": "decocraft-medieval",
+          "title": "Decocraft Medieval"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "!TabSorter.jar",
+      "source_ids": [],
+      "size": 37349,
+      "queries": [
+        "tabsorter"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "!techguns-1.12.2-2.0.2.0_pre3.2.jar",
+      "source_ids": [
+        "techguns",
+        "techguns_core"
+      ],
+      "size": 28126750,
+      "queries": [
+        "techguns",
+        "techguns core"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "+TabSorterSecurityCraft.jar",
+      "source_ids": [],
+      "size": 2798,
+      "queries": [
+        "tabsortersecuritycraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "+VDeco_1.1.1_1.12.2.jar",
+      "source_ids": [],
+      "size": 1321514,
+      "queries": [
+        "vdeco"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "--thebasicelements.jar",
+      "source_ids": [
+        "guru"
+      ],
+      "size": 188107,
+      "queries": [
+        "guru",
+        "thebasicelements"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "-Just A Raft Mod-1.1.2-compot-edition.jar",
+      "source_ids": [
+        "jarm"
+      ],
+      "size": 71110,
+      "queries": [
+        "jarm",
+        "just raft mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "-secretroomsmod-1.12.2-5.6.4.jar",
+      "source_ids": [
+        "secretroomsmod"
+      ],
+      "size": 338779,
+      "queries": [
+        "secretroomsmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "-TabSorterFlansMod.jar",
+      "source_ids": [],
+      "size": 5659,
+      "queries": [
+        "tabsorterflansmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": ".-Decocraft-2.6.3_1.12.2-tech-compot-edition.jar",
+      "source_ids": [
+        "props"
+      ],
+      "size": 16703712,
+      "queries": [
+        "props",
+        "decocraft tech",
+        "decocraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "decocraft",
+        "title": "Decocraft",
+        "description": "Decocraft adds in over 3000 decorations for your Minecraft World. This mod will definitely give you a lot more variety when decorating your builds. Many of the items are actually functional as well!",
+        "downloads": 1544542,
+        "project_id": "IZJSgKZe",
+        "version_id": "AvTZ1exr",
+        "version_number": "decocraft-4.0.5-26.1.x-fabric",
+        "published": "2026-12-18T07:30:34.212646Z",
+        "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "size": 18267073,
+        "sha1": "440893935f545859ced65294d503fff5053f6264",
+        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.818,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.733,
+          "slug": "decocraft-citylife",
+          "title": "Decocraft City Life"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": ";-Decocraft-2.6.3_1.12.2-dungeon-compot-edition.jar",
+      "source_ids": [
+        "props"
+      ],
+      "size": 16709018,
+      "queries": [
+        "props",
+        "decocraft dungeon",
+        "decocraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "decocraft",
+        "title": "Decocraft",
+        "description": "Decocraft adds in over 3000 decorations for your Minecraft World. This mod will definitely give you a lot more variety when decorating your builds. Many of the items are actually functional as well!",
+        "downloads": 1544542,
+        "project_id": "IZJSgKZe",
+        "version_id": "AvTZ1exr",
+        "version_number": "decocraft-4.0.5-26.1.x-fabric",
+        "published": "2026-12-18T07:30:34.212646Z",
+        "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "size": 18267073,
+        "sha1": "440893935f545859ced65294d503fff5053f6264",
+        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.818,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.75,
+          "slug": "decocraft-seasons",
+          "title": "Decocraft Seasons"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": ";-malisisdoors-1.12.2-7.3.0.jar",
+      "source_ids": [
+        "malisisdoors"
+      ],
+      "size": 1741669,
+      "queries": [
+        "malisisdoors"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": ";MutantBeasts-1.12.2-1.0.2-compot-edition.jar",
+      "source_ids": [
+        "mutantbeasts"
+      ],
+      "size": 1196414,
+      "queries": [
+        "mutant-monsters"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "mutant-monsters",
+        "title": "Mutant Monsters",
+        "description": "The mutants are back! Face scary creatures and powerful beasts like never before.",
+        "downloads": 5494270,
+        "project_id": "derP0ten",
+        "version_id": "JObgXJHj",
+        "version_number": "26.1.5",
+        "published": "2026-12-21T10:38:05.060347Z",
+        "filename": "mutantmonsters-v26.1.5-mc26.1.x+fabric.jar",
+        "url": "https://cdn.modrinth.com/data/derP0ten/versions/JObgXJHj/mutantmonsters-v26.1.5-mc26.1.x%2Bfabric.jar",
+        "size": 1368528,
+        "sha1": "81eb65490ee7a9277c0a52376e3f39e3fc1bae4c",
+        "sha512": "e82aa6d21b52fe6b15a92ba9ce97fc88fafe3a22fcbf3e752b3cd18065f7e9896d28e0574cfc1a3f5d19c8c19d4beb16ae4e6454b4d74cb6475bc54e427d72be",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "mutant-monsters",
+          "title": "Mutant Monsters"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "[InstantMassiveStructuresMod-compot-edition].jar",
+      "source_ids": [
+        "imsm"
+      ],
+      "size": 6338722,
+      "queries": [
+        "imsm"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "]-chiseled-me-1.12-3.0.0.0-git-7c6a1ba.jar",
+      "source_ids": [],
+      "size": 1181768,
+      "queries": [
+        "chiseled git 7c6a1ba"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "]-Soviet-Era-0.4-b26-compot-edition.jar",
+      "source_ids": [
+        "soviet"
+      ],
+      "size": 3278262,
+      "queries": [
+        "soviet",
+        "soviet era"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "]-Stupid Things-1.12.2-1.1.6-compot-edition.jar",
+      "source_ids": [
+        "stupidthings"
+      ],
+      "size": 1204813,
+      "queries": [
+        "stupidthings",
+        "stupid things"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "]-XL_Food_Mod_1.12.2_1.9.2.jar",
+      "source_ids": [
+        "xlfoodmod"
+      ],
+      "size": 400208,
+      "queries": [
+        "xlfoodmod",
+        "food mod"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "tasty-vanilla",
+        "title": "Tasty Vanilla | Food Mod",
+        "description": "An Expansion to Minecraft\u2019s Food System | +150 new items\n\nA food and farming expansion that looks, crafts and plays like vanilla Minecraft. New crops, berries, breads, jams and meats.",
+        "downloads": 37702,
+        "project_id": "r3IUi4Ac",
+        "version_id": "kNX5MHF4",
+        "version_number": "2.2-26.1.2",
+        "published": "2026-10-02T03:51:10.499084Z",
+        "filename": "Tasty Vanilla-2.2-26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/r3IUi4Ac/versions/kNX5MHF4/Tasty%20Vanilla-2.2-26.1.2.jar",
+        "size": 820371,
+        "sha1": "0d938ee2dd0a3aebb289011c8018cab4035abf04",
+        "sha512": "f9879ed66c6082ba46adacca6f97b97bd5f0b24fed12ad653bd0a463313a0e28f9b7172a0ebc5a32db802dcab741f224d03e7f7cd697931d7f467a40cfbbffe3",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "tasty-vanilla",
+          "title": "Tasty Vanilla | Food Mod"
+        },
+        {
+          "score": 0.5,
+          "slug": "addadd",
+          "title": "Additional Additions: Vanilla+ QoL, Sniffers, Music, Food"
+        },
+        {
+          "score": 0.5,
+          "slug": "cook-your-food",
+          "title": "Cook your food"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "^-vehicle-mod-0.44.1-1.12.2.jar",
+      "source_ids": [
+        "vehicle"
+      ],
+      "size": 2139906,
+      "queries": [
+        "vehicle"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "fvtm",
+        "title": "Fex's Vehicle & Transportation Mod",
+        "description": "Vast addon-pack based content and vehicle mod.",
+        "downloads": 42595,
+        "project_id": "uwxnSBu4",
+        "version_id": "3f5xclir",
+        "version_number": "4.26.1.14",
+        "published": "2026-12-23T18:51:13.476714Z",
+        "filename": "fvtm-4.26.1.14.jar",
+        "url": "https://cdn.modrinth.com/data/uwxnSBu4/versions/3f5xclir/fvtm-4.26.1.14.jar",
+        "size": 1609725,
+        "sha1": "d1acb7d53aa66486cab1ea93152b558fe21594f9",
+        "sha512": "67c4722b5d0a072b9ad8c5b8c606fd11afc86d6e07d9cda6faebd1bc032fdae6dbc63fb49fd5a92bf148c9bd3bcec4f6ff3840798745f73b25f949ce5a9773f8",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "fvtm",
+          "title": "Fex's Vehicle & Transportation Mod"
+        },
+        {
+          "score": 0.667,
+          "slug": "vehicle-upgrade",
+          "title": "Vehicle Upgrade"
+        },
+        {
+          "score": 0.667,
+          "slug": "roads-n-vehicles",
+          "title": "Roads 'n' Vehicles"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "_MixinBootstrap-1.1.0.jar",
+      "source_ids": [],
+      "size": 1119478,
+      "queries": [
+        "mixinbootstrap"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "_supermartijn642corelib-1.1.20a-forge-mc1.12.jar",
+      "source_ids": [
+        "supermartijn642corelib"
+      ],
+      "size": 1525673,
+      "queries": [
+        "supermartijn642corelib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "A+Little+Extra+Tiles-1.0.20-1.jar",
+      "source_ids": [
+        "alet"
+      ],
+      "size": 2081580,
+      "queries": [
+        "alet",
+        "little extra tiles"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "a-Decocraft-2.6.3_1.12.2-misc-compot-edition.jar",
+      "source_ids": [
+        "props"
+      ],
+      "size": 16704482,
+      "queries": [
+        "props",
+        "decocraft misc",
+        "decocraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "decocraft",
+        "title": "Decocraft",
+        "description": "Decocraft adds in over 3000 decorations for your Minecraft World. This mod will definitely give you a lot more variety when decorating your builds. Many of the items are actually functional as well!",
+        "downloads": 1544542,
+        "project_id": "IZJSgKZe",
+        "version_id": "AvTZ1exr",
+        "version_number": "decocraft-4.0.5-26.1.x-fabric",
+        "published": "2026-12-18T07:30:34.212646Z",
+        "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "size": 18267073,
+        "sha1": "440893935f545859ced65294d503fff5053f6264",
+        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.846,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.759,
+          "slug": "decocraft-hobbies",
+          "title": "Decocraft Hobbies"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "a-PTRLib-1.0.5.jar",
+      "source_ids": [
+        "examplemod"
+      ],
+      "size": 169749,
+      "queries": [
+        "examplemod",
+        "ptrlib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "acid.jar",
+      "source_ids": [
+        "acid"
+      ],
+      "size": 15694,
+      "queries": [
+        "acid"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "acid_rain",
+        "title": "Acid Rain",
+        "description": "Whenever you are not under a block when it is raining it damages you",
+        "downloads": 1522,
+        "project_id": "3BflRvil",
+        "version_id": "Y2xY9Ve8",
+        "version_number": "1.0-mod",
+        "published": "2025-05-03T01:49:36.520890Z",
+        "filename": "acid_rain-1.0.jar",
+        "url": "https://cdn.modrinth.com/data/3BflRvil/versions/Y2xY9Ve8/acid_rain-1.0.jar",
+        "size": 37379,
+        "sha1": "080a14f3b14ae64d26dbff684b700de3b6527ad5",
+        "sha512": "174c1de08063b7ed31454b65e43d2a19d7231ab7bcaf5262d82ec8fd954fa3c58f8e031569007c4088a9d72a91d2551ba006cf2f1368f6fee60e8e3018d7a264",
+        "client_side": "optional",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "acid_rain",
+          "title": "Acid Rain"
+        },
+        {
+          "score": 0.167,
+          "slug": "net-music",
+          "title": "Net Music"
+        },
+        {
+          "score": 0.091,
+          "slug": "old-pearl-barter-rate",
+          "title": "Old Pearl Barter Rate"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "alwayseat-1.1.jar",
+      "source_ids": [
+        "salwayseat"
+      ],
+      "size": 6536,
+      "queries": [
+        "salwayseat",
+        "alwayseat"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "any_dimension_mod_v1.3.4-compot-edition.jar",
+      "source_ids": [
+        "any_dimension_mod"
+      ],
+      "size": 7596002,
+      "queries": [
+        "any dimension mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.312,
+          "slug": "cookies-waypoints",
+          "title": "Waypoints By Cookie"
+        },
+        {
+          "score": 0.231,
+          "slug": "corndawgcoco-back-command",
+          "title": "/back Command"
+        },
+        {
+          "score": 0.077,
+          "slug": "world-origin",
+          "title": "World Origin"
+        }
+      ]
+    },
+    {
+      "source_file": "aperture-1.8.2-1.12.2.jar",
+      "source_ids": [
+        "aperture"
+      ],
+      "size": 526351,
+      "queries": [
+        "aperture"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "aperture-ce",
+        "title": "Aperture",
+        "description": "Camera Effects (\"Quake\" Tilt, Dynamic FOV)",
+        "downloads": 964,
+        "project_id": "1McErgyQ",
+        "version_id": "BBr4Cc1J",
+        "version_number": "1.1.0",
+        "published": "2026-06-15T00:13:17.474745Z",
+        "filename": "aperture-1.1.0.jar",
+        "url": "https://cdn.modrinth.com/data/1McErgyQ/versions/BBr4Cc1J/aperture-1.1.0.jar",
+        "size": 62612,
+        "sha1": "3946b067099c4474eda577701d4967048542bedf",
+        "sha512": "0d18330a5efd9461227dedc690f058b2f283f610d7c6993db8e51b93d276fa894631ee6687b6cadd7a732c411cef465fbe725d26f200683bf30b896cf044c7d3",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "aperture-ce",
+          "title": "Aperture"
+        },
+        {
+          "score": 0.333,
+          "slug": "portal-music-discs",
+          "title": "portal music discs"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "Apocalypse-Content Pack-1.12.2-5.10.0-compot-edition.jar",
+      "source_ids": [],
+      "size": 258939,
+      "queries": [
+        "apocalypse content pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Aquaculture-1.12.2-1.6.8.jar",
+      "source_ids": [
+        "aquaculture"
+      ],
+      "size": 186686,
+      "queries": [
+        "aquaculture"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "architecturecraft-1.12-3.95-compot-edition.jar",
+      "source_ids": [
+        "architecturecraft"
+      ],
+      "size": 919709,
+      "queries": [
+        "architecturecraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "asgardmod2.0-compot-edition.jar",
+      "source_ids": [
+        "asgardswords"
+      ],
+      "size": 426457,
+      "queries": [
+        "asgardswords",
+        "asgardmod2"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "astikorcarts-1.12.2-0.1.2.7.jar",
+      "source_ids": [
+        "astikorcarts"
+      ],
+      "size": 102399,
+      "queries": [
+        "astikorcarts"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.522,
+          "slug": "useful-carts",
+          "title": "Useful Carts"
+        }
+      ]
+    },
+    {
+      "source_file": "AutoRegLib-1.3-32.jar",
+      "source_ids": [
+        "autoreglib"
+      ],
+      "size": 108306,
+      "queries": [
+        "autoreglib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "AwesomeDiamondTools1.12.2-3.3.jar",
+      "source_ids": [
+        "awesome_diamond_tools"
+      ],
+      "size": 226395,
+      "queries": [
+        "awesome diamond tools",
+        "awesomediamondtools"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "b-Decocraft-2.6.3_1.12.2-architecture-compot-edition.jar",
+      "source_ids": [
+        "props"
+      ],
+      "size": 16720891,
+      "queries": [
+        "props",
+        "decocraft architecture",
+        "decocraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "decocraft",
+        "title": "Decocraft",
+        "description": "Decocraft adds in over 3000 decorations for your Minecraft World. This mod will definitely give you a lot more variety when decorating your builds. Many of the items are actually functional as well!",
+        "downloads": 1544542,
+        "project_id": "IZJSgKZe",
+        "version_id": "AvTZ1exr",
+        "version_number": "decocraft-4.0.5-26.1.x-fabric",
+        "published": "2026-12-18T07:30:34.212646Z",
+        "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/AvTZ1exr/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+        "size": 18267073,
+        "sha1": "440893935f545859ced65294d503fff5053f6264",
+        "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "decocraft",
+          "title": "Decocraft"
+        },
+        {
+          "score": 0.818,
+          "slug": "decocraft-kids",
+          "title": "Decocraft Kids"
+        },
+        {
+          "score": 0.72,
+          "slug": "decocraft-seasons",
+          "title": "Decocraft Seasons"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "b-ExtraBitManipulation-1.12.2-3.4.0.jar",
+      "source_ids": [
+        "extrabitmanipulation"
+      ],
+      "size": 3833144,
+      "queries": [
+        "extrabitmanipulation"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "b-spectrite-1.6.6-compot-edition.jar",
+      "source_ids": [
+        "spectrite"
+      ],
+      "size": 10116299,
+      "queries": [
+        "spectrite"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Baubles-1.12-1.5.2.jar",
+      "source_ids": [
+        "baubles"
+      ],
+      "size": 107028,
+      "queries": [
+        "baubles"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.3,
+          "slug": "fancy-trinkets",
+          "title": "Fancy Trinkets"
+        }
+      ]
+    },
+    {
+      "source_file": "BearGryllsFanaticUpdate1.12.21.0.4.jar",
+      "source_ids": [
+        "beargryllsfanaticupdate"
+      ],
+      "size": 34463,
+      "queries": [
+        "beargryllsfanaticupdate"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "BedrockMiner-1.12.2-(v.1.0.5).jar",
+      "source_ids": [
+        "bedrockminer"
+      ],
+      "size": 64179,
+      "queries": [
+        "bedrockminer"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "betterbiomeblend-1.12.2-1.1.7-forge.jar",
+      "source_ids": [
+        "betterbiomeblend"
+      ],
+      "size": 37657,
+      "queries": [
+        "betterbiomeblend"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "BiblioCraft[v2.4.5][MC1.12.2].jar",
+      "source_ids": [
+        "bibliocraft"
+      ],
+      "size": 5122856,
+      "queries": [
+        "bibliocraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "BlackHoleStorage-1.12.2-12.3.35.jar",
+      "source_ids": [
+        "blackholestorage"
+      ],
+      "size": 1491678,
+      "queries": [
+        "blackholestorage"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "blockbuster-2.7.1-1.12.2.jar",
+      "source_ids": [
+        "blockbuster"
+      ],
+      "size": 1965333,
+      "queries": [
+        "blockbuster"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "blockcraftery-1.12.2-1.3.1-compot-edition.jar",
+      "source_ids": [
+        "blockcraftery"
+      ],
+      "size": 104936,
+      "queries": [
+        "blockcraftery"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "BlocksAlpha-V1.8-1.12.2.jar",
+      "source_ids": [
+        "blocksalpha"
+      ],
+      "size": 3861836,
+      "queries": [
+        "blocksalpha",
+        "blocks"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "sodium-shadowy-path-blocks",
+        "title": "Sodium Shadowy Path Blocks (SSPB)",
+        "description": "Reintroduces vanilla-like smooth lighting to non-full blocks (e.g. dirt paths and how they have dark shading when directly next to a full block) when using Sodium. ",
+        "downloads": 27416965,
+        "project_id": "EIa1eiMm",
+        "version_id": "RuObFGbA",
+        "version_number": "7.0.1-fabric",
+        "published": "2026-12-13T05:33:54.556995Z",
+        "filename": "sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+        "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/RuObFGbA/sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+        "size": 72359,
+        "sha1": "cc4db7119694bf7cf05b278c621dec0efa42d290",
+        "sha512": "613d3f18fcbeb1ca37daa98c1f1afe0d8a72eb73d3211e5d02280a138d7c6d24188d3a3e4716b3b8fdd78b12a8824799add0b2d5fc449f54bfda77a256defa77",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "sodium-shadowy-path-blocks",
+          "title": "Sodium Shadowy Path Blocks (SSPB)"
+        },
+        {
+          "score": 1.0,
+          "slug": "huge-structure-blocks",
+          "title": "Huge Structure Blocks"
+        },
+        {
+          "score": 1.0,
+          "slug": "better-compressed-blocks",
+          "title": "Better Compressed Blocks"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "Bookshelf-1.12.2-2.3.590.jar",
+      "source_ids": [
+        "bookshelf"
+      ],
+      "size": 266636,
+      "queries": [
+        "bookshelf"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "bookshelf-lib",
+        "title": "Bookshelf",
+        "description": "An open source library for other mods!",
+        "downloads": 51277674,
+        "project_id": "uy4Cnpcm",
+        "version_id": "QW2ZBrR2",
+        "version_number": "26.1.2.15",
+        "published": "2026-08-01T03:43:44.897545Z",
+        "filename": "Bookshelf-fabric-MC26.1.2-26.1.2.15.jar",
+        "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/QW2ZBrR2/Bookshelf-fabric-MC26.1.2-26.1.2.15.jar",
+        "size": 313169,
+        "sha1": "e51df387d513927b30b3a8ccbf673cb321c1812a",
+        "sha512": "c4a9ac025391e01d1cc148592025627eb150eb0afc0b86019c2a4ec3e48b8d1b5cda6d026d65f501f056ff025bff8453f6707515871d9195b2fd45e93e23374e",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "bookshelf-lib",
+          "title": "Bookshelf"
+        },
+        {
+          "score": 1.0,
+          "slug": "bookshelf-inspector",
+          "title": "Bookshelf Inspector"
+        },
+        {
+          "score": 1.0,
+          "slug": "chiseled-bookshelf-visualizer",
+          "title": "Chiseled Bookshelf Visualizer"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "bookworm+-+2.2.0+(1.12.2).jar",
+      "source_ids": [
+        "bookworm"
+      ],
+      "size": 145706,
+      "queries": [
+        "bookworm"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "buildcraft-builders-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftbuilders"
+      ],
+      "size": 509442,
+      "queries": [
+        "buildcraftbuilders",
+        "buildcraft builders",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.65,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.591,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
+    },
+    {
+      "source_file": "buildcraft-compat-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftcompat"
+      ],
+      "size": 112459,
+      "queries": [
+        "buildcraftcompat",
+        "buildcraft compat",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.684,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        }
+      ]
+    },
+    {
+      "source_file": "buildcraft-core-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftlib",
+        "buildcraftcore"
+      ],
+      "size": 2823423,
+      "queries": [
+        "buildcraftlib",
+        "buildcraftcore",
+        "buildcraft core",
+        "buildcraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "buildcraft-unofficial",
+        "title": "BuildCraft Redux",
+        "description": "BuildCraft 7.x & 8.x improved and unified on modern MC: pipes, engines, oil, quarries, builders, logic gates AND robots.",
+        "downloads": 7353,
+        "project_id": "cg00eho3",
+        "version_id": "gqIcNqQA",
+        "version_number": "2026.5.1+mc26.1.2-fabric",
+        "published": "2026-12-13T05:33:12.775006Z",
+        "filename": "BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/cg00eho3/versions/gqIcNqQA/BuildCraftRedux-2026.5.1%2Bmc26.1.2-fabric.jar",
+        "size": 7308756,
+        "sha1": "68e5532f0d8b6defe12acb8b449dbac1ac104f1f",
+        "sha512": "ae41d72dcb7482c1e5bc9366a1634f5d8e0032873513dcb0b410cce1c852761645fd41802f9aab5162a3129ded49efeac66adfb9ee7197e2575eec7b030a1608",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 0.828,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.65,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ],
+      "score": 0.828
+    },
+    {
+      "source_file": "buildcraft-energy-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftenergy"
+      ],
+      "size": 209778,
+      "queries": [
+        "buildcraftenergy",
+        "buildcraft energy",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.71,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.632,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.571,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
+    },
+    {
+      "source_file": "buildcraft-factory-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftfactory"
+      ],
+      "size": 243225,
+      "queries": [
+        "buildcraftfactory",
+        "buildcraft factory",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.718,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.688,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.605,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
+    },
+    {
+      "source_file": "buildcraft-robotics-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftrobotics"
+      ],
+      "size": 114902,
+      "queries": [
+        "buildcraftrobotics",
+        "buildcraft robotics",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.7,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.591,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
+    },
+    {
+      "source_file": "buildcraft-silicon-7.99.24.8.jar",
+      "source_ids": [
+        "buildcraftsilicon"
+      ],
+      "size": 299247,
+      "queries": [
+        "buildcraftsilicon",
+        "buildcraft silicon",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.625,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.605,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
+    },
+    {
+      "source_file": "buildcraft-transport-7.99.24.8.jar",
+      "source_ids": [
+        "buildcrafttransport"
+      ],
+      "size": 543349,
+      "queries": [
+        "buildcrafttransport",
+        "buildcraft transport",
+        "buildcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "buildcraft-unofficial",
+          "title": "BuildCraft Redux"
+        },
+        {
+          "score": 0.625,
+          "slug": "buildcraftrefabricated",
+          "title": "BuildCraft Refabricated"
+        },
+        {
+          "score": 0.556,
+          "slug": "buildcraft-community-edition",
+          "title": "BuildCraft Community Edition"
+        }
+      ]
+    },
+    {
+      "source_file": "c-extraons-5.1.jar",
+      "source_ids": [
+        "extraons"
+      ],
+      "size": 3450131,
+      "queries": [
+        "extraons"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "c-gemmod-1.0.5.jar",
+      "source_ids": [
+        "gm"
+      ],
+      "size": 185213,
+      "queries": [
+        "gm",
+        "gemmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.435,
+          "slug": "gamemodeshortcuts",
+          "title": "Gamemode Shortcuts"
+        },
+        {
+          "score": 0.333,
+          "slug": "tinycommands",
+          "title": "Tiny Commands"
+        },
+        {
+          "score": 0.211,
+          "slug": "saros-easy-gm-switch",
+          "title": "Saro\u00b4s Easy GM Switch"
+        }
+      ]
+    },
+    {
+      "source_file": "c-locks-2.5-compot-edition.jar",
+      "source_ids": [
+        "locks"
+      ],
+      "size": 481475,
+      "queries": [
+        "locks"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "simple-locks",
+        "title": "Simple Locks",
+        "description": "Simple Locks is a simple mod that adds locks, keys, and lockpick.",
+        "downloads": 5101,
+        "project_id": "AEcipAKA",
+        "version_id": "dg6NLW3A",
+        "version_number": "1.0.0+26.1-26.1.2-fabric",
+        "published": "2026-07-12T22:32:33.769419Z",
+        "filename": "simplelocks-fabric-1.0.0-mc26.1-26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/AEcipAKA/versions/dg6NLW3A/simplelocks-fabric-1.0.0-mc26.1-26.1.2.jar",
+        "size": 141978,
+        "sha1": "c41107b1e24bdf4ea46d7ad20ba6a0e1dc2fa8bd",
+        "sha512": "d2a7706cea0c1b0eaf6e1505b82dbbea47cdcdb6a0d006577e0d42c20a3391d0e4c8e8251e86af0af6ad92b9661ff83bbb5545f7287782de5d7655e59f195532",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "simple-locks",
+          "title": "Simple Locks"
+        },
+        {
+          "score": 0.714,
+          "slug": "itemlocks",
+          "title": "ItemLocks"
+        },
+        {
+          "score": 0.667,
+          "slug": "lockkey",
+          "title": "Lockkey"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "cactus_vehicle_pack_v5.1_1.12.2.jar",
+      "source_ids": [],
+      "size": 8138328,
+      "queries": [
+        "cactus vehicle pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "camera-1.0.11.jar",
+      "source_ids": [
+        "camera"
+      ],
+      "size": 124352,
+      "queries": [
+        "camera"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "cameraoverhaul",
+        "title": "Camera Overhaul",
+        "description": "A mod that makes gameplay & movement more satisfying through the use of various camera rotations, and more!",
+        "downloads": 7159084,
+        "project_id": "m0oRwcZx",
+        "version_id": "RVjlBM9t",
+        "version_number": "2.1.2-fabric+mc.26.1-26.1.2",
+        "published": "2026-09-26T09:42:37.082304Z",
+        "filename": "CameraOverhaul-v2.1.2-fabric+mc[26.1-26.1.2].jar",
+        "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/RVjlBM9t/CameraOverhaul-v2.1.2-fabric%2Bmc%5B26.1-26.1.2%5D.jar",
+        "size": 137226,
+        "sha1": "efc9c9a0692e0a94312c03cb1996ebc7a7e23295",
+        "sha512": "3d74a800609f409ef7e1e52369a027a40cd9c811e359443ead6fe6c6caaef345159ba082b9f92e96cda9617dc96154407853b17f9f616b13f0a9d3d582888542",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "cameraoverhaul",
+          "title": "Camera Overhaul"
+        },
+        {
+          "score": 1.0,
+          "slug": "camera-utils",
+          "title": "Camera Utils"
+        },
+        {
+          "score": 1.0,
+          "slug": "real-camera",
+          "title": "Real Camera"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "carryon-1.12.2-1.12.7.23.jar",
+      "source_ids": [
+        "carryon"
+      ],
+      "size": 309188,
+      "queries": [
+        "carryon"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "serverside-carryon",
+        "title": "Serverside CarryOn",
+        "description": "It is the main feature of the Carry On mod, but server-side only: you can carry mobs and place them down",
+        "downloads": 36894,
+        "project_id": "yIkDMwSC",
+        "version_id": "Xn6dQp65",
+        "version_number": "1.0.0",
+        "published": "2026-05-01T19:40:16.795376Z",
+        "filename": "carry.jar",
+        "url": "https://cdn.modrinth.com/data/yIkDMwSC/versions/Xn6dQp65/carry.jar",
+        "size": 9411,
+        "sha1": "6592a0d19be043982ec27bce38c7216007c0a322",
+        "sha512": "ea404231a04cd9c60661f81b88188ca53e29eeca2b653cb813f68181d1e0ccf69e18a199a3d11778219facf894b245a37e84f8bcc10c904c24af4217b23b28de",
+        "client_side": "unsupported",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "serverside-carryon",
+          "title": "Serverside CarryOn"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "CasinoCraft_1.12.2_v09.jar",
+      "source_ids": [
+        "casinocraft"
+      ],
+      "size": 1355621,
+      "queries": [
+        "casinocraft",
+        "casinocraft v09"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Chameleon-1.12-4.1.3.jar",
+      "source_ids": [
+        "chameleon"
+      ],
+      "size": 96859,
+      "queries": [
+        "chameleon"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "chameleon-hide-and-seek",
+        "title": "Chameleon",
+        "description": "Meccha Chameleon inspired hide-and-seek mod.",
+        "downloads": 6290,
+        "project_id": "4SXmYULp",
+        "version_id": "z8dSA2vt",
+        "version_number": "1.1.1",
+        "published": "2026-07-15T01:21:02.703337Z",
+        "filename": "chameleon_1.1.1_26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/4SXmYULp/versions/z8dSA2vt/chameleon_1.1.1_26.1.2.jar",
+        "size": 325215,
+        "sha1": "22a76b99aedf589d700bdb94c258a09b928a3a9b",
+        "sha512": "558b98d8c9b4b4c02035d71e2a927ab2535ccc8713cfada2b3f200a795a48bbd6a17df3d4f399dbf8cec162928005a46d2b0b57dfb9ca27f406607253c005a47",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "chameleon-hide-and-seek",
+          "title": "Chameleon"
+        },
+        {
+          "score": 1.0,
+          "slug": "blocka-chameleon",
+          "title": "Blocka Chameleon"
+        },
+        {
+          "score": 1.0,
+          "slug": "map-chameleon",
+          "title": "Map Chameleon"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "Cheaty-Tools-1.5.jar",
+      "source_ids": [],
+      "size": 66114,
+      "queries": [
+        "cheaty tools"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Chisel-MC1.12.2-1.0.2.45.jar",
+      "source_ids": [],
+      "size": 4755282,
+      "queries": [
+        "chisel"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "chisel-reborn",
+        "title": "Chisel Reborn",
+        "description": "Adds lots of blocks that are variations of vanilla blocks",
+        "downloads": 1622778,
+        "project_id": "4KWv7wbN",
+        "version_id": "LjwBIyJe",
+        "version_number": "fabric-26.1.2-2.3.0",
+        "published": "2026-12-25T18:33:08.940178Z",
+        "filename": "chisel-fabric-2.3.0+mc26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/4KWv7wbN/versions/LjwBIyJe/chisel-fabric-2.3.0%2Bmc26.1.2.jar",
+        "size": 9501319,
+        "sha1": "8b25b7396956f3ae438d6c1f9e2d2bc30a20525f",
+        "sha512": "482f3d1a36e99576fbf22fc0c51cf3c2d3f02f43c4111061443cf13ae0f3362266255d92db59d959f6c4eda35fb9aaea864f3bdb48c41fe9cde03e2692fd0a71",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "chisel-reborn",
+          "title": "Chisel Reborn"
+        },
+        {
+          "score": 0.706,
+          "slug": "chiseled-lib",
+          "title": "Chiseled Lib"
+        },
+        {
+          "score": 0.545,
+          "slug": "chiseledenchants",
+          "title": "chiseledEnchants"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "clientfixer-1.12.2-1.9.jar",
+      "source_ids": [],
+      "size": 14337,
+      "queries": [
+        "clientfixer"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Clumps-3.1.2.jar",
+      "source_ids": [
+        "clumps"
+      ],
+      "size": 13792,
+      "queries": [
+        "clumps"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "clumps",
+        "title": "Clumps",
+        "description": "Clumps XP orbs together to reduce lag",
+        "downloads": 45750704,
+        "project_id": "Wnxd13zP",
+        "version_id": "RXNrUIjA",
+        "version_number": "26.1.2.1",
+        "published": "2026-04-11T19:05:08.691867Z",
+        "filename": "Clumps-fabric-26.1.2-26.1.2.1.jar",
+        "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/RXNrUIjA/Clumps-fabric-26.1.2-26.1.2.1.jar",
+        "size": 19956,
+        "sha1": "c1e9539fdadb3cba1c4b665a141e39a65e6ef674",
+        "sha512": "369c20d8887c36c9fd4569a7c8dac1ffc51be036bb58763605535034a5aebd9fbb35de43cc0cc8c774d8dd02b2ab1776f90be1657f3796b38107f779edb4a77a",
+        "client_side": "optional",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "clumps",
+          "title": "Clumps"
+        },
+        {
+          "score": 1.0,
+          "slug": "ly-clumps",
+          "title": "Clumps"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "CMDCam_v1.4.12_mc1.12.2.jar",
+      "source_ids": [
+        "cmdcam"
+      ],
+      "size": 84908,
+      "queries": [
+        "cmdcam"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "CoffeeSpawner-1.12-1.0.2.jar",
+      "source_ids": [
+        "coffeespawner"
+      ],
+      "size": 28654,
+      "queries": [
+        "coffeespawner"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ColorfulLamps_1.12.2_1.0.1.jar",
+      "source_ids": [
+        "colorfullamps"
+      ],
+      "size": 40064,
+      "queries": [
+        "colorfullamps"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ColorUtility-universal-1.0.4.jar",
+      "source_ids": [],
+      "size": 19379,
+      "queries": [
+        "colorutility"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "compactxpbottles-1.12.2-1.0.1.jar",
+      "source_ids": [],
+      "size": 18930,
+      "queries": [
+        "compactxpbottles"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Costume-1.12.2-1.0.4-compot-edition.jar",
+      "source_ids": [
+        "costume"
+      ],
+      "size": 54585,
+      "queries": [
+        "costume"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "crackedzombiemod-1.12.2-3.8.1-95.jar",
+      "source_ids": [],
+      "size": 66271,
+      "queries": [
+        "crackedzombiemod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "CraftTweaker2-1.12-4.1.20.jar",
+      "source_ids": [
+        "crafttweaker"
+      ],
+      "size": 1363036,
+      "queries": [
+        "crafttweaker",
+        "crafttweaker2"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "CreativeCore_v1.10.71_mc1.12.2.jar",
+      "source_ids": [
+        "creativecore"
+      ],
+      "size": 1321137,
+      "queries": [
+        "creativecore"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "creativecore",
+        "title": "CreativeCore",
+        "description": "A core mod",
+        "downloads": 58650911,
+        "project_id": "OsZiaDHq",
+        "version_id": "atlpYjof",
+        "version_number": "2.14.16",
+        "published": "2026-05-22T11:50:47.446990Z",
+        "filename": "CreativeCore_FABRIC_v2.14.16_mc26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/atlpYjof/CreativeCore_FABRIC_v2.14.16_mc26.1.2.jar",
+        "size": 1415484,
+        "sha1": "6857841185600b9e224e6b6351622ae322cd929f",
+        "sha512": "910c77883d351fb257e7808ae26ef3eb1cdb507ccce18b3495b6c08f5c2c12539552d7c222992ada190b7bed0ed8c167ed6b85d00dc9c3edfe04b1b051cbf759",
+        "client_side": "required",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "creativecore",
+          "title": "CreativeCore"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "creativefirework-1.0.2-compot-edition.jar",
+      "source_ids": [
+        "examplemod"
+      ],
+      "size": 32056,
+      "queries": [
+        "examplemod",
+        "creativefirework"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "CTM-MC1.12.2-1.0.2.31.jar",
+      "source_ids": [
+        "ctm"
+      ],
+      "size": 199045,
+      "queries": [
+        "ctm"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "athena-ctm",
+        "title": "Athena",
+        "description": "A crossplatform (Forge/Fabric) solution to connected block textures for 1.19.4+",
+        "downloads": 26012824,
+        "project_id": "b1ZV3DIJ",
+        "version_id": "MGZK9EyG",
+        "version_number": "4.7.3",
+        "published": "2026-04-23T03:56:12.369043Z",
+        "filename": "athena-4.7.3.jar",
+        "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/MGZK9EyG/athena-4.7.3.jar",
+        "size": 99842,
+        "sha1": "7435872e25e2fa72df89875d01eddd753cfe80d8",
+        "sha512": "5d3b9613532a6845f1e3b294809adf1d0030a041f9a8edaa609dc3ab60ecb54bfd8a8fb895344e6b801602c0ea672e60f33db50f280906b7243b1e92080dd669",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "athena-ctm",
+          "title": "Athena"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "ctrades-1.3.3.jar",
+      "source_ids": [
+        "ctrades"
+      ],
+      "size": 20544,
+      "queries": [
+        "ctrades"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Cucumber-1.12.2-1.1.3.jar",
+      "source_ids": [
+        "cucumber"
+      ],
+      "size": 126699,
+      "queries": [
+        "cucumber"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Cuisine-0.5.22-build929-compot-edition.jar",
+      "source_ids": [
+        "cuisine"
+      ],
+      "size": 1857744,
+      "queries": [
+        "cuisine",
+        "cuisine build929"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.609,
+          "slug": "herbcraft_cuisine",
+          "title": "Herbcraft_Cuisine|\u767e\u8349\u53ef\u98df\uff1a\u81b3\u623f\u5206\u518c"
+        },
+        {
+          "score": 0.3,
+          "slug": "xercas-kitchen",
+          "title": "Xerca's Kitchen"
+        },
+        {
+          "score": 0.222,
+          "slug": "morrocan-food",
+          "title": "Moroccan Food"
+        }
+      ]
+    },
+    {
+      "source_file": "culinaryconstruct-1.3.4.jar",
+      "source_ids": [
+        "culinaryconstruct"
+      ],
+      "size": 101347,
+      "queries": [
+        "culinaryconstruct"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "CyclopsCore-1.12.2-1.5.0.jar",
+      "source_ids": [
+        "cyclopscore"
+      ],
+      "size": 1056580,
+      "queries": [
+        "cyclopscore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "d-flatcoloredblocks-mc1.12-6.8-compot-edition.jar",
+      "source_ids": [
+        "flatcoloredblocks"
+      ],
+      "size": 139511,
+      "queries": [
+        "flatcoloredblocks"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "davincisvessels-1.12-6.340-full-compot-edition.jar",
+      "source_ids": [],
+      "size": 531482,
+      "queries": [
+        "davincisvessels full"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "df-roads-1.4-mc1.12.2-compot-edition.jar",
+      "source_ids": [
+        "df-roads"
+      ],
+      "size": 46281095,
+      "queries": [
+        "df-roads",
+        "roads"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "the-roads-more-travelled",
+        "title": "The Roads More Travelled [TRMT]",
+        "description": "Make your world feel more immersive by adding a gradual erosion system to the terrain you walk on.",
+        "downloads": 279299,
+        "project_id": "74oZhrEe",
+        "version_id": "xsWOx4dz",
+        "version_number": "0.6-26.1.x-fabric",
+        "published": "2026-11-23T21:51:24.349281Z",
+        "filename": "trmt-0.6-26.1.x-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/74oZhrEe/versions/xsWOx4dz/trmt-0.6-26.1.x-fabric.jar",
+        "size": 245642,
+        "sha1": "e3fdfb6cc6e8d7d79ac74fb79af6524650081eb8",
+        "sha512": "28d51cc2b0841894ce7766943ec1f1e4011c23675a17bdf3e47198499881975800af66f57074837391572aaca3b9b63c56f9061a28ab9dfe9ed5bce7a80fffe5",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "the-roads-more-travelled",
+          "title": "The Roads More Travelled [TRMT]"
+        },
+        {
+          "score": 1.0,
+          "slug": "countereds-settlement-roads",
+          "title": "Countered's Settlement Roads"
+        },
+        {
+          "score": 1.0,
+          "slug": "roads-n-vehicles",
+          "title": "Roads 'n' Vehicles"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "DoggyTalents-1.12.2-1.15.1.6.jar",
+      "source_ids": [
+        "doggytalents"
+      ],
+      "size": 801797,
+      "queries": [
+        "doggytalents"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Drones-0.3.1.jar",
+      "source_ids": [
+        "drones"
+      ],
+      "size": 344798,
+      "queries": [
+        "drones"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "modular-drones",
+        "title": "Modular Drones",
+        "description": "Build a custom drone to follow you around and help you out.",
+        "downloads": 5393,
+        "project_id": "qJXeXOKx",
+        "version_id": "fqzjgZA6",
+        "version_number": "26.1.2-fabric-1.3.2",
+        "published": "2026-06-25T18:03:16.987520Z",
+        "filename": "drones-fabric-26.1.2-1.3.2.jar",
+        "url": "https://cdn.modrinth.com/data/qJXeXOKx/versions/fqzjgZA6/drones-fabric-26.1.2-1.3.2.jar",
+        "size": 678103,
+        "sha1": "45782cc4e2cdaec212f2efd79176f89661bd72ac",
+        "sha512": "082b9b54c5ec2afa6b509402574472848077cedf63b4cc35690b0cb4de4841c1b2e5779f1cb92a1479083dbfadebebf0ce05d94fa97e767755c8df3210e5d897",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "modular-drones",
+          "title": "Modular Drones"
+        },
+        {
+          "score": 1.0,
+          "slug": "craftable-drones",
+          "title": "Craftable Drones"
+        },
+        {
+          "score": 0.4,
+          "slug": "wots",
+          "title": "Squishables"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "dynamictransport-1.0.2-alpha.jar",
+      "source_ids": [
+        "dynamictransport"
+      ],
+      "size": 106292,
+      "queries": [
+        "dynamictransport"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ElectroblobsWizardry-4.3.4-MC1.12.2.jar",
+      "source_ids": [],
+      "size": 10881050,
+      "queries": [
+        "electroblobswizardry"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ElementalCreepers_1.12_v4.3.3.jar",
+      "source_ids": [],
+      "size": 271140,
+      "queries": [
+        "elementalcreepers"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Emeralds-1.12.2-b2.jar",
+      "source_ids": [
+        "emeralds"
+      ],
+      "size": 98979,
+      "queries": [
+        "emeralds"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "villagers-drop-emeralds-on-death",
+        "title": "Villagers Drop Emeralds on Death",
+        "description": "This mod will make villagers drop one emerald when they die. That is all. :) Happy hunting",
+        "downloads": 78311,
+        "project_id": "dYtETNTo",
+        "version_id": "1Zt4v4xo",
+        "version_number": "1.6.0",
+        "published": "2026-12-25T21:59:17.110309Z",
+        "filename": "villagerdrops-1.6.0-fabric+26.1-26.4.1.jar",
+        "url": "https://cdn.modrinth.com/data/dYtETNTo/versions/1Zt4v4xo/villagerdrops-1.6.0-fabric%2B26.1-26.4.1.jar",
+        "size": 101907,
+        "sha1": "78cb0ff6820b535aab8de97a8dce0dfee70e24f4",
+        "sha512": "728ae7507582766314394fffcbd81997ade34e184ec29feffbdfe7c3fea7d860109f45e3488328e114548751153e66ff8aaeffd7aa6a3fcf2dc86faf4b3b2f38",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "villagers-drop-emeralds-on-death",
+          "title": "Villagers Drop Emeralds on Death"
+        },
+        {
+          "score": 1.0,
+          "slug": "emeraldsplus",
+          "title": "Emeralds Plus"
+        },
+        {
+          "score": 1.0,
+          "slug": "emeralds-galore",
+          "title": "Emeralds Galore"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "EvenMoreTNT-1.0.1.jar",
+      "source_ids": [
+        "examplemod"
+      ],
+      "size": 431237,
+      "queries": [
+        "examplemod",
+        "evenmoretnt"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "experienceore-1.0.1.jar",
+      "source_ids": [
+        "experienceore"
+      ],
+      "size": 9955,
+      "queries": [
+        "experienceore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "extendedIllagers-1.0.3.jar",
+      "source_ids": [
+        "examplemod"
+      ],
+      "size": 372996,
+      "queries": [
+        "examplemod",
+        "extendedillagers"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "extraanvils-0.9-compot-edition.jar",
+      "source_ids": [
+        "extraanvils"
+      ],
+      "size": 271759,
+      "queries": [
+        "extraanvils"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ExtraGolems-1.12-7.1.9.jar",
+      "source_ids": [
+        "golems"
+      ],
+      "size": 1017841,
+      "queries": [
+        "golems",
+        "extragolems"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.632,
+          "slug": "utility-golems",
+          "title": "Utility Golems"
+        },
+        {
+          "score": 0.571,
+          "slug": "smart-copper-golems",
+          "title": "Smart Copper Golems"
+        },
+        {
+          "score": 0.545,
+          "slug": "useful-snow-golems",
+          "title": "Useful Snow Golems"
+        }
+      ]
+    },
+    {
+      "source_file": "f-ColossalChests-1.12.2-1.7.3.jar",
+      "source_ids": [
+        "colossalchests"
+      ],
+      "size": 200954,
+      "queries": [
+        "colossalchests"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "fairylights-2.1.10-1.12.2.jar",
+      "source_ids": [
+        "fairylights"
+      ],
+      "size": 1161891,
+      "queries": [
+        "fairylights"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Fakename+MC1.12.2+v1.1.jar",
+      "source_ids": [],
+      "size": 55803,
+      "queries": [
+        "fakename"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "saros-fakename-port",
+        "title": "Saro\u00b4s Fakename Port",
+        "description": "Fakename adds Commands to change the display name",
+        "downloads": 16302,
+        "project_id": "PibQ6gCq",
+        "version_id": "uRNc8Ku0",
+        "version_number": "1.6",
+        "published": "2026-04-10T21:42:35.627874Z",
+        "filename": "Saros-FakeName-Fabric-26.1.2-1.6.jar",
+        "url": "https://cdn.modrinth.com/data/PibQ6gCq/versions/uRNc8Ku0/Saros-FakeName-Fabric-26.1.2-1.6.jar",
+        "size": 58432,
+        "sha1": "eef9e70dbdbd06d977c3649d624881bb2331094e",
+        "sha512": "f66f4db6b35469ab753d76d553f9d9eee64ef8e1d9080b59d9c8cb4a4d245ef4112d1c24bf8a9149a9b713f81112eab5a07c7c46137e86d4cdecc879636bc31a",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "saros-fakename-port",
+          "title": "Saro\u00b4s Fakename Port"
+        },
+        {
+          "score": 0.667,
+          "slug": "fakenameenhanced",
+          "title": "FakeNameEnhanced"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "fancymenu_forge_2.14.9_MC_1.12-1.12.2-compot-edition.jar",
+      "source_ids": [
+        "fancymenu"
+      ],
+      "size": 1261388,
+      "queries": [
+        "fancymenu"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "fancymenu",
+        "title": "FancyMenu",
+        "description": "Customize Minecraft's menus with ease!",
+        "downloads": 73134116,
+        "project_id": "Wq5SjeWM",
+        "version_id": "b5ZEJIYj",
+        "version_number": "3.11.2-26.1.2-fabric",
+        "published": "2026-12-10T22:00:09.341848Z",
+        "filename": "fancymenu_fabric_3.11.2_MC_26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/b5ZEJIYj/fancymenu_fabric_3.11.2_MC_26.1.2.jar",
+        "size": 38207149,
+        "sha1": "51bfb11f906d77fdf05f585b3c4e163081abc2fe",
+        "sha512": "6ab1d76704b7fdf243bbc9bee96d649873018e7b46dd26275fc5a002f6d3fb38bd30cbb359de1c1ac224b3eb1e16f7ada937dcf5489ca05a544706036e59e4b0",
+        "client_side": "required",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "fancymenu",
+          "title": "FancyMenu"
+        },
+        {
+          "score": 0.357,
+          "slug": "drippy-loading-screen",
+          "title": "Drippy Loading Screen"
+        },
+        {
+          "score": 0.333,
+          "slug": "spiffyhud",
+          "title": "SpiffyHUD"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "FastWorkbench-1.12.2-1.7.4.jar",
+      "source_ids": [
+        "fastbench"
+      ],
+      "size": 26635,
+      "queries": [
+        "fastbench",
+        "fastworkbench"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Fexcraft Common Library-1.12.57-compot-edition.jar",
+      "source_ids": [
+        "fcl",
+        "tmt"
+      ],
+      "size": 314744,
+      "queries": [
+        "fcl"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "fcl",
+        "title": "Fexcraft Common Library",
+        "description": "FCL - Library mod for Fexcraft and other Mods.",
+        "downloads": 57037,
+        "project_id": "FsnSr7bC",
+        "version_id": "W2ihe4nt",
+        "version_number": "26.1.13",
+        "published": "2026-12-23T18:42:07.203494Z",
+        "filename": "fcl-26.1.13.jar",
+        "url": "https://cdn.modrinth.com/data/FsnSr7bC/versions/W2ihe4nt/fcl-26.1.13.jar",
+        "size": 380922,
+        "sha1": "968ef4f4491942351c1d6bd506b76950a31d3f1f",
+        "sha512": "d6f9ac5cf8134e82b0607c92d0c91f60a0f24d115a0a0d112769e6d7bd2d5d68312714a43be09ec879a170d576a27fe7ead7bb4e81496f989e747aa0d1ec6007",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "fcl",
+          "title": "Fexcraft Common Library"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "Flan's Mod-1.12.2-5.10.0-compot-edition.jar",
+      "source_ids": [
+        "flansmod",
+        "flansmodapocalypse"
+      ],
+      "size": 2275289,
+      "queries": [
+        "flansmod",
+        "flansmodapocalypse",
+        "flan mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.625,
+          "slug": "flan-tools",
+          "title": "Flan Tools"
+        }
+      ]
+    },
+    {
+      "source_file": "flashlight-1.1.2.jar",
+      "source_ids": [
+        "dgflashlight"
+      ],
+      "size": 19832,
+      "queries": [
+        "dgflashlight",
+        "flashlight"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "dynamic-flashlight",
+        "title": "Dynamic Flashlight",
+        "description": "A battery-powered flashlight with configurable beams, multiplayer light sources, and an expanded lighting renderer in the 3.0 beta.",
+        "downloads": 8807,
+        "project_id": "SemszBhn",
+        "version_id": "oZCoxszo",
+        "version_number": "3.0.0-beta.1-fabric-26.1",
+        "published": "2026-11-21T22:06:27.225461Z",
+        "filename": "flashlight-3.0.0-beta.1-fabric-26.1.jar",
+        "url": "https://cdn.modrinth.com/data/SemszBhn/versions/oZCoxszo/flashlight-3.0.0-beta.1-fabric-26.1.jar",
+        "size": 974149,
+        "sha1": "7972b885c6070a570b8aa6b3128282da1172c8c0",
+        "sha512": "3a6b6f436fc64814b487a9708e4bb6e0705476af71764902a92c5713e7e5c797ca2f323bd38d84d72952ea36e4d676ddefd0e98e2cead53b2da51c78e15a2243",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "dynamic-flashlight",
+          "title": "Dynamic Flashlight"
+        },
+        {
+          "score": 1.0,
+          "slug": "flashlights",
+          "title": "Flashlight: Shader Light Engine"
+        },
+        {
+          "score": 0.556,
+          "slug": "handheld-moon",
+          "title": "Handheld Moon - (with flashlight)"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "foamfix-0.10.15-1.12.2.jar",
+      "source_ids": [
+        "foamfix"
+      ],
+      "size": 229335,
+      "queries": [
+        "foamfix"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "foamflower-1.12.2-1.0.0.0-beta1.jar",
+      "source_ids": [
+        "foamflower"
+      ],
+      "size": 67908,
+      "queries": [
+        "foamflower"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Forgelin-1.8.4.jar",
+      "source_ids": [
+        "forgelin"
+      ],
+      "size": 6278399,
+      "queries": [
+        "forgelin",
+        "lin"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.667,
+          "slug": "sdlink",
+          "title": "Simple Discord Link"
+        },
+        {
+          "score": 0.6,
+          "slug": "maplink",
+          "title": "Map Link  (formerly Remote Player Waypoints for Xaero's Map)"
+        },
+        {
+          "score": 0.4,
+          "slug": "new-linked-chests",
+          "title": "Linked Chests"
+        }
+      ]
+    },
+    {
+      "source_file": "forgottenitems-1.12.2-1.2.1-compot-edition.jar",
+      "source_ids": [
+        "forgottenitems"
+      ],
+      "size": 1170630,
+      "queries": [
+        "forgottenitems"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Fortit-decoration-school-furniture-1.12.2.jar",
+      "source_ids": [
+        "fortit"
+      ],
+      "size": 711420,
+      "queries": [
+        "fortit",
+        "fortit decoration school furniture"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Furenikus_Cities-1.0.0-beta-2-compot-edition.jar",
+      "source_ids": [
+        "furenikuscities"
+      ],
+      "size": 11229233,
+      "queries": [
+        "furenikuscities",
+        "furenikus cities"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "furniture-6.3.2-1.12.2-compot-edition.jar",
+      "source_ids": [
+        "cfm"
+      ],
+      "size": 2432655,
+      "queries": [
+        "cfm",
+        "furniture"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "macaws-furniture",
+        "title": "Macaw's Furniture",
+        "description": "Decorate your world with wardrobes, drawers, chairs, desks, couches, chaise, sinks, tables and more...!",
+        "downloads": 7894132,
+        "project_id": "dtWC90iB",
+        "version_id": "RZnGeGr0",
+        "version_number": "3.4.2",
+        "published": "2026-04-14T10:34:25.572686Z",
+        "filename": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+        "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/RZnGeGr0/mcw-furniture-3.4.2-mc26.1fabric.jar",
+        "size": 2386998,
+        "sha1": "576588f74667d00eb5735079967ed02894717cd6",
+        "sha512": "a5e160057af83025645f9cd51009cb2bd2a94f89a672e3afb54f447bf6eb980d8dde57baef21bd49c42f6f47a55a60e64181edeaf0dbcbf04f06e1f0202a2dcf",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "macaws-furniture",
+          "title": "Macaw's Furniture"
+        },
+        {
+          "score": 1.0,
+          "slug": "paladins-furniture",
+          "title": "Paladin's Furniture Mod"
+        },
+        {
+          "score": 1.0,
+          "slug": "exlines-furniture",
+          "title": "Exline's Furniture"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "FutureVersions v1.3.1.jar",
+      "source_ids": [
+        "futureminecraf"
+      ],
+      "size": 10011886,
+      "queries": [
+        "futureminecraf",
+        "futureversions"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-armorplus-1.12.2-11.27.0.68-compot-edition.jar",
+      "source_ids": [
+        "armorplus"
+      ],
+      "size": 1725942,
+      "queries": [
+        "armorplus"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-bedrocktools2-1.2.1-compot-edition.jar",
+      "source_ids": [
+        "bedrocktools2"
+      ],
+      "size": 98791,
+      "queries": [
+        "bedrocktools2"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-ChanceCubes-1.12.2-5.0.2.345-compot-edition.jar",
+      "source_ids": [
+        "chancecubes"
+      ],
+      "size": 917626,
+      "queries": [
+        "chancecubes"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-chiselsandbits-14.32.jar",
+      "source_ids": [
+        "chiselsandbits"
+      ],
+      "size": 736218,
+      "queries": [
+        "chiselsandbits"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-device-mod-0.4.1-1.12.2-compot-edition.jar",
+      "source_ids": [
+        "cdm"
+      ],
+      "size": 2723140,
+      "queries": [
+        "cdm",
+        "ice mod"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "yesserusers-ice-cream-mod",
+        "title": "yesseruser's Ice cream Mod",
+        "description": "A simple ice cream mod. Adds multiple ice creams that can be crafted and eaten.",
+        "downloads": 2416,
+        "project_id": "yMaosjQN",
+        "version_id": "MU4IGAUd",
+        "version_number": "0.3.2",
+        "published": "2026-06-19T23:39:41.946769Z",
+        "filename": "yesserusers-ice-cream-mod-0.3.2.jar",
+        "url": "https://cdn.modrinth.com/data/yMaosjQN/versions/MU4IGAUd/yesserusers-ice-cream-mod-0.3.2.jar",
+        "size": 19004,
+        "sha1": "77796e1c264466e17ab583caa608713660550e6e",
+        "sha512": "b27c38f3e8d57305395996769c2f5b9e2b174d7b83967266a9a86c7571a32817cb013f019e2c12b44747d5bcb71f281e0d57287e23fd322919bb879a194bb6c8",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "yesserusers-ice-cream-mod",
+          "title": "yesseruser's Ice cream Mod"
+        },
+        {
+          "score": 0.5,
+          "slug": "ice-age-frozen-world",
+          "title": "Ice Age - Frozen World"
+        },
+        {
+          "score": 0.5,
+          "slug": "boats-on-ice",
+          "title": "Boats On Ice"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "g-engineersdecor-1.12.2-1.1.1-compot-edition.jar",
+      "source_ids": [
+        "engineersdecor"
+      ],
+      "size": 1024666,
+      "queries": [
+        "engineersdecor"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-extraalchemy-forge-1.12-build11-0.5.4-compot-edition.jar",
+      "source_ids": [],
+      "size": 223861,
+      "queries": [
+        "extraalchemy build11"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-ExtraGems+1.12.2++(v.1.2.4)-compot-edition.jar",
+      "source_ids": [
+        "minegems"
+      ],
+      "size": 887194,
+      "queries": [
+        "minegems",
+        "extragems"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-HammerLib-1.12.2-2.0.6.37-compot-edition.jar",
+      "source_ids": [
+        "hammercore"
+      ],
+      "size": 2884455,
+      "queries": [
+        "hammercore",
+        "hammerlib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-industrialcraft-2-2.8.221-ex112-compot-edition.jar",
+      "source_ids": [
+        "ic2"
+      ],
+      "size": 8468775,
+      "queries": [
+        "ic2",
+        "industrialcraft ex112"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "g-soggytransportation+-+AB-1.0+(1.12.2)-compot-edition.jar",
+      "source_ids": [
+        "soggytransportation"
+      ],
+      "size": 968070,
+      "queries": [
+        "soggytransportation"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Galacticraft-Planets-1.12.2-4.0.2.281.jar",
+      "source_ids": [],
+      "size": 3987531,
+      "queries": [
+        "galacticraft planets"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "GalacticraftCore-1.12.2-4.0.2.281.jar",
+      "source_ids": [],
+      "size": 10631329,
+      "queries": [
+        "galacticraftcore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "GamemodeKeybind.jar",
+      "source_ids": [
+        "gamemodekeybind"
+      ],
+      "size": 25433,
+      "queries": [
+        "gamemodekeybind"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "GeneralMod.jar",
+      "source_ids": [],
+      "size": 9699,
+      "queries": [
+        "generalmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "GiacomosExperienceSeedling-1.12.2-1.2.2.jar",
+      "source_ids": [
+        "giacomos_exp"
+      ],
+      "size": 71247,
+      "queries": [
+        "giacomos exp",
+        "giacomosexperienceseedling"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Globe-1.12.2-0.0.1.jar",
+      "source_ids": [
+        "globe"
+      ],
+      "size": 394451,
+      "queries": [
+        "globe"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "big-globe",
+        "title": "Big Globe",
+        "description": "The world is big. Go explore it!",
+        "downloads": 868918,
+        "project_id": "xsng1aJf",
+        "version_id": "QfQd1jAn",
+        "version_number": "6.5.2",
+        "published": "2026-11-27T18:03:37.664225Z",
+        "filename": "Big Globe-6.5.2-MC26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/xsng1aJf/versions/QfQd1jAn/Big%20Globe-6.5.2-MC26.1.2.jar",
+        "size": 7552483,
+        "sha1": "c0248c83d9c2921dedaf75df4683d6266d230935",
+        "sha512": "fcfb67ff72a22ec220b40a517d57f3068c7a101c509dc24ad92ae59c804e683f38764219a2e3b3326124d5d7a3e576c103e15cd290e13704a5d3f58808cc714f",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "big-globe",
+          "title": "Big Globe"
+        },
+        {
+          "score": 1.0,
+          "slug": "big-globe-farmers-delight-compatibility",
+          "title": "Big Globe - Farmer's Delight Compatibility"
+        },
+        {
+          "score": 1.0,
+          "slug": "chance-globe",
+          "title": "Chance Globe"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "grapplemod-1.12.2-v12.3-compot-edition.jar",
+      "source_ids": [
+        "grapplemod"
+      ],
+      "size": 432518,
+      "queries": [
+        "grapplemod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "gravestone-1.10.3.jar",
+      "source_ids": [
+        "gravestone"
+      ],
+      "size": 129433,
+      "queries": [
+        "gravestone-mod",
+        "gravestone"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "pneumono_gravestones",
+        "title": "Gravestones",
+        "description": "Adds highly configurable Graves that spawn on death to hold your items",
+        "downloads": 1372627,
+        "project_id": "Heh3BbSv",
+        "version_id": "1U85VrM8",
+        "version_number": "1.4.3+26.1+A",
+        "published": "2026-11-09T20:02:01.380508Z",
+        "filename": "gravestones-1.4.3+26.1+A.jar",
+        "url": "https://cdn.modrinth.com/data/Heh3BbSv/versions/1U85VrM8/gravestones-1.4.3%2B26.1%2BA.jar",
+        "size": 301700,
+        "sha1": "b7b18115b1a1281d839d021ad250a11a40a7e759",
+        "sha512": "7c5b3f14764b40ac6a27ec995c5c927eef4191edaed0c8130c62d91096bb5c47884480c1ad3ddb5687a6375c67c3a9545a6d23b36988eb400f71dfd571848de9",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 0.952,
+          "slug": "pneumono_gravestones",
+          "title": "Gravestones"
+        },
+        {
+          "score": 0.833,
+          "slug": "gravestones-mod",
+          "title": "Gravestones Mod"
+        },
+        {
+          "score": 0.667,
+          "slug": "grave-robber",
+          "title": "Grave Robber"
+        }
+      ],
+      "score": 0.952
+    },
+    {
+      "source_file": "HarbourMania_1.12.2_1.0.0.jar",
+      "source_ids": [
+        "harbour_mania"
+      ],
+      "size": 2516357,
+      "queries": [
+        "harbour mania",
+        "harbourmania"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "hole_filler_mod-1.2.4.1-mc_1.12.2-forge-compot-edition.jar",
+      "source_ids": [
+        "hole_filler_mod"
+      ],
+      "size": 146580,
+      "queries": [
+        "hole filler mod"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "hole-filler-mod",
+        "title": "Hole Filler Mod",
+        "description": "A simple solution for holes.",
+        "downloads": 333627,
+        "project_id": "F3WCdx29",
+        "version_id": "y8GqNfVN",
+        "version_number": "1.3.4-Fabric",
+        "published": "2026-07-15T08:14:28.014277Z",
+        "filename": "hole_filler_mod_1.3.4-fabric-mc_26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/F3WCdx29/versions/y8GqNfVN/hole_filler_mod_1.3.4-fabric-mc_26.1.2.jar",
+        "size": 738567,
+        "sha1": "bc7cefedb541cb7773bc6c3ab344095fa0626b7a",
+        "sha512": "0854cbb17d347b9a21d26ad7ff51218fc692229d9a8baca655fe5e9635919a648204d07679fc72fbec5f0ebf7f99520e983f6126d667e84b5f34f7549eb018a4",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "hole-filler-mod",
+          "title": "Hole Filler Mod"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "Home_Security_Mod_1.12.2-compot-edition.jar",
+      "source_ids": [
+        "lasers-addon"
+      ],
+      "size": 55756,
+      "queries": [
+        "lasers-addon",
+        "home security mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "iChunUtil-1.12.2-7.2.2.jar",
+      "source_ids": [
+        "ichunutil"
+      ],
+      "size": 581963,
+      "queries": [
+        "ichunutil"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Immersive Vehicles Vanity-1.12.2-pre-2.4.0.jar",
+      "source_ids": [
+        "ivv"
+      ],
+      "size": 62589405,
+      "queries": [
+        "ivv",
+        "immersive vehicles vanity"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.074,
+          "slug": "donk",
+          "title": "DONK!"
+        }
+      ]
+    },
+    {
+      "source_file": "Immersive Vehicles-1.12.2-22.18.0-pre.jar",
+      "source_ids": [
+        "mts"
+      ],
+      "size": 6862044,
+      "queries": [
+        "mts",
+        "immersive vehicles"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.4,
+          "slug": "anticheatmts",
+          "title": "MTSAntiCheat"
+        },
+        {
+          "score": 0.375,
+          "slug": "my-totem-sounds",
+          "title": "My Totem Sounds (MTS)"
+        }
+      ]
+    },
+    {
+      "source_file": "immersive_Pokers_Garage_1.1.jar",
+      "source_ids": [
+        "ipg"
+      ],
+      "size": 2700012,
+      "queries": [
+        "ipg",
+        "immersive pokers garage"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ImmersiveEngineering-0.12-98-compot-edition.jar",
+      "source_ids": [
+        "immersiveengineering"
+      ],
+      "size": 6361804,
+      "queries": [
+        "immersiveengineering"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "IndustrialRenewal_1.12.2-0.13.0.jar",
+      "source_ids": [
+        "industrialrenewal"
+      ],
+      "size": 3766526,
+      "queries": [
+        "industrialrenewal"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ironchest-1.12.2-7.0.67.844-compot-edition.jar",
+      "source_ids": [],
+      "size": 938690,
+      "queries": [
+        "ironchest"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "ironchest",
+        "title": "Iron Chests",
+        "description": "Improved chests for Minecraft",
+        "downloads": 641637,
+        "project_id": "7mHyGgvW",
+        "version_id": "4N5Sy4nt",
+        "version_number": "2.0.6",
+        "published": "2026-06-14T16:38:46.375766Z",
+        "filename": "IronChests-2.0.6.jar",
+        "url": "https://cdn.modrinth.com/data/7mHyGgvW/versions/4N5Sy4nt/IronChests-2.0.6.jar",
+        "size": 239117,
+        "sha1": "d9d4c74f45ff9256e224340c48e1b88b1cabbb3b",
+        "sha512": "9cd280401a86c209111b52db0fb99fea30f9acc0d2cde381774adb15d65b3903336257a8cd1e34dc559a208e6187253c9795cd67f25c023d68d0b45da2ef94e6",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "ironchest",
+          "title": "Iron Chests"
+        },
+        {
+          "score": 0.556,
+          "slug": "iron-tanks",
+          "title": "Iron Tanks"
+        },
+        {
+          "score": 0.412,
+          "slug": "irontanks-community-edition",
+          "title": "IronTanks Community Edition"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "ItemPhysic_Full_1.4.34_mc1.12.2.jar",
+      "source_ids": [
+        "itemphysic"
+      ],
+      "size": 52504,
+      "queries": [
+        "itemphysic"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "itemphysic",
+        "title": "ItemPhysic",
+        "description": "Items lay on the ground, wood swims in water, stone does not burn in lava, enable right click to pick items, ...",
+        "downloads": 3394530,
+        "project_id": "aT8BzaOj",
+        "version_id": "PjkIOfg7",
+        "version_number": "1.8.15",
+        "published": "2026-05-22T09:33:36.868290Z",
+        "filename": "ItemPhysic_FABRIC_v1.8.15_mc26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/aT8BzaOj/versions/PjkIOfg7/ItemPhysic_FABRIC_v1.8.15_mc26.1.2.jar",
+        "size": 62683,
+        "sha1": "cd5f962115f8bd5f2f246617d753e840e8edbef4",
+        "sha512": "f31c36d94133c318dfc048a4bd334b264f7a6866180e5c7f440e01742d8988965c110b16edb2676ea82e41002b8afe5ae595350cb47b85e05cc73829fa756dc4",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "itemphysic",
+          "title": "ItemPhysic"
+        },
+        {
+          "score": 0.833,
+          "slug": "itemphysic-lite",
+          "title": "ItemPhysic Lite"
+        },
+        {
+          "score": 0.667,
+          "slug": "itemphysicliteconfig",
+          "title": "ItemPhysic Lite Config"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "jewellery-1.0.1.jar",
+      "source_ids": [
+        "jewellerymod"
+      ],
+      "size": 61824,
+      "queries": [
+        "jewellerymod",
+        "jewellery"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "JumpPlates_1.0-compot-edition.jar",
+      "source_ids": [
+        "jumpplates"
+      ],
+      "size": 52573,
+      "queries": [
+        "jumpplates"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "JustMoreCakes-2.0_MC1.12.2.jar",
+      "source_ids": [],
+      "size": 303402,
+      "queries": [
+        "justmorecakes"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "JustSandwich_1.12.2_1.2.1.jar.jar",
+      "source_ids": [
+        "justsandwich"
+      ],
+      "size": 63991,
+      "queries": [
+        "justsandwich",
+        "justsandwich jar"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "kidnapmod-1.12.2-1.1.4.jar",
+      "source_ids": [],
+      "size": 483348,
+      "queries": [
+        "kidnapmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Kiwi-1.12.2-0.5.3.32.jar",
+      "source_ids": [],
+      "size": 119062,
+      "queries": [
+        "kiwi"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "kiwi",
+        "title": "Kiwi \ud83e\udd5d",
+        "description": "Minecraft modding library",
+        "downloads": 24209126,
+        "project_id": "ufdDoWPd",
+        "version_id": "WEZse60E",
+        "version_number": "26.0.22+fabric",
+        "published": "2026-12-08T20:45:04.544900Z",
+        "filename": "Kiwi-mc26.1-Fabric-26.0.22.jar",
+        "url": "https://cdn.modrinth.com/data/ufdDoWPd/versions/WEZse60E/Kiwi-mc26.1-Fabric-26.0.22.jar",
+        "size": 1593743,
+        "sha1": "f69fc1c5c10162700ca47db5806d22f80421a4ac",
+        "sha512": "87410cf59b495295cb002e1c98d8467b0b246ff1481bb4dbbd62ad828abae3862cdf66407cd879f00fba2fc079895cf8ee9190844d49a97986ce89e31e9c4d89",
+        "client_side": "optional",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "kiwi",
+          "title": "Kiwi \ud83e\udd5d"
+        },
+        {
+          "score": 1.0,
+          "slug": "kiwi-customization",
+          "title": "Kiwi Customization"
+        },
+        {
+          "score": 0.571,
+          "slug": "jagms-kiwis",
+          "title": "Jagm's Kiwis"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "kjlib-1.0.jar",
+      "source_ids": [
+        "kjlib"
+      ],
+      "size": 37802,
+      "queries": [
+        "kjlib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "konkrete_forge_1.6.1_MC_1.12-1.12.2.jar",
+      "source_ids": [
+        "konkrete"
+      ],
+      "size": 618150,
+      "queries": [
+        "konkrete"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "konkrete",
+        "title": "Konkrete",
+        "description": "Just another boring library mod.",
+        "downloads": 69000992,
+        "project_id": "J81TRJWm",
+        "version_id": "Y6HGzcl3",
+        "version_number": "1.10.2-26.1.1-fabric",
+        "published": "2026-05-14T19:44:23.958272Z",
+        "filename": "konkrete_fabric_1.10.2_MC_26.1.1.jar",
+        "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Y6HGzcl3/konkrete_fabric_1.10.2_MC_26.1.1.jar",
+        "size": 809836,
+        "sha1": "c5eede203cd4b84662e79e06f03e441c0ca0922b",
+        "sha512": "03790c7f83e6c6c0dce0dcb0143680972eb93d32f88094b83aedb5d6e99caba61b8c7cf985c7863f23b7df41aa1da3fb453ffc8e3807b90653a827fd02afe7e9",
+        "client_side": "optional",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "konkrete",
+          "title": "Konkrete"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "leckmv-1.1-compot-edition.jar",
+      "source_ids": [
+        "lockyzextrachromakeymod"
+      ],
+      "size": 58182,
+      "queries": [
+        "lockyzextrachromakeymod",
+        "leckmv"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "lightning_bolt-1.12-1.0-compot-edition.jar",
+      "source_ids": [
+        "lightning_bolt"
+      ],
+      "size": 25090,
+      "queries": [
+        "lightning bolt"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "lightingmod",
+        "title": "LightningMod",
+        "description": "A simple mod that gives you the ability to control how many lightning bolts appear during thunder",
+        "downloads": 14850,
+        "project_id": "rc5Lp21j",
+        "version_id": "AUhUMZB7",
+        "version_number": "2.4-mc26.1",
+        "published": "2026-06-24T20:47:29.491268Z",
+        "filename": "lightningmod-2.4-mc26.1.jar",
+        "url": "https://cdn.modrinth.com/data/rc5Lp21j/versions/AUhUMZB7/lightningmod-2.4-mc26.1.jar",
+        "size": 56496,
+        "sha1": "f9cfcb8b0d32656f31414b5610d265c1efb85d97",
+        "sha512": "b856ce629e79522cc9208dbf87d7d4e60c64dadd69f9eed52d3c2bcbd2344f16fa420026ed242d325d3f2486ac7cb39f73479f962aa4a2a2556250b6b4e8fff1",
+        "client_side": "optional",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 0.8,
+          "slug": "lightingmod",
+          "title": "LightningMod"
+        },
+        {
+          "score": 0.741,
+          "slug": "lightningdeath",
+          "title": "Lightning Death"
+        },
+        {
+          "score": 0.514,
+          "slug": "disable-lightning-render",
+          "title": "Disable Lightning Render"
+        }
+      ],
+      "score": 0.8
+    },
+    {
+      "source_file": "literalascension-1.12.2-2.0.0.0.jar",
+      "source_ids": [
+        "literalascension"
+      ],
+      "size": 1217551,
+      "queries": [
+        "literalascension"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar",
+      "source_ids": [
+        "littletiles"
+      ],
+      "size": 1904122,
+      "queries": [
+        "littletiles"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "LivingExpMod1.12.2-compot-edition.jar",
+      "source_ids": [
+        "lem"
+      ],
+      "size": 54920,
+      "queries": [
+        "lem",
+        "livingexpmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.545,
+          "slug": "the-lemon",
+          "title": "The Lemon"
+        },
+        {
+          "score": 0.429,
+          "slug": "battle-music",
+          "title": "Battle Music"
+        },
+        {
+          "score": 0.385,
+          "slug": "villager-pickup",
+          "title": "Villager Pickup"
+        }
+      ]
+    },
+    {
+      "source_file": "llibrary-1.7.19-1.12.2.jar",
+      "source_ids": [
+        "llibrary"
+      ],
+      "size": 884837,
+      "queries": [
+        "llibrary"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "loadmyresources_forge_1.0.4_MC_1.12-1.12.2.jar",
+      "source_ids": [
+        "loadmyresources"
+      ],
+      "size": 27878,
+      "queries": [
+        "loadmyresources",
+        "loadmyre"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "LosV0.1.8.jar",
+      "source_ids": [
+        "los"
+      ],
+      "size": 879987,
+      "queries": [
+        "los",
+        "losv0"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.462,
+          "slug": "lost-relics",
+          "title": "Lost Relics"
+        },
+        {
+          "score": 0.429,
+          "slug": "big-lost-city",
+          "title": "Big Lost City"
+        },
+        {
+          "score": 0.375,
+          "slug": "the-lost-castle",
+          "title": "The Lost Castle"
+        }
+      ]
+    },
+    {
+      "source_file": "Lots-of-Things-V1.4.1-1.12.2.jar",
+      "source_ids": [
+        "lot"
+      ],
+      "size": 755308,
+      "queries": [
+        "lot",
+        "lots things"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.5,
+          "slug": "lotas-light",
+          "title": "LoTAS-Light"
+        },
+        {
+          "score": 0.5,
+          "slug": "lottweaks",
+          "title": "LotTweaks"
+        },
+        {
+          "score": 0.476,
+          "slug": "lotus-blooms",
+          "title": "Lotus Blooms"
+        }
+      ]
+    },
+    {
+      "source_file": "lucky-block-forge-1.12.2-2.0.jar",
+      "source_ids": [
+        "lucky"
+      ],
+      "size": 221506,
+      "queries": [
+        "lucky"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "lbr",
+        "title": "Lucky Block Reborn",
+        "description": "A luckyblock mod \"port\" into a datapack format! Original, I know.",
+        "downloads": 11326,
+        "project_id": "bnWTE1T8",
+        "version_id": "YjEYIjDP",
+        "version_number": "M-1.1.1",
+        "published": "2026-09-12T09:32:57.574021Z",
+        "filename": "lbr-DP-1.1.1.jar",
+        "url": "https://cdn.modrinth.com/data/bnWTE1T8/versions/YjEYIjDP/lbr-DP-1.1.1.jar",
+        "size": 87519,
+        "sha1": "2fb0325e4627ad5749f6e9795b06d535fc2a5d3e",
+        "sha512": "92d7cc765ae6cf1a7b4d7f1fa968dfcba45df6a71348186ec908eda175bf48763a4a0d15a51ae483c0bba990d0079339f28aff61bdedce848b5e76046cde5cd5",
+        "client_side": "optional",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "lbr",
+          "title": "Lucky Block Reborn"
+        },
+        {
+          "score": 0.952,
+          "slug": "luckyblocks",
+          "title": "Lucky Blocks"
+        },
+        {
+          "score": 0.952,
+          "slug": "ly-lucky-blocks",
+          "title": "Lucky Blocks"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "LunatriusCore-1.12.2-1.2.0.42-universal.jar",
+      "source_ids": [
+        "lunatriuscore"
+      ],
+      "size": 76753,
+      "queries": [
+        "lunatriuscore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "M.D.VideoGameConsolesMod1.12.21.0.1.jar",
+      "source_ids": [
+        "modern_decorative_video_gc"
+      ],
+      "size": 132003,
+      "queries": [
+        "modern decorative video gc",
+        "videogameconsolesmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "magic-mirror-1.12.2-0.0.4.0.jar",
+      "source_ids": [
+        "magic_mirror"
+      ],
+      "size": 82418,
+      "queries": [
+        "magic mirror"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "qds-magic-mirror",
+        "title": "Magic Mirror",
+        "description": "This mod allows you to teleport to your respawn point!",
+        "downloads": 1590794,
+        "project_id": "1d2CrxHN",
+        "version_id": "SlTuTm33",
+        "version_number": "1.2.3",
+        "published": "2026-08-02T16:38:15.474444Z",
+        "filename": "magicmirror+26.1-26.3-snapshot-6+1.2.3.jar",
+        "url": "https://cdn.modrinth.com/data/1d2CrxHN/versions/SlTuTm33/magicmirror%2B26.1-26.3-snapshot-6%2B1.2.3.jar",
+        "size": 67211,
+        "sha1": "14a2360671fa0b64b3b13276fa153ea430abc957",
+        "sha512": "45f491033b4ab9a4b3dd14ca6296c836048338e1154bcbd6f30b74f4e57346e3de2876d8bb845a636d24ca00adc5490fdeee3f0712cff9f45933f921985aa372",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "qds-magic-mirror",
+          "title": "Magic Mirror"
+        },
+        {
+          "score": 0.815,
+          "slug": "magic-mirrors-plus",
+          "title": "Magic Mirrors Plus - Teleporting Mirrors"
+        },
+        {
+          "score": 0.121,
+          "slug": "subzerodittos-moonshine",
+          "title": "Subzeroditto's Moonshine"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "malisiscore-1.12.2-6.5.1.jar",
+      "source_ids": [
+        "malisiscore"
+      ],
+      "size": 1939783,
+      "queries": [
+        "malisiscore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "mcef-1.12.2-1.11b.jar",
+      "source_ids": [
+        "mcef"
+      ],
+      "size": 346727,
+      "queries": [
+        "mcef"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "mcef-modern",
+        "title": "MCEF Modern",
+        "description": "Minecraft Chromium Embedded Framework \u2014 mod and library for adding Chromium web browser into Minecraft",
+        "downloads": 28274,
+        "project_id": "YJFfu5pH",
+        "version_id": "XNXrKWCU",
+        "version_number": "0.3.2+mc26.1.jcef143.0.14",
+        "published": "2026-03-25T16:36:52.447687Z",
+        "filename": "mcef-modern-0.3.2+mc26.1.jcef143.0.14.jar",
+        "url": "https://cdn.modrinth.com/data/YJFfu5pH/versions/XNXrKWCU/mcef-modern-0.3.2%2Bmc26.1.jcef143.0.14.jar",
+        "size": 248673,
+        "sha1": "06b8a1af15a25f320f15b959967fa0f997731b07",
+        "sha512": "38e2b9214e0107ec911c8e019a83572e5d385bee502ea0bd77776a965bc2ee7b4a3fd5c45c5718724dc4519f6ef11abc1342474c6ae1fadf8db8362f18a2270d",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "mcef-modern",
+          "title": "MCEF Modern"
+        },
+        {
+          "score": 0.25,
+          "slug": "minechromium",
+          "title": "MineChromium"
+        },
+        {
+          "score": 0.211,
+          "slug": "chromium-browser-mc",
+          "title": "Chromium Browser"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "mclib-2.4.3-1.12.2.jar",
+      "source_ids": [
+        "mclib"
+      ],
+      "size": 767461,
+      "queries": [
+        "mclib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "MCMultiPart-2.5.3.jar",
+      "source_ids": [],
+      "size": 173426,
+      "queries": [
+        "mcmultipart"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "mcpaint-1.2.3.jar",
+      "source_ids": [
+        "mcpaint"
+      ],
+      "size": 132220,
+      "queries": [
+        "mcpaint"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "mc-paintball",
+        "title": "MC Paintball",
+        "description": "Minecraft Paintball (MCPaintball) Brings The Fun Of Paintballing Into Minecraft For A New Way To PvP. With Multiple Teams and Classes To Choose From. We Provide The Gear, You Bring And Hone Your Skills To Dominate The Battlefield.",
+        "downloads": 3284,
+        "project_id": "Q1n1q73T",
+        "version_id": "szjX1Ohr",
+        "version_number": "2.2.0",
+        "published": "2026-09-09T18:17:34.198608Z",
+        "filename": "26.1-MCPaintball-2.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/Q1n1q73T/versions/szjX1Ohr/26.1-MCPaintball-2.2.0.jar",
+        "size": 422587,
+        "sha1": "e6cc533f6a7366843e2bb8c9124dedefdb6fc419",
+        "sha512": "ac91134ca01a689d861e10e5d78ac890cac26f5a2f908e1d1ee08c4b429dac51fe66f356e953d89b186e2fb6ceaf2bf375634899dbe85f78e01835bcf45173ae",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 0.778,
+          "slug": "mc-paintball",
+          "title": "MC Paintball"
+        },
+        {
+          "score": 0.375,
+          "slug": "my-dress-up-darling-paintings",
+          "title": "My Dress-Up Darling Paintings"
+        },
+        {
+          "score": 0.37,
+          "slug": "breaking-bad-paintings",
+          "title": "Breaking Bad Paintings"
+        }
+      ],
+      "score": 0.778
+    },
+    {
+      "source_file": "Mecha+Parts-Content+Pack-1.12.2-5.7.2.jar",
+      "source_ids": [],
+      "size": 30825,
+      "queries": [
+        "mecha parts content pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "metamorph-1.4-1.12.2.jar",
+      "source_ids": [
+        "metamorph"
+      ],
+      "size": 421252,
+      "queries": [
+        "metamorph"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "micdoodlecore-1.12.2-4.0.2.281.jar",
+      "source_ids": [],
+      "size": 53300,
+      "queries": [
+        "micdoodlecore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "minerva-library-1.0.13.jar",
+      "source_ids": [
+        "minerva"
+      ],
+      "size": 133294,
+      "queries": [
+        "minerva",
+        "minerva library"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "MmmMmmMmmMmm-1.12-1.14.jar",
+      "source_ids": [
+        "testdummy"
+      ],
+      "size": 33622,
+      "queries": [
+        "testdummy",
+        "mmmmmmmmmmmm"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "mmmmmmmmmmmm",
+        "title": "MmmMmmMmmMmm",
+        "description": "Target Dummy that show damage dealt and can be equipped with armor",
+        "downloads": 14140908,
+        "project_id": "Adega8YN",
+        "version_id": "1FiCsx0K",
+        "version_number": "26.1.2-3.0.1",
+        "published": "2026-09-01T18:23:20.899092Z",
+        "filename": "dummmmmmy-26.1.2-3.0.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/Adega8YN/versions/1FiCsx0K/dummmmmmy-26.1.2-3.0.1-fabric.jar",
+        "size": 221716,
+        "sha1": "a5387a8c624b122f33a3e906cf3ccd5c4aae4235",
+        "sha512": "970ead39371d974b8a02fb3be36022d9e204842db9a2da73a08c5e7c5ec5d1b182a95301730c470b97793e7b2cb149c60e953c8750187e12cd6b7df2699cc1a5",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "mmmmmmmmmmmm",
+          "title": "MmmMmmMmmMmm"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "MoarSigns-1.12.2-6.0.0.11.jar",
+      "source_ids": [
+        "moarsigns"
+      ],
+      "size": 1712557,
+      "queries": [
+        "moarsigns"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Modern+Warfare-Content+Pack-1.12.2-5.8.2.jar",
+      "source_ids": [],
+      "size": 30240221,
+      "queries": [
+        "modern warfare content pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "more_experience_[1.12.2]_v.1.9.0-BETA.jar",
+      "source_ids": [
+        "mexp"
+      ],
+      "size": 156166,
+      "queries": [
+        "mexp",
+        "more experience"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "spacialspuds-advancements",
+        "title": "Experience More Advancements",
+        "description": "Expands vanilla Minecraft with 50 multiplayer-friendly custom advancements across farming, collecting, combat, travel, and secret challenges\u2014all with XP rewards.",
+        "downloads": 4043,
+        "project_id": "1tcGsMAf",
+        "version_id": "VqAngcmu",
+        "version_number": "2.0+mod",
+        "published": "2026-09-16T07:04:41.868645Z",
+        "filename": "spacialspuds-advancements-2.0.jar",
+        "url": "https://cdn.modrinth.com/data/1tcGsMAf/versions/VqAngcmu/spacialspuds-advancements-2.0.jar",
+        "size": 77246,
+        "sha1": "708fd85795836688225be5edd6a516c7dc913716",
+        "sha512": "87241166ebebfb77bc5fabf0e8efb6ca8616c7974d5336b936afade38f3549a9aa844090458552eb8918f23a329e3dc3042c220e8c9e1eae78ac2ed8b6b4d8b7",
+        "client_side": "optional",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "spacialspuds-advancements",
+          "title": "Experience More Advancements"
+        },
+        {
+          "score": 0.538,
+          "slug": "moreenchantments",
+          "title": "More Enchants"
+        },
+        {
+          "score": 0.345,
+          "slug": "betterhitsounds",
+          "title": "BetterHitSounds"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "MorePlayerModels_1.12.2-(05Dec19)-compot-edition.jar",
+      "source_ids": [
+        "moreplayermodels"
+      ],
+      "size": 936072,
+      "queries": [
+        "moreplayermodels"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Morph-1.12.2-7.2.0.jar",
+      "source_ids": [
+        "morph"
+      ],
+      "size": 1061125,
+      "queries": [
+        "morph"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "modern-morph",
+        "title": "Modern Morph",
+        "description": "A modern port of iChun's iconic Morph mod",
+        "downloads": 6642,
+        "project_id": "W0k70zwu",
+        "version_id": "3ourF4Pi",
+        "version_number": "1.3.14",
+        "published": "2026-12-16T22:53:09.779521Z",
+        "filename": "morph-fabric-26.1.2-1.3.14.jar",
+        "url": "https://cdn.modrinth.com/data/W0k70zwu/versions/3ourF4Pi/morph-fabric-26.1.2-1.3.14.jar",
+        "size": 2542680,
+        "sha1": "0b2298473b3b3e7595911376c77b10cb91774e42",
+        "sha512": "6b2129596dca53dbd71fe323eb2a271a4d29b7248af59f68bf37659e9a71b9654d47dfb17a41f3b7cadf42b58879c2509dbb568c0394144cc76da917c38f8efe",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "modern-morph",
+          "title": "Modern Morph"
+        },
+        {
+          "score": 1.0,
+          "slug": "block-o-morph",
+          "title": "Block'oMorph"
+        },
+        {
+          "score": 0.833,
+          "slug": "morphic",
+          "title": "Morphic"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "movingelevators-1.4.12-forge-mc1.12.jar",
+      "source_ids": [
+        "movingelevators"
+      ],
+      "size": 1284606,
+      "queries": [
+        "movingelevators"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "movingworld_1.12_6.342.jar",
+      "source_ids": [
+        "MovingWorld"
+      ],
+      "size": 1255887,
+      "queries": [
+        "MovingWorld",
+        "movingworld"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "mowziesmobs-1.5.8.jar",
+      "source_ids": [
+        "mowziesmobs"
+      ],
+      "size": 5185246,
+      "queries": [
+        "mowziesmobs"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "MTS_Heavy_Industrial_by_AdamRK_1.9.1.jar",
+      "source_ids": [
+        "mtsheavyindustrialbyadamrk"
+      ],
+      "size": 6108680,
+      "queries": [
+        "mtsheavyindustrialbyadamrk",
+        "mts heavy industrial adamrk"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "MTS_Official_Pack_V23.jar",
+      "source_ids": [],
+      "size": 4496217,
+      "queries": [
+        "mts official pack v23"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "MultiColoredBlocks-1.12.2-1.9.jar",
+      "source_ids": [
+        "multicoloredblocks"
+      ],
+      "size": 408759,
+      "queries": [
+        "multicoloredblocks"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "mysticallib-1.12.2-1.2.0.jar",
+      "source_ids": [
+        "mysticallib"
+      ],
+      "size": 371309,
+      "queries": [
+        "mysticallib",
+        "mystic"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "my-m",
+        "title": "Mystic Magics",
+        "description": "Mystic Magics enhances many Vanilla enchantments.",
+        "downloads": 5191,
+        "project_id": "JXmcPCRJ",
+        "version_id": "1QBNo1hh",
+        "version_number": "1.4+mod",
+        "published": "2026-10-25T15:26:51.539703Z",
+        "filename": "my-m-1.4.jar",
+        "url": "https://cdn.modrinth.com/data/JXmcPCRJ/versions/1QBNo1hh/my-m-1.4.jar",
+        "size": 1828542,
+        "sha1": "ac19f2efec14d27c96635e714dd7d90ced6913e1",
+        "sha512": "90d79dd651ec50620e10b383f3884d37e72c5e9750a9752e35dbd74e6b0bf8cf682d611a455dde69da35f6072b55676ee33922123569ba9dd8fa874955a79b1c",
+        "client_side": "optional",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "my-m",
+          "title": "Mystic Magics"
+        },
+        {
+          "score": 0.706,
+          "slug": "mysticsuite",
+          "title": "MysticSuite"
+        },
+        {
+          "score": 0.632,
+          "slug": "mystical-index",
+          "title": "Mystical Index"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "n-MoreRoadV3.0.0-compot-edition.jar",
+      "source_ids": [
+        "new_road"
+      ],
+      "size": 685976,
+      "queries": [
+        "new road",
+        "moreroadv3"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.242,
+          "slug": "zens-better-pillager-outposts",
+          "title": "ZEN's Better Pillager Outposts"
+        }
+      ]
+    },
+    {
+      "source_file": "n-multistorage_1.12.0_1.4.11.jar",
+      "source_ids": [
+        "multistorage"
+      ],
+      "size": 1055072,
+      "queries": [
+        "multistorage"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "NefsMedievalPub+v0.9(1.12.2).jar",
+      "source_ids": [
+        "nefdecomod"
+      ],
+      "size": 3685608,
+      "queries": [
+        "nefdecomod",
+        "nefsmedievalpub"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "NotEnoughIDs-1.5.4.4.jar",
+      "source_ids": [
+        "neid"
+      ],
+      "size": 31782,
+      "queries": [
+        "neid",
+        "notenoughids"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "obfuscate-0.4.2-1.12.2.jar",
+      "source_ids": [
+        "obfuscate"
+      ],
+      "size": 129099,
+      "queries": [
+        "obfuscate"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "deobfuscator",
+        "title": "Deobfuscator",
+        "description": "Deobfuscate obfuscated/magic text.",
+        "downloads": 2362,
+        "project_id": "4LSo8KZj",
+        "version_id": "ItnnSbrO",
+        "version_number": "1.0+26.1-26.2",
+        "published": "2026-08-17T21:51:43.063892Z",
+        "filename": "deobfuscator-1.0+26.1+.jar",
+        "url": "https://cdn.modrinth.com/data/4LSo8KZj/versions/ItnnSbrO/deobfuscator-1.0%2B26.1%2B.jar",
+        "size": 51797,
+        "sha1": "220d17a839b57078d770c6352f2a23b4ecfce3fb",
+        "sha512": "b0f62a8967f1ae00cd62a2b361bbe4a0a872b30973d21fb377db232b93232d8221fcd98d5b75a08d47a7b2cc11eca98a47956076ca5e275ffed8fd21980a36b7",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 0.762,
+          "slug": "deobfuscator",
+          "title": "Deobfuscator"
+        },
+        {
+          "score": 0.286,
+          "slug": "sneaky-curses",
+          "title": "Sneaky Curses"
+        },
+        {
+          "score": 0.091,
+          "slug": "hide-invis-msgs",
+          "title": "Hide Invis Msgs"
+        }
+      ],
+      "score": 0.762
+    },
+    {
+      "source_file": "OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar",
+      "source_ids": [
+        "opframe"
+      ],
+      "size": 79452,
+      "queries": [
+        "opframe",
+        "onlinepicframe"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Ore+Canes+Mod+(v.1.4.2).jar",
+      "source_ids": [
+        "ore_canes"
+      ],
+      "size": 210315,
+      "queries": [
+        "ore canes",
+        "ore canes mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Painting-Selection-Gui-Revamped-Mod-1.12.2.jar",
+      "source_ids": [
+        "paintingselgui"
+      ],
+      "size": 72756,
+      "queries": [
+        "paintingselgui",
+        "painting selection gui revamped mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Pam's HarvestCraft 1.12.2zg.jar",
+      "source_ids": [
+        "harvestcraft"
+      ],
+      "size": 4912890,
+      "queries": [
+        "harvestcraft",
+        "pam harvestcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Particle1.12.2-1.0.0.jar",
+      "source_ids": [
+        "particleplus"
+      ],
+      "size": 130929,
+      "queries": [
+        "particleplus",
+        "particle"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "particle-rain",
+        "title": "Particle Rain",
+        "description": "Replaces weather with prettier particle effects",
+        "downloads": 24489304,
+        "project_id": "nrikgvxm",
+        "version_id": "8Iar0jSx",
+        "version_number": "v4.0.5+26.1-fabric",
+        "published": "2026-12-14T22:51:32.086478Z",
+        "filename": "particlerain-4.0.5+26.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/8Iar0jSx/particlerain-4.0.5%2B26.1-fabric.jar",
+        "size": 630846,
+        "sha1": "afba08fefa8b42ce64eecd180bddac9b4537b9b9",
+        "sha512": "51bfc6ca5bf18105455abb57643fd6241317779b227a39b886f9afa8ea211f5eb72b5be9c1dcb787e561df9dfe8ab5a332d7ba5a470a3dd2d4be528704777965",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "particle-rain",
+          "title": "Particle Rain"
+        },
+        {
+          "score": 1.0,
+          "slug": "particle-core",
+          "title": "Particle Core"
+        },
+        {
+          "score": 1.0,
+          "slug": "particle-effects",
+          "title": "Particle Effects"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "Particlesv.1.0.0for1.12.2-compot-edition.jar",
+      "source_ids": [
+        "particles"
+      ],
+      "size": 87536,
+      "queries": [
+        "particles",
+        "particlesv 0for"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "aaa-particles",
+        "title": "AAA Particles",
+        "description": "Effekseer loader on MC 1.18+",
+        "downloads": 3755582,
+        "project_id": "En8uHTOK",
+        "version_id": "gY1Ig5nY",
+        "version_number": "fabric-26.1.2-2.2.3",
+        "published": "2026-07-10T11:58:21.682258Z",
+        "filename": "aaa_particles-fabric-26.1.2-2.2.3.jar",
+        "url": "https://cdn.modrinth.com/data/En8uHTOK/versions/gY1Ig5nY/aaa_particles-fabric-26.1.2-2.2.3.jar",
+        "size": 5676699,
+        "sha1": "24643c9dd30505ddc57ba077262fd5ad0053cc8c",
+        "sha512": "b767b12fbb98453af52f176c557e411be3ebaeb864d2517c5fbd762f6e700691cabfa5e6714d53da5da19075804785f33933e76c3d003ab15d707331bca025f6",
+        "client_side": "required",
+        "server_side": "optional"
+      },
+      "alternatives": [
+        {
+          "score": 0.857,
+          "slug": "aaa-particles",
+          "title": "AAA Particles"
+        },
+        {
+          "score": 0.783,
+          "slug": "smart-particles",
+          "title": "Smart Particles"
+        },
+        {
+          "score": 0.71,
+          "slug": "aaa-particles-world",
+          "title": "AAA Particles: World"
+        }
+      ],
+      "score": 0.857
+    },
+    {
+      "source_file": "Patchouli-1.0-20.jar",
+      "source_ids": [
+        "patchouli"
+      ],
+      "size": 466243,
+      "queries": [
+        "patchouli"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "patchouli",
+        "title": "Patchouli",
+        "description": "Accessible, Data-Driven, Dependency-Free Documentation for Minecraft Modders and Pack Makers",
+        "downloads": 38717327,
+        "project_id": "nU0bVIaL",
+        "version_id": "AveV4Tjn",
+        "version_number": "26.1-94-beta",
+        "published": "2026-07-10T06:27:30.378247Z",
+        "filename": "patchouli-fabric-26.1-94.jar",
+        "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/AveV4Tjn/patchouli-fabric-26.1-94.jar",
+        "size": 885013,
+        "sha1": "d90a5ad32d3d504b15fc57e5eb59b706c12b75e2",
+        "sha512": "ca4f7ccc9f7e2a6cef6feaeb156f460de17becbc731f912956d1607525d1a2d518dfc1ed5df7fb51faf81b8bb70f3c8b7cef66b42f6e00f4ba81d5fd174d55a8",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "patchouli",
+          "title": "Patchouli"
+        },
+        {
+          "score": 0.308,
+          "slug": "simpletranslation",
+          "title": "simpletranslation"
+        },
+        {
+          "score": 0.2,
+          "slug": "modonomicon",
+          "title": "Modonomicon"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "phosphor-1.12.2-0.2.6+build50-universal.jar",
+      "source_ids": [],
+      "size": 1082311,
+      "queries": [
+        "phosphor build50",
+        "phosphor"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "PickleTweaks-1.12.2-2.1.2-compot-edition.jar",
+      "source_ids": [
+        "pickletweaks"
+      ],
+      "size": 250055,
+      "queries": [
+        "pickletweaks"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "PKC-FD-1.1-1.12.2.jar",
+      "source_ids": [
+        "fallen_doors"
+      ],
+      "size": 166076,
+      "queries": [
+        "fallen doors",
+        "pkc"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "plonk-1.12.2-10.0.4.jar",
+      "source_ids": [
+        "plonk"
+      ],
+      "size": 135036,
+      "queries": [
+        "plonk"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "PortalGun-1.12.2-7.1.0.jar",
+      "source_ids": [
+        "portalgun"
+      ],
+      "size": 1717073,
+      "queries": [
+        "portalgun"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Potato-vehicle-Industries-V5.jar",
+      "source_ids": [],
+      "size": 16005806,
+      "queries": [
+        "potato vehicle industries"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "PotionFingers-r1.0-7.jar",
+      "source_ids": [
+        "potionfingers"
+      ],
+      "size": 12531,
+      "queries": [
+        "potionfingers"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "RailsOfWar_1.12.2_2006_1o1-compot-edition.jar",
+      "source_ids": [],
+      "size": 6171464,
+      "queries": [
+        "railsofwar 2006 1o1"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "rainbowemeralds-1.0.0-compot-edition.jar",
+      "source_ids": [
+        "rainbowemeralds"
+      ],
+      "size": 29418,
+      "queries": [
+        "rainbowemeralds"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "rainbowitems-1.12.2-1.0.jar",
+      "source_ids": [
+        "new_rainbow_itemvlad"
+      ],
+      "size": 94879,
+      "queries": [
+        "new rainbow itemvlad",
+        "rainbowitems"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "rainbowmods1.12.2vat_armour.jar",
+      "source_ids": [
+        "rainbowmods"
+      ],
+      "size": 80580,
+      "queries": [
+        "rainbowmods",
+        "rainbowmods vat armour"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "RedstoneFlux-1.12-2.1.0.6-universal.jar",
+      "source_ids": [
+        "redstoneflux"
+      ],
+      "size": 36278,
+      "queries": [
+        "redstoneflux"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "redstonepaste_mc1.12_1.7.5.jar",
+      "source_ids": [
+        "redstonepaste"
+      ],
+      "size": 91771,
+      "queries": [
+        "redstonepaste"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Reeves'sFurnitureMod-3.1.1-1.12.2.jar",
+      "source_ids": [
+        "reevess_furniture_mod"
+      ],
+      "size": 7773276,
+      "queries": [
+        "reevess furniture mod",
+        "reeves sfurnituremod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "replaymod-1.12.2-2.6.12.jar",
+      "source_ids": [
+        "replaymod",
+        "replaymod-recording",
+        "replaymod-replay",
+        "replaymod-simplepathing",
+        "replaymod-render",
+        "replaymod-editor",
+        "replaymod-extras",
+        "replaymod-compat"
+      ],
+      "size": 14147573,
+      "queries": [
+        "replaymod"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "replaymod",
+        "title": "ReplayMod",
+        "description": "A Minecraft Mod to record, relive and share your experience.",
+        "downloads": 20017552,
+        "project_id": "Nv2fQJo5",
+        "version_id": "5LxshONI",
+        "version_number": "26.1-2.6.28",
+        "published": "2026-10-18T15:39:45.712288Z",
+        "filename": "replaymod-26.1-2.6.28.jar",
+        "url": "https://cdn.modrinth.com/data/Nv2fQJo5/versions/5LxshONI/replaymod-26.1-2.6.28.jar",
+        "size": 15759946,
+        "sha1": "32f92f0b15e3c749d83a1767e60aed91a61b394b",
+        "sha512": "4ad55c41c7eb0ff8358dcc15f16c3ec5ce777bb50e0e5ff825a9ed7b73b2ce7c9f2df8ceac9ed26d6e3f2de6450d09fae602be438c6efd82e34e34ac9705ba22",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "replaymod",
+          "title": "ReplayMod"
+        },
+        {
+          "score": 1.0,
+          "slug": "pv-addon-replaymod",
+          "title": "pv-addon-replaymod"
+        },
+        {
+          "score": 1.0,
+          "slug": "replaymod-audio-render",
+          "title": "ReplayMod Audio Render"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "Resynth-1.3.9_Minecraft-1.12.2.jar",
+      "source_ids": [],
+      "size": 972694,
+      "queries": [
+        "resynth minecraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "RikMuldsCore_1.3.1.jar",
+      "source_ids": [
+        "corerm"
+      ],
+      "size": 624033,
+      "queries": [
+        "corerm",
+        "rikmuldscore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "ruby-2.1.jar",
+      "source_ids": [
+        "ruby"
+      ],
+      "size": 137318,
+      "queries": [
+        "ruby"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "ruby-blocks-items",
+        "title": "Ruby Blocks & Items!",
+        "description": "This project adds rubies to the game! It adds ruby ore, deepslate ruby ore, ruby block(s), and the ruby item itself! From 1.19.x-26.4.x!",
+        "downloads": 2598,
+        "project_id": "He5jpUfY",
+        "version_id": "u1eUXp7z",
+        "version_number": "1.0.0",
+        "published": "2026-06-30T16:34:29.294782Z",
+        "filename": "rubies-1.0.0+26.1.2.jar",
+        "url": "https://cdn.modrinth.com/data/He5jpUfY/versions/u1eUXp7z/rubies-1.0.0%2B26.1.2.jar",
+        "size": 20310,
+        "sha1": "f4b8f2f04ec4db19802e5220221ac2c6f0c0d8bf",
+        "sha512": "077051f53aadfa65eada7758891247b90cf088bec29e63ea60038b98e36d7af5d1588a80e57453216667bd084908e0ec977effd6acbf7883f51ac7175bcd0ce9",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "ruby-blocks-items",
+          "title": "Ruby Blocks & Items!"
+        },
+        {
+          "score": 1.0,
+          "slug": "alunas-ruby-tools",
+          "title": "Aluna's Ruby Tools"
+        },
+        {
+          "score": 1.0,
+          "slug": "fabric-language-ruby",
+          "title": "Fabric Language Ruby"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "safesafes-1.0.0.jar",
+      "source_ids": [
+        "safesafes"
+      ],
+      "size": 314225,
+      "queries": [
+        "safesafes"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "SandyOres1.12.21.4-compot-edition.jar",
+      "source_ids": [
+        "sandyores"
+      ],
+      "size": 288759,
+      "queries": [
+        "sandyores"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Schematica-1.12.2-1.8.0.169-universal.jar",
+      "source_ids": [
+        "schematica"
+      ],
+      "size": 336150,
+      "queries": [
+        "schematica"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.526,
+          "slug": "archetect",
+          "title": "Archetect"
+        },
+        {
+          "score": 0.27,
+          "slug": "projection-opens-genshin-crash",
+          "title": "Projection Opens Genshin / Crash"
+        }
+      ]
+    },
+    {
+      "source_file": "SCM-v1.12.2-1.0.04a-compot-edition.jar",
+      "source_ids": [
+        "scm"
+      ],
+      "size": 16616992,
+      "queries": [
+        "scm"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "sdrones-1.3.1.jar",
+      "source_ids": [],
+      "size": 221339,
+      "queries": [
+        "sdrones"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "securitycraft-v1.9.6-compot-edition.jar",
+      "source_ids": [
+        "securitycraft"
+      ],
+      "size": 3530721,
+      "queries": [
+        "securitycraft"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "securitycraft-fabric",
+        "title": "SecurityCraft (Fabric)",
+        "description": "A Fabric port of SecurityCraft",
+        "downloads": 2639,
+        "project_id": "KC5M5yQh",
+        "version_id": "etyRn5bc",
+        "version_number": "0.7.3",
+        "published": "2026-12-23T15:29:22.991714Z",
+        "filename": "[26.1.2] SecurityCraft-fabric-V0.7.3.jar",
+        "url": "https://cdn.modrinth.com/data/KC5M5yQh/versions/etyRn5bc/%5B26.1.2%5D%20SecurityCraft-fabric-V0.7.3.jar",
+        "size": 4059194,
+        "sha1": "f423f63930434c452829e8bae38e754083467621",
+        "sha512": "673daa93699fb356ead0509f8c227b418ef2bbb55358906f4c55e5adc728e3c65d101ee4dec7b9c9b00ed30439544b98878b0ec4609fc626a713cfa9da191d2b",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "securitycraft-fabric",
+          "title": "SecurityCraft (Fabric)"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "shetiphiancore_1.12.0_3.5.9.jar",
+      "source_ids": [
+        "shetiphiancore"
+      ],
+      "size": 406772,
+      "queries": [
+        "shetiphiancore"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Simple+Parts-Content+Pack-1.12.2-5.7.2.jar",
+      "source_ids": [],
+      "size": 237132,
+      "queries": [
+        "simple parts content pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "simplezoom-1.12.2-1.3.2-universal.jar",
+      "source_ids": [
+        "simplezoom"
+      ],
+      "size": 5661,
+      "queries": [
+        "simplezoom"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "simplezoomx",
+        "title": "Simple ZOOM X",
+        "description": "Simple zoom mod for fabric",
+        "downloads": 722,
+        "project_id": "TyGMHSNp",
+        "version_id": "g7jXIdVL",
+        "version_number": "1.0",
+        "published": "2026-06-03T21:19:23.304981Z",
+        "filename": "WRNZOOM.jar",
+        "url": "https://cdn.modrinth.com/data/TyGMHSNp/versions/g7jXIdVL/WRNZOOM.jar",
+        "size": 5495,
+        "sha1": "5276beaf59994aeb75947394349cf74fafae9493",
+        "sha512": "c8cf27a97e32118eea030149ca9fe596d14f6f775a82c84d33d0474f10fe809f3dd3b5350fe0086b3062e1eb5e4246e1215a57208a93426bc8e5c1cc0c337913",
+        "client_side": "required",
+        "server_side": "unsupported"
+      },
+      "alternatives": [
+        {
+          "score": 0.952,
+          "slug": "simplezoomx",
+          "title": "Simple ZOOM X"
+        }
+      ],
+      "score": 0.952
+    },
+    {
+      "source_file": "Slab_Machines-1.0.7.jar",
+      "source_ids": [
+        "slabmachines"
+      ],
+      "size": 229845,
+      "queries": [
+        "slabmachines",
+        "slab machines"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "speedyladders-1.12.2-8.jar",
+      "source_ids": [
+        "examplemod"
+      ],
+      "size": 19284,
+      "queries": [
+        "examplemod",
+        "speedyladders"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "stacksize-1.12.2-1.0.jar",
+      "source_ids": [
+        "stacksize"
+      ],
+      "size": 12959,
+      "queries": [
+        "stacksize"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "stacksize",
+        "title": "StackSize",
+        "description": "Allows you to adjust max stack sizes with a Fabric mod.",
+        "downloads": 13893,
+        "project_id": "1ZcJmvwC",
+        "version_id": "ufNplZbD",
+        "version_number": "v1.4.1",
+        "published": "2026-11-08T19:02:29.068120Z",
+        "filename": "stacksize-mc26_x-1.4.1.jar",
+        "url": "https://cdn.modrinth.com/data/1ZcJmvwC/versions/ufNplZbD/stacksize-mc26_x-1.4.1.jar",
+        "size": 21960,
+        "sha1": "ae7d81231df6df36a1c8f45352bcb44094221a74",
+        "sha512": "4b45b00291a46b097237296caee5e1c03ecd09230f5343e5ee7c9e1728fcb7f2e60a250c95d81f3904a3ac01287fd21913e7ff011dc5dc28f99ef3635591a6b9",
+        "client_side": "optional",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "stacksize",
+          "title": "StackSize"
+        },
+        {
+          "score": 0.857,
+          "slug": "stacksizefix",
+          "title": "Stack Size Fix"
+        },
+        {
+          "score": 0.75,
+          "slug": "stacksizetweaks",
+          "title": "Stack Size Tweaks"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "Stairs-1.12.2-b18.jar",
+      "source_ids": [
+        "stairs"
+      ],
+      "size": 566947,
+      "queries": [
+        "stairs"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "macaws-stairs",
+        "title": "Macaw's Stairs",
+        "description": "Adds new Vanilla styled Stairs, Handrails for Stairs and Balconies!",
+        "downloads": 8026837,
+        "project_id": "iP3wH1ha",
+        "version_id": "jvxqO78F",
+        "version_number": "1.0.2",
+        "published": "2026-03-25T10:48:06.443708Z",
+        "filename": "mcw-stairs-1.0.2-mc26.1fabric.jar",
+        "url": "https://cdn.modrinth.com/data/iP3wH1ha/versions/jvxqO78F/mcw-stairs-1.0.2-mc26.1fabric.jar",
+        "size": 568238,
+        "sha1": "8da2b4cd08ccadbfa3ab989a5a5b0ec0f97ecabf",
+        "sha512": "096f8d76501f403da11e59fd7840a0f477246b997ea3d34ee098512de1ad0356f556d8e4630534979754e6f0362ec00d6f310b3b45ff5c59d6c055be41fcd21d",
+        "client_side": "required",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "macaws-stairs",
+          "title": "Macaw's Stairs"
+        },
+        {
+          "score": 1.0,
+          "slug": "six-stairs",
+          "title": "6 Stairs"
+        },
+        {
+          "score": 1.0,
+          "slug": "backported-wool-stairs-slabs",
+          "title": "Backported Wool Stairs & Slabs"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "stonechests-1.0.0.jar",
+      "source_ids": [
+        "stonechests"
+      ],
+      "size": 55797,
+      "queries": [
+        "stonechests"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "SubLib-1.12.2.jar",
+      "source_ids": [
+        "subcommonlib"
+      ],
+      "size": 40890,
+      "queries": [
+        "subcommonlib",
+        "sublib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "supermartijn642configlib-1.1.8-forge-mc1.12.jar",
+      "source_ids": [
+        "supermartijn642configlib"
+      ],
+      "size": 204829,
+      "queries": [
+        "supermartijn642configlib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "SuperTNT_1.12.2_1.0.1_2.jar",
+      "source_ids": [
+        "supertnt"
+      ],
+      "size": 30175326,
+      "queries": [
+        "supertnt"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Surge-1.12.2-2.0.79.jar",
+      "source_ids": [
+        "surge"
+      ],
+      "size": 957330,
+      "queries": [
+        "surge"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "surge-enchantment",
+        "title": "Surge Enchantment",
+        "description": "A Simple Mod which adds an Enchantment for Spears as an alternative for Firework Rockets.",
+        "downloads": 256,
+        "project_id": "zVRFZuN7",
+        "version_id": "cUxbehyT",
+        "version_number": "1.21.11-26.1.x-26.2",
+        "published": "2026-09-12T19:43:45.331553Z",
+        "filename": "SurgeEnchantment-1.21.11-26.1.x-26.2-All-Loaders.jar",
+        "url": "https://cdn.modrinth.com/data/zVRFZuN7/versions/cUxbehyT/SurgeEnchantment-1.21.11-26.1.x-26.2-All-Loaders.jar",
+        "size": 12646,
+        "sha1": "b87521fe2fadf05892af2866f7c65b0e36cd03ee",
+        "sha512": "a0c776ef7086d4a1dff32b8cd46a2eac1a45b1c9213232122ad3cb7372a4e2daf7fd2d82dfea541a6652c34f0fef3d4696690845aef19bfb51906bddd77202a8",
+        "client_side": "optional",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.0,
+          "slug": "surge-enchantment",
+          "title": "Surge Enchantment"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "source_file": "TexFix+V-1.12-4.0.jar",
+      "source_ids": [],
+      "size": 7052,
+      "queries": [
+        "texfix"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "TheCampingMod_2.4.2-compot-edition.jar",
+      "source_ids": [
+        "camping"
+      ],
+      "size": 1131124,
+      "queries": [
+        "camping",
+        "thecampingmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "TheColoredBlocks.jar",
+      "source_ids": [
+        "examplemod"
+      ],
+      "size": 21355,
+      "queries": [
+        "examplemod",
+        "thecoloredblocks"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "thedragonlib-1.12.2-5.3.0.jar",
+      "source_ids": [
+        "thedragonlib"
+      ],
+      "size": 120010,
+      "queries": [
+        "thedragonlib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Titan-Content+Pack-1.12.2-5.7.2.jar",
+      "source_ids": [],
+      "size": 80905,
+      "queries": [
+        "titan content pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "tlskincape_1.12.2-1.4.jar",
+      "source_ids": [
+        "tlauncher_custom_cape_skin"
+      ],
+      "size": 193898,
+      "queries": [
+        "tlauncher custom cape skin",
+        "tlskincape"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Trapcraft_1.12_v2.4.3a_universal.jar",
+      "source_ids": [
+        "Trapcraft"
+      ],
+      "size": 106265,
+      "queries": [
+        "Trapcraft",
+        "trapcraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Trin Decor Pack-1.12.2-2.1.0.jar",
+      "source_ids": [
+        "iv_tdp"
+      ],
+      "size": 5786309,
+      "queries": [
+        "iv tdp",
+        "trin decor pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "tschipplib-1.12.2-1.1.6.jar",
+      "source_ids": [
+        "tschipplib"
+      ],
+      "size": 70912,
+      "queries": [
+        "tschipplib"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "tweakergui-1.12.2-0.5-beta.jar",
+      "source_ids": [
+        "tweakergui"
+      ],
+      "size": 142914,
+      "queries": [
+        "tweakergui"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "twilightforest-1.12.2-3.11.1021-universal.jar",
+      "source_ids": [
+        "twilightforest"
+      ],
+      "size": 28721862,
+      "queries": [
+        "twilightforest"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Useful_Glasses_Mod_1.12.2.jar",
+      "source_ids": [
+        "usefulglasses"
+      ],
+      "size": 71966,
+      "queries": [
+        "usefulglasses",
+        "useful glasses mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "VanillaFix-1.0.10-150.jar",
+      "source_ids": [
+        "vanillafix"
+      ],
+      "size": 1025896,
+      "queries": [
+        "vanillafix",
+        "vanillafix 150"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "VariedCommodities_1.12.2(21nov19).jar",
+      "source_ids": [
+        "variedcommodities"
+      ],
+      "size": 1567926,
+      "queries": [
+        "variedcommodities"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "vending-1.12.2-3.0.0.0.jar",
+      "source_ids": [
+        "vending"
+      ],
+      "size": 243547,
+      "queries": [
+        "vending-block",
+        "vending"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.0,
+          "slug": "fsmm-shop-block",
+          "title": "FSMM Shop Block"
+        }
+      ]
+    },
+    {
+      "source_file": "wallpapercraft-1.0.1-alpha.jar",
+      "source_ids": [
+        "wallpapercraft"
+      ],
+      "size": 2095235,
+      "queries": [
+        "wallpapercraft",
+        "papercraft"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "webdisplays-1.12.2-1.1-compot-edition.jar",
+      "source_ids": [
+        "webdisplays"
+      ],
+      "size": 706813,
+      "queries": [
+        "webdisplays"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "wildlyeat-1.6.jar",
+      "source_ids": [
+        "wildlyeat"
+      ],
+      "size": 50528,
+      "queries": [
+        "wildlyeat"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "worldedit-forge-mc1.12-6.1.8-dist.jar",
+      "source_ids": [
+        "worldedit"
+      ],
+      "size": 1470354,
+      "queries": [
+        "worldedit"
+      ],
+      "status": "matched",
+      "match": {
+        "slug": "worldedit",
+        "title": "WorldEdit",
+        "description": "A Minecraft Map Editor... that runs in-game!\nWith selections, schematics, copy and paste, brushes, and scripting.\nUse it in creative, or use it temporarily in survival.",
+        "downloads": 12697902,
+        "project_id": "1u6JkXh5",
+        "version_id": "gjsLvJfW",
+        "version_number": "7.4.3",
+        "published": "2026-05-04T11:31:48.820119Z",
+        "filename": "worldedit-mod-7.4.3.jar",
+        "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/gjsLvJfW/worldedit-mod-7.4.3.jar",
+        "size": 5215216,
+        "sha1": "87dc85780868e38885d188a60fc7f9f7d8be5277",
+        "sha512": "de51a1a319e057f1312ec54de2f08df5d0c00a78718080a3284e0c1ffadffb47d5353e0e538d9334b72eb7260df5a6f2c4bf8373eec8d5a4f6cdfaae1ff4524e",
+        "client_side": "unsupported",
+        "server_side": "required"
+      },
+      "alternatives": [
+        {
+          "score": 1.25,
+          "slug": "worldedit",
+          "title": "WorldEdit"
+        },
+        {
+          "score": 1.0,
+          "slug": "worldedit-cui",
+          "title": "WorldEdit CUI"
+        },
+        {
+          "score": 1.0,
+          "slug": "worldedit-items",
+          "title": "WorldEdit Items"
+        }
+      ],
+      "score": 1.25
+    },
+    {
+      "source_file": "XpHolder-1.0.1-mc1.12.x.jar",
+      "source_ids": [
+        "xpholder"
+      ],
+      "size": 79185,
+      "queries": [
+        "xpholder"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "xpteleporters-1.12.2-2.0.2.jar",
+      "source_ids": [
+        "XPT"
+      ],
+      "size": 50665,
+      "queries": [
+        "XPT",
+        "xpteleporters"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "y-Fureniku's Roads-1.0-compot-edition.jar",
+      "source_ids": [
+        "furenikusroads"
+      ],
+      "size": 2231432,
+      "queries": [
+        "furenikusroads",
+        "fureniku roads"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "y-PaintingMod-MC1.12.2-compot-edition.jar",
+      "source_ids": [],
+      "size": 2228874,
+      "queries": [
+        "paintingmod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar",
+      "source_ids": [
+        "simpleplanes"
+      ],
+      "size": 1826276,
+      "queries": [
+        "simpleplanes"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "y-SimplyConveyors-4.0.4-compot-edition.jar",
+      "source_ids": [
+        "simplyconveyors"
+      ],
+      "size": 272464,
+      "queries": [
+        "simplyconveyors"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "y-SRParasites-1.12.2v1.9.5-compot-edition.jar",
+      "source_ids": [
+        "srparasites"
+      ],
+      "size": 9609245,
+      "queries": [
+        "srparasites"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "y-The Cactus Mod-1.2.1-compot-edition.jar",
+      "source_ids": [
+        "cactusmod"
+      ],
+      "size": 665682,
+      "queries": [
+        "cactusmod",
+        "the cactus mod"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": [
+        {
+          "score": 0.462,
+          "slug": "cactus-clickgui",
+          "title": "Cactus-Clickgui"
+        },
+        {
+          "score": 0.381,
+          "slug": "phantom-addon",
+          "title": "Phantom"
+        },
+        {
+          "score": 0.357,
+          "slug": "arlo-the-little-guy",
+          "title": "Arlo the Little Guy"
+        }
+      ]
+    },
+    {
+      "source_file": "z-hbm-1.8.4a-G.jar",
+      "source_ids": [],
+      "size": 75657429,
+      "queries": [
+        "hbm"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    },
+    {
+      "source_file": "Zombie-Content+Pack-1.12.2-5.8.5.jar",
+      "source_ids": [],
+      "size": 490035,
+      "queries": [
+        "zombie content pack"
+      ],
+      "status": "missing",
+      "match": null,
+      "alternatives": []
+    }
+  ]
+}

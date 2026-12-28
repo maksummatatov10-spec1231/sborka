@@ -1,0 +1,18 @@
+
+===== cfwidget keys/jei =====
+keys: ['categories', 'created_at', 'description', 'donate', 'download', 'downloads', 'files', 'game', 'id', 'license', 'links', 'members', 'summary', 'thumbnail', 'title', 'type', 'urls', 'versions']
+files: 4230
+first file: {"id": 10467788, "url": "https://www.curseforge.com/minecraft/mc-mods/jei/files/10467788", "display": "32.5.0.18 for NeoForge 26.4.1", "name": "jei-26.4.1-neoforge-32.5.0.18.jar", "type": "beta", "version": "26.4", "filesize": 7149622, "versions": ["Client", "NeoForge", "Server", "26.4", "26.4.1"], "downloads": 0, "uploaded_at": "2026-12-20T13:10:45.49Z"}
+ERROR: AttributeError("'str' object has no attribute 'get'")
+
+===== cfwidget by id =====
+by id ok: Just Enough Items (JEI) files: 4230
+
+===== duckduckgo html =====
+ddg html len: 15273 slugs: []
+
+===== bing =====
+bing html len: 119867 slugs: []
+
+===== lite duckduckgo =====
+lite ddg len: 15225 slugs: []

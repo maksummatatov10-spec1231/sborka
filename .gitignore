@@ -1,0 +1,9 @@
+# локальные артефакты
+build/
+*.tmp
+
+# артефакты headless-запуска
+.launch-test/
+test/crash-reports/
+test/screenshots/*.xwd
+test/screenshots/*.dialog.png

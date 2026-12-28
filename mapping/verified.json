@@ -1,0 +1,1087 @@
+{
+  "target": {
+    "minecraft": "26.1.2",
+    "loader": "fabric"
+  },
+  "results": {
+    "twilightforest-1.12.2-3.11.1021-universal.jar": {
+      "spec": "twilightforest",
+      "status": "not_found",
+      "query": "twilightforest"
+    },
+    "Immersive Vehicles-1.12.2-22.18.0-pre.jar": {
+      "spec": "immersive-vehicles",
+      "status": "no_target_build",
+      "slug": "immersive-vehicles",
+      "title": "Immersive Vehicles"
+    },
+    "!CustomNPCs_1.12.2-(05Jul20)-compot-edition.jar": {
+      "spec": "?custom npcs",
+      "status": "ok",
+      "slug": "talkbox",
+      "title": "Talkbox",
+      "version_number": "1.1.0",
+      "filename": "talkbox-fabric-26.1-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/tXpTlRkB/versions/FCKL3T7a/talkbox-fabric-26.1-1.1.0.jar",
+      "size": 5269990,
+      "sha1": "44ed3d37edea603530b1b0d9af65c3c8f142338f",
+      "sha512": "5876c882a2cd810098c5fb9c3c5e5e32b419d5120f9890a4949550eacc0cd088be31233e0b3d8b62e2601d0958183e3e1bd44b77a2a203a30982c030401a2afe",
+      "published": "2026-12-10T04:59:25.886463Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "!techguns-1.12.2-2.0.2.0_pre3.2.jar": {
+      "spec": "?techguns",
+      "status": "not_found",
+      "query": "techguns",
+      "tried": []
+    },
+    "mowziesmobs-1.5.8.jar": {
+      "spec": "?mowzies mobs",
+      "status": "not_found",
+      "query": "mowzies mobs",
+      "tried": []
+    },
+    "DoggyTalents-1.12.2-1.15.1.6.jar": {
+      "spec": "?doggy talents",
+      "status": "not_found",
+      "query": "doggy talents",
+      "tried": []
+    },
+    "LittleTiles_v1.5.4_mc1.12.2-compot-edition.jar": {
+      "spec": "?little tiles",
+      "status": "not_found",
+      "query": "little tiles",
+      "tried": []
+    },
+    "g-chiselsandbits-14.32.jar": {
+      "spec": "chisels-bits",
+      "status": "not_found",
+      "query": "chisels-bits"
+    },
+    "blockcraftery-1.12.2-1.3.1-compot-edition.jar": {
+      "spec": "?blockcraftery",
+      "status": "not_found",
+      "query": "blockcraftery",
+      "tried": []
+    },
+    "architecturecraft-1.12-3.95-compot-edition.jar": {
+      "spec": "?architecture craft",
+      "status": "not_found",
+      "query": "architecture craft",
+      "tried": []
+    },
+    "astikorcarts-1.12.2-0.1.2.7.jar": {
+      "spec": "?astikor carts",
+      "status": "not_found",
+      "query": "astikor carts",
+      "tried": []
+    },
+    "y-simpleplanes-1.12.2-3.0.1.7-compot-edition.jar": {
+      "spec": "?simple planes",
+      "status": "not_found",
+      "query": "simple planes",
+      "tried": []
+    },
+    "PortalGun-1.12.2-7.1.0.jar": {
+      "spec": "?portal gun",
+      "status": "ok",
+      "slug": "modern-portal-gun",
+      "title": "Modern Portal Gun",
+      "version_number": "1.0.2",
+      "filename": "portal_gun-fabric-26.1-1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/iyeVvXPA/versions/j2tydRHZ/portal_gun-fabric-26.1-1.0.2.jar",
+      "size": 1112812,
+      "sha1": "cee8e7e9c0045384f8950135c59e46f6173ac43f",
+      "sha512": "4b11a611456b23dee21ab3b66ab818366697d12732dbf7b3f3f8d8ac4c1f5d4a4d9e350ab9774e8c44d02496f7ee395f403bebe4f58cd80c9594905ce85df5fd",
+      "published": "2026-10-20T02:59:50.751931Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "Pam's HarvestCraft 1.12.2zg.jar": {
+      "spec": "?pams harvestcraft",
+      "status": "not_found",
+      "query": "pams harvestcraft",
+      "tried": []
+    },
+    "Aquaculture-1.12.2-1.6.8.jar": {
+      "spec": "?aquaculture",
+      "status": "not_found",
+      "query": "aquaculture",
+      "tried": []
+    },
+    "Trapcraft_1.12_v2.4.3a_universal.jar": {
+      "spec": "?trapcraft",
+      "status": "not_found",
+      "query": "trapcraft",
+      "tried": []
+    },
+    "-secretroomsmod-1.12.2-5.6.4.jar": {
+      "spec": "?secret rooms",
+      "status": "ok",
+      "slug": "secret-rooms-rehidden",
+      "title": "Secret Rooms: Rehidden",
+      "version_number": "26.1.2-1.0.1",
+      "filename": "secretroomsmod-1.0.1+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/w6SUgpVk/versions/cB7aIRl2/secretroomsmod-1.0.1%2B26.1.2.jar",
+      "size": 347368,
+      "sha1": "870f9beef65d1966587e2999998ac893ee33c6b3",
+      "sha512": "0905d08c7da414ff5ef8608f9ab35950916c9bbc59cdd790f2c16670b61baec8dbedbe062c06262b16ffb3e32a6abf7c3d1e980fa4868d7e2063309c598c020e",
+      "published": "2026-11-22T20:59:38.275839Z",
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    "BlackHoleStorage-1.12.2-12.3.35.jar": {
+      "spec": "?black hole storage",
+      "status": "not_found",
+      "query": "black hole storage",
+      "tried": []
+    },
+    "fairylights-2.1.10-1.12.2.jar": {
+      "spec": "?fairy lights",
+      "status": "ok",
+      "slug": "fairy-lights-fabric",
+      "title": "Fairy Lights",
+      "version_number": "1.2.5+26.1.2_fabric",
+      "filename": "fairylights-fabric-26.1.2-1.2.5.jar",
+      "url": "https://cdn.modrinth.com/data/OuLVx5LM/versions/utc5YhCe/fairylights-fabric-26.1.2-1.2.5.jar",
+      "size": 788495,
+      "sha1": "eb149ad97defd36d35e5863e1bc42c8f81590a51",
+      "sha512": "94a77522acd6c46086f53b4bffe40bfed53eda49d410b5de0834b7fb3b0aff108d5ab18e21f9baa3f2efc3d657c0d3c7720c7980be7ee99322d020de005233cb",
+      "published": "2026-12-10T10:59:58.891570Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "ImmersiveEngineering-0.12-98-compot-edition.jar": {
+      "spec": "?immersive engineering",
+      "status": "ok",
+      "slug": "mystical-garden-cloches",
+      "title": "Mystical Garden Cloches",
+      "version_number": "1.2.1",
+      "filename": "Mystical-Garden-Cloches-1.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/rXx8Y8Aw/versions/HYAySajM/Mystical-Garden-Cloches-1.2.1.jar",
+      "size": 1032606,
+      "sha1": "b743a32f9370554a4b7033b3c8c5203e5f3c555e",
+      "sha512": "17f7554c50cb888a380c982b4b1c97a24251d5d1ef99dcb7b91a625001328acc9fd39211c797d5cb74f22713def5a6597f3c9b565de85d6afc6683373eb0f197",
+      "published": "2026-09-12T14:26:58.005722Z",
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ]
+    },
+    "buildcraft-core-7.99.24.8.jar": {
+      "spec": "buildcraft-unofficial",
+      "status": "ok",
+      "slug": "buildcraft-unofficial",
+      "title": "BuildCraft Redux",
+      "version_number": "2026.5.1+mc26.1.2-fabric",
+      "filename": "BuildCraftRedux-2026.5.1+mc26.1.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/cg00eho3/versions/gqIcNqQA/BuildCraftRedux-2026.5.1%2Bmc26.1.2-fabric.jar",
+      "size": 7308756,
+      "sha1": "68e5532f0d8b6defe12acb8b449dbac1ac104f1f",
+      "sha512": "ae41d72dcb7482c1e5bc9366a1634f5d8e0032873513dcb0b410cce1c852761645fd41802f9aab5162a3129ded49efeac66adfb9ee7197e2575eec7b030a1608",
+      "published": "2026-12-13T05:33:12.775006Z",
+      "loaders": [
+        "fabric",
+        "quilt"
+      ]
+    },
+    "BiblioCraft[v2.4.5][MC1.12.2].jar": {
+      "spec": "?bibliocraft",
+      "status": "not_found",
+      "query": "bibliocraft",
+      "tried": []
+    },
+    "Baubles-1.12-1.5.2.jar": {
+      "spec": "?baubles",
+      "status": "ok",
+      "slug": "fancy-trinkets",
+      "title": "Fancy Trinkets",
+      "version_number": "26.1.2-4.5.1-fabric",
+      "filename": "fancytrinkets-fabric-26.1.2-4.5.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/qPFz1WPA/versions/H22nD4uL/fancytrinkets-fabric-26.1.2-4.5.1-fabric.jar",
+      "size": 456059,
+      "sha1": "78d136292001902f85b99e1f39d1e17be5dc4efa",
+      "sha512": "2c0372d3dfab45645b4788e36db2cc6421f4c88278309c91e8e341b6b1b46eda37e29c83529c87fd293061d5ef668ae214fbda1842e8c74a31150fe5fa30e116",
+      "published": "2026-12-10T18:01:18.595146Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    ";-malisisdoors-1.12.2-7.3.0.jar": {
+      "spec": "?malisis doors",
+      "status": "not_found",
+      "query": "malisis doors",
+      "tried": []
+    },
+    "webdisplays-1.12.2-1.1-compot-edition.jar": {
+      "spec": "?webdisplays",
+      "status": "not_found",
+      "query": "webdisplays",
+      "tried": []
+    },
+    "OnlinePicFrame_v1.5.0-pre1_mc1.12.2.jar": {
+      "spec": "?online picture frame",
+      "status": "not_found",
+      "query": "online picture frame",
+      "tried": []
+    },
+    "wallpapercraft-1.0.1-alpha.jar": {
+      "spec": "?wallpaper craft",
+      "status": "not_found",
+      "query": "wallpaper craft",
+      "tried": []
+    },
+    "Schematica-1.12.2-1.8.0.169-universal.jar": {
+      "spec": "?litematica",
+      "status": "ok",
+      "slug": "litematica",
+      "title": "Litematica",
+      "version_number": "0.27.15",
+      "filename": "litematica-fabric-26.1.2-0.27.15.jar",
+      "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/aH9GKnoY/litematica-fabric-26.1.2-0.27.15.jar",
+      "size": 1983105,
+      "sha1": "1a7aeb67e8ae84831ad1cc43e0ec5fb98a18dc06",
+      "sha512": "7507aa7b5cf01fe2b18a66e695ba335f5aefc38df72d01cb268fc95c585cd0a70d4fe023b704351a72f5c67c732e9b5aa8f0e1b3e7fcc990d0929574b5d46150",
+      "published": "2026-11-30T23:51:18.901304Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "movingelevators-1.4.12-forge-mc1.12.jar": {
+      "spec": "?moving elevators",
+      "status": "ok",
+      "slug": "moving-elevators",
+      "title": "Moving Elevators",
+      "version_number": "1.4.14-fabric-mc26.1",
+      "filename": "movingelevators-1.4.14-fabric-mc26.1.jar",
+      "url": "https://cdn.modrinth.com/data/9KZOe6HD/versions/FMwZr0fU/movingelevators-1.4.14-fabric-mc26.1.jar",
+      "size": 360087,
+      "sha1": "9e0884e40b3c62f5a671794718afcbe2431536c9",
+      "sha512": "4a45cf1f9b91804f79f411783c49e746c015e258b9144b4139760f42adc77f196832b2d4e36830ec02fdf26a6367cc27885635e42971b8e950cba159a71e96bc",
+      "published": "2026-12-09T20:31:20.750074Z",
+      "loaders": [
+        "fabric",
+        "quilt"
+      ]
+    },
+    "y-SimplyConveyors-4.0.4-compot-edition.jar": {
+      "spec": "?simply conveyors",
+      "status": "not_found",
+      "query": "simply conveyors",
+      "tried": []
+    },
+    "y-The Cactus Mod-1.2.1-compot-edition.jar": {
+      "spec": "?cactus mod",
+      "status": "ok",
+      "slug": "cactus",
+      "title": "Cactus Mod",
+      "version_number": "0.16.1",
+      "filename": "cactus-0.16.1.jar",
+      "url": "https://cdn.modrinth.com/data/NV8eFz7D/versions/utbgJbKW/cactus-0.16.1.jar",
+      "size": 7729818,
+      "sha1": "097fc148d06e4194e5c89a92090e7dd255c66882",
+      "sha512": "d7fd5c7502b923805aa2996c9e07dc273a467034717edcb130c97ec4a866aaf91002ca4d45262ed7f56f0e1d24c35afd14727d61d9924c4ef7e280dce9fb0169",
+      "published": "2026-10-21T10:36:08.479218Z",
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    "y-SRParasites-1.12.2v1.9.5-compot-edition.jar": {
+      "spec": "?srparasites",
+      "status": "not_found",
+      "query": "srparasites",
+      "tried": []
+    },
+    "Resynth-1.3.9_Minecraft-1.12.2.jar": {
+      "spec": "?resynth",
+      "status": "not_found",
+      "query": "resynth",
+      "tried": []
+    },
+    "culinaryconstruct-1.3.4.jar": {
+      "spec": "?culinary construct",
+      "status": "not_found",
+      "query": "culinary construct",
+      "tried": []
+    },
+    "CraftTweaker2-1.12-4.1.20.jar": {
+      "spec": "?crafttweaker",
+      "status": "not_found",
+      "query": "crafttweaker",
+      "tried": []
+    },
+    "g-industrialcraft-2-2.8.221-ex112-compot-edition.jar": {
+      "spec": "?industrial craft",
+      "status": "not_found",
+      "query": "industrial craft",
+      "tried": []
+    },
+    "GalacticraftCore-1.12.2-4.0.2.281.jar": {
+      "spec": "?galacticraft",
+      "status": "not_found",
+      "query": "galacticraft",
+      "tried": []
+    },
+    "ChanceCubes-1.12.2-5.0.2.345-compot-edition.jar": {
+      "spec": "?chance cubes",
+      "status": "not_found",
+      "query": "chance cubes",
+      "tried": []
+    },
+    "betterbiomeblend-1.12.2-1.1.7-forge.jar": {
+      "spec": "?better biome blend",
+      "status": "ok",
+      "slug": "better-biome-blend",
+      "title": "Better Biome Blend",
+      "version_number": "26.1-1.4.2-fabric",
+      "filename": "betterbiomeblend-fabric-26.1-1.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/Y2pTx6ax/betterbiomeblend-fabric-26.1-1.4.2.jar",
+      "size": 234906,
+      "sha1": "dd1f6cf776760553b643517d2633946d7ae459cc",
+      "sha512": "3853af413b41f3f26c99a562cc6e0a8461adeff2dbf646c9fbe73a6e187031f9cece580ece5694babc8200278130a6853a449c923b0a04c83bccea37bc59b38f",
+      "published": "2026-12-21T12:02:27.503675Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "g-armorplus-1.12.2-11.27.0.68-compot-edition.jar": {
+      "spec": "?armor plus",
+      "status": "ok",
+      "slug": "vanilla-plus-armor",
+      "title": "Vanilla+ Armor",
+      "version_number": "0.1.0",
+      "filename": "pckr-vanilla-plus-armor-0.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/AfEwg9m4/versions/liKg9FZ9/pckr-vanilla-plus-armor-0.1.0.jar",
+      "size": 12536,
+      "sha1": "8453f9c36607db07997305c8f449d310776496a9",
+      "sha512": "862bbffeda544501cc35753a191b5465a1096b4059a3d1484bb80217a2d827cbdbaa04f0aa0cf00a781210210c31ff09fa78d9521e304c0d8ed4b428e7ce733f",
+      "published": "2026-07-21T07:11:39.711841Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "n-multistorage_1.12.0_1.4.11.jar": {
+      "spec": "?storage drawers",
+      "status": "ok",
+      "slug": "storagedrawers",
+      "title": "Storage Drawers",
+      "version_number": "26.1.0.2+fabric",
+      "filename": "StorageDrawers-fabric-26.1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/guitPqEi/versions/rvCDTyMh/StorageDrawers-fabric-26.1.0.2.jar",
+      "size": 1229148,
+      "sha1": "fb577d3b90935d32fba16caa188b98ae73adc457",
+      "sha512": "cc27897d2871388beacb700d887f92849367bcb3ea5a991623fb6a6801876bf5420960cd3ce220e79cad1684bcb252282e675eb6595f4815cd9cd081d0a6539c",
+      "published": "2026-09-18T23:12:16.010953Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "f-ColossalChests-1.12.2-1.7.3.jar": {
+      "spec": "?colossal chests",
+      "status": "ok",
+      "slug": "colossal-chests",
+      "title": "Colossal Chests",
+      "version_number": "26.1.2-1.9.1-626",
+      "filename": "colossalchests-26.1.2-fabric-1.9.1-626.jar",
+      "url": "https://cdn.modrinth.com/data/V8HM9qmm/versions/kFb2K5TZ/colossalchests-26.1.2-fabric-1.9.1-626.jar",
+      "size": 289483,
+      "sha1": "6c9ce9d44c1dcae98051d11930c35ed110dbd8ad",
+      "sha512": "f93dd17a2d11c736315297daed9fc485018cb3bbbe8a0f2c70f399e21f102b067f233ff12fcb93ab547c747ad403d3a3e626c40d21c2aa99d2deee4914db7cac",
+      "published": "2026-11-28T10:41:07.034723Z",
+      "loaders": [
+        "fabric",
+        "quilt"
+      ]
+    },
+    "redstonepaste_mc1.12_1.7.5.jar": {
+      "spec": "?redstone paste",
+      "status": "not_found",
+      "query": "redstone paste",
+      "tried": []
+    },
+    "PotionFingers-r1.0-7.jar": {
+      "spec": "?potion fingers",
+      "status": "ok",
+      "slug": "potion-ring-reforged",
+      "title": "Potion Rings - Reforged",
+      "version_number": "26.1-2.0",
+      "filename": "potionring-26.1-2.0.jar",
+      "url": "https://cdn.modrinth.com/data/VZywdkA8/versions/DN0hVjeF/potionring-26.1-2.0.jar",
+      "size": 98082,
+      "sha1": "09c460259bd56ca09289c189242750a5d39cf82e",
+      "sha512": "ef829dd2315da0b44948ec4c81ce02d1d10b6c368820138519b8176330c78718324fd404e3b3ef5831fa5aa71d060a953b696b9d280fe79e6ede8b22fda27afd",
+      "published": "2026-04-09T17:05:17.475024Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "Useful_Glasses_Mod_1.12.2.jar": {
+      "spec": "?useful glasses",
+      "status": "not_found",
+      "query": "useful glasses",
+      "tried": []
+    },
+    "extendedIllagers-1.0.3.jar": {
+      "spec": "?illagers",
+      "status": "ok",
+      "slug": "illager-invasion",
+      "title": "Illager Invasion",
+      "version_number": "26.1.0",
+      "filename": "IllagerInvasion-v26.1.0-mc26.1.x-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/gnAygGyJ/IllagerInvasion-v26.1.0-mc26.1.x-Fabric.jar",
+      "size": 2177930,
+      "sha1": "26bf036777c092b29495778a0edc92d5ebf54d36",
+      "sha512": "f83d6962c1bba7c24e1b810de0031e40da56be309ec65eae5ca3cd33edb03acb3f5ed24e5e7a7452b00ec5fd3d2179f6389ab7e9bf9b3706fb549a3ab515640b",
+      "published": "2026-05-03T11:15:06.321151Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "Reeves'sFurnitureMod-3.1.1-1.12.2.jar": {
+      "spec": "?reeves furniture",
+      "status": "not_found",
+      "query": "reeves furniture",
+      "tried": []
+    },
+    "TheCampingMod_2.4.2-compot-edition.jar": {
+      "spec": "?camping",
+      "status": "not_found",
+      "query": "camping",
+      "tried": []
+    },
+    "vending-1.12.2-3.0.0.0.jar": {
+      "spec": "?vending block",
+      "status": "ok",
+      "slug": "fsmm-shop-block",
+      "title": "FSMM Shop Block",
+      "version_number": "2.2.0",
+      "filename": "FSMM-Shop-2.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/6pODittn/versions/KLJsfoBx/FSMM-Shop-2.2.0.jar",
+      "size": 44506,
+      "sha1": "3b436c57dc7174268b68fea117d8a6c75c6537a9",
+      "sha512": "78e14bb98949e597a238024c17c50500907c390e788f1fefe999f5971d53dcf9257b5a2e9c14ac8f76200aaaf2e8c4094b5f7329622080f66bd07328454574e3",
+      "published": "2026-09-12T20:19:54.708703Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "tlskincape_1.12.2-1.4.jar": {
+      "spec": "?capes",
+      "status": "ok",
+      "slug": "capes",
+      "title": "Capes",
+      "version_number": "1.5.11+26.1",
+      "filename": "capes-1.5.11+26.1.jar",
+      "url": "https://cdn.modrinth.com/data/89Wsn8GD/versions/JpT9Z91r/capes-1.5.11%2B26.1.jar",
+      "size": 77458,
+      "sha1": "6400eba28391ada54b4d9462c2a3309f03126341",
+      "sha512": "3e81f0c1f0852473169604521ab79916b3bc5ec37d74da056481619e4244896d1b4e5afd44ce58ebb61cd80f2ccfebff7477c7361301e3d309d0022224d1a0be",
+      "published": "2026-06-16T16:51:24.979046Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "grapplemod-1.12.2-v12.3-compot-edition.jar": {
+      "spec": "?grappling hook",
+      "status": "ok",
+      "slug": "yori3os-grappling-hooks",
+      "title": "Yori3o's Grappling Hooks",
+      "version_number": "5.5.0",
+      "filename": "yo_hooks-fabric-5.5.0+26.1.jar",
+      "url": "https://cdn.modrinth.com/data/t1p8V2nl/versions/VAA4rLN4/yo_hooks-fabric-5.5.0%2B26.1.jar",
+      "size": 642813,
+      "sha1": "7af31477bc6f355f1c3b189697a96b6ef724fe61",
+      "sha512": "396e27467488dc404470cf9dbb1189db5e479390e84b6b55f80e2381685b6e26e401175b861af7f322fdedaf8c117c0fc61bcaa045e93c85fdbf72823fae9297",
+      "published": "2026-12-24T22:14:13.371541Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "MCMultiPart-2.5.3.jar": {
+      "spec": "?fabric multipart",
+      "status": "not_found",
+      "query": "fabric multipart",
+      "tried": []
+    },
+    "metamorph-1.4-1.12.2.jar": {
+      "spec": "?metamorph",
+      "status": "not_found",
+      "query": "metamorph",
+      "tried": []
+    },
+    "MorePlayerModels_1.12.2-(05Dec19)-compot-edition.jar": {
+      "spec": "?more player models",
+      "status": "not_found",
+      "query": "more player models",
+      "tried": []
+    },
+    "moarsigns-1.12.2-6.0.0.11.jar": {
+      "spec": "?moar signs",
+      "status": "not_found",
+      "query": "moar signs",
+      "tried": []
+    },
+    "thedragonlib-1.12.2-5.3.0.jar": {
+      "spec": "?dragon mounts",
+      "status": "not_found",
+      "query": "dragon mounts",
+      "tried": []
+    },
+    "sdrones-1.3.1.jar": {
+      "spec": "modular-drones",
+      "status": "ok",
+      "slug": "modular-drones",
+      "title": "Modular Drones",
+      "version_number": "26.1.2-fabric-1.3.2",
+      "filename": "drones-fabric-26.1.2-1.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/qJXeXOKx/versions/fqzjgZA6/drones-fabric-26.1.2-1.3.2.jar",
+      "size": 678103,
+      "sha1": "45782cc4e2cdaec212f2efd79176f89661bd72ac",
+      "sha512": "082b9b54c5ec2afa6b509402574472848077cedf63b4cc35690b0cb4de4841c1b2e5779f1cb92a1479083dbfadebebf0ce05d94fa97e767755c8df3210e5d897",
+      "published": "2026-06-25T18:03:16.987520Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "-DavincisVessels-1.12-6.340-full-compot-edition.jar": {
+      "spec": "?valkyrien skies",
+      "status": "not_found",
+      "query": "valkyrien skies",
+      "tried": []
+    },
+    "multi_storage": {
+      "spec": "?expanded storage",
+      "status": "not_found",
+      "query": "expanded storage",
+      "tried": []
+    },
+    "content: мебель Decocraft/furniture": {
+      "spec": "macaws-furniture",
+      "status": "ok",
+      "slug": "macaws-furniture",
+      "title": "Macaw's Furniture",
+      "version_number": "3.4.2",
+      "filename": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/RZnGeGr0/mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "size": 2386998,
+      "sha1": "576588f74667d00eb5735079967ed02894717cd6",
+      "sha512": "a5e160057af83025645f9cd51009cb2bd2a94f89a672e3afb54f447bf6eb980d8dde57baef21bd49c42f6f47a55a60e64181edeaf0dbcbf04f06e1f0202a2dcf",
+      "published": "2026-04-14T10:34:25.572686Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: двери MalisisDoors": {
+      "spec": "macaws-doors",
+      "status": "ok",
+      "slug": "macaws-doors",
+      "title": "Macaw's Doors",
+      "version_number": "1.1.5",
+      "filename": "mcw-doors-1.1.5-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/RG8zptcU/mcw-doors-1.1.5-mc26.1fabric.jar",
+      "size": 1448384,
+      "sha1": "a6a9a578b4753ae52d096c604bb1dfbe8764f543",
+      "sha512": "f0cf07ce4b162fb1775cb9ff041d6087ca05fae3e51fcb5f1a0a3d8fe08f1d8ca6acee6f6d60fbe58a8c369f5376d5b1ae8f1b4e77392b3d1a49f132dc3cd519",
+      "published": "2026-03-26T18:07:47.652982Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: окна/витражи": {
+      "spec": "macaws-windows",
+      "status": "ok",
+      "slug": "macaws-windows",
+      "title": "Macaw's Windows",
+      "version_number": "2.4.2",
+      "filename": "mcw-windows-2.4.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/YAGJmlsb/mcw-windows-2.4.2-mc26.1fabric.jar",
+      "size": 1402299,
+      "sha1": "669098c3fbed416e7362c19d2299078a209d57fb",
+      "sha512": "36366b22bd7317ca4f29851b9c01fa217fe024116df89a8332500b5136dab76cb81164c2575fb08d88cea0e002185422c2eeaa79d45c317d97f34a244fa58dc3",
+      "published": "2026-03-26T20:38:59.439090Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: крыши": {
+      "spec": "macaws-roofs",
+      "status": "ok",
+      "slug": "macaws-roofs",
+      "title": "Macaw's Roofs",
+      "version_number": "2.3.2",
+      "filename": "mcw-roofs-2.3.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/nOoMKDXX/mcw-roofs-2.3.2-mc26.1fabric.jar",
+      "size": 1925079,
+      "sha1": "5f4e51f3a2deb285eb723ea658ccd93df8268e38",
+      "sha512": "851e66252d34905cf733cc16ea7dc35fa8bc181399ccc13802e10ee271cd7b3cf2bd3c7b6eb7db7eeee237aa821002a2f5ef3525fee0770c97ca1331eb586823",
+      "published": "2026-03-26T20:38:40.635118Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мосты": {
+      "spec": "macaws-bridges",
+      "status": "ok",
+      "slug": "macaws-bridges",
+      "title": "Macaw's Bridges",
+      "version_number": "3.1.2",
+      "filename": "mcw-bridges-3.1.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/QLLyZd4W/mcw-bridges-3.1.2-mc26.1fabric.jar",
+      "size": 719848,
+      "sha1": "b86f331cab0a8bf03b2a4cd0e504100b85028390",
+      "sha512": "42c39a417b94cf773de91a651ad99c14c0e743f696bf74b42763584e0a94627b786fc84bcdb69bc47042b585abcb7bd5c195b7b608f62d4032d2cfd77d178bca",
+      "published": "2026-03-25T08:26:43.273677Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: заборы/стены": {
+      "spec": "macaws-fences-and-walls",
+      "status": "ok",
+      "slug": "macaws-fences-and-walls",
+      "title": "Macaw's Fences and Walls",
+      "version_number": "1.2.1",
+      "filename": "mcw-fences-1.2.1-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/GmwLse2I/versions/oWA108EY/mcw-fences-1.2.1-mc26.1fabric.jar",
+      "size": 705101,
+      "sha1": "df2ace69ba12fac09b7a8952ba730299f061b08e",
+      "sha512": "852d899e216db057c18d347126cd5aa5a712dec2126626fc50cbb1feafd10e1f3917cfb88ecb26e3a34cc47755521fcbcf5c64e31a03c1388299692c031f98c6",
+      "published": "2026-03-26T17:30:22.040606Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мебель Handcrafted": {
+      "spec": "handcrafted",
+      "status": "no_target_build",
+      "slug": "handcrafted",
+      "title": "Handcrafted"
+    },
+    "content: мебель Another Furniture": {
+      "spec": "another-furniture",
+      "status": "no_target_build",
+      "slug": "another-furniture",
+      "title": "Another Furniture"
+    },
+    "content: декор Supplementaries": {
+      "spec": "supplementaries",
+      "status": "ok",
+      "slug": "supplementaries",
+      "title": "Supplementaries",
+      "version_number": "26.1.2-4.0.4",
+      "filename": "supplementaries-26.1.2-4.0.4-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/5xWXxCzH/supplementaries-26.1.2-4.0.4-fabric.jar",
+      "size": 13944350,
+      "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7",
+      "sha512": "eb47dd14a5f55b411681b59b1d3e1e1e2352458ce44d1baab0a59f1e85b1a03b31957409b00deb5cbafd685817d7305d45bef48b9ec08086c6c563c04a21bdd1",
+      "published": "2026-12-08T13:23:56.637805Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: блоки Chipped": {
+      "spec": "chipped",
+      "status": "no_target_build",
+      "slug": "chipped",
+      "title": "Chipped"
+    },
+    "content: декор Beautify": {
+      "spec": "beautify",
+      "status": "no_target_build",
+      "slug": "beautify",
+      "title": "Beautify!"
+    },
+    "content: еда Farmer's Delight": {
+      "spec": "farmers-delight",
+      "status": "no_target_build",
+      "slug": "farmers-delight",
+      "title": "Farmer's Delight"
+    },
+    "content: оружие Techguns/Flan's": {
+      "spec": "unofficial-tacz-refabricated",
+      "status": "ok",
+      "slug": "unofficial-tacz-refabricated",
+      "title": "[UNOFFICIAL]TaCZ Refabricated",
+      "version_number": "1.1.8+fabric.26.1.2.R3-hotfix2",
+      "filename": "TACZ-Refabricated-26.1.2-1.1.8+fabric.26.1.2.R3-hotfix2.jar",
+      "url": "https://cdn.modrinth.com/data/e2r3OptJ/versions/O8ehoIkL/TACZ-Refabricated-26.1.2-1.1.8%2Bfabric.26.1.2.R3-hotfix2.jar",
+      "size": 58065059,
+      "sha1": "7ebf3d53781db656c6de4ad14576a174fd89c3d1",
+      "sha512": "1d8039521c928abc77308ef6f79d3bdf49613b93c9f731e7e32d0bda0724ffb1c14b4f94b9e942c38f4090c82045892090c0258d188011abf046fb4f8aa3a5b0",
+      "published": "2026-09-14T08:07:55.666372Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мобы/существа": {
+      "spec": "alexs-mobs",
+      "status": "no_target_build",
+      "slug": "alexs-mobs",
+      "title": "Alex's Mobs"
+    },
+    "content: техника IC2/BuildCraft": {
+      "spec": "create",
+      "status": "no_target_build",
+      "slug": "create",
+      "title": "Create"
+    },
+    "content: кровати/отдых": {
+      "spec": "console",
+      "status": "not_found",
+      "query": "console"
+    },
+    "content: телепорты/пути": {
+      "spec": "waystones",
+      "status": "ok",
+      "slug": "waystones",
+      "title": "Waystones",
+      "version_number": "26.1.2.19+fabric-26.1.2",
+      "filename": "waystones-fabric-26.1.2-26.1.2.19.jar",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/oCv3D6bm/waystones-fabric-26.1.2-26.1.2.19.jar",
+      "size": 1253927,
+      "sha1": "5517b6347ce8da8bc34599caef9100295f252438",
+      "sha512": "e7eb3f5d4a76cf4e11196e30eb5986965bbeeb945cda748ce7028bb9700cb6d21da74215ea7444af2d3dbb6a7fd74dd56a4578733c203b17d829fbb83b4754a4",
+      "published": "2026-12-04T10:45:28.502236Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: Twilight Forest": {
+      "spec": "twilight-forest",
+      "status": "not_found",
+      "query": "twilight-forest"
+    },
+    "content: Twilight Forest (поиск)": {
+      "spec": "?twilight forest",
+      "status": "ok",
+      "slug": "the-twilight-forest-dungeons-villages",
+      "title": "Twilight Forest - Dungeons & Villages",
+      "version_number": "for-ft-4.9.768-alpha",
+      "filename": "tf_dnv-fabric-26.1.2-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/eDeSn4Ds/versions/hPYbuaFt/tf_dnv-fabric-26.1.2-2.0.3.jar",
+      "size": 279573,
+      "sha1": "402128ee8eb5ecf1dc2dbe3cb6489bd1e2ebc6d5",
+      "sha512": "b365bc529e76dbfe0ef898d929d22c946b94bcc1680ab4cbcce5d9705793c45dea9f762afcc51bc4ac2490b108b313e4ba2ded8e9386d78b01ba978f6a090d1f",
+      "published": "2026-10-26T15:46:32.305464Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мебель Macaw's (проверка)": {
+      "spec": "macaws-furniture",
+      "status": "ok",
+      "slug": "macaws-furniture",
+      "title": "Macaw's Furniture",
+      "version_number": "3.4.2",
+      "filename": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/RZnGeGr0/mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "size": 2386998,
+      "sha1": "576588f74667d00eb5735079967ed02894717cd6",
+      "sha512": "a5e160057af83025645f9cd51009cb2bd2a94f89a672e3afb54f447bf6eb980d8dde57baef21bd49c42f6f47a55a60e64181edeaf0dbcbf04f06e1f0202a2dcf",
+      "published": "2026-04-14T10:34:25.572686Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: ящики/склад": {
+      "spec": "Toms Storage",
+      "status": "not_found",
+      "query": "Toms Storage"
+    },
+    "content: оружие TaCZ": {
+      "spec": "tacz",
+      "status": "not_found",
+      "query": "tacz"
+    },
+    "content: техника IC2/IE": {
+      "spec": "modern-industrialization",
+      "status": "no_target_build",
+      "slug": "modern-industrialization",
+      "title": "Modern Industrialization"
+    },
+    "content: техника IC2": {
+      "spec": "tech-reborn",
+      "status": "not_found",
+      "query": "tech-reborn"
+    },
+    "content: космос Galacticraft": {
+      "spec": "ad-astra",
+      "status": "no_target_build",
+      "slug": "ad-astra",
+      "title": "Ad Astra"
+    },
+    "content: еда Pam's/Cuisine": {
+      "spec": "croptopia",
+      "status": "not_found",
+      "query": "croptopia"
+    },
+    "content: кемпинг TheCampingMod": {
+      "spec": "comforts",
+      "status": "ok",
+      "slug": "comforts",
+      "title": "Comforts",
+      "version_number": "15.0.0+26.1.2",
+      "filename": "comforts-fabric-15.0.0+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/51cteKda/comforts-fabric-15.0.0%2B26.1.2.jar",
+      "size": 961535,
+      "sha1": "f9bd0875fede3cd84b4369d859647c6e299e1f6f",
+      "sha512": "c1988a7085b66ebc96fb19bd10b7906e769930efbcd1ae5d02a123653d7b4af20dd68121500db476cdc64d77944c54a96a2c43869df4422b6df6517108893ccf",
+      "published": "2026-06-22T01:57:38.204733Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: мобы Mowzie's/NPC": {
+      "spec": "naturalist",
+      "status": "no_target_build",
+      "slug": "naturalist",
+      "title": "Naturalist"
+    },
+    "content: декор блоки Chisel/BlocksAlpha": {
+      "spec": "blockus",
+      "status": "ok",
+      "slug": "blockus",
+      "title": "Blockus",
+      "version_number": "2.16.10+26.1.2",
+      "filename": "blockus-2.16.10+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/zFiY2Go0/versions/mYopywSY/blockus-2.16.10%2B26.1.2.jar",
+      "size": 7230475,
+      "sha1": "dbb37c0ed8fbc739d5638d037911047179422512",
+      "sha512": "abeb36db9b3dd401e305dc5a054027736d1eb290622dc6638d9fd936f5f8c093191070a5aef2143f103d333890dda6e71542fd019d051cd40a67a126358ce937",
+      "published": "2026-12-08T17:20:17.097662Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: декор блоки": {
+      "spec": "chipped-blocks",
+      "status": "not_found",
+      "query": "chipped-blocks"
+    },
+    "content: склад MultiStorage": {
+      "spec": "expanded-storage",
+      "status": "not_found",
+      "query": "expanded-storage"
+    },
+    "content: транспорт SimplePlanes": {
+      "spec": "immersive-aircraft",
+      "status": "ok",
+      "slug": "immersive-aircraft",
+      "title": "Immersive Aircraft",
+      "version_number": "1.7.0+26.1.2",
+      "filename": "immersive_aircraft-fabric-1.7.0+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/9nlykvbr/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+      "size": 2566033,
+      "sha1": "719030872a824640a5c3b1da2e4108c2a55dc041",
+      "sha512": "0beeb0c56166f10eeb97740879a520bac358087affdf66a13876fe22450abffd593e2eccf424d2712b75c9beecd21e3ca176fbcf25b58d50a3a16908107de35f",
+      "published": "2026-10-18T19:27:55.629417Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "content: деревни NPC": {
+      "spec": "guard-villagers",
+      "status": "no_target_build",
+      "slug": "guard-villagers",
+      "title": "Guard Villagers"
+    },
+    "opt: потоковая загрузка": {
+      "spec": "threadtweak",
+      "status": "no_target_build",
+      "slug": "threadtweak",
+      "title": "ThreadTweak"
+    },
+    "opt: быстрая загрузка": {
+      "spec": "fastload",
+      "status": "no_target_build",
+      "slug": "fastload",
+      "title": "Fastload"
+    },
+    "opt: отложенная загрузка": {
+      "spec": "lazy-dfu",
+      "status": "not_found",
+      "query": "lazy-dfu"
+    },
+    "opt: исправление багов": {
+      "spec": "debugify",
+      "status": "ok",
+      "slug": "debugify",
+      "title": "Debugify",
+      "version_number": "26.1.2.3",
+      "filename": "debugify-26.1.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/XhYY56c0/debugify-26.1.2.3.jar",
+      "size": 367957,
+      "sha1": "ff796bbd70e0538debe80a2e013487b7fefbbf43",
+      "sha512": "14a451a3a14133f6211ed562426571f3f9a804b8b38da0ece0f8cfa513894b7467ec8640c3381e266920206fecc07ea1328d2b6d69237c0102aa45739108f2ca",
+      "published": "2026-09-28T13:01:08.316783Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "opt: утечки памяти": {
+      "spec": "memoryleakfix",
+      "status": "no_target_build",
+      "slug": "memoryleakfix",
+      "title": "Memory Leak Fix"
+    },
+    "opt: быстрый выход": {
+      "spec": "fastquit",
+      "status": "ok",
+      "slug": "fastquit",
+      "title": "FastQuit",
+      "version_number": "3.1.4+mc26.1.x",
+      "filename": "fastquit-3.1.4+mc26.1.x.jar",
+      "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/ly8rADfr/fastquit-3.1.4%2Bmc26.1.x.jar",
+      "size": 61514,
+      "sha1": "51efa22cfe15e4068167cc96da430496afa3ab7e",
+      "sha512": "f56f4a1bd0bdd39ac62f731848d148f8b187da19e70e9b694783af69192b846754b9b3223dd32756f1b69483d573b2a8d3b07c6d6b23ca7d1f42d0411285fbb0",
+      "published": "2026-05-24T06:06:59.815485Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "opt: листья": {
+      "spec": "cull-less-leaves",
+      "status": "no_target_build",
+      "slug": "cull-less-leaves",
+      "title": "Cull Less Leaves"
+    },
+    "opt: блочные сущности": {
+      "spec": "enhanced-block-entities",
+      "status": "not_found",
+      "query": "enhanced-block-entities"
+    },
+    "opt: мгновенный рендер": {
+      "spec": "immediatelyfast",
+      "status": "ok",
+      "slug": "immediatelyfast",
+      "title": "ImmediatelyFast",
+      "version_number": "1.15.4+26.1-fabric",
+      "filename": "ImmediatelyFast-Fabric-1.15.4+26.1.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/5zROBArX/ImmediatelyFast-Fabric-1.15.4%2B26.1.jar",
+      "size": 316342,
+      "sha1": "87bbbd24853f863bcb08cf0424daeb3485797430",
+      "sha512": "8f386e2297e2191810f86b4e36e3ce9e52e8dcf731ea9092d9c543d929950f03bbdfd1035f8d5d2cce4fa7891d0491a48731e9ae509b89e2934989c8e34557a9",
+      "published": "2026-12-14T18:46:53.196228Z",
+      "loaders": [
+        "fabric",
+        "quilt"
+      ]
+    },
+    "opt: чанки": {
+      "spec": "ksyxis",
+      "status": "ok",
+      "slug": "ksyxis",
+      "title": "Ksyxis",
+      "version_number": "1.4.6",
+      "filename": "Ksyxis-1.4.6.jar",
+      "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+      "size": 23873,
+      "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+      "sha512": "1571cd9b15b6733002dd164beab4ad1022fab2c904414b39db6fb609a41c48cca394f1751e5634ebc555795d9bd9dba48c2c280c152d9e0f570795d47a91c1d5",
+      "published": "2026-10-08T21:00:44.344597Z",
+      "loaders": [
+        "fabric",
+        "forge",
+        "legacy-fabric",
+        "neoforge",
+        "ornithe",
+        "quilt"
+      ]
+    },
+    "opt: рендер": {
+      "spec": "exordium",
+      "status": "ok",
+      "slug": "exordium",
+      "title": "Exordium",
+      "version_number": "2.1.1",
+      "filename": "exordium-fabric-2.1.1-mc26.1.jar",
+      "url": "https://cdn.modrinth.com/data/DynYZEae/versions/IK5p5vrB/exordium-fabric-2.1.1-mc26.1.jar",
+      "size": 1585013,
+      "sha1": "d2b6e6e1ed180836780feb7481cf38160f872da6",
+      "sha512": "644356755a91978d6b1ba8ef3d7a533939bb21066f7323a55ae3b42d61e72e11384268da6e6bb01fecb23308c8786905c81ef967a1d134327a9278414f108d61",
+      "published": "2026-04-20T15:02:01.019793Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "opt: Vulkan дополнение": {
+      "spec": "vulkanmod-extra",
+      "status": "no_target_build",
+      "slug": "vulkanmod-extra",
+      "title": "VulkanMod Extra"
+    },
+    "dep: epherolib": {
+      "spec": "epherolib",
+      "status": "no_target_build",
+      "slug": "epherolib",
+      "title": "EpheroLib"
+    },
+    "dep: pckr-engine": {
+      "spec": "pckr-engine",
+      "status": "not_found",
+      "query": "pckr-engine"
+    },
+    "dep: geckolib": {
+      "spec": "geckolib",
+      "status": "ok",
+      "slug": "geckolib",
+      "title": "Geckolib",
+      "version_number": "5.5.3",
+      "filename": "geckolib-fabric-26.1.2-5.5.3.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rZnYqWVd/geckolib-fabric-26.1.2-5.5.3.jar",
+      "size": 695575,
+      "sha1": "9fdedaea3b8b3ffe2761b9746bc8a41df9ab0f48",
+      "sha512": "3ef5829a878bc576da0f6ed02e7ce48f71ad9074b1d602bfe8da5716e2455e5cfc1365ca27cdade8b3bc648dd4582957ef3770a0a924cddc896f843bad8379b1",
+      "published": "2026-11-23T09:46:45.335056Z",
+      "loaders": [
+        "fabric"
+      ]
+    },
+    "dep2: codecui": {
+      "spec": "?codec ui",
+      "status": "not_found",
+      "query": "codec ui",
+      "tried": []
+    },
+    "dep2: common-protection-api": {
+      "spec": "?common protection api",
+      "status": "not_found",
+      "query": "common protection api",
+      "tried": []
+    },
+    "dep2: yumi-mc-core": {
+      "spec": "?yumi",
+      "status": "not_found",
+      "query": "yumi",
+      "tried": []
+    },
+    "dep2: worldeditcui": {
+      "spec": "?worldedit cui",
+      "status": "ok",
+      "slug": "worldedit-cui",
+      "title": "WorldEdit CUI",
+      "version_number": "26.1.1+01",
+      "filename": "WorldEditCUI-26.1.1+01.jar",
+      "url": "https://cdn.modrinth.com/data/NSLJJooQ/versions/ATxdcInV/WorldEditCUI-26.1.1%2B01.jar",
+      "size": 685215,
+      "sha1": "681144303ab33550102bd37c084cd5a148d99e4a",
+      "sha512": "426449eda6ad193fac1f27a2aa38178998e31a3e503afb61762667e5cc4b43b57c5feb3a6f2dfffb54bcc29e512de9ca9b8dc8ed657de726b8279a24375b6e39",
+      "published": "2026-04-08T10:23:10.783914Z",
+      "loaders": [
+        "fabric"
+      ]
+    }
+  }
+}

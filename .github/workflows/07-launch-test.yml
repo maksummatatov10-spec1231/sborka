@@ -1,0 +1,136 @@
+name: 07 · Launch test + screenshot
+
+# Реальный запуск собранного пака на headless-раннере и скриншот главного меню.
+# GPU у раннера нет, поэтому используется программный Vulkan (lavapipe из
+# mesa-vulkan-drivers) под Xvfb: VulkanMod создаёт устройство и рисует кадр.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mrpack:
+        description: "Путь к .mrpack в репозитории"
+        default: "dist/kompot-9.3-26.1.2-v3.mrpack"
+      rounds:
+        description: "Сколько раз перезапускать, убирая по одному виновнику"
+        default: "6"
+  push:
+    paths:
+      - "scripts/launch_test.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: launch-test
+  cancel-in-progress: true
+
+jobs:
+  launch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install graphics stack
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            xvfb x11-apps mesa-vulkan-drivers libgl1-mesa-dri mesa-utils imagemagick libopenal1 \
+            libx11-6 libxext6 libxrandr2 libxinerama1 libxcursor1 libxi6 libxxf86vm1 \
+            libglx-mesa0 libegl1 libgl1 xdotool x11-utils openbox xcompmgr
+          ls /usr/share/vulkan/icd.d/ || true
+          vulkaninfo --summary 2>/dev/null | head -20 || true
+
+      - name: Graphics sanity check
+        run: |
+          ls -la /usr/share/vulkan/icd.d/ || true
+          vulkaninfo --summary 2>&1 | head -30 || echo "vulkaninfo failed"
+          echo "--- GLX under xvfb ---"
+          xvfb-run -a -s "-screen 0 1280x720x24 -ac +extension GLX +render" glxinfo -B 2>&1 | head -15 || echo "glxinfo failed"
+
+      - name: Install launcher lib
+        run: pip install --quiet minecraft-launcher-lib
+
+      - name: Cache Minecraft assets and libraries
+        uses: actions/cache@v4
+        with:
+          path: |
+            .launch-test/assets
+            .launch-test/libraries
+            .launch-test/versions
+            .launch-test/runtime
+          key: mc-26.1.2-fabric-0.20.1
+
+      - name: Cache pack mods (keyed by the .mrpack itself)
+        uses: actions/cache@v4
+        with:
+          path: .launch-test/mods
+          key: mods-${{ hashFiles('dist/*.mrpack') }}
+
+      - name: Launch and screenshot
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          ulimit -c 0          # no core dumps: the JVM would write 4 GB and fill the disk
+          rm -f .launch-test/core.* .launch-test/hs_err_pid*.log
+          MYPACK="${{ github.event.inputs.mrpack }}"
+          [ -z "$MYPACK" ] && MYPACK="dist/kompot-9.3-26.1.2-v3.mrpack"
+          echo "testing $MYPACK"
+          # lavapipe (software Vulkan) is the only ICD on a runner
+          ICD=$(ls /usr/share/vulkan/icd.d/*lvp*.json 2>/dev/null | head -1)
+          echo "ICD: ${ICD:-<none, letting the loader pick>}"
+          if [ -n "$ICD" ]; then export VK_ICD_FILENAMES="$ICD"; fi
+          # lavapipe likes more threads and no vsync on a 4-core runner
+          export LP_NUM_THREADS="$(nproc)"
+          export MESA_NO_ERROR=1
+          export ALSOFT_DRIVERS=null
+          export LIBGL_ALWAYS_SOFTWARE=1
+          export LAUNCH_EXTRA_ARGS="--width 1280 --height 720 --ram 3G"
+          # xvfb-run keeps the X server alive for the whole game process. No window
+          # manager on purpose: openbox re-maps/re-sizes the client window and VulkanMod
+          # 0.6.8 then throws IndexOutOfBounds in SwapChain.getColorAttachment.
+          xvfb-run -a -s "-screen 0 1280x720x24 -ac +extension GLX +extension RANDR +render" \
+            bash -c 'bash scripts/auto_launch.sh "$@"' -- \
+            "$MYPACK" "${{ inputs.rounds || 6 }}" 2>&1 | tee test-launch.log
+
+      - name: Show result
+        if: always()
+        run: |
+          echo "===== result.json ====="; cat test/result.json || true
+          echo "===== crash report ====="; ls test/crash-reports 2>/dev/null && head -60 test/crash-reports/*.txt 2>/dev/null || true
+          echo "===== log tail ====="; tail -60 test/logs/latest.log 2>/dev/null || true
+          ls -la test/screenshots 2>/dev/null || true
+
+      - name: Commit artifacts
+        if: always()
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p test
+          cp test-launch.log test/launch-console.log 2>/dev/null || true
+          git add -A -f test 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no changes (skip push)"; exit 0; fi
+          git commit -m "test(launch): headless launch result + main menu screenshot" || true
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin "$GITHUB_REF_NAME" || true
+            git rebase -q --autostash "origin/$GITHUB_REF_NAME" || git rebase --abort || true
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "pushed"; exit 0; fi
+            echo "push retry $i"; sleep 10
+          done
+          echo "push failed after retries (artifacts stay in the run artifact)"; exit 0
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: launch-test
+          path: test
+          retention-days: 30

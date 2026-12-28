@@ -1,0 +1,153 @@
+===== library hunt =====
+project codecui: ERROR <HTTPError 404: 'Not Found'>
+project codec-ui: ERROR <HTTPError 404: 'Not Found'>
+project codecui-lib: ERROR <HTTPError 404: 'Not Found'>
+
+-- search 'codecui' (any) -> 0 hits
+
+-- search 'aaa particles' (any) -> 3 hits
+   aaa-particles                    AAA Particles                              loaders=['decoration', 'fabric', 'forge', 'library', 'neoforge', 'quilt'] versions=1.21.1,26.1,26.1.1,26.1.2
+   aaa-particles-world              AAA Particles: World                       loaders=['decoration', 'fabric', 'forge', 'neoforge', 'quilt', 'utility'] versions=1.20.1,1.21,1.21.1,26.1.2
+   aaaparticlescommand              AAA Particles Command                      loaders=['fabric', 'forge', 'library', 'neoforge', 'utility'] versions=1.20.1,1.21.1
+
+-- search 'codec ui moonlight' (any) -> 0 hits
+
+-- search 'yumi' (any) -> 13 hits
+   yumi-earth-smp-modpack           Yumi Earth SMP Modpack                     loaders=['challenging', 'forge', 'multiplayer', 'technology'] versions=1.20.1
+   pink-mode                        Pink Mode                                  loaders=['gui', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.19,1.19.2,1.20,1.20.1
+   mine-mine-no-mi-black-blades     Mine Mine No Mi Black Blades               loaders=['adventure', 'equipment', 'forge'] versions=1.20.3,1.20.4,1.20.5,1.20.6
+   purple-mode                      Purple Mode                                loaders=['gui', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.20,1.20.1
+   pink-dolphin                     Pink Dolphin                               loaders=['decoration', 'entities', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.19,1.19.1,1.19.2
+   enderrat                         EnderRat                                   loaders=['decoration', 'entities', 'minecraft', 'models', 'simplistic', 'vanilla-like'] versions=1.19,1.19.1,1.19.2
+   brown-mode                       Brown Mode                                 loaders=['gui', 'minecraft', 'simplistic', 'vanilla-like'] versions=1.12,1.12.1,1.12.2
+   xiaoxiang-cultivation-world-pt-br Xiaoxiang Cultivation World PT-BR          loaders=['locale', 'minecraft', 'utility'] versions=1.20,1.20.1
+
+-- search 'common protection api' (any) -> 1 hits
+   common-spawn-protection          Common Protection API: Spawn Protection    loaders=['fabric', 'management'] versions=1.21.1,1.21.4,1.21.5,1.21.8
+
+-- search 'codec' (26.1.2) -> 7 hits
+   codechicken-lib                  CodeChicken Lib                            loaders=['forge', 'library', 'neoforge'] versions=1.21.11,1.9,1.9.4,26.1.2
+   codecium                         Codecium                                   loaders=['fabric', 'library', 'technology', 'utility'] versions=26.4-snapshot-7,26.4-snapshot-8,26.4-snapshot-9,26w14a
+   codec2schema                     Codec2Schema                               loaders=['cursed', 'fabric', 'library', 'utility'] versions=26.4.1-rc-2,26.4.1-rc-3,26.4.1-rc-4,26w14a
+   fastmapcodec                     FastMapCodec                               loaders=['cursed', 'fabric', 'neoforge', 'optimization'] versions=26.1.1,26.1.2,26.2,26.3
+   reality-city-construction        Reality City Construction                  loaders=['decoration', 'fabric', 'forge', 'utility'] versions=26.2-snapshot-1,26.2-snapshot-2,26.2-snapshot-3,26.2-snapshot-7
+   spidermans-webshoote             SpiderMan's Webshooter                     loaders=['adventure', 'equipment', 'fabric', 'game-mechanics', 'transportation', 'utility'] versions=1.21.11,26.1,26.1.1,26.1.2
+   lunge-plus-plus                  Lunge++                                    loaders=['adventure', 'datapack', 'equipment', 'food', 'optimization', 'transportation'] versions=26.1.1,26.1.2,26.2,26.3
+
+-- search 'config lib mehvahdjukaar' (26.1.2) -> 0 hits
+
+===== moonlight / supplementaries version matrix =====
+
+-- aaa-particles versions for 26.1.2: 11
+     file aaa_particles-neoforge-26.1.2-2.2.3.jar primary=True size=5056067 url=https://cdn.modrinth.com/data/En8uHTOK/versions/vSY72JSQ/aaa
+     file aaa_particles-neoforge-26.1.2-2.2.3-javadoc.jar primary=False size=4552838 url=https://cdn.modrinth.com/data/En8uHTOK/versions/vSY72JSQ/aaa
+     file aaa_particles-neoforge-26.1.2-2.2.3-sources.jar primary=False size=4477168 url=https://cdn.modrinth.com/data/En8uHTOK/versions/vSY72JSQ/aaa
+   neoforge-26.1.2-2.2.3        ['neoforge'] 2026-07-10 deps=[('lhGA9TYQ', 'embedded', 'EZgP0Nb7'), ('umyGl7zF', 'optional', None)]
+     file aaa_particles-fabric-26.1.2-2.2.3.jar primary=True size=5676699 url=https://cdn.modrinth.com/data/En8uHTOK/versions/gY1Ig5nY/aaa
+     file aaa_particles-fabric-26.1.2-2.2.3-javadoc.jar primary=False size=4552729 url=https://cdn.modrinth.com/data/En8uHTOK/versions/gY1Ig5nY/aaa
+     file aaa_particles-fabric-26.1.2-2.2.3-sources.jar primary=False size=4476504 url=https://cdn.modrinth.com/data/En8uHTOK/versions/gY1Ig5nY/aaa
+   fabric-26.1.2-2.2.3          ['fabric', 'quilt'] 2026-07-10 deps=[('umyGl7zF', 'optional', None), ('lhGA9TYQ', 'embedded', None)]
+     file aaa_particles-neoforge-26.1.2-2.2.2.jar primary=True size=5056016 url=https://cdn.modrinth.com/data/En8uHTOK/versions/SJzWIGHB/aaa
+     file aaa_particles-neoforge-26.1.2-2.2.2-javadoc.jar primary=False size=4552926 url=https://cdn.modrinth.com/data/En8uHTOK/versions/SJzWIGHB/aaa
+     file aaa_particles-neoforge-26.1.2-2.2.2-sources.jar primary=False size=4477157 url=https://cdn.modrinth.com/data/En8uHTOK/versions/SJzWIGHB/aaa
+   neoforge-26.1.2-2.2.2        ['neoforge'] 2026-06-17 deps=[('lhGA9TYQ', 'embedded', 'EZgP0Nb7'), ('umyGl7zF', 'optional', None)]
+     file aaa_particles-neoforge-26.1.2-2.2.0.jar primary=True size=5050875 url=https://cdn.modrinth.com/data/En8uHTOK/versions/BXGe5HnC/aaa
+     file aaa_particles-neoforge-26.1.2-2.2.0-javadoc.jar primary=False size=4545100 url=https://cdn.modrinth.com/data/En8uHTOK/versions/BXGe5HnC/aaa
+     file aaa_particles-neoforge-26.1.2-2.2.0-sources.jar primary=False size=4475405 url=https://cdn.modrinth.com/data/En8uHTOK/versions/BXGe5HnC/aaa
+   neoforge-26.1.2-2.2.0        ['neoforge'] 2026-05-12 deps=[('lhGA9TYQ', 'embedded', None)]
+     file aaa_particles-fabric-26.1.2-2.2.0.jar primary=True size=5664705 url=https://cdn.modrinth.com/data/En8uHTOK/versions/U0HrK556/aaa
+     file aaa_particles-fabric-26.1.2-2.2.0-javadoc.jar primary=False size=4552649 url=https://cdn.modrinth.com/data/En8uHTOK/versions/U0HrK556/aaa
+     file aaa_particles-fabric-26.1.2-2.2.0-sources.jar primary=False size=4475772 url=https://cdn.modrinth.com/data/En8uHTOK/versions/U0HrK556/aaa
+   fabric-26.1.2-2.2.0          ['fabric', 'quilt'] 2026-05-12 deps=[('lhGA9TYQ', 'embedded', None)]
+     file aaa_particles-neoforge-26.1-2.1.0.jar primary=True size=3927672 url=https://cdn.modrinth.com/data/En8uHTOK/versions/H231Jj12/aaa
+     file aaa_particles-neoforge-26.1-2.1.0-javadoc.jar primary=False size=4527450 url=https://cdn.modrinth.com/data/En8uHTOK/versions/H231Jj12/aaa
+     file aaa_particles-neoforge-26.1-2.1.0-sources.jar primary=False size=3357296 url=https://cdn.modrinth.com/data/En8uHTOK/versions/H231Jj12/aaa
+   neoforge-26.1-2.1.0          ['neoforge'] 2026-04-30 deps=[]
+
+-- moonlight versions for 26.1.2: 37
+     file moonlight-26.1.2-4.4.7-fabric.jar primary=True size=1986162 url=https://cdn.modrinth.com/data/twkfQtEc/versions/BdcxYFB7/moo
+   26.1.2-4.4.7                 ['fabric'] 2026-12-19 deps=[]
+     file moonlight-26.1.2-4.4.5-neoforge.jar primary=True size=2249046 url=https://cdn.modrinth.com/data/twkfQtEc/versions/kqcyhFbH/moo
+   26.1.2-4.4.5                 ['neoforge'] 2026-12-12 deps=[]
+     file moonlight-26.1.2-4.4.5-fabric.jar primary=True size=2283181 url=https://cdn.modrinth.com/data/twkfQtEc/versions/386IqyOd/moo
+   26.1.2-4.4.5                 ['fabric'] 2026-12-12 deps=[]
+     file moonlight-26.1.2-4.4.4-neoforge.jar primary=True size=2248809 url=https://cdn.modrinth.com/data/twkfQtEc/versions/mxaEIO0E/moo
+   26.1.2-4.4.4                 ['neoforge'] 2026-12-09 deps=[]
+     file moonlight-26.1.2-4.4.4-fabric.jar primary=True size=2283042 url=https://cdn.modrinth.com/data/twkfQtEc/versions/am3OVDus/moo
+   26.1.2-4.4.4                 ['fabric'] 2026-12-09 deps=[]
+     file moonlight-26.1.2-4.4.3-neoforge.jar primary=True size=2244992 url=https://cdn.modrinth.com/data/twkfQtEc/versions/8cKoTyNJ/moo
+   26.1.2-4.4.3                 ['neoforge'] 2026-12-08 deps=[]
+
+-- supplementaries versions for 26.1.2: 10
+     file supplementaries-26.1.2-4.0.4-neoforge.jar primary=True size=13959191 url=https://cdn.modrinth.com/data/fFEIiSDQ/versions/D4bsmqae/sup
+   26.1.2-4.0.4                 ['neoforge'] 2026-12-08 deps=[('twkfQtEc', 'required', None)]
+     file supplementaries-26.1.2-4.0.4-fabric.jar primary=True size=13944350 url=https://cdn.modrinth.com/data/fFEIiSDQ/versions/5xWXxCzH/sup
+   26.1.2-4.0.4                 ['fabric'] 2026-12-08 deps=[('twkfQtEc', 'required', None)]
+     file supplementaries-26.1.2-4.0.3-neoforge.jar primary=True size=13946757 url=https://cdn.modrinth.com/data/fFEIiSDQ/versions/Xu36tXcA/sup
+   26.1.2-4.0.3                 ['neoforge'] 2026-12-03 deps=[('twkfQtEc', 'required', None)]
+     file supplementaries-26.1.2-4.0.3-fabric.jar primary=True size=13932854 url=https://cdn.modrinth.com/data/fFEIiSDQ/versions/OsQOQhku/sup
+   26.1.2-4.0.3                 ['fabric'] 2026-12-03 deps=[('twkfQtEc', 'required', None)]
+     file supplementaries-26.1.2-4.0.2-fabric.jar primary=True size=13560552 url=https://cdn.modrinth.com/data/fFEIiSDQ/versions/nJsrFD16/sup
+   26.1.2-4.0.2                 ['fabric'] 2026-11-29 deps=[('twkfQtEc', 'required', None)]
+     file supplementaries-26.1.2-4.0.2-neoforge.jar primary=True size=13582800 url=https://cdn.modrinth.com/data/fFEIiSDQ/versions/5bQbbifk/sup
+   26.1.2-4.0.2                 ['neoforge'] 2026-11-29 deps=[('twkfQtEc', 'required', None)]
+moonlight title: Moonlight Lib updated: 2026-12-26T06:04:10.078602Z
+
+===== author projects (mehvahdjukaar) =====
+mehvahdjukaar: 45 projects
+   vista_tv                           vista  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   every-compat                       Every Compat (Wood Good)  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-25
+   doom-gloom                         Doom & Gloom  loaders=['fabric', 'forge', 'neoforge'] updated=2026-09-18
+   singleplayer-jitter-fix            Singleplayer Jitter Fix  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-25
+   polylight                          PolyLight -  Simple Colored Lights  loaders=['minecraft'] updated=2026-12-16
+   vertical-slabs-compat              Vertical Slabs Compat  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-07
+   irisbonk                           Iris Bonk  loaders=['fabric', 'neoforge'] updated=2026-11-18
+   amendments                         Amendments  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-18
+   advancement-frames                 Advancement Frames  loaders=['fabric', 'forge', 'neoforge'] updated=2026-10-06
+   better-lily-pads                   Better Lily Pads  loaders=['fabric', 'forge'] updated=2023-08-23
+   moyai                              Moyai  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-11
+   goated                             You've Goat to be Kidding Me  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-09
+   snowy-spirit                       Snowy Spirit  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-19
+   moonlitnights                      Moonlit Nights  loaders=['minecraft'] updated=2026-10-17
+   fast-paintings                     Fast Paintings  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-17
+   heartstone                         Heartstone  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-08
+   randomium-ore                      Randomium Ore  loaders=['fabric', 'forge', 'neoforge'] updated=2026-10-15
+   veil-bonk                          Veil Bonk  loaders=['neoforge'] updated=2026-12-13
+   smarter-farmers-farmers-replant    Smarter Farmers (farmers replant)  loaders=['fabric', 'forge', 'neoforge'] updated=2025-10-18
+   carpeted-stairs                    Carpeted Stairs & Slabs  loaders=['fabric', 'forge'] updated=2023-07-20
+   zeta                               Zeta  loaders=['forge', 'neoforge'] updated=2026-11-25
+   a-good-place                       A Good Place  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-10
+   mystical-oak-tree                  Mystical Oak Tree  loaders=['fabric', 'forge', 'neoforge'] updated=2025-09-03
+   sleep-tight                        Sleep Tight  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-26
+   moonlight                          Moonlight Lib  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   mmmmmmmmmmmm                       MmmMmmMmmMmm  loaders=['fabric', 'forge', 'neoforge'] updated=2026-09-17
+   splattermod                        Immersive Blood Splatters  loaders=['fabric', 'neoforge'] updated=2026-09-03
+   supplementaries-squared            Supplementaries Squared  loaders=['fabric', 'forge', 'neoforge'] updated=2026-06-17
+   map-atlases                        Map Atlases  loaders=['fabric'] updated=2026-09-27
+   just-enough-effect-descriptions-jeed Just Enough Effect Descriptions (JEED)  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-13
+   autoreglib                         AutoRegLib  loaders=['forge'] updated=2022-11-20
+   polyshader                         PolyShader  loaders=['minecraft'] updated=2026-05-26
+   sunbathing-godrays                 Sunbathing Godrays  loaders=['minecraft'] updated=2026-10-28
+   iris-bonk                          Iris core sharers compat fix  loaders=['fabric'] updated=2026-08-02
+   haunted-harvest                    Haunted Harvest  loaders=['fabric', 'forge', 'neoforge'] updated=2026-10-29
+   quark                              Quark  loaders=['forge', 'neoforge'] updated=2026-12-25
+   modelfix                           Model Gap Fix  loaders=['fabric', 'forge', 'neoforge', 'quilt'] updated=2025-10-14
+   supplementaries                    Supplementaries  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   farmers-delight-refabricated       Farmer's Delight Refabricated  loaders=['fabric'] updated=2026-12-16
+   polytone                           Polytone  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-26
+   labels                             Storage Labels  loaders=['fabric', 'forge', 'neoforge'] updated=2026-09-16
+   packs-editor                       Nautilus Studio - Packs Editor IDE  loaders=['fabric', 'neoforge'] updated=2026-12-26
+   map-atlases-forge                  Map Atlases [Forge]  loaders=['forge', 'neoforge'] updated=2026-09-27
+   stone-zone                         Every Compat (Stone Zone)  loaders=['fabric', 'forge', 'neoforge'] updated=2026-12-25
+   universal-sawmill                  Sawmill  loaders=['fabric', 'forge', 'neoforge'] updated=2026-11-23
+
+===== description greps (codec / library notes) =====
+
+-- moonlight: title=Moonlight Lib loaders=['fabric', 'forge', 'neoforge'] game_versions=['1.20.4', '1.21', '1.21.1', '26.1.2']
+    Features of this library are:
+
+-- supplementaries: title=Supplementaries loaders=['fabric', 'forge', 'neoforge'] game_versions=['1.20.1', '1.21', '1.21.1', '26.1.2']
+    > The mod requires Moonlight Library<br>
+dummmmmmy: ERROR <HTTPError 404: 'Not Found'>
+
+-- amendments: title=Amendments loaders=['fabric', 'forge', 'neoforge'] game_versions=['1.20.4', '1.21', '1.21.1', '26.1.2']

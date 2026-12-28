@@ -1,0 +1,915 @@
+{
+  "Techguns": {
+    "label": "Techguns",
+    "slug": "techguns",
+    "title": "Techguns",
+    "project_id": 244201,
+    "status": "no_target_build"
+  },
+  "CustomNPCs": {
+    "label": "CustomNPCs",
+    "slug": "custom-npcs",
+    "title": "Custom NPCs",
+    "project_id": 221826,
+    "status": "no_target_build"
+  },
+  "Flan's Mod": {
+    "label": "Flan's Mod",
+    "slug": "flans-mod",
+    "status": "not_found"
+  },
+  "Immersive Vehicles": {
+    "label": "Immersive Vehicles",
+    "slug": "immersive-vehicles",
+    "status": "not_found"
+  },
+  "Galacticraft": {
+    "label": "Galacticraft",
+    "slug": "galacticraft",
+    "status": "not_found"
+  },
+  "Mowzie's Mobs": {
+    "label": "Mowzie's Mobs",
+    "slug": "mowzies-mobs",
+    "title": "Mowzie's Mobs",
+    "project_id": 250498,
+    "status": "no_target_build"
+  },
+  "Doggy Talents": {
+    "label": "Doggy Talents",
+    "slug": "doggy-talents",
+    "title": "Doggy Talents",
+    "project_id": 271050,
+    "status": "no_target_build"
+  },
+  "LittleTiles": {
+    "label": "LittleTiles",
+    "slug": "littletiles",
+    "title": "LittleTiles",
+    "project_id": 257818,
+    "status": "no_target_build"
+  },
+  "Chisels & Bits": {
+    "label": "Chisels & Bits",
+    "slug": "chisels-bits",
+    "title": "Chisels & Bits - For Forge",
+    "project_id": 231095,
+    "status": "no_target_build"
+  },
+  "Blockcraftery": {
+    "label": "Blockcraftery",
+    "slug": "blockcraftery",
+    "title": "Blockcraftery",
+    "project_id": 278882,
+    "status": "no_target_build"
+  },
+  "ArchitectureCraft": {
+    "label": "ArchitectureCraft",
+    "slug": "architecturecraft",
+    "title": "ArchitectureCraft",
+    "project_id": 242001,
+    "status": "no_target_build"
+  },
+  "AstikorCarts": {
+    "label": "AstikorCarts",
+    "slug": "astikorcarts",
+    "title": "AstikorCarts [Horse Carts]",
+    "project_id": 273771,
+    "status": "no_target_build"
+  },
+  "SimplePlanes": {
+    "label": "SimplePlanes",
+    "slug": "simple-planes",
+    "title": "Simple Planes (NeoForge)",
+    "project_id": 388908,
+    "status": "no_target_build"
+  },
+  "Portal Gun": {
+    "label": "Portal Gun",
+    "slug": "portalgun",
+    "status": "not_found"
+  },
+  "Pam's HarvestCraft": {
+    "label": "Pam's HarvestCraft",
+    "slug": "pams-harvestcraft",
+    "title": "Pam's HarvestCraft",
+    "project_id": 221857,
+    "status": "no_target_build"
+  },
+  "Aquaculture": {
+    "label": "Aquaculture",
+    "slug": "aquaculture",
+    "title": "Aquaculture 2",
+    "project_id": 60028,
+    "status": "no_target_build"
+  },
+  "Trapcraft": {
+    "label": "Trapcraft",
+    "slug": "trapcraft",
+    "title": "Trapcraft",
+    "project_id": 271272,
+    "status": "no_target_build"
+  },
+  "Secret Rooms": {
+    "label": "Secret Rooms",
+    "slug": "secretroomsmod",
+    "title": "SecretRoomsMod",
+    "project_id": 59652,
+    "status": "no_target_build"
+  },
+  "Black Hole Storage": {
+    "label": "Black Hole Storage",
+    "slug": "black-hole-storage",
+    "title": "Black Hole Storage",
+    "project_id": 261061,
+    "status": "no_target_build"
+  },
+  "Immersive Engineering": {
+    "label": "Immersive Engineering",
+    "slug": "immersive-engineering",
+    "title": "Immersive Engineering",
+    "project_id": 231951,
+    "status": "no_target_build"
+  },
+  "BiblioCraft": {
+    "label": "BiblioCraft",
+    "slug": "bibliocraft",
+    "title": "BiblioCraft",
+    "project_id": 228027,
+    "status": "no_target_build"
+  },
+  "MalisisDoors": {
+    "label": "MalisisDoors",
+    "slug": "malisisdoors",
+    "title": "MalisisDoors",
+    "project_id": 223891,
+    "status": "no_target_build"
+  },
+  "WebDisplays": {
+    "label": "WebDisplays",
+    "slug": "webdisplays",
+    "status": "not_found"
+  },
+  "WallpaperCraft": {
+    "label": "WallpaperCraft",
+    "slug": "wallpapercraft",
+    "title": "project-253697",
+    "project_id": 253697,
+    "status": "no_target_build"
+  },
+  "Schematica": {
+    "label": "Schematica",
+    "slug": "schematica",
+    "title": "Schematica",
+    "project_id": 225603,
+    "status": "no_target_build"
+  },
+  "Simply Conveyors": {
+    "label": "Simply Conveyors",
+    "slug": "simply-conveyors",
+    "status": "not_found"
+  },
+  "SRParasites": {
+    "label": "SRParasites",
+    "slug": "srparasites",
+    "status": "not_found"
+  },
+  "Resynth": {
+    "label": "Resynth",
+    "slug": "resynth",
+    "title": "project-303846",
+    "project_id": 303846,
+    "status": "no_target_build"
+  },
+  "Culinary Construct": {
+    "label": "Culinary Construct",
+    "slug": "culinary-construct",
+    "title": "Culinary Construct (Forge/Fabric/Quilt)",
+    "project_id": 296676,
+    "status": "no_target_build"
+  },
+  "CraftTweaker": {
+    "label": "CraftTweaker",
+    "slug": "crafttweaker",
+    "title": "CraftTweaker",
+    "project_id": 239197,
+    "status": "no_target_build"
+  },
+  "IndustrialCraft 2": {
+    "label": "IndustrialCraft 2",
+    "slug": "industrial-craft",
+    "title": "Industrial Craft",
+    "project_id": 242638,
+    "status": "no_target_build"
+  },
+  "Chance Cubes": {
+    "label": "Chance Cubes",
+    "slug": "chance-cubes",
+    "title": "Chance Cubes",
+    "project_id": 233113,
+    "status": "no_target_build"
+  },
+  "ArmorPlus": {
+    "label": "ArmorPlus",
+    "slug": "armorplus",
+    "title": "ArmorPlus",
+    "project_id": 237366,
+    "status": "no_target_build"
+  },
+  "Redstone Paste": {
+    "label": "Redstone Paste",
+    "slug": "redstone-paste",
+    "title": "Redstone Paste",
+    "project_id": 67508,
+    "status": "no_target_build"
+  },
+  "Potion Fingers": {
+    "label": "Potion Fingers",
+    "slug": "potion-fingers",
+    "title": "Potion Fingers",
+    "project_id": 280144,
+    "status": "no_target_build"
+  },
+  "The Camping Mod": {
+    "label": "The Camping Mod",
+    "slug": "the-camping-mod",
+    "title": "The Camping Mod",
+    "project_id": 228460,
+    "status": "no_target_build"
+  },
+  "Vending Block": {
+    "label": "Vending Block",
+    "slug": "vending-block",
+    "title": "Vending block",
+    "project_id": 243315,
+    "status": "no_target_build"
+  },
+  "Moar Signs": {
+    "label": "Moar Signs",
+    "slug": "moarsigns",
+    "title": "MoarSigns",
+    "project_id": 79243,
+    "status": "no_target_build"
+  },
+  "Dragon Mounts": {
+    "label": "Dragon Mounts",
+    "slug": "dragon-mounts",
+    "title": "Dragon Mounts",
+    "project_id": 1124626,
+    "status": "no_target_build"
+  },
+  "HBM Nuclear Tech": {
+    "label": "HBM Nuclear Tech",
+    "slug": "hbms-nuclear-tech-mod",
+    "title": "Hbm's Nuclear Tech Mod",
+    "project_id": 235439,
+    "status": "no_target_build"
+  },
+  "Vic's Modern Warfare": {
+    "label": "Vic's Modern Warfare",
+    "slug": "vics-modern-warfare",
+    "status": "not_found"
+  },
+  "Elemental Creepers": {
+    "label": "Elemental Creepers",
+    "slug": "elemental-creepers",
+    "title": "Elemental Creepers",
+    "project_id": 71270,
+    "status": "no_target_build"
+  },
+  "Extra Golems": {
+    "label": "Extra Golems",
+    "slug": "extra-golems",
+    "title": "Extra Golems",
+    "project_id": 233300,
+    "status": "no_target_build"
+  },
+  "Blockbuster": {
+    "label": "Blockbuster",
+    "slug": "blockbuster",
+    "title": "Blockbuster",
+    "project_id": 254152,
+    "status": "no_target_build"
+  },
+  "Aperture": {
+    "label": "Aperture",
+    "slug": "aperture",
+    "title": "Aperture",
+    "project_id": 271561,
+    "status": "no_target_build"
+  },
+  "Decocraft": {
+    "label": "Decocraft",
+    "slug": "decocraft",
+    "title": "Decocraft",
+    "project_id": 79616,
+    "status": "ok",
+    "file_id": 10404444,
+    "filename": "decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+    "display": "decocraft-4.0.5-26.1.x-fabric",
+    "uploaded_at": "2026-12-18T08:06:18.217Z",
+    "size": 18267073,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10404/444/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+      "https://edge.forgecdn.net/files/10404/444/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+      "https://media.forgecdn.net/files/10404/444/decocraft-4.0.5-26.1-26.1.2-fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10404/444/decocraft-4.0.5-26.1-26.1.2-fabric.jar",
+    "sha1": "440893935f545859ced65294d503fff5053f6264",
+    "sha512": "d41116db6f3994555342b1a478ee1cb38ddcb0f732b1a8cbb7a4bafd50c54c83c3165fdb43651188e96a91e2a46de7e251e754fc96f401eb7fb3dc49320c1f44"
+  },
+  "NotEnoughIDs": {
+    "label": "NotEnoughIDs",
+    "slug": "notenoughids",
+    "title": "NotEnoughIDs",
+    "project_id": 235107,
+    "status": "no_target_build"
+  },
+  "FastWorkbench": {
+    "label": "FastWorkbench",
+    "slug": "fastworkbench",
+    "title": "FastWorkbench",
+    "project_id": 288885,
+    "status": "no_target_build"
+  },
+  "Tom's Storage": {
+    "label": "Tom's Storage",
+    "slug": "toms-storage",
+    "title": "Tom's Simple Storage Mod",
+    "project_id": 378609,
+    "status": "no_target_build"
+  },
+  "Handcrafted": {
+    "label": "Handcrafted",
+    "slug": "handcrafted",
+    "title": "Handcrafted",
+    "project_id": 538214,
+    "status": "no_target_build"
+  },
+  "Another Furniture": {
+    "label": "Another Furniture",
+    "slug": "another-furniture",
+    "title": "Another Furniture",
+    "project_id": 610492,
+    "status": "no_target_build"
+  },
+  "Chipped": {
+    "label": "Chipped",
+    "slug": "chipped",
+    "status": "not_found"
+  },
+  "Farmer's Delight": {
+    "label": "Farmer's Delight",
+    "slug": "farmers-delight",
+    "title": "Farmer's Delight",
+    "project_id": 398521,
+    "status": "no_target_build"
+  },
+  "Beautify": {
+    "label": "Beautify",
+    "slug": "beautify",
+    "status": "not_found"
+  },
+  "Create": {
+    "label": "Create",
+    "slug": "create",
+    "title": "Create",
+    "project_id": 328085,
+    "status": "no_target_build"
+  },
+  "Alex's Mobs": {
+    "label": "Alex's Mobs",
+    "slug": "alexs-mobs",
+    "status": "not_found"
+  },
+  "Point Blank": {
+    "label": "Point Blank",
+    "slug": "point-blank",
+    "status": "not_found"
+  },
+  "Twilight Forest": {
+    "label": "Twilight Forest",
+    "slug": "twilight-forest",
+    "status": "not_found"
+  },
+  "Minecraft Comes Alive": {
+    "label": "Minecraft Comes Alive",
+    "slug": "minecraft-comes-alive-reborn",
+    "title": "MCA Reborn [Fabric/Forge]",
+    "project_id": 535291,
+    "status": "ok",
+    "file_id": 10554322,
+    "filename": "mca-fabric-8.2.3-26.1.2.jar",
+    "display": "[Fabric 26.1.2] MCAR - 8.2.3",
+    "uploaded_at": "2026-12-23T16:03:41.427Z",
+    "size": 12696159,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10554/322/mca-fabric-8.2.3-26.1.2.jar",
+      "https://edge.forgecdn.net/files/10554/322/mca-fabric-8.2.3-26.1.2.jar",
+      "https://media.forgecdn.net/files/10554/322/mca-fabric-8.2.3-26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10554/322/mca-fabric-8.2.3-26.1.2.jar",
+    "sha1": "6dbe803b636d3bc5339a9c8df676c3b852242163",
+    "sha512": "da2d9c89785a08e3abc49206e97431fdde4ed907c83826687dde9c33897cb259073efddd32697abdde7a88de5f508d4bca6aa66d42296cdc0c22c7fb044b4677"
+  },
+  "Supplementaries": {
+    "label": "Supplementaries",
+    "slug": "supplementaries",
+    "title": "Supplementaries",
+    "project_id": 412082,
+    "status": "ok",
+    "file_id": 10136753,
+    "filename": "supplementaries-26.1.2-4.0.4-fabric.jar",
+    "display": "supplementaries-26.1.2-4.0.4-fabric",
+    "uploaded_at": "2026-12-08T13:23:45.727Z",
+    "size": 13944350,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar",
+      "https://edge.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar",
+      "https://media.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar",
+    "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7",
+    "sha512": "eb47dd14a5f55b411681b59b1d3e1e1e2352458ce44d1baab0a59f1e85b1a03b31957409b00deb5cbafd685817d7305d45bef48b9ec08086c6c563c04a21bdd1"
+  },
+  "Waystones": {
+    "label": "Waystones",
+    "slug": "waystones",
+    "title": "Waystones",
+    "project_id": 245755,
+    "status": "ok",
+    "file_id": 10031722,
+    "filename": "waystones-fabric-26.1.2-26.1.2.19.jar",
+    "display": "waystones-fabric-26.1.2-26.1.2.19.jar",
+    "uploaded_at": "2026-12-04T10:45:43.807Z",
+    "size": 1253927,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar",
+      "https://edge.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar",
+      "https://media.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar",
+    "sha1": "5517b6347ce8da8bc34599caef9100295f252438",
+    "sha512": "e7eb3f5d4a76cf4e11196e30eb5986965bbeeb945cda748ce7028bb9700cb6d21da74215ea7444af2d3dbb6a7fd74dd56a4578733c203b17d829fbb83b4754a4"
+  },
+  "Macaw's Furniture": {
+    "label": "Macaw's Furniture",
+    "slug": "macaws-furniture",
+    "title": "Macaw's Furniture",
+    "project_id": 359540,
+    "status": "ok",
+    "file_id": 7925139,
+    "filename": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+    "display": "v3.4.2 / mc26.1 - Fabric",
+    "uploaded_at": "2026-04-14T10:35:50.533Z",
+    "size": 2386998,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7925/139/mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "https://edge.forgecdn.net/files/7925/139/mcw-furniture-3.4.2-mc26.1fabric.jar",
+      "https://media.forgecdn.net/files/7925/139/mcw-furniture-3.4.2-mc26.1fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7925/139/mcw-furniture-3.4.2-mc26.1fabric.jar",
+    "sha1": "576588f74667d00eb5735079967ed02894717cd6",
+    "sha512": "a5e160057af83025645f9cd51009cb2bd2a94f89a672e3afb54f447bf6eb980d8dde57baef21bd49c42f6f47a55a60e64181edeaf0dbcbf04f06e1f0202a2dcf"
+  },
+  "Macaw's Doors": {
+    "label": "Macaw's Doors",
+    "slug": "macaws-doors",
+    "title": "Macaw's Doors",
+    "project_id": 378646,
+    "status": "ok",
+    "file_id": 7818306,
+    "filename": "mcw-doors-1.1.5-mc26.1fabric.jar",
+    "display": "v1.1.5 / mc26.1 - Fabric",
+    "uploaded_at": "2026-03-26T18:08:12.42Z",
+    "size": 1448384,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar",
+      "https://edge.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar",
+      "https://media.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar",
+    "sha1": "a6a9a578b4753ae52d096c604bb1dfbe8764f543",
+    "sha512": "f0cf07ce4b162fb1775cb9ff041d6087ca05fae3e51fcb5f1a0a3d8fe08f1d8ca6acee6f6d60fbe58a8c369f5376d5b1ae8f1b4e77392b3d1a49f132dc3cd519"
+  },
+  "Macaw's Windows": {
+    "label": "Macaw's Windows",
+    "slug": "macaws-windows",
+    "title": "Macaw's Windows",
+    "project_id": 363569,
+    "status": "ok",
+    "file_id": 7819133,
+    "filename": "mcw-windows-2.4.2-mc26.1fabric.jar",
+    "display": "v2.4.2 / mc26.1 - Fabric",
+    "uploaded_at": "2026-03-26T20:40:18.897Z",
+    "size": 1402299,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7819/133/mcw-windows-2.4.2-mc26.1fabric.jar",
+      "https://edge.forgecdn.net/files/7819/133/mcw-windows-2.4.2-mc26.1fabric.jar",
+      "https://media.forgecdn.net/files/7819/133/mcw-windows-2.4.2-mc26.1fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7819/133/mcw-windows-2.4.2-mc26.1fabric.jar",
+    "sha1": "669098c3fbed416e7362c19d2299078a209d57fb",
+    "sha512": "36366b22bd7317ca4f29851b9c01fa217fe024116df89a8332500b5136dab76cb81164c2575fb08d88cea0e002185422c2eeaa79d45c317d97f34a244fa58dc3"
+  },
+  "Macaw's Roofs": {
+    "label": "Macaw's Roofs",
+    "slug": "macaws-roofs",
+    "title": "Macaw's Roofs",
+    "project_id": 352039,
+    "status": "ok",
+    "file_id": 7819132,
+    "filename": "mcw-roofs-2.3.2-mc26.1fabric.jar",
+    "display": "v2.3.2 / mc26.1 - Fabric",
+    "uploaded_at": "2026-03-26T20:40:13.583Z",
+    "size": 1925079,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7819/132/mcw-roofs-2.3.2-mc26.1fabric.jar",
+      "https://edge.forgecdn.net/files/7819/132/mcw-roofs-2.3.2-mc26.1fabric.jar",
+      "https://media.forgecdn.net/files/7819/132/mcw-roofs-2.3.2-mc26.1fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7819/132/mcw-roofs-2.3.2-mc26.1fabric.jar",
+    "sha1": "5f4e51f3a2deb285eb723ea658ccd93df8268e38",
+    "sha512": "851e66252d34905cf733cc16ea7dc35fa8bc181399ccc13802e10ee271cd7b3cf2bd3c7b6eb7db7eeee237aa821002a2f5ef3525fee0770c97ca1331eb586823"
+  },
+  "Macaw's Bridges": {
+    "label": "Macaw's Bridges",
+    "slug": "macaws-bridges",
+    "title": "Macaw's Bridges",
+    "project_id": 351725,
+    "status": "ok",
+    "file_id": 7810029,
+    "filename": "mcw-bridges-3.1.2-mc26.1fabric.jar",
+    "display": "v3.1.2 / mc26.1 - Fabric",
+    "uploaded_at": "2026-03-25T08:27:07.577Z",
+    "size": 719848,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar",
+      "https://edge.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar",
+      "https://media.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar",
+    "sha1": "b86f331cab0a8bf03b2a4cd0e504100b85028390",
+    "sha512": "42c39a417b94cf773de91a651ad99c14c0e743f696bf74b42763584e0a94627b786fc84bcdb69bc47042b585abcb7bd5c195b7b608f62d4032d2cfd77d178bca"
+  },
+  "Macaw's Fences and Walls": {
+    "label": "Macaw's Fences and Walls",
+    "slug": "macaws-fences-and-walls",
+    "status": "not_found"
+  },
+  "Twilight Forest (вариант 1)": {
+    "label": "Twilight Forest (вариант 1)",
+    "slug": "the-twilight-forest",
+    "title": "The Twilight Forest",
+    "project_id": 227639,
+    "status": "ok",
+    "file_id": 10175045,
+    "filename": "twilightforest-fabric-26.1.2-4.9.855.jar",
+    "display": "Twilight Forest - Fabric - MC 26.1.2 - 4.9.855",
+    "uploaded_at": "2026-12-09T22:36:30.53Z",
+    "size": 27083005,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+      "https://edge.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+      "https://media.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+    "sha1": "c52c25f034f5e89800203b72dccb9787dce605fa",
+    "sha512": "752a29658bd3d79ec35b0839c6c149e1faaff01234b1beea5dba7c4de2c27c170b8531293d61fa5362fa516f41a9cb1a7e0abe75c01c88df2c49d8df79473726"
+  },
+  "Twilight Forest (вариант 2)": {
+    "label": "Twilight Forest (вариант 2)",
+    "slug": "the-twilight-forest-mod",
+    "status": "not_found"
+  },
+  "Immersive Vehicles (вариант 1)": {
+    "label": "Immersive Vehicles (вариант 1)",
+    "slug": "immersive-vehicles-1-12-2",
+    "status": "not_found"
+  },
+  "Immersive Vehicles (вариант 2)": {
+    "label": "Immersive Vehicles (вариант 2)",
+    "slug": "mts-immersive-vehicles",
+    "status": "not_found"
+  },
+  "Flan's Mod (вариант 1)": {
+    "label": "Flan's Mod (вариант 1)",
+    "slug": "flans-mod-1-12-2",
+    "status": "not_found"
+  },
+  "Flan's Mod (вариант 2)": {
+    "label": "Flan's Mod (вариант 2)",
+    "slug": "flans-mod-continued",
+    "status": "not_found"
+  },
+  "Portal Gun (вариант 1)": {
+    "label": "Portal Gun (вариант 1)",
+    "slug": "portal-gun",
+    "title": "Portal Gun",
+    "project_id": 229084,
+    "status": "no_target_build"
+  },
+  "WebDisplays (вариант 1)": {
+    "label": "WebDisplays (вариант 1)",
+    "slug": "webdisplays-1-12-2",
+    "status": "not_found"
+  },
+  "Galacticraft (вариант 1)": {
+    "label": "Galacticraft (вариант 1)",
+    "slug": "galacticraft-legacy",
+    "title": "Galacticraft Legacy",
+    "project_id": 564236,
+    "status": "no_target_build"
+  },
+  "Galacticraft (вариант 2)": {
+    "label": "Galacticraft (вариант 2)",
+    "slug": "galacticraft-1-12-2",
+    "status": "not_found"
+  },
+  "SRParasites (вариант 1)": {
+    "label": "SRParasites (вариант 1)",
+    "slug": "srparasites-1-12-2",
+    "status": "not_found"
+  },
+  "Simply Conveyors (вариант 1)": {
+    "label": "Simply Conveyors (вариант 1)",
+    "slug": "simply-conveyors-1-12-2",
+    "status": "not_found"
+  },
+  "Macaw's Fences and Walls (вариант 1)": {
+    "label": "Macaw's Fences and Walls (вариант 1)",
+    "slug": "macaws-fences",
+    "status": "not_found"
+  },
+  "Handcrafted (вариант 1)": {
+    "label": "Handcrafted (вариант 1)",
+    "slug": "handcrafted-furniture",
+    "status": "not_found"
+  },
+  "Chipped (вариант 1)": {
+    "label": "Chipped (вариант 1)",
+    "slug": "chipped-1-16",
+    "status": "not_found"
+  },
+  "Alex's Mobs (вариант 1)": {
+    "label": "Alex's Mobs (вариант 1)",
+    "slug": "alexs-mobs",
+    "status": "not_found"
+  },
+  "Beautify (вариант 1)": {
+    "label": "Beautify (вариант 1)",
+    "slug": "beautify-1-16",
+    "status": "not_found"
+  },
+  "Point Blank (вариант 1)": {
+    "label": "Point Blank (вариант 1)",
+    "slug": "point-blank-1-20",
+    "status": "not_found"
+  },
+  "TaCZ Refabricated": {
+    "label": "TaCZ Refabricated",
+    "slug": "unofficial-tacz-refabricated",
+    "title": "[UNOFFICIAL]TaCZ Refabricated",
+    "project_id": 1627909,
+    "status": "ok",
+    "file_id": 9842364,
+    "filename": "TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+    "display": "TACZ-Refabricated-26.1.2-1.2.0+fabric.26.1.2.R1.jar",
+    "uploaded_at": "2026-11-27T08:01:39.827Z",
+    "size": 68994593,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+      "https://edge.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+      "https://media.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/9842/364/TACZ-Refabricated-26.1.2-1.2.0-fabric.26.1.2.R1.jar",
+    "sha1": "3323e6c5a2050c31965dd71d545c0f3aff41a3ec",
+    "sha512": "a74198d53426e2c4cfbd54cf14b8ea6e1b3dda9f9f19735b42ae0d5610628f5b536714c9e9883580b799032a50e7d41c8ffbab3079a4f94a322020ff3e86176a"
+  },
+  "Timeless and Classics Zero": {
+    "label": "Timeless and Classics Zero",
+    "slug": "timeless-and-classics-zero",
+    "title": "[TaCZ] Timeless and Classics Zero Guns",
+    "project_id": 1028108,
+    "status": "no_target_build"
+  },
+  "Immersive Aircraft": {
+    "label": "Immersive Aircraft",
+    "slug": "immersive-aircraft",
+    "title": "Immersive Aircraft",
+    "project_id": 666014,
+    "status": "ok",
+    "file_id": 9246720,
+    "filename": "immersive_aircraft-fabric-1.7.0+26.1.2.jar",
+    "display": "[Fabric 26.1.2] Immersive Aircraft - 1.7.0",
+    "uploaded_at": "2026-10-18T19:27:52.777Z",
+    "size": 2566033,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+      "https://edge.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+      "https://media.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/9246/720/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+    "sha1": "719030872a824640a5c3b1da2e4108c2a55dc041",
+    "sha512": "0beeb0c56166f10eeb97740879a520bac358087affdf66a13876fe22450abffd593e2eccf424d2712b75c9beecd21e3ca176fbcf25b58d50a3a16908107de35f"
+  },
+  "Croptopia": {
+    "label": "Croptopia",
+    "slug": "croptopia",
+    "title": "Croptopia",
+    "project_id": 415438,
+    "status": "ok",
+    "file_id": 10181790,
+    "filename": "croptopia-fabric-26.1.2-4.4.0.jar",
+    "display": "croptopia-fabric-26.1.2-4.4.0.jar",
+    "uploaded_at": "2026-12-10T03:27:53.173Z",
+    "size": 2690768,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar",
+      "https://edge.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar",
+      "https://media.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10181/790/croptopia-fabric-26.1.2-4.4.0.jar",
+    "sha1": "55741ed58bd6383b69204de4be45bab5b3d5c18b",
+    "sha512": "e7fcd6d226537158f300c26fc0b5ada446ef5163f0e2d8f61f01facf51fb497a17a90b9d5fe0e687498ed83c16eaf2ace9f0f043ff85c65dc4255735ccb81459"
+  },
+  "Comforts": {
+    "label": "Comforts",
+    "slug": "comforts",
+    "title": "Comforts",
+    "project_id": 276951,
+    "status": "ok",
+    "file_id": 8297534,
+    "filename": "comforts-fabric-15.0.0+26.1.2.jar",
+    "display": "comforts-fabric-15.0.0+26.1.2.jar",
+    "uploaded_at": "2026-06-22T01:57:38.507Z",
+    "size": 961535,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar",
+      "https://edge.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar",
+      "https://media.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/8297/534/comforts-fabric-15.0.0%2B26.1.2.jar",
+    "sha1": "f9bd0875fede3cd84b4369d859647c6e299e1f6f",
+    "sha512": "c1988a7085b66ebc96fb19bd10b7906e769930efbcd1ae5d02a123653d7b4af20dd68121500db476cdc64d77944c54a96a2c43869df4422b6df6517108893ccf"
+  },
+  "Ad Astra": {
+    "label": "Ad Astra",
+    "slug": "ad-astra",
+    "title": "Ad Astra",
+    "project_id": 635042,
+    "status": "no_target_build"
+  },
+  "Modern Industrialization": {
+    "label": "Modern Industrialization",
+    "slug": "modern-industrialization",
+    "title": "Modern Industrialization",
+    "project_id": 405388,
+    "status": "no_target_build"
+  },
+  "Tech Reborn": {
+    "label": "Tech Reborn",
+    "slug": "tech-reborn",
+    "status": "not_found"
+  },
+  "Guard Villagers": {
+    "label": "Guard Villagers",
+    "slug": "guard-villagers",
+    "title": "Guard Villagers",
+    "project_id": 360203,
+    "status": "no_target_build"
+  },
+  "Naturalist": {
+    "label": "Naturalist",
+    "slug": "naturalist",
+    "title": "Naturalist",
+    "project_id": 627986,
+    "status": "no_target_build"
+  },
+  "Blockus": {
+    "label": "Blockus",
+    "slug": "blockus",
+    "title": "Blockus",
+    "project_id": 312289,
+    "status": "ok",
+    "file_id": 10140808,
+    "filename": "blockus-2.16.10-26.1.2.jar",
+    "display": "(26.1.2) Blockus 2.16.10+26.1.2",
+    "uploaded_at": "2026-12-08T17:20:16.843Z",
+    "size": 7230475,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar",
+      "https://edge.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar",
+      "https://media.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10140/808/blockus-2.16.10-26.1.2.jar",
+    "sha1": "dbb37c0ed8fbc739d5638d037911047179422512",
+    "sha512": "abeb36db9b3dd401e305dc5a054027736d1eb290622dc6638d9fd936f5f8c093191070a5aef2143f103d333890dda6e71542fd019d051cd40a67a126358ce937"
+  },
+  "ThreadTweak": {
+    "label": "ThreadTweak",
+    "slug": "threadtweak",
+    "status": "not_found"
+  },
+  "FastLoad": {
+    "label": "FastLoad",
+    "slug": "fastload",
+    "title": "Fastload",
+    "project_id": 630620,
+    "status": "no_target_build"
+  },
+  "Debugify": {
+    "label": "Debugify",
+    "slug": "debugify",
+    "title": "Debugify",
+    "project_id": 596224,
+    "status": "ok",
+    "file_id": 8999715,
+    "filename": "debugify-26.1.2.3.jar",
+    "display": "Debugify 26.1.2.3",
+    "uploaded_at": "2026-09-28T13:01:54.72Z",
+    "size": 367957,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar",
+      "https://edge.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar",
+      "https://media.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/8999/715/debugify-26.1.2.3.jar",
+    "sha1": "ff796bbd70e0538debe80a2e013487b7fefbbf43",
+    "sha512": "14a451a3a14133f6211ed562426571f3f9a804b8b38da0ece0f8cfa513894b7467ec8640c3381e266920206fecc07ea1328d2b6d69237c0102aa45739108f2ca"
+  },
+  "MemoryLeakFix": {
+    "label": "MemoryLeakFix",
+    "slug": "memoryleakfix",
+    "title": "MemoryLeakFix",
+    "project_id": 627566,
+    "status": "no_target_build"
+  },
+  "ImmediatelyFast": {
+    "label": "ImmediatelyFast",
+    "slug": "immediatelyfast",
+    "title": "ImmediatelyFast",
+    "project_id": 686911,
+    "status": "ok",
+    "file_id": 10309769,
+    "filename": "ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+    "display": "ImmediatelyFast 1.15.4",
+    "uploaded_at": "2026-12-14T18:46:52.3Z",
+    "size": 316342,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+      "https://edge.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+      "https://media.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/10309/769/ImmediatelyFast-Fabric-1.15.4-26.1.jar",
+    "sha1": "87bbbd24853f863bcb08cf0424daeb3485797430",
+    "sha512": "8f386e2297e2191810f86b4e36e3ce9e52e8dcf731ea9092d9c543d929950f03bbdfd1035f8d5d2cce4fa7891d0491a48731e9ae509b89e2934989c8e34557a9"
+  },
+  "Epherolib": {
+    "label": "Epherolib",
+    "slug": "epherolib",
+    "title": "EpheroLib",
+    "project_id": 885449,
+    "status": "ok",
+    "file_id": 7937978,
+    "filename": "epherolib-fabric-26.1-1.3.0.jar",
+    "display": "epherolib-fabric-26.1-1.3.0.jar",
+    "uploaded_at": "2026-04-17T01:53:19.67Z",
+    "size": 744094,
+    "candidates_urls": [
+      "https://mediafilez.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar",
+      "https://edge.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar",
+      "https://media.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar"
+    ],
+    "url": "https://mediafilez.forgecdn.net/files/7937/978/epherolib-fabric-26.1-1.3.0.jar",
+    "sha1": "63683cf493f035213b04f06e0cf47a3971e591d4",
+    "sha512": "61bb4f960b8dfcf3225f408a42665deda6d3684357f69920e76bdba389ca4093875b068d6d44a4485fcbbf6f3e2ab81c12f33c99f26324cb2f91a2b6e6afcdb7"
+  },
+  "PCKR Engine": {
+    "label": "PCKR Engine",
+    "slug": "pckr-engine",
+    "status": "not_found"
+  },
+  "CodecUI": {
+    "label": "CodecUI",
+    "slug": "codecui",
+    "status": "not_found"
+  },
+  "Common Protection API": {
+    "label": "Common Protection API",
+    "slug": "common-protection-api",
+    "status": "not_found"
+  },
+  "Yumi MC Core": {
+    "label": "Yumi MC Core",
+    "slug": "yumi-mc-core",
+    "status": "not_found"
+  },
+  "WorldEditCUI": {
+    "label": "WorldEditCUI",
+    "slug": "worldeditcui",
+    "title": "WorldEditCUI",
+    "project_id": 254692,
+    "status": "no_target_build"
+  }
+}
